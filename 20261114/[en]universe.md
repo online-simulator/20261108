@@ -24,6 +24,9 @@ Let \(\rho_k = \frac{1}{2} + i\gamma_k\) (\(0 < \gamma_1 < \gamma_2 \le \dots\))
 
 Definition 2.1 (Universal Spacing Norm \(L_{\mathrm{inf}}\))
 
+![Siegel](img/Siegel.svg)
+![L∞](img/L∞.svg)
+
 We define the tail \(L^{2}\)-norm \(L_{\mathrm{inf}}\) of the density-weighted normalized zero spacing over the entire critical spectrum \([\gamma_1, \infty)\) as:
 \(L_{\mathrm{inf}}\coloneqq \sqrt{2\pi \int _{\gamma _{1}}^{\infty }\frac{\ln \left(\frac{t}{2\pi }\right)}{(t\ln t)^{2}}\,dt}\approx 0.2391632423\)
 Extending the lower limit to the density threshold \(t = 2\pi\) yields the theoretical upper bound \(L_{\max} \approx 0.30603773 < \frac{1}{\pi} \approx 0.31830989\).

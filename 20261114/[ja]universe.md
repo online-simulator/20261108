@@ -25,6 +25,9 @@
 
 定義 2.1（普遍的零点間隔ノルム \(L_{\text{inf}}\)）
 
+![Siegel](img/Siegel.svg)
+![L∞](img/L∞.svg)
+
 最初の零点 \(\gamma _{1}\) から無限大までの全臨界スペクトル \([\gamma_1, \infty)\) にわたる、密度重み付き正規化間隔の \(L^{2}\) ノルム \(L_{\text{inf}}\) を次のように定義する。
 \(L_{\text{inf}}\coloneqq \sqrt{2\pi \int _{\gamma _{1}}^{\infty }\frac{\ln \left(\frac{t}{2\pi }\right)}{(t\ln t)^{2}}\,dt}\approx 0.2391632423\)
 なお、積分の下限を密度が \(0\) となる臨界点 \(t = 2\pi\) まで拡張した理論的上限値 \(L_{\max} \approx 0.30603773\) は、円周率の逆数 \(\frac{1}{\pi} \approx 0.31830989\) によって上から厳密に抑えられる。
