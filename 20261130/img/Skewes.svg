@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+<!-- online-simulator.github.io.7.546.761.33.205 @ Mon Nov 30 2026 08:46:35 GMT+0900 (日本標準時) @ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 -->
+<!-- plot2d("1","101","t0=t,t0;","g1=14.13472514,L_inf=sqrt(2pi*_i0((t)=<ln(t/(2pi))/(t*ln(t))**2,g1,inf)),L=L_inf,P_tunnel(D,d)=<abs(D)**(-L*d**2),f(t)=<_i0((D)=<P_tunnel(D,1),,t)=g1*ln(t)/sqrt(t),t1=Newton(=<f,=<{t0},false,20),exp((150/60)*g1*t1);d_Gauss=sqrt(2pi),exp(d_Gauss*g1*t1);exp(d_Gauss*g1*g1);g1_Dirichlet=6.02094890,exp(d_Gauss*g1_Dirichlet**2);","4","ORIGIN{2.5,gray,17}TITLE{Skewes number from micro to macro as Ricci soliton}XLABEL{t0}YLABEL{t}(150/60)=2.5;sqrt(2pi)=2.5066282746310002;ideal soliton t1=g1;Chebyshev's bias attractor of Dirichlet L-function;"," "," "," ") -->
+<!-- center=true&wheel=true&drag=false&test-case=false&plot-all=true&relzooming=true&snap=true&legend=true&axis-t=false&axis-x=true&log-x=false&imag-x=false&axis-y=true&log-y=false&imag-y=false&axis-z=true&axis-v=true&config-plot=false&useMatrix=true&useStrict=false&sharedStorage=false&checkError=true&equation-list=false&config=false&isRightAssociativityBR=false&isDIVprior2OMUL=false&useComma=false&use$let=false&useMutex=false&useWorker=true&plot2d-Ver=3&decDigit=1&roundDigit-y=0&rows-y=5&roundDigit-x=0&rows-x=5&n_thread=4&canvas-background=black&grid-line-width=0.5&marker-size=5&marker-line-width=0&plot-line-width=2&font-size=12&grid-x-Ni=0&grid-y-Nj=0&kx-adjust=2&marker-colors=Ver.1&legend-kx=0.25&legend-ky=0.1&canvas-globalCompositeOperationLayer=source-over&canvas-globalCompositeOperation=source-over&useComplex=-1&expDigit=-1&useFunc=0&useScopeWith=0&N=4&matSizeMax=1024&depthMax=300&oldPlot2d=false&input-z=ORIGIN{2.5,gray,17}TITLE{Skewes number from micro to macro as Ricci soliton}XLABEL{t0}YLABEL{t}(150/60)=2.5;sqrt(2pi)=2.5066282746310002;ideal soliton t1=g1;Chebyshev's bias attractor of Dirichlet L-function;&last-legend=0&expDigitX=-1&expDigitY=-1&bg-color=&grid-line-color=gray -->
+<polygon fill="black" stroke="none" points="0 0 512 0 512 512 0 512"/>
+<text font-family="sans-serif" font-size="14" fill="gray" stroke="gray" transform="translate(256 14)" x="-170" y="0">Skewes number from micro to macro as Ricci soliton</text>
+<text font-family="sans-serif" font-size="14" fill="gray" stroke="gray" transform="translate(279.2 486.4)" x="-6.6" y="0">t0</text>
+<text font-family="sans-serif" font-size="14" fill="gray" stroke="gray" transform="rotate(-90 25.6 232.3) translate(25.6 232.3)" x="-2.7" y="14">t</text>
+<text font-family="sans-serif" font-size="17" fill="gray" stroke="gray" transform="translate(84.5 450.8)" x="-6.4" y="0">O</text>
+<line stroke="gray" stroke-width="2.5" stroke-linecap="round" x1="93" y1="435.7" x2="93" y2="28.9"/>
+<line stroke="gray" stroke-width="2.5" stroke-linecap="round" x1="93" y1="435.7" x2="465.4" y2="435.7"/>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="435.7" x2="93" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="89.7" y="459.7">0</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="155.1" y1="435.7" x2="155.1" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="148.4" y="459.7">20</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="217.2" y1="435.7" x2="217.2" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="210.5" y="459.7">40</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="279.2" y1="435.7" x2="279.2" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="272.6" y="459.7">60</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="341.3" y1="435.7" x2="341.3" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="334.6" y="459.7">80</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="403.3" y1="435.7" x2="403.3" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="393.4" y="459.7">100</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="465.4" y1="435.7" x2="465.4" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="455.4" y="459.7">120</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="435.7" x2="465.4" y2="435.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="74.4" y="441.7">0</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="354.3" x2="465.4" y2="354.3"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="31.1" y="360.3">2.0e+219</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="272.9" x2="465.4" y2="272.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="31.1" y="278.9">4.0e+219</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="191.6" x2="465.4" y2="191.6"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="31.1" y="197.6">6.0e+219</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="110.2" x2="465.4" y2="110.2"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="31.1" y="116.2">8.0e+219</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="28.9" x2="465.4" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="31.1" y="34.9">1.0e+220</text>
+<g style="mask:url(#mask_lines_and_gradations)">
+</g>
+<g style="mask:url(#mask_lines_and_gradations)">
+<polyline fill="none" stroke="rgb(255,0,0)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="96.1 435.7 173.7 344.8 251.3 344.8 328.9 435.7 406.4 344.8"/>
+<line />
+<polyline fill="none" stroke="rgb(255,191,0)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="96.1 435.7 173.7 88.8 251.3 88.8 328.9 435.7 406.4 88.8"/>
+<line />
+<polyline fill="none" stroke="rgb(127,255,0)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="96.1 434.4 173.7 434.4 251.3 434.4 328.9 434.4 406.4 434.4"/>
+<line />
+<polyline fill="none" stroke="rgb(0,191,255)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="96.1 435.7 173.7 435.7 251.3 435.7 328.9 435.7 406.4 435.7"/>
+<line />
+</g>
+<defs><mask id="mask_lines_and_gradations"><rect x="93" y="28.8" width="373.3" height="407.8" fill="#ffffff"/></mask></defs>
+<circle r="5" fill="rgb(255,0,0)" stroke="black" stroke-width="1.5" cx="96.1" cy="435.7"/>
+<circle r="5" fill="rgb(255,0,0)" stroke="black" stroke-width="1.5" cx="173.7" cy="344.8"/>
+<circle r="5" fill="rgb(255,0,0)" stroke="black" stroke-width="1.5" cx="251.3" cy="344.8"/>
+<circle r="5" fill="rgb(255,0,0)" stroke="black" stroke-width="1.5" cx="328.9" cy="435.7"/>
+<circle r="5" fill="rgb(255,0,0)" stroke="black" stroke-width="1.5" cx="406.4" cy="344.8"/>
+<polygon fill="rgb(255,191,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="96.1 428.7 90.1 439.2 102.2 439.2"/>
+<polygon fill="rgb(255,191,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="173.7 81.8 167.7 92.3 179.8 92.3"/>
+<polygon fill="rgb(255,191,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="251.3 81.8 245.2 92.3 257.3 92.3"/>
+<polygon fill="rgb(255,191,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="328.9 428.7 322.8 439.2 334.9 439.2"/>
+<polygon fill="rgb(255,191,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="406.4 81.8 400.4 92.3 412.5 92.3"/>
+<polygon fill="rgb(127,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="96.1 441.4 90.1 430.9 102.2 430.9"/>
+<polygon fill="rgb(127,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="173.7 441.4 167.7 430.9 179.8 430.9"/>
+<polygon fill="rgb(127,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="251.3 441.4 245.2 430.9 257.3 430.9"/>
+<polygon fill="rgb(127,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="328.9 441.4 322.8 430.9 334.9 430.9"/>
+<polygon fill="rgb(127,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="406.4 441.4 400.4 430.9 412.5 430.9"/>
+<polygon fill="rgb(0,191,255)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="91.7 431.2 100.6 431.2 100.6 440.1 91.7 440.1"/>
+<polygon fill="rgb(0,191,255)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="169.3 431.2 178.2 431.2 178.2 440.1 169.3 440.1"/>
+<polygon fill="rgb(0,191,255)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="246.9 431.2 255.7 431.2 255.7 440.1 246.9 440.1"/>
+<polygon fill="rgb(0,191,255)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="324.4 431.2 333.3 431.2 333.3 440.1 324.4 440.1"/>
+<polygon fill="rgb(0,191,255)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="402 431.2 410.9 431.2 410.9 440.1 402 440.1"/>
+<polygon fill="black" stroke="none" points="128 52.7 233.4 52.7 233.4 64.7 128 64.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="164" y="64.7">(150/60)=2.5</text>
+<line stroke="rgb(255,0,0)" stroke-width="2" stroke-linecap="round" x1="128" y1="58.7" x2="152" y2="58.7"/>
+<circle r="5" fill="rgb(255,0,0)" stroke="black" stroke-width="1.5" cx="140" cy="58.7"/>
+<polygon fill="black" stroke="none" points="128 67.7 334.9 67.7 334.9 79.7 128 79.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="164" y="79.7">sqrt(2pi)=2.5066282746310002</text>
+<line stroke="rgb(255,191,0)" stroke-width="2" stroke-linecap="round" x1="128" y1="73.7" x2="152" y2="73.7"/>
+<polygon fill="rgb(255,191,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="140 66.7 133.9 77.1 146 77.1"/>
+<polygon fill="black" stroke="none" points="128 82.7 266.4 82.7 266.4 94.7 128 94.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="164" y="94.7">ideal soliton t1=g1</text>
+<line stroke="rgb(127,255,0)" stroke-width="2" stroke-linecap="round" x1="128" y1="88.7" x2="152" y2="88.7"/>
+<polygon fill="rgb(127,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="140 95.6 133.9 85.2 146 85.2"/>
+<polygon fill="black" stroke="none" points="128 97.7 433.9 97.7 433.9 109.7 128 109.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="164" y="109.7">Chebyshev's bias attractor of Dirichlet L-function</text>
+<line stroke="rgb(0,191,255)" stroke-width="2" stroke-linecap="round" x1="128" y1="103.7" x2="152" y2="103.7"/>
+<polygon fill="rgb(0,191,255)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="135.5 99.2 144.4 99.2 144.4 108.1 135.5 108.1"/>
+</svg>
