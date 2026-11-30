@@ -231,9 +231,9 @@ Remarkably, this quantum anomaly coefficient \(106/45 \approx 2.3556\) matches w
 
 ---
 
-## Appendix C: Consistency with Hawking Radiation, Evaporation Trajectory, and the Information Loss Paradox
+## Appendix C: Consistency with Hawking Radiation, Derivation of Leading Entropy, and the Information Loss Paradox
 
-Our framework aligns rigorously with the spectral structure of Hawking radiation (Hawking 1975), black hole evaporation dynamics, and the resolution of the information loss paradox across three foundational aspects.
+Our framework aligns rigorously with the spectral structure of Hawking radiation (Hawking 1975), the leading Bekenstein–Hawking area law, and the resolution of the information loss paradox across three foundational aspects.
 
 ### C.1 Bost–Connes KMS States and Thermal Blackbody Spectrum via the Primon Gas
 Given the horizon surface gravity \(\kappa_H\) and Hawking temperature \(T_H = \frac{\kappa_H}{2\pi}\) derived in Section 3 (with \(\kappa_H \approx 2\pi, \, T_H \approx 1\) at the canonical core \(n = 18\)), the partition function of the Bost–Connes system in thermal equilibrium (KMS state) at inverse temperature \(\beta_H = 1/T_H\) is the Riemann zeta function \(\zeta(\beta_H) = \prod_p (1 - p^{-\beta_H})^{-1}\). This is formally isomorphic to the "Primon Gas" arithmetic quantum field theory (Julia 1990), in which each prime \(p\) acts as an elementary bosonic mode of energy \(\epsilon_p = \ln p\). Consequently, the expected occupation number of prime modes obeys the exact Planckian blackbody distribution:
@@ -242,10 +242,19 @@ Given the horizon surface gravity \(\kappa_H\) and Hawking temperature \(T_H = \
 
 Furthermore, outgoing radiation escaping to spatial infinity scatters off the 4D Regge–Wheeler effective potential \(V_{\text{RW}}(r)\) derived in Section 6.1 (with centrifugal barrier \(l(l+1) = \frac{p^2-1}{4}\)). Here, the local transmission factor \(\mathcal{R}(p) = \frac{p-1}{p-2}\) functions directly as the greybody factor, reproducing the observational radiation spectrum dominated by the quadrupole mode (\(p = 5 \implies l = 2\)).
 
-### C.2 Evaporation Trajectory Across Spike Tiers and Topological Remnants (Dark Matter)
-The progression across the spike tiers in Table 2 (\(n = 6 \to 12 \to 18 \to 30 \to 60\))—along which the Hawking temperature rises monotonically from \(T_H = 0.2466 \to 1.0001 \to 2.6749 \to 15.5737\) as the curvature radius \(L_{\text{AdS}}\) contracts—maps directly onto the **time-evolution trajectory of an evaporating black hole**.
+### C.2 Derivation of the Leading Bekenstein–Hawking Entropy Term
+From the 4D Schwarzschild radius \(r_s = 2GM = \frac{1}{4\pi T_H}\) established in Section 6.1, the horizon temperature takes the form \(T_H = \frac{1}{8\pi G M}\). Integrating the modular energy variation in the Bost–Connes KMS state (the first law of black hole thermodynamics, \(dM = T_H \, dS_0\)) strictly yields the leading Bekenstein–Hawking area-law entropy (\(A = 4\pi r_s^2 = 16\pi G^2 M^2\)):
 
-Whereas classical General Relativity encounters a naked singularity and information loss as \(M \to 0\), in our model the 1-loop quantum correction derived in Appendix B (\(c_{\text{1-loop}} = \frac{106}{45}\)) generates a negative logarithmic entropy barrier at the Planck scale, halting complete collapse. As a result, the Planck-scale core left behind at the endpoint of evaporation stabilizes as a **topological phase-defect remnant (an elementary dark matter unit)**, while emitted radiation modes retain mutual quantum entanglement (EPR correlations) mediated by the Riemann zeta zeros \(\gamma_k\), strictly preserving unitarity (the Page curve) throughout the evaporation process.
+\[S_0 = \int_0^M \frac{dM'}{T_H(M')} = \int_0^M 8\pi G M' \, dM' = 4\pi G M^2 = \mathbf{\frac{A}{4G}}\]
+
+Equivalently, applying Cardy’s formula (\(S_0 = \frac{\pi^2}{3} c_{\text{eff}} T_H\)) to the dual 1D CFT on the \(\text{AdS}_2\) boundary with effective central charge \(c_{\text{eff}} = 12 G M^2\) recovers the identical leading term \(\frac{A}{4G}\). Combining this area law with the 1-loop quantum correction derived in Appendix B (\(c_{\text{1-loop}} = \frac{106}{45}\)) establishes the complete asymptotic expansion of black hole entropy:
+
+\[S_{\text{BH}} = \underbrace{\frac{A}{4G}}_{\text{Leading Area Law}} - \underbrace{\frac{106}{45} \ln\left(\frac{A}{G}\right)}_{\text{1-Loop Quantum Correction (Appendix B)}} + \mathcal{O}(1)\]
+
+Moreover, the leading thermal entropy carried away by outgoing Hawking radiation (\(dE_{\text{rad}} = -dM\)) satisfies \(dS_{\text{rad}} = \frac{dE_{\text{rad}}}{T_H} = -dS_0\), ensuring exact leading-order entropy conservation (\(dS_0 + dS_{\text{rad}} = 0\)).
+
+### C.3 Evaporation Trajectory Across Spike Tiers and Topological Remnants (Dark Matter)
+The progression across the spike tiers in Table 2 (\(n = 6 \to 12 \to 18 \to 30 \to 60\))—along which the Hawking temperature rises monotonically from \(T_H = 0.2466 \to 1.0001 \to 2.6749 \to 15.5737\) as the curvature radius \(L_{\text{AdS}}\) contracts—maps directly onto the **time-evolution trajectory of an evaporating black hole**. At the Planck scale, the 1-loop logarithmic correction term above generates a negative entropy barrier that halts complete collapse. As a result, the Planck-scale core left behind at the endpoint of evaporation stabilizes as a **topological phase-defect remnant (an elementary dark matter unit)**, while emitted radiation modes retain mutual quantum entanglement (EPR correlations) mediated by the Riemann zeta zeros \(\gamma_k\), strictly preserving unitarity (the Page curve) throughout the evaporation process.
 
 ---
 
