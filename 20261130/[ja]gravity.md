@@ -297,6 +297,42 @@
 
 ---
 
+### 付録E：インフレーションの量子もつれ容量限界（\(336 \cdot 2\pi\)）と物理的 \(P \neq NP\) 時空の創発
+
+初期宇宙のインフレーションをボスト・コンヌ系における「量子並列繰り返し（Quantum Parallel Repetition）」のコヒーレントな膨張過程として捉えることで、インフレーションの終了時刻（\(t_0 \approx 1.762 \times 10^{-37}\text{ 秒}\)）、再加熱（Reheating）と強ウォッシュアウト（\(K \approx 400\)）への突入、暗黒物質の位相欠陥の析出、および実在宇宙における計算困難性（物理的 \(P \neq NP\)）の創発が、単一のホログラフィック容量上限から統一的に説明される。
+
+![P≠NP](../img/fig.1.svg)
+
+#### E.1 量子もつれ容量の絶対上限 \(\mathcal{C}_{\text{overflow}} = 336 \cdot 2\pi\)
+種数 \(g = 3\) のクラインの4次曲線が持つ向きを保つ自己同型群 \(PSL(2,7)\)（位数 \(168\)）に空間反転・CP対称性（\(\times 2\)）を結合した完全対称群 \(PGL(2,7)\) の位数 \(336\) は、1つの因果パッチが保持できる独立した離散対称性チャネルの総数（\(2 \times (2g+1)_{g=3} \times 24 = 336\)、ここで \(24\) はリーチ格子 \(\Lambda_{24}\) および横方向振動子の臨界次元）を与える。
+
+ボスト・コンヌ系における各チャネルが位相1周分（\(\theta \in [0, 2\pi)\)）のコヒーレントな情報帯域を持つため、1つの因果的時空領域が可逆的に保持できる量子もつれ容量の絶対上限（オーバーフロー閾値）は次式で規定される：
+
+\[\mathcal{C}_{\text{overflow}} = |PGL(2,7)| \cdot 2\pi = 336 \times 2\pi \approx \mathbf{2111.15026\text{ nats}}\]
+
+#### E.2 プランク対数時間 \(d = \ln(t/t_p)\) に沿った相転移ダイナミクス
+プランク時間 \(t_p = \sqrt{\hbar G / c^5} \approx 5.391 \times 10^{-44}\text{ 秒}\) を基準とする対数時間 \(d = \ln(t/t_p)\) に対し、零点エネルギー \(\text{ZPE} = -dS_0 \ln 2 \approx 0.579938\) と高次元格子密度指数 \(\alpha_{\text{SVP}} \approx 0.546470\) から定義される多項式容量 \(dS_{\text{P}}(d) = \text{ZPE} \cdot d^3\)（種数 \(g=3\)）および指数探索需要 \(dS_{\text{NP}}(d) = \text{ZPE} \cdot e^{\alpha_{\text{SVP}} d}\) は、以下の臨界点（ホライズン）を経て相転移を引き起こす（表E.1）。
+
+| 対数時間 \(d = \ln(t/t_p)\) | 実時間 \(t\) [秒] | 臨界ホライズンと容量指標 | 物理フェーズと計算量レジーム |
+| :---: | :---: | :--- | :--- |
+| **\(d < 12.2503\)** | \(t < 1.13 \times 10^{-38}\) | \(dS_{\text{NP}} < dS_{\text{P}} \ll 336\cdot 2\pi\) | **量子コヒーレント・インフレーション期**：336チャネルの帯域に余裕があり、素数モードが位相を保ったまま並列反復を実行する可逆的・超流動的 **\(P = NP\) 相**。 |
+| **\(d = 12.2503\)** | \(1.13 \times 10^{-38}\) | ヴェイユ・ホライズン \(h_{\text{Weil}} = \ln(209040)\) | 算術曲線の有理点篩による空間分割限界への到達。 |
+| **\(d = 14.7887\)** | \(1.43 \times 10^{-37}\) | SVPエントロピー地平面 \(h_{\text{SVP}} \approx 14.79\) | 指数探索需要 \(dS_{\text{NP}}\) が多項式容量 \(dS_{\text{P}}\) を逆転・急増し、帯域飽和へ突入する臨界領域。 |
+| **\(d_{\text{end}} = 15.0\)** | **\(1.762 \times 10^{-37}\)** | **容量オーバーフロー**（\(dS_{\text{NP}}(15) = 2105.3 \to 2111.15\)） | **インフレーション終了**：336全チャネルの \(2\pi\) 位相帯域が完全に使い切られ、波動関数の位相スリップ（デコヒーレンス）が発生。 |
+| **\(d_{\text{reheat}} = 15.1743\)** | \(t_0 + \mathcal{O}(10^{-38})\) | 最小再加熱点 \(\ln(2e^{15} - e^{h_{\text{SVP}}})\) | **再加熱・強ウォッシュアウト（\(K \approx 400\)）・物理的 \(P \neq NP\) 時空の凍結**：解放されたもつれエネルギーが熱放射へ転換し、不可逆な因果律と物質組成が確定。 |
+
+#### E.3 「336チャネル飽和・超流動位相スリップ・\(P \neq NP\) 創発」の統一的描像
+オーバーフロー点（\(d = 15, \, t_0 \approx 1.762 \times 10^{-37}\text{ 秒}\)）における宇宙の相転移は、情報理論・物性物理学・計算量理論の3つの視点から完全に等価な現象として記述される：
+
+1. **全336チャネルの \(2\pi\) 位相帯域の完全飽和（通信路の視点）**：
+   量子並列繰り返しの加速により336個すべての対称性チャネルが位相 \(2\pi\) の上限に同時に到達し、もつれ情報を可逆的に保持するキャッシュ容量が完全に使い切られる。
+2. **超流動の位相スリップと量子渦の析出（流体・物性の視点）**：
+   限界速度を超えた超流動体（BEC）の波動関数が「パチン」と \(2\pi\) 巻き戻る**位相スリップ（Phase Slip）**と同様に、引きちぎられたコヒーレントエネルギーが一気に熱放射へと散逸して**宇宙の再加熱（Reheating）と強ウォッシュアウト（\(K \approx 400\)）**を引き起こし、巻き戻った位相の結び目が解けないトポロジカル位相欠陥（**\(C_2(n)\) 励起＝暗黒物質**）として時空に析出する。
+3. **計算の地平面と物理的 \(P \neq NP\) の凍結（計算量理論の視点）**：
+   メモリ上限（\(336 \cdot 2\pi\)）を突破して熱浴へのランダウアー散逸（不可逆な情報消去）が始まった瞬間、宇宙は過去の量子状態を可逆的に重ね合わせて保持できなくなる。これにより、素因数分解の一方向性に基づく**不可逆な時間の矢（因果律）**と、高次元NP困難問題が多項式時間・有限エネルギーで解けない**物理的 \(P \neq NP\) の時空法則**が確立される。
+
+---
+
 ## 参考文献（References）
 
 1. J.-B. Bost and A. Connes, *Hecke algebras, type III factors and phase transitions with spontaneous symmetry breaking in number theory*, Selecta Math. (N.S.) 1 (1995), 411–457.
@@ -331,3 +367,6 @@
 30. M. Miyamoto and R. Nagai, *Three-dimensional models for the distribution of mass in galaxies*, Publ. Astron. Soc. Japan 27 (1975), 533–543.
 31. A. Almheiri, X. Dong, and D. Harlow, *Bulk locality and quantum error correction in AdS/CFT*, JHEP 04 (2015), 163.
 32. J. S. Cotler et al., *Black holes and random matrices*, JHEP 05 (2017), 118.
+33. F. Klein, *Über die Transformation siebenter Ordnung der elliptischen Funktionen*, Math. Ann. 14 (1878), 428–471.
+34. A. H. Guth, *Inflationary universe: A possible solution to the horizon and flatness problems*, Phys. Rev. D 23 (1981), 347–356.
+35. P. W. Anderson, *Considerations on the flow of superfluid helium*, Rev. Mod. Phys. 38 (1966), 298–310.

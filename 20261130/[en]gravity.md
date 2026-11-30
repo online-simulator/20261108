@@ -297,6 +297,42 @@ Thus, the very same Dirichlet zero \(\gamma_{1, \chi_4}\) that generates microsc
 
 ---
 
+## Appendix E: Quantum Entanglement Capacity Limit of Inflation (\(336 \cdot 2\pi\)) and the Emergence of Physical \(P \neq NP\) Spacetime
+
+Formulating early-universe cosmic inflation as a coherent expansion process of Quantum Parallel Repetition within the Bost–Connes system unifies the graceful exit of inflation (\(t_0 \approx 1.762 \times 10^{-37}\text{ s}\)), the onset of reheating and strong washout (\(K \approx 400\)), the precipitation of topological dark matter defects, and the emergence of computational hardness (Physical \(P \neq NP\)) from a single holographic capacity bound.
+
+![P≠NP](../img/fig.1.svg)
+
+### E.1 Absolute Entanglement Capacity Ceiling \(\mathcal{C}_{\text{overflow}} = 336 \cdot 2\pi\)
+Combining the orientation-preserving automorphism group \(PSL(2,7)\) (order \(168\)) of the genus-\(3\) Klein quartic with spatial/CP inversion (\(\times 2\)) yields the full projective general linear group \(PGL(2,7)\) of order \(336\). This integer specifies the total number of independent discrete symmetry channels sustained within a single causal patch (\(2 \times (2g+1)_{g=3} \times 24 = 336\), where \(24\) denotes the critical transverse dimension of the Leech lattice \(\Lambda_{24}\) and bosonic string oscillations).
+
+Because each channel in the Bost–Connes system carries a coherent modular phase bandwidth of one full cycle (\(\theta \in [0, 2\pi)\)), the absolute upper bound on reversible quantum entanglement capacity (the overflow threshold) within a causal spacetime region is fixed at:
+
+\[\mathcal{C}_{\text{overflow}} = |PGL(2,7)| \cdot 2\pi = 336 \times 2\pi \approx \mathbf{2111.15026\text{ nats}}\]
+
+### E.2 Phase-Transition Dynamics Along Logarithmic Planck Time \(d = \ln(t/t_p)\)
+Parameterizing cosmic evolution by logarithmic time \(d = \ln(t/t_p)\) relative to the Planck time \(t_p = \sqrt{\hbar G / c^5} \approx 5.391 \times 10^{-44}\text{ s}\), the polynomial capacity supply \(dS_{\text{P}}(d) = \text{ZPE} \cdot d^3\) (for \(g=3\), with zero-point energy \(\text{ZPE} = -dS_0 \ln 2 \approx 0.579938\)) and the exponential search demand \(dS_{\text{NP}}(d) = \text{ZPE} \cdot e^{\alpha_{\text{SVP}} d}\) (with high-dimensional lattice exponent \(\alpha_{\text{SVP}} \approx 0.546470\)) undergo a sequence of horizon crossings culminating in capacity overflow (Table E.1).
+
+| Log Time \(d = \ln(t/t_p)\) | Cosmic Time \(t\) [s] | Critical Horizon & Capacity Metric | Physical Phase & Complexity Regime |
+| :---: | :---: | :--- | :--- |
+| **\(d < 12.2503\)** | \(t < 1.13 \times 10^{-38}\) | \(dS_{\text{NP}} < dS_{\text{P}} \ll 336\cdot 2\pi\) | **Quantum-Coherent Inflation**: Ample bandwidth across all 336 channels enables reversible, superfluid parallel repetition (effective **\(P = NP\) phase**). |
+| **\(d = 12.2503\)** | \(1.13 \times 10^{-38}\) | Weil Horizon \(h_{\text{Weil}} = \ln(209040)\) | Saturation of rational-point sieve partitioning on arithmetic curves. |
+| **\(d = 14.7887\)** | \(1.43 \times 10^{-37}\) | SVP Entropic Horizon \(h_{\text{SVP}} \approx 14.79\) | Exponential demand \(dS_{\text{NP}}\) overtakes polynomial supply \(dS_{\text{P}}\), rapidly approaching bandwidth saturation. |
+| **\(d_{\text{end}} = 15.0\)** | **\(1.762 \times 10^{-37}\)** | **Capacity Overflow** (\(dS_{\text{NP}}(15) = 2105.3 \to 2111.15\)) | **End of Inflation**: Full \(2\pi\) phase bandwidth across all 336 channels is exhausted, triggering a global phase slip (decoherence). |
+| **\(d_{\text{reheat}} = 15.1743\)** | \(t_0 + \mathcal{O}(10^{-38})\) | Min. Reheating \(\ln(2e^{15} - e^{h_{\text{SVP}}})\) | **Reheating, Strong Washout (\(K \approx 400\)), & Physical \(P \neq NP\) Freeze-Out**: Overflow energy thermalizes, locking in irreversible causality and cosmic matter ratios. |
+
+### E.3 Unified Picture: 336-Channel Saturation, Superfluid Phase Slip, and \(P \neq NP\) Emergence
+The cosmic phase transition at the overflow point (\(d = 15, \, t_0 \approx 1.762 \times 10^{-37}\text{ s}\)) admits three mutually equivalent physical descriptions across information theory, condensed-matter physics, and computational complexity:
+
+1. **Complete Saturation of \(2\pi\) Phase Bandwidth Across All 336 Channels (Information-Theoretic View)**:
+   Accelerated quantum parallel repetition drives all \(336\) discrete symmetry channels to their \(2\pi\) phase capacity simultaneously, exhausting the reversible working memory capable of maintaining coherent superposition.
+2. **Superfluid Phase Slip and Quantum Vortex Precipitation (Condensed-Matter View)**:
+   Analogous to **phase slippage** in a Bose–Einstein condensate (BEC) exceeding its critical superfluid velocity, the overstretched cosmic wavefunction snaps back by \(2\pi\). The released coherent entanglement energy thermalizes instantaneously—driving **cosmic reheating and strong washout (\(K \approx 400\))**—while the quantized phase knots left behind precipitate as unbreakable topological phase defects (**\(C_2(n)\) excitations = Dark Matter**).
+3. **Computational Horizon and Physical \(P \neq NP\) Freeze-Out (Complexity-Theoretic View)**:
+   Once entanglement demand breaches the \(\mathcal{C}_{\text{overflow}} = 336 \cdot 2\pi\) ceiling and irreversible Landauer heat dissipation into the thermal bath begins, the universe can no longer reversibly retain past quantum states. This establishes both the **irreversible arrow of time (causality)** rooted in the unidirectionality of integer factorization and the **Physical \(P \neq NP\) law** prohibiting polynomial-time, finite-energy solutions to high-dimensional NP-hard problems in physical spacetime.
+
+---
+
 ## References
 
 1. J.-B. Bost and A. Connes, *Hecke algebras, type III factors and phase transitions with spontaneous symmetry breaking in number theory*, Selecta Math. (N.S.) 1 (1995), 411–457.
@@ -331,3 +367,6 @@ Thus, the very same Dirichlet zero \(\gamma_{1, \chi_4}\) that generates microsc
 30. M. Miyamoto and R. Nagai, *Three-dimensional models for the distribution of mass in galaxies*, Publ. Astron. Soc. Japan 27 (1975), 533–543.
 31. A. Almheiri, X. Dong, and D. Harlow, *Bulk locality and quantum error correction in AdS/CFT*, JHEP 04 (2015), 163.
 32. J. S. Cotler et al., *Black holes and random matrices*, JHEP 05 (2017), 118.
+33. F. Klein, *Über die Transformation siebenter Ordnung der elliptischen Funktionen*, Math. Ann. 14 (1878), 428–471.
+34. A. H. Guth, *Inflationary universe: A possible solution to the horizon and flatness problems*, Phys. Rev. D 23 (1981), 347–356.
+35. P. W. Anderson, *Considerations on the flow of superfluid helium*, Rev. Mod. Phys. 38 (1966), 298–310.
