@@ -71,8 +71,17 @@ Because \(w = 0\) photon modes propagate on the flat \(\Delta C_2 = 0\) baseline
 
 ## 4. Topological Higgs Mechanism and Mass Generation of All 17 Standard Model Particles
 
-### 4.1 Electroweak Symmetry Breaking from \(w \neq 0\) Coupling
-While \(w = 0\) gauge modes on the \(2^k\) baseline vacuum—the photon \(\gamma\) and \(SU(3)\) color-singlet/octet gluons \(g\)—remain strictly massless (\(m_\gamma = m_g = 0\)), modes with non-zero winding number \(w \neq 0\) couple to odd-prime spikes (\(p \mid n\)) with \(\Delta C_2(n) > 0\), acquiring rest mass scaled by the electroweak symmetry-breaking reference scale \(m_0 = \frac{v_{\text{EW}}}{\sqrt{2}} \approx 174.1038\text{ GeV}\) (\(v_{\text{EW}} = 246.22\text{ GeV}\)).
+### 4.1 Chiral Partitioning of Winding Numbers \(w\), Leakage from Extra Dimensions, and Electroweak Symmetry Breaking
+As proven in Section 2, gauge modes with zero winding number \(w = 0\) propagating on the \(2^k\) baseline vacuum—the photon \(\gamma\) and \(SU(3)\) color-singlet/octet gluons \(g\)—experience zero excess local weight (\(\Delta C_2 = 0\)) and remain strictly massless (\(m_\gamma = m_g = 0\)).
+
+Conversely, for matter fields carrying non-zero winding number \(w \neq 0\), degrees of freedom wound around spikes in the higher-dimensional modular manifold leak into observable four-dimensional spacetime as quantum fluctuations (chiral-flip noise), generating rest masses scaled by the electroweak reference scale \(m_0 = \frac{v_{\text{EW}}}{\sqrt{2}} \approx 174.1038\text{ GeV}\) (\(v_{\text{EW}} = 246.22\text{ GeV}\)). Depending on whether the winding number is integer (\(w = 1\)) or half-integer (\(w = 1/2\)), energy partitioning between left-handed and right-handed chiral sectors branches as follows:
+
+1. **Charged Fermions (Integer Winding \(w = w_L + w_R = 1\): Dirac Particles)**:
+   For quarks and charged leptons formed by pairing left-handed (\(w_L = 1/2\)) and right-handed (\(w_R = 1/2\)) Weyl spinors, the topological partition law \(\mathcal{E}_{\text{total}} = C_2 + (1 - C_2) = 1\) directly governs chiral asymmetry (parity violation):
+   * **Left-Handed Sector (\(\psi_L\): Fraction \(C_2 \approx 2/3\))**: Residing in the baseline vacuum sector, \(\psi_L\) couples to \(W^\pm\) and \(Z^0\) bosons via the weak coupling \(g_2 = C_2\) and carries the primary propagating momentum modes in 4D spacetime.
+   * **Right-Handed Sector (\(\psi_R\): Fraction \(1 - C_2 \approx 1/3\))**: Residing in the topological defect excitation sector, \(\psi_R\) couples to spike potential wells and leaks into the 4D bulk via the tunneling scale \(\Lambda_{\text{tun}} = 2\pi(1 - C_2)\), driving continuous chiral flips (Zitterbewegung) with \(\psi_L\) that manifest as rest mass (Yukawa coupling).
+2. **Neutrinos (Half-Integer Winding \(w = 1/2\): Majorana Particles)**:
+   For neutrinos carrying double-cover phase degrees of freedom, the gauge-singlet right-handed component (\(\nu_R\)) remains tightly wound and locked onto superheavy spike cores (the Majorana scale \(M_R\) set by the first Riemann zero \(\gamma_1\) and Chebyshev’s bias), rendering \(\nu_R\) unobservable at low energies. Consequently, only the \(SU(2)_L\)-doublet left-handed component (\(\nu_L\)) emerges in observable spacetime, pushed to an ultralight effective mass via Type-I seesaw repulsion against the spike-pinned \(\nu_R\).
 
 ### 4.2 Weak Mixing Angle and Gauge/Higgs Boson Masses from Topological Partitioning
 From the topological energy partition law \(\mathcal{E}_{\text{total}} = C_2 + (1 - C_2) = 1\) (\(C_2 = 0.660162, \, 1 - C_2 = 0.339838\)), the electroweak mixing angle (Weinberg angle \(\theta_W\)) is fixed by the joint probability weight of the baseline and excitation sectors:
