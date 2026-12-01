@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+<!-- online-simulator.github.io.7.546.761.33.205 @ Tue Dec 01 2026 10:45:00 GMT+0900 (日本標準時) @ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 -->
+<!-- plot2d("1","28","k=round(t),primes=(2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97,101,103,107,109,113,127,131,137,139,149,151,157,163,167,173,179,181,191,193,197,199,211,223,227,229,233,239,241,251,257,263,269,271,277,281,283,293,307,311,313,317,331,337,347,349,353,359,367,373,379,383,389,397,401,409,419,421,431,433,439,443,449,457,461,463,467,479,487,491,499,503,509,521,523,541,547,557,563,569,571,577,587,593,599,601,607,613,617,619,631,641,643,647,653,659,661,673,677,683,691,701,709,719,727,733,739,743,751,757,761,769,773,787,797,809,811,821,823,827,829,839,853,857,859,863,877,881,883,887,907,911,919,929,937,941,947,953,967,971,977,983,991,997,1009),n=_p((j)=<primes[][j],,k-1),ln(n);","sigma(x,n)=<n>0&&&_s((d)=<n%d===0&&&d**x,1,n),Ramanujan_tau(n)=<n^4*sigma(1,n)-24*_s((k)=<(35*k^4-52*k^3*n+18*k^2*n^2)*sigma(1,k)*sigma(1,n-k),1,n-1),tau_composite=_p((j)=<Ramanujan_tau(primes[][j]),,k-1),(ln(abs(tau_composite))-ln(n**(6-0.5)))/k;integral_f(=<f)=<_i0(=<f,,pi/2)+_i0(=<f,pi/2,pi,1e3),PDF_Sato_Tate(t)=<(2/pi)*sin(t)**2,S_base=integral_f((t)=<ln(2*abs(cos(t)))*PDF_Sato_Tate(t)=>)=>,S_base;","27","ORIGIN{2.5,gray,17}TITLE{multi-black hole fluctuations from Ramanujan's tau function}XLABEL{ln(n)}YLABEL{ln|τ(n)/n^(6-0.5)|/k}average quantum correction from Calabi-Yau manifold::3:1.5;Sato-Tate's invariant=-0.5 as Fermion parity::0;"," "," "," ") -->
+<!-- center=true&wheel=true&drag=false&test-case=false&plot-all=true&relzooming=true&snap=true&legend=true&axis-t=false&axis-x=true&log-x=false&imag-x=false&axis-y=true&log-y=false&imag-y=false&axis-z=true&axis-v=true&config-plot=false&useMatrix=true&useStrict=false&sharedStorage=false&checkError=true&equation-list=false&config=false&isRightAssociativityBR=false&isDIVprior2OMUL=false&useComma=false&use$let=false&useMutex=false&useWorker=true&plot2d-Ver=3&decDigit=1&roundDigit-y=0&rows-y=5&roundDigit-x=0&rows-x=5&n_thread=4&canvas-background=black&grid-line-width=0.5&marker-size=5&marker-line-width=0&plot-line-width=2&font-size=12&grid-x-Ni=4&grid-y-Nj=6&kx-adjust=2&marker-colors=Ver.1&legend-kx=0.25&legend-ky=0.1&canvas-globalCompositeOperationLayer=source-over&canvas-globalCompositeOperation=source-over&useComplex=-1&expDigit=-1&useFunc=0&useScopeWith=0&N=27&matSizeMax=1024&depthMax=300&oldPlot2d=false&input-z=ORIGIN{2.5,gray,17}TITLE{multi-black hole fluctuations from Ramanujan's tau function}XLABEL{ln(n)}YLABEL{ln|τ(n)/n^(6-0.5)|/k}average quantum correction from Calabi-Yau manifold::3:1.5;Sato-Tate's invariant=-0.5 as Fermion parity::0;&last-legend=0&expDigitX=-1&expDigitY=-1&bg-color=&grid-line-color=gray -->
+<polygon fill="black" stroke="none" points="0 0 512 0 512 512 0 512"/>
+<text font-family="sans-serif" font-size="14" fill="gray" stroke="gray" transform="translate(256 14)" x="-196.3" y="0">multi-black hole fluctuations from Ramanujan's tau function</text>
+<text font-family="sans-serif" font-size="14" fill="gray" stroke="gray" transform="translate(279.2 486.4)" x="-15.3" y="0">ln(n)</text>
+<text font-family="sans-serif" font-size="14" fill="gray" stroke="gray" transform="rotate(-90 25.6 232.3) translate(25.6 232.3)" x="-61" y="14">ln|τ(n)/n^(6-0.5)|/k</text>
+<line stroke="gray" stroke-width="2.5" stroke-linecap="round" x1="93" y1="435.7" x2="93" y2="28.9"/>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="435.7" x2="93" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="89.7" y="459.7">0</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="167.5" y1="435.7" x2="167.5" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="160.9" y="459.7">20</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="242" y1="435.7" x2="242" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="235.3" y="459.7">40</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="316.5" y1="435.7" x2="316.5" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="309.8" y="459.7">60</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="390.9" y1="435.7" x2="390.9" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="384.3" y="459.7">80</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="465.4" y1="435.7" x2="465.4" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="455.4" y="459.7">100</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="435.7" x2="465.4" y2="435.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="60.2" y="441.7">-0.8</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="354.3" x2="465.4" y2="354.3"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="60.2" y="360.3">-0.7</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="272.9" x2="465.4" y2="272.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="60.2" y="278.9">-0.6</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="191.6" x2="465.4" y2="191.6"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="60.2" y="197.6">-0.5</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="110.2" x2="465.4" y2="110.2"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="60.2" y="116.2">-0.4</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="28.9" x2="465.4" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="60.2" y="34.9">-0.3</text>
+<g style="mask:url(#mask_lines_and_gradations)">
+</g>
+<g style="mask:url(#mask_lines_and_gradations)">
+<polyline fill="none" stroke="rgb(255,0,0)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="95.6 300.8 99.7 251.5 105.7 196.1 113 291.9 121.9 190.3 131.4 236.7 142 152.9 152.9 108.2 164.6 117.8 177.2 72.2 189.9 127.8 203.4 156.1 217.2 182.5 231.2 388.4 245.6 319 260.3 318.5 275.5 289.8 290.8 259.3 306.5 219.9 322.4 216.1 338.3 292.1 354.6 256.8 371.1 243.4 387.8 249.6 404.8 234.9 422 225.6 439.3 189.6 456.7 189"/>
+<line />
+<polyline fill="none" stroke="rgb(127,255,0)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="95.6 191.6 99.7 191.6 105.7 191.6 113 191.6 121.9 191.6 131.4 191.6 142 191.6 152.9 191.6 164.6 191.6 177.2 191.6 189.9 191.6 203.4 191.6 217.2 191.6 231.2 191.6 245.6 191.6 260.3 191.6 275.5 191.6 290.8 191.6 306.5 191.6 322.4 191.6 338.3 191.6 354.6 191.6 371.1 191.6 387.8 191.6 404.8 191.6 422 191.6 439.3 191.6 456.7 191.6"/>
+<line />
+</g>
+<defs><mask id="mask_lines_and_gradations"><rect x="93" y="28.8" width="373.3" height="407.8" fill="#ffffff"/></mask></defs>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="95.6" cy="300.8"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="99.7" cy="251.5"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="105.7" cy="196.1"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="113" cy="291.9"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="121.9" cy="190.3"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="131.4" cy="236.7"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="142" cy="152.9"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="152.9" cy="108.2"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="164.6" cy="117.8"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="177.2" cy="72.2"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="189.9" cy="127.8"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="203.4" cy="156.1"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="217.2" cy="182.5"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="231.2" cy="388.4"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="245.6" cy="319"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="260.3" cy="318.5"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="275.5" cy="289.8"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="290.8" cy="259.3"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="306.5" cy="219.9"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="322.4" cy="216.1"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="338.3" cy="292.1"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="354.6" cy="256.8"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="371.1" cy="243.4"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="387.8" cy="249.6"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="404.8" cy="234.9"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="422" cy="225.6"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="439.3" cy="189.6"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="456.7" cy="189"/>
+<polygon fill="black" stroke="none" points="128 52.7 465.3 52.7 465.3 64.7 128 64.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="164" y="64.7">average quantum correction from Calabi-Yau manifold</text>
+<line stroke="rgb(255,0,0)" stroke-width="2" stroke-linecap="round" x1="128" y1="58.7" x2="152" y2="58.7"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="140" cy="58.7"/>
+<polygon fill="black" stroke="none" points="128 67.7 405 67.7 405 79.7 128 79.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="164" y="79.7">Sato-Tate's invariant=-0.5 as Fermion parity</text>
+<line stroke="rgb(127,255,0)" stroke-width="2" stroke-linecap="round" x1="128" y1="73.7" x2="152" y2="73.7"/>
+</svg>
