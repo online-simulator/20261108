@@ -404,6 +404,8 @@ GUTスケール（\(p_0 = 17 < 24\)）の2段縮退プラトーから現在ス�
 
 ![Shannon](img/Shannon.svg)
 
+さらに、無限個のすべての素因子を大域的に追跡する宇宙際タイヒミュラー理論（IUT理論；Mochizuki 2021）とは対照的に、本理論における因果律の速度上界は**最小の素数ペア \((2, 3)\) の極値のみ**によって一意に規定される。ディオファントス格子容量 \(q_{\text{Diophantus}}(a, b) - 1\) は基底 \(b\) に対して厳密な単調減少関数であり、\(p \ge 5\) の高次素因子はすべて劣光速の有質量モード（格子雑音 \(\Delta_{\text{lat}} > 1\)）に属するため、光速度の上界そのものは無雑音極限（\(3^2 - 2^3 = 1\)）を達成する最小ペア \((2, 3)\) だけで厳密に固定される。また、空間次元ゼロのトポロジカル極限（\(d \to 0, \, U_{\text{barrier}} = 0\)）においては \(q_{\text{eff}}(\epsilon, 0) = 1 + \epsilon\) が成立し、最大結合 \(\epsilon = 1\) で**確率空間の正規化が保たれるトポロジカル絶対上界 \(q = 2\)** に到達する。空間次元 \(d \ge 1\) が創発すると、最小ペア \((2, 3)\) による格子量子化がこの絶対上界 \(q = 2\) を各次元のシャノン限界 \(q_{\text{Shannon}}(d) = 1 + \frac{1}{d \log_2 3}\) へと引き下げ、物理的な光円錐を形成する。
+
 ### G.3 物理的因果律・時空連続性と一般化リーマン予想（GRH）の同値定理
 もし一般化リーマン予想（GRH）が偽であり、あるディリクレ \(L\) 関数 \(L(s, \chi)\) に臨界線 \(\text{Re}(s) = 1/2\) から外れた非自明な零点 \(\rho = \beta + i\gamma\)（\(\beta = \frac{1}{2} + \delta > \frac{1}{2}\)、または実軸近傍のシーゲル零点 \(\beta \to 1\)）が存在すると仮定すると、創発時空に以下の2つの致命的破綻が必然的に発生する：
 
@@ -458,3 +460,4 @@ GUTスケール（\(p_0 = 17 < 24\)）の2段縮退プラトーから現在ス�
 77. P. Mihăilescu, *Primary cyclotomic units and a proof of Catalan’s conjecture*, J. Reine Angew. Math. 572 (2004), 167–195.
 78. C. E. Shannon, *A mathematical theory of communication*, Bell Syst. Tech. J. 27 (1948), 379–423.
 79. D. W. Masser, *Open problems*, in *Proceedings of the Symposium on Analytic Number Theory* (W. W. L. Chen, ed.), Imperial College, London, 1985.
+80. S. Mochizuki, *Inter-universal Teichmüller theory I–IV*, Publ. Res. Inst. Math. Sci. 57 (2021), 3–723.

@@ -402,6 +402,8 @@ Explicitly, the Shannon capacity bound \(q_{\text{Shannon}}(d) = 1 + \frac{1}{d 
 
 ![Shannon](img/Shannon.svg)
 
+Furthermore, in contrast to Inter-universal Teichmüller (IUT) theory (Mochizuki 2021)—which tracks global deformations across all prime factors simultaneously—the causal speed ceiling in our framework is uniquely governed by the **extremal minimal prime pair \((2, 3)\) alone**. Because the Diophantine lattice capacity \(q_{\text{Diophantus}}(a, b) - 1\) decreases monotonically with base \(b\), all higher primes \(p \ge 5\) correspond to subluminal massive modes (\(\Delta_{\text{lat}} > 1\)), leaving the upper speed limit strictly locked by the unique noiseless Catalan pair \((2, 3)\) (\(3^2 - 2^3 = 1\)). Moreover, in the zero-dimensional topological limit (\(d \to 0, \, U_{\text{barrier}} = 0\)), \(q_{\text{eff}}(\epsilon, 0) = 1 + \epsilon\) reaches the **topological upper bound \(q = 2\)** at \(\epsilon = 1\) (the critical Tsallis index preserving probability normalization). Once spatial dimensions \(d \ge 1\) emerge, lattice quantization by \((2, 3)\) lowers this topological ceiling \(q = 2\) to the dimensional Shannon light-cone bound \(q_{\text{Shannon}}(d) = 1 + \frac{1}{d \log_2 3}\).
+
 ### G.3 Equivalence Theorem: Physical Causality and Spacetime Continuity \(\iff\) GRH
 Suppose by contradiction that the Generalized Riemann Hypothesis (GRH) is false, so that some Dirichlet \(L\)-function \(L(s, \chi)\) admits a non-trivial zero \(\rho = \beta + i\gamma\) off the critical line with \(\beta = \frac{1}{2} + \delta > \frac{1}{2}\) (or a Landau–Siegel zero \(\beta \to 1\)). Two fatal pathologies immediately ensue in emergent spacetime:
 
@@ -456,3 +458,4 @@ Thus, the physical existence of a smooth, causal four-dimensional universe (\(d 
 77. P. Mihăilescu, *Primary cyclotomic units and a proof of Catalan’s conjecture*, J. Reine Angew. Math. 572 (2004), 167–195.
 78. C. E. Shannon, *A mathematical theory of communication*, Bell Syst. Tech. J. 27 (1948), 379–423.
 79. D. W. Masser, *Open problems*, in *Proceedings of the Symposium on Analytic Number Theory* (W. W. L. Chen, ed.), Imperial College, London, 1985.
+80. S. Mochizuki, *Inter-universal Teichmüller theory I–IV*, Publ. Res. Inst. Math. Sci. 57 (2021), 3–723.
