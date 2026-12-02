@@ -31,3 +31,5 @@
 ## 2026/12/01
 [[en]particle.md](20261201/[en]particle.md)
 [[ja]particle.md](20261201/[ja]particle.md)
+[[en]windmill.md](20261201/[en]windmill.md)
+[[ja]windmill.md](20261201/[ja]windmill.md)
