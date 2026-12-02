@@ -309,6 +309,15 @@ where \(E_2^*(s) = E_2(s) - \frac{3}{\pi\,\text{Im}(s)}\) is the modular-covaria
 
 Consequently, optimal truncation at \(D = -84\) (\(N_{\text{opt}} = 13\)) uniquely fixes the false-vacuum saddle potential \(V_4(s_{\text{saddle}})\), while the non-perturbative Heegner bound \(D = -163\) closes the high-energy tunneling hierarchy.
 
+#### 9.7.1 Discriminant Factorization \(D = (-3)\times(-7)\times(-4) = -84\) and Error Cancellation via Klein–Gaussian Duality
+Remarkably, both the discriminant \(D = -84\) and the coordinates of the false-vacuum saddle point \(s_{\text{saddle}} = \frac{7+3}{4} + i\sqrt{\frac{7 \times 3}{4}}\) are constructed directly from the **three fundamental imaginary quadratic discriminants** governing our framework: the **Eisenstein discriminant (\(D_{\text{Eis}} = -3\)** of the hexagonal true vacuum \(\omega\)), the **Klein discriminant (\(D_{\text{Klein}} = -7\)** of the Klein quartic \(X(7)\)), and the **Gaussian discriminant (\(D_{\text{Gauss}} = -4\)** of Gaussian integers \(\mathbb{Z}[i]\) and Pythagorean primes):
+
+\[D = D_{\text{Eis}} \cdot D_{\text{Klein}} \cdot D_{\text{Gauss}} = (-3) \times (-7) \times (-4) = \mathbf{-84}\]
+
+\[\text{Re}(s_{\text{saddle}}) = \frac{|D_{\text{Klein}}| + |D_{\text{Eis}}|}{|D_{\text{Gauss}}|} = \frac{7 + 3}{4} = \frac{5}{2}, \qquad \text{Im}(s_{\text{saddle}}) = \sqrt{\frac{|D_{\text{Klein}}| \cdot |D_{\text{Eis}}|}{|D_{\text{Gauss}}|}} = \sqrt{\frac{7 \times 3}{4}} = \frac{\sqrt{21}}{2}\]
+
+Because the rectangular summation boundary \([-N, N]^2\) carries the four-fold rotational symmetry of the Gaussian integers (\(D = -4\)), whereas the true vacuum \(\omega\) possesses the six-fold hexagonal symmetry of the Eisenstein integers (\(D = -3\)), generic points suffer from lattice-boundary truncation mismatches. At the composite CM point \(D = -84\)—where Klein’s discriminant \(D = -7\) bridges the Gaussian (\(D = -4\)) and Eisenstein (\(D = -3\)) sectors—the boundary truncation errors from the rectangular grid destructively interfere (cancel out) against the hexagonal/Klein modular modes at \(N_{\text{opt}} = 13\), producing the sharp superasymptotic minimum (\(10^{-8.05}\)) that locks the false-vacuum potential.
+
 ---
 
 ## 10. Resolution of the Gauge Hierarchy Problem and Mass Scales from Dirac’s Large Number
