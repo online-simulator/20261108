@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+<!-- online-simulator.github.io.7.546.761.33.205 @ Wed Dec 02 2026 22:13:31 GMT+0900 (日本標準時) @ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 -->
+<!-- plot2d("3","13","b=t,b;","d=1,q_Shannon(d)=<1+(1/log2(3))/d,q_Shannon(d);K=0,noise_lattice(a,b,x,y)=<abs(a**x-b**y),NS_ratio_amplitude(a,b,x,y)=<log(noise_lattice(a,b,x,y))/log(b**y),NS_ratio_power(a,b,x,y)=<NS_ratio_amplitude(a,b,x,y)**2,I_Fisher_inv(a,b,x,y)=<NS_ratio_power(a,b,x,y),q_Diophantus(a,b,c,x,y)=<1+((1-sqrt(I_Fisher_inv(a,b,x,y)))*log_ex(a,b)+K/ln(c))/d,q_Diophantus(2,b,2+b,1,1);q_Diophantus(2,b,2+b,3,2);","10","ORIGIN{2.5,gray,17}TITLE{Shannon limit by Diophantine lattice quantization noise with Catalan conjecture}XLABEL{b}YLABEL{q}q_Shannon of Shannon limit,d=1::0;q_Diophantus(2,b,2+b,1,1)::5;q_Diophantus(2,b,2+b,3,2);"," "," "," ") -->
+<!-- center=true&wheel=true&drag=false&test-case=false&plot-all=true&relzooming=true&snap=true&legend=true&axis-t=false&axis-x=true&log-x=false&imag-x=false&axis-y=true&log-y=false&imag-y=false&axis-z=true&axis-v=true&config-plot=false&useMatrix=true&useStrict=false&sharedStorage=false&checkError=true&equation-list=false&config=false&isRightAssociativityBR=false&isDIVprior2OMUL=false&useComma=false&use$let=false&useMutex=false&useWorker=true&plot2d-Ver=3&decDigit=1&roundDigit-y=0&rows-y=5&roundDigit-x=0&rows-x=5&n_thread=4&canvas-background=black&grid-line-width=0.5&marker-size=5&marker-line-width=0&plot-line-width=2&font-size=12&grid-x-Ni=5&grid-y-Nj=5&kx-adjust=2&marker-colors=Ver.1&legend-kx=0.25&legend-ky=0.1&canvas-globalCompositeOperationLayer=source-over&canvas-globalCompositeOperation=source-over&useComplex=-1&expDigit=-1&useFunc=0&useScopeWith=0&N=10&matSizeMax=1024&depthMax=300&oldPlot2d=false&input-z=ORIGIN{2.5,gray,17}TITLE{Shannon limit by Diophantine lattice quantization noise with Catalan conjecture}XLABEL{b}YLABEL{q}q_Shannon of Shannon limit,d=1::0;q_Diophantus(2,b,2+b,1,1)::5;q_Diophantus(2,b,2+b,3,2);&last-legend=0&expDigitX=-1&expDigitY=-1&bg-color=&grid-line-color=gray -->
+<polygon fill="black" stroke="none" points="0 0 512 0 512 512 0 512"/>
+<text font-family="sans-serif" font-size="14" fill="gray" stroke="gray" transform="translate(256 14)" x="-259.9" y="0">Shannon limit by Diophantine lattice quantization noise with Catalan conjecture</text>
+<text font-family="sans-serif" font-size="14" fill="gray" stroke="gray" transform="translate(279.2 486.4)" x="-4.4" y="0">b</text>
+<text font-family="sans-serif" font-size="14" fill="gray" stroke="gray" transform="rotate(-90 25.6 232.3) translate(25.6 232.3)" x="-4.4" y="14">q</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="435.7" x2="93" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="89.7" y="459.7">2</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="155.1" y1="435.7" x2="155.1" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="151.8" y="459.7">4</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="217.2" y1="435.7" x2="217.2" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="213.8" y="459.7">6</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="279.2" y1="435.7" x2="279.2" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="275.9" y="459.7">8</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="341.3" y1="435.7" x2="341.3" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="334.6" y="459.7">10</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="403.3" y1="435.7" x2="403.3" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="396.7" y="459.7">12</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="465.4" y1="435.7" x2="465.4" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="458.7" y="459.7">14</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="435.7" x2="465.4" y2="435.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="74.4" y="441.7">1</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="334" x2="465.4" y2="334"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="64.4" y="340">1.2</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="232.3" x2="465.4" y2="232.3"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="64.4" y="238.3">1.4</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="130.6" x2="465.4" y2="130.6"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="64.4" y="136.6">1.6</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="28.9" x2="465.4" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="64.4" y="34.9">1.8</text>
+<g style="mask:url(#mask_lines_and_gradations)">
+</g>
+<g style="mask:url(#mask_lines_and_gradations)">
+<polyline fill="none" stroke="rgb(255,0,0)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="124.1 114.8 155.1 114.8 186.1 114.8 217.2 114.8 248.2 114.8 279.2 114.8 310.3 114.8 341.3 114.8 372.3 114.8 403.3 114.8 434.4 114.8"/>
+<line />
+<polyline fill="none" stroke="rgb(255,255,0)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="124.1 114.8 155.1 308.5 186.1 366.2 217.2 391.2 248.2 404.4 279.2 412.2 310.3 417.3 341.3 420.8 372.3 423.4 403.3 425.3 434.4 426.7"/>
+<line />
+<polyline fill="none" stroke="rgb(0,255,0)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="124.1 114.8 155.1 372.1 186.1 409.4 217.2 421.9 248.2 427.4 279.2 430.2 310.3 431.9 341.3 432.9 372.3 433.6 403.3 434 434.4 434.4"/>
+<line />
+</g>
+<defs><mask id="mask_lines_and_gradations"><rect x="93" y="28.8" width="373.3" height="407.8" fill="#ffffff"/></mask></defs>
+<polygon fill="rgb(255,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="124.1 107.8 118 118.3 130.1 118.3"/>
+<polygon fill="rgb(255,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="155.1 301.6 149.1 312 161.1 312"/>
+<polygon fill="rgb(255,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="186.1 359.2 180.1 369.6 192.2 369.6"/>
+<polygon fill="rgb(255,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="217.2 384.2 211.1 394.6 223.2 394.6"/>
+<polygon fill="rgb(255,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="248.2 397.4 242.1 407.8 254.2 407.8"/>
+<polygon fill="rgb(255,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="279.2 405.2 273.2 415.7 285.3 415.7"/>
+<polygon fill="rgb(255,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="310.3 410.3 304.2 420.8 316.3 420.8"/>
+<polygon fill="rgb(255,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="341.3 413.9 335.2 424.3 347.3 424.3"/>
+<polygon fill="rgb(255,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="372.3 416.4 366.3 426.9 378.4 426.9"/>
+<polygon fill="rgb(255,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="403.3 418.3 397.3 428.8 409.4 428.8"/>
+<polygon fill="rgb(255,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="434.4 419.7 428.3 430.2 440.4 430.2"/>
+<polygon fill="rgb(0,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="124.1 121.8 118 111.3 130.1 111.3"/>
+<polygon fill="rgb(0,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="155.1 379.1 149.1 368.6 161.1 368.6"/>
+<polygon fill="rgb(0,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="186.1 416.4 180.1 405.9 192.2 405.9"/>
+<polygon fill="rgb(0,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="217.2 428.9 211.1 418.4 223.2 418.4"/>
+<polygon fill="rgb(0,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="248.2 434.4 242.1 423.9 254.2 423.9"/>
+<polygon fill="rgb(0,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="279.2 437.2 273.2 426.7 285.3 426.7"/>
+<polygon fill="rgb(0,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="310.3 438.9 304.2 428.4 316.3 428.4"/>
+<polygon fill="rgb(0,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="341.3 439.9 335.2 429.4 347.3 429.4"/>
+<polygon fill="rgb(0,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="372.3 440.6 366.3 430.1 378.4 430.1"/>
+<polygon fill="rgb(0,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="403.3 441 397.3 430.5 409.4 430.5"/>
+<polygon fill="rgb(0,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="434.4 441.4 428.3 430.9 440.4 430.9"/>
+<polygon fill="black" stroke="none" points="128 52.7 347.7 52.7 347.7 64.7 128 64.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="164" y="64.7">q_Shannon of Shannon limit,d=1</text>
+<line stroke="rgb(255,0,0)" stroke-width="2" stroke-linecap="round" x1="128" y1="58.7" x2="152" y2="58.7"/>
+<polygon fill="black" stroke="none" points="128 67.7 312.4 67.7 312.4 79.7 128 79.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="164" y="79.7">q_Diophantus(2,b,2+b,1,1)</text>
+<line stroke="rgb(255,255,0)" stroke-width="2" stroke-linecap="round" x1="128" y1="73.7" x2="152" y2="73.7"/>
+<polygon fill="rgb(255,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="140 66.7 133.9 77.1 146 77.1"/>
+<polygon fill="black" stroke="none" points="128 82.7 312.4 82.7 312.4 94.7 128 94.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="164" y="94.7">q_Diophantus(2,b,2+b,3,2)</text>
+<line stroke="rgb(0,255,0)" stroke-width="2" stroke-linecap="round" x1="128" y1="88.7" x2="152" y2="88.7"/>
+<polygon fill="rgb(0,255,0)" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="140 95.6 133.9 85.2 146 85.2"/>
+</svg>

@@ -400,6 +400,10 @@ GUTスケール（\(p_0 = 17 < 24\)）の2段縮退プラトーから現在ス�
 
 ![d](img/d.svg)
 
+なお、シャノン情報伝達限界 \(q_{\text{Shannon}}(d) = 1 + \frac{1}{d \log_2 3}\) は、ディオファントス格子上の累乗差 \(\Delta_{\text{lat}} = |a^x - b^y|\) を量子化ノイズ、\(I_{\text{Fisher}}^{-1} = \left(\frac{\ln \Delta_{\text{lat}}}{\ln(b^y)}\right)^2\) を逆フィッシャー情報量とする通信路容量から第一原理的に導出される。カタラン予想（Mihăilescu 2004）により最小ノイズ無雑音極限（\(\Delta_{\text{lat}} = 1, \, I_{\text{Fisher}}^{-1} = 0\)）を達成する唯一の非自明基底ペアは \((a, b) = (2, 3)\)（\(3^2 - 2^3 = 1\)）であり、これが \(d\) 次元空間における最大情報伝送速度（光速度限界） \(q_{\text{Shannon}}(d) - 1 = \frac{\log_3 2}{d} = \frac{1}{d \log_2 3}\) を一意に規定する。実際、abc予想において現在知られている最大の quality を持つ三つ組（\(2 + 3^{10}\cdot 109 = 23^5\)、\(q \approx 1.62991\)；Reyssat 1987）も、\(d = 1\) のシャノン限界 \(q_{\text{Shannon}}(1) \approx 1.63093\) の直下に抑え込まれており、光円錐の因果律境界と厳密に整合する。
+
+![Shannon](img/Shannon.svg)
+
 ### G.3 物理的因果律・時空連続性と一般化リーマン予想（GRH）の同値定理
 もし一般化リーマン予想（GRH）が偽であり、あるディリクレ \(L\) 関数 \(L(s, \chi)\) に臨界線 \(\text{Re}(s) = 1/2\) から外れた非自明な零点 \(\rho = \beta + i\gamma\)（\(\beta = \frac{1}{2} + \delta > \frac{1}{2}\)、または実軸近傍のシーゲル零点 \(\beta \to 1\)）が存在すると仮定すると、創発時空に以下の2つの致命的破綻が必然的に発生する：
 
@@ -451,3 +455,6 @@ GUTスケール（\(p_0 = 17 < 24\)）の2段縮退プラトーから現在ス�
 74. G. Zweig, *An \(SU_3\) model for strong interaction symmetry and its breaking*, CERN Report No. 8182/TH.401 (1964).
 75. D. J. Gross and F. Wilczek, *Ultraviolet behavior of non-Abelian gauge theories*, Phys. Rev. Lett. 30 (1973), 1343–1346.
 76. H. D. Politzer, *Reliable perturbative results for strong interactions?*, Phys. Rev. Lett. 30 (1973), 1346–1349.
+77. P. Mihăilescu, *Primary cyclotomic units and a proof of Catalan’s conjecture*, J. Reine Angew. Math. 572 (2004), 167–195.
+78. C. E. Shannon, *A mathematical theory of communication*, Bell Syst. Tech. J. 27 (1948), 379–423.
+79. D. W. Masser, *Open problems*, in *Proceedings of the Symposium on Analytic Number Theory* (W. W. L. Chen, ed.), Imperial College, London, 1985.

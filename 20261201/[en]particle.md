@@ -398,6 +398,10 @@ where \(q_{\text{Shannon}}(d)\) denotes the Shannon information capacity ceiling
 
 ![d](img/d.svg)
 
+Explicitly, the Shannon capacity bound \(q_{\text{Shannon}}(d) = 1 + \frac{1}{d \log_2 3}\) derives from first principles on a Diophantine lattice where power differences \(\Delta_{\text{lat}} = |a^x - b^y|\) act as quantization noise and \(I_{\text{Fisher}}^{-1} = \left(\frac{\ln \Delta_{\text{lat}}}{\ln(b^y)}\right)^2\) represents the inverse Fisher information. By Catalan’s conjecture (proven by Mihăilescu 2004), the unique non-trivial noiseless pair (\(\Delta_{\text{lat}} = 1, \, I_{\text{Fisher}}^{-1} = 0\)) is \((a, b) = (2, 3)\) via \(3^2 - 2^3 = 1\), uniquely fixing the maximum information transfer rate (speed-of-light bound) in \(d\) dimensions as \(q_{\text{Shannon}}(d) - 1 = \frac{\log_3 2}{d} = \frac{1}{d \log_2 3}\). Remarkably, the highest-quality \(abc\)-triple known to date (\(2 + 3^{10}\cdot 109 = 23^5\) with \(q \approx 1.62991\); Reyssat 1987) lies just beneath the \(d = 1\) Shannon bound \(q_{\text{Shannon}}(1) \approx 1.63093\), confirming that extreme arithmetic configurations remain strictly confined within the causal light cone.
+
+![Shannon](img/Shannon.svg)
+
 ### G.3 Equivalence Theorem: Physical Causality and Spacetime Continuity \(\iff\) GRH
 Suppose by contradiction that the Generalized Riemann Hypothesis (GRH) is false, so that some Dirichlet \(L\)-function \(L(s, \chi)\) admits a non-trivial zero \(\rho = \beta + i\gamma\) off the critical line with \(\beta = \frac{1}{2} + \delta > \frac{1}{2}\) (or a Landau–Siegel zero \(\beta \to 1\)). Two fatal pathologies immediately ensue in emergent spacetime:
 
@@ -449,3 +453,6 @@ Thus, the physical existence of a smooth, causal four-dimensional universe (\(d 
 74. G. Zweig, *An \(SU_3\) model for strong interaction symmetry and its breaking*, CERN Report No. 8182/TH.401 (1964).
 75. D. J. Gross and F. Wilczek, *Ultraviolet behavior of non-Abelian gauge theories*, Phys. Rev. Lett. 30 (1973), 1343–1346.
 76. H. D. Politzer, *Reliable perturbative results for strong interactions?*, Phys. Rev. Lett. 30 (1973), 1346–1349.
+77. P. Mihăilescu, *Primary cyclotomic units and a proof of Catalan’s conjecture*, J. Reine Angew. Math. 572 (2004), 167–195.
+78. C. E. Shannon, *A mathematical theory of communication*, Bell Syst. Tech. J. 27 (1948), 379–423.
+79. D. W. Masser, *Open problems*, in *Proceedings of the Symposium on Analytic Number Theory* (W. W. L. Chen, ed.), Imperial College, London, 1985.
