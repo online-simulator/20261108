@@ -65,6 +65,12 @@ Evaluating the 2D Dirac/Haldane Berry curvature integral (Haldane 1988) across t
 > **[Insert Figure III-4 here]**  
 > *Figure III-4: Berry-curvature half-Chern number \(\Omega\) along \(y = \text{Im}(s)\), jumping from \(+1/2\) to \(-1/2\) at \(y = 0.5\) and remaining locked at \(\Omega = -1/2\) (red line) across both the true vacuum (green vertical line, \(y \approx 0.866\)) and false vacuum (blue vertical line, \(y \approx 2.291\)).*
 
+Here, the local mass-gap amplitude \(V_0\) and the orthogonal tangent-space velocity parameters \(a, \, d\) at a complex modular point \(s_0 = x_0 + i y_0\) are rigorously defined via partial derivatives of the real and imaginary parts of the non-holomorphic Ramanujan–Serre derivative \(E_4'(s)\):
+
+\[V_0 = \big|E_4'(s_0)\big|, \qquad a = \left.\frac{\partial\,\text{Re}\big(E_4'(x + i y_0)\big)}{\partial x}\right|_{x = x_0}, \qquad d = \left.\frac{\partial\,\text{Im}\big(E_4'(x_0 + i y)\big)}{\partial y}\right|_{y = y_0}\]
+
+Along the half-integer axis \(x_0 = \text{Re}(s_0) = \frac{5}{2} \equiv \frac{1}{2} \pmod 1\) equivalent to the Riemann critical line, \(\text{Re}(E_4'(s))\) crosses zero from negative to positive values, ensuring \(a > 0\), while non-holomorphic UV/IR mixing maintains a monotonically increasing imaginary component (\(d > 0\)). Consequently, across the topological potential well centered at \(x_0 = 2.5\) (\(\text{Re}(s) \in [2.3, 2.7]\)), the product \(V_0 a d > 0\) holds identically, locking both the true vacuum (\(\omega\)) and the false-vacuum saddle point (\(s_{\text{saddle}}\)) onto the invariant plateau **\(\Omega = -1/2\)** (Figure III-4).
+
 ### 2.2 Leech-Lattice Potential \(V(X)\), Dynamical Dark Energy (\(w_0, w_a\)), and the Hubble Tension
 From the geometric saddle parameter \(\varepsilon_{\text{geom}} = \frac{|E_4'(s_{\text{saddle}})|}{4\pi} = \frac{0.873598}{4\pi} = \mathbf{0.069519}\), the dynamical quintessence equation of state \(w(a) = w_0 + w_a(1 - a)\) follows directly:
 
