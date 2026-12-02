@@ -294,6 +294,23 @@ GUTスケール（\(p_0 = 17 < 24\)）の2段縮退プラトーから現在ス�
 
 \[\alpha_{\text{em}}^{-1}(0) = \alpha_{\text{em}}^{-1}(M_Z) + \underbrace{\frac{2}{3\pi}\left(\frac{20}{3}\right) h_{\text{Weil}}}_{\text{QED 1ループ真空偏極 } (+8.6653)} - \underbrace{\frac{1}{2\pi\gamma_1}}_{\text{2ループ閾値補正 } (-0.0113)} = \mathbf{137.0361} \quad (\text{PDG実験値: } 137.0360)\]
 
+### 9.7 ラマヌジャン・セール微分の最適打切り（\(N_{\text{opt}} = 13, \, D = -84\)）と非摂動トンネル上限（\(D = -163\)）による鞍点確定
+第9.5節・第9.6節で用いた偽の真空の鞍点位置 \(s_{\text{saddle}} \equiv \frac{1}{2} + i\frac{\sqrt{21}}{2} \pmod 1\)（虚部 \(y_{\text{saddle}} = \frac{\sqrt{3}}{2}\sqrt{7} \approx 2.291288\)）は、重さ \(4\) のアイゼンシュタイン級数 \(E_4(s)\) のモジュラー共変微分である**ラマヌジャン・セール微分（Ramanujan–Serre Derivative; Serre 1973）**の収束解析から厳密に確定される：
+
+\[E_4'(s) \equiv \frac{1}{2\pi i}\frac{d E_4(s)}{ds} - \frac{4}{12} E_2^*(s) E_4(s) \propto i\frac{2\pi}{3}\Big(E_2^*(s)E_4(s) - E_6(s)\Big)\]
+
+![convergence-speed](img/convergence-speed.svg)
+![q](img/q.svg)
+
+ここで \(E_2^*(s) = E_2(s) - \frac{3}{\pi\,\text{Im}(s)}\) は非正則重さ \(2\) のアイゼンシュタイン級数である。回転対称な円形領域（\(m^2 + n^2 \le N^2\)）での総和では等方的減衰により位相特異性が平均化されるのに対し、格子異方性を保持する**四角形経路 \([-N, N]^2\)** で二重級数 \(G_{2k}(s; N) = \sum_{(m,n) \in [-N,N]^2 \setminus \{(0,0)\}} (m + ns)^{-2k}\) を打ち切ると、ストークス線上の虚数二次体 CM（虚数乗法）点におけるリサージェンス（超漸近的最適打切り）と非摂動トンネル効果の境界が次のように分離される：
+
+1. **摂動論の最適打切り（\(N_{\text{opt}} = 13\)）と類数分岐点（\(D = -84\)）**：
+   判別式 \(D = -3 \times 7 \times 4 = -84\)（類数 \(h(-84) = 4\)、すなわち4つのイデアル類＝4次元時空への分岐点）に対応する二次方程式 \(2x^2 - 2x + 11 = 0\) の根 \(s_{\text{saddle}} = \frac{1}{2} + i\frac{\sqrt{21}}{2}\) において、\(\text{Re}(E_4'(s; N))\) は打切り次数 **\(N_{\text{opt}} = 13\)** で鋭い極小ディップ（誤差 \(10^{-8.0537}\)）に達し、同次数での真の真空 \(\omega = e^{2\pi i/3}\) の収束精度（\(10^{-4.4818}\)）を約 \(3.6\) 桁上回る（最適打切り：Optimal Truncation; Berry 1991）。この最適打切り次数 \(N_{\text{opt}} = 13\) は、第9.4節で導出した \(p = 137\) 風車の独立対合ペア数 \(N_{\text{pair}}(137) = 13\) および \(p = 173\) の総風車数 \(N_{\text{windmill}}(173) = 13\) と完全に一致する。
+2. **非摂動トンネル効果の上限境界（ヘーグナー数 \(D = -163\)）**：
+   虚数二次体の類数 \(h(D) = 1\)（一意分解整域）が保たれる最大のヘーグナー数 \(D = -163\)（Heegner 1952; Stark 1967）のCM点 \(s_{163} = \frac{1}{2} + i\frac{\sqrt{163}}{2}\) は、円形領域 \(q\) 展開における非摂動インスタントン・トンネル効果の絶対上限を規定し、その指数因子はラマヌジャン定数 \(e^{\pi\sqrt{163}} \approx \mathbf{2.625374 \times 10^{17}}\)（非摂動トンネル抑圧 \(e^{-\pi\sqrt{163}} \approx 3.809 \times 10^{-18}\)）を与える。
+
+これにより、摂動論の最適打切り点（\(D = -84, \, N_{\text{opt}} = 13\)）が偽の真空の鞍点ポテンシャル \(V_4(s_{\text{saddle}})\) を一意に固定し、非摂動上限（\(D = -163\)）がプランク・電弱間のトンネル抑圧スケールを閉じることが証明される。
+
 ---
 
 ## 10. 大階層性問題の解決とディラックの大数からの質量スケール導出
@@ -345,3 +362,7 @@ GUTスケール（\(p_0 = 17 < 24\)）の2段縮退プラトーから現在ス�
 63. M. Atiyah and E. Witten, *\(M\)-theory dynamics on a manifold of \(G_2\) holonomy*, Adv. Theor. Math. Phys. 6 (2003), 1–106.
 64. F. Gürsey, P. Ramond, and P. Sikivie, *A universal gauge theory model based on \(E_6\)*, Phys. Lett. B 60 (1976), 177–180.
 65. L. Randall and R. Sundrum, *A large mass hierarchy from a small extra dimension*, Phys. Rev. Lett. 83 (1999), 3370–3373.
+66. J.-P. Serre, *A Course in Arithmetic*, Graduate Texts in Mathematics Vol. 7, Springer, 1973.
+67. M. V. Berry, *Asymptotics, superasymptotics, hyperasymptotics...*, in *Asymptotics Beyond All Orders*, NATO ASI Series B 284, Plenum, 1991, pp. 1–14.
+68. K. Heegner, *Diophantische Analysis und Modulfunktionen*, Math. Z. 56 (1952), 227–253.
+69. H. M. Stark, *A complete determination of the complex quadratic fields of class-number one*, Michigan Math. J. 14 (1967), 1–27.
