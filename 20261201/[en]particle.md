@@ -345,6 +345,38 @@ Whereas Dirac (1937) originally conjectured that the large number \(N_D \sim 10^
 
 ---
 
+## 11. Derivation of Fractional Quark Charges, Color Confinement, and Nucleon Stability
+
+### 11.1 Topological Quantization of Fractional Charges (\(+2/3, \, -1/3\)) via \(\mathbb{Z}_3\) Center Symmetry
+Under the topological energy partition law \(\mathcal{E}_{\text{total}} = C_2 + (1 - C_2) = 1\) (\(C_2 \approx 0.6602 \approx \frac{2}{3}, \, 1 - C_2 \approx 0.3398 \approx \frac{1}{3}\)), the strong-interaction color space \(SU(3)_C\) inherits a discrete \(\mathbb{Z}_3\) center symmetry from the genus-\(3\) Klein quartic (and the cyclic \(\mathbb{Z}_3\) symmetry of Section 6.1.1), partitioning the \(2\pi\) phase cycle into thirds. Combined with one-generation gauge anomaly cancellation (\(\sum Q = 0\)), quark electric charges lock onto exact rational values (Gell-Mann 1964; Zweig 1964):
+
+* **Up-Type Quarks (\(u, c, t\))**: Aligned with the baseline vacuum sector (\(C_2 \approx 2/3\)), carrying electric charge **\(Q_u = +\frac{2}{3}\)**.
+* **Down-Type Quarks (\(d, s, b\))**: Aligned with the topological defect excitation sector (\(1 - C_2 \approx 1/3\)), carrying electric charge **\(Q_d = -\frac{1}{3}\)**.
+
+Summing over the three color states (red, green, blue) of a quark doublet alongside a color-singlet lepton doublet (\(Q_e = -1, \, Q_\nu = 0\)) yields exact charge cancellation per generation:
+
+\[\sum_{\text{1 gen.}} Q = 3 \times \left(+\frac{2}{3}\right) + 3 \times \left(-\frac{1}{3}\right) + (-1) + 0 = \mathbf{0}\]
+
+### 11.2 Color Confinement from the Closed Phase-Loop Condition (Baryons and Mesons)
+As proven in Section 1.2, any asymptotic particle propagating freely in observable 4D spacetime must satisfy the closed-loop condition on \(U(1) \cong S^1\) with an **integer winding number \(w \in \mathbb{Z}\)**. Because an isolated quark carries an open phase rotation of \(\frac{2\pi}{3}\) (fractional winding \(1/3\)), it cannot exist as a free asymptotic state (**color confinement**; Gross & Wilczek 1973; Politzer 1973). Only two color-neutral (\(\mathbb{Z}_3\)-singlet) composite configurations restore integer winding \(w \in \mathbb{Z}\):
+
+1. **Baryons (\(qqq\) Three-Quark States)**: Three distinct color modes combine to close a full \(2\pi\) loop with total winding \(\frac{1}{3} + \frac{1}{3} + \frac{1}{3} = \mathbf{1} \in \mathbb{Z}\).
+2. **Mesons (\(q\bar{q}\) Quark–Antiquark Pairs)**: Opposite phase windings cancel to form integer-spin bosonic states with total winding \(\frac{1}{3} - \frac{1}{3} = \mathbf{0} \in \mathbb{Z}\).
+
+### 11.3 Absolute Stability of the Proton (\(uud\)) and Mass Inversion (\(m_d > m_u\)) in the Neutron (\(udd\))
+Constructing the lightest baryonic ground states (nucleons) from first-generation quarks (\(u, d\)), their charges and decay stability follow uniquely from the quark mass ordering \(m_d \approx 5.65\text{ MeV} > m_u \approx 1.37\text{ MeV}\) derived in Section 5 (Table 7).
+
+| Particle | Quark Content | Total Charge (\(\sum Q_i\)) | Total Winding \(w\) | Physical Properties & Stability |
+| :--- | :---: | :---: | :---: | :--- |
+| **Proton (\(p\))** | **`uud`** | \(+\frac{2}{3} + \frac{2}{3} - \frac{1}{3} = \mathbf{+1}\) | **`1` (Integer)** | **Lightest \(w = 1\) baryonic ground state**; possesses no lighter baryonic decay channel and is **strictly stable** (hydrogen nucleus). |
+| **Neutron (\(n\))** | **`udd`** | \(+\frac{2}{3} - \frac{1}{3} - \frac{1}{3} = \mathbf{0}\) | **`1` (Integer)** | Electrically neutral, but heavier than the proton by \(\sim 1.29\text{ MeV}\) due to \(m_d > m_u\) (Section 5), undergoing free-space beta decay (\(n \to p + e^- + \bar{\nu}_e\)). |
+| **Delta Baryon (\(\Delta^{++}\))** | **`uuu`** | \(+\frac{2}{3} + \frac{2}{3} + \frac{2}{3} = \mathbf{+2}\) | **`1` (Integer)** | Spin-\(3/2\) symmetric resonance decaying strongly into \(p + \pi^+\). |
+| **Pion (\(\pi^+\))** | **`u\bar{d}`** | \(+\frac{2}{3} + \left(+\frac{1}{3}\right) = \mathbf{+1}\) | **`0` (Integer)** | Lightest mesonic boson mediating the residual strong nuclear force between nucleons. |
+
+In particular, the exact cancellation between the proton charge \(Q_p = +1\) and the electron charge \(Q_e = -1\)—ensuring strict electrical neutrality of atoms—is topologically protected because both states carry opposite unit winding numbers (\(w = +1\) and \(w = -1\)) on the same \(U(1) \cong S^1\) phase manifold.
+
+---
+
 ## Appendix G: Duality Between Multi-Mesh Error Cancellation and Optimal Truncation, and the Equivalence Theorem Between Information-Geometric Causality and the Generalized Riemann Hypothesis (GRH)
 
 In this appendix, we invert the logical hierarchy between arithmetic spectra and the information-geometric causality introduced in Part I (Section 1), proving that **the preservation of physical causality and spacetime continuity is strictly equivalent to the truth of the Generalized Riemann Hypothesis (GRH)**. Concurrently, we demonstrate that multi-mesh error cancellation used to exclude Landau–Siegel zeros in analytic number theory is dual to the superasymptotic optimal truncation established in Part II (Section 9.7).
@@ -413,3 +445,7 @@ Thus, the physical existence of a smooth, causal four-dimensional universe (\(d 
 70. Yu. V. Linnik, *The Dispersion Method in Binary Additive Problems*, Translations of Mathematical Monographs Vol. 4, Amer. Math. Soc., 1961.
 71. E. Bombieri, *On the large sieve*, Mathematika 12 (1965), 201–225.
 72. C. Tsallis, *Possible generalization of Boltzmann–Gibbs statistics*, J. Stat. Phys. 52 (1988), 479–487.
+73. M. Gell-Mann, *A schematic model of baryons and mesons*, Phys. Lett. 8 (1964), 214–215.
+74. G. Zweig, *An \(SU_3\) model for strong interaction symmetry and its breaking*, CERN Report No. 8182/TH.401 (1964).
+75. D. J. Gross and F. Wilczek, *Ultraviolet behavior of non-Abelian gauge theories*, Phys. Rev. Lett. 30 (1973), 1343–1346.
+76. H. D. Politzer, *Reliable perturbative results for strong interactions?*, Phys. Rev. Lett. 30 (1973), 1346–1349.
