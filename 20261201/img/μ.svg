@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+<!-- online-simulator.github.io.7.546.761.33.205 @ Wed Dec 02 2026 01:42:17 GMT+0900 (日本標準時) @ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 -->
+<!-- plot2d("0","26","n=round(t),p0=17,p1=137,prime2arr_xyz(prime_4np1)=<[arr=[],push_xyz(x)=<last{yz=(prime_4np1-x*x)/4,yz%1===0&&&_s((y)=<(yz/y)%1===0&&&arr[#arr].push(x,y,yz/y),1,yz)},_s((x)=<push_xyz(x)=>,1,floor(sqrt(prime_4np1))),=<arr]=>,arr_xyz0=prime2arr_xyz(p0)=>,arr_xyz1=prime2arr_xyz(p1)=>,area_Zagier(x,y,z)=<switch(x<y-z,1:x>2*y,3:1,2),f_Zagier(x,y,z)=<{(x+2*z,z,y-x-z),(2*y-x,y,x-y+z),(x-2*y,x-y+z,y)}[area_Zagier(x,y,z)=>-1],n;n;n;0;25;","mu_3d(x,y,z)=<x**3/sqrt(y*z),n<5&&&ln(mu_3d(arr_xyz0[n]))||||NaN;ln(mu_3d(arr_xyz1[n]));ln(mu_3d(f_Zagier(arr_xyz1[n])));","26","ORIGIN{2.5,gray,17}TITLE{geometric weight hierarchy of particles: mu=x**3/sqrt(y*z)}XLABEL{n-th windmill}YLABEL{ln(mu)}p=x*x+4yz=17<24≒FSC_inv@GUT-scale::3:1.5;137@now-scale::5;involution::3;true-vacuum::0;false-vacuum;"," "," "," ") -->
+<!-- center=true&wheel=true&drag=false&test-case=false&plot-all=true&relzooming=true&snap=true&legend=true&axis-t=false&axis-x=true&log-x=false&imag-x=false&axis-y=true&log-y=false&imag-y=false&axis-z=true&axis-v=true&config-plot=true&useMatrix=true&useStrict=false&sharedStorage=false&checkError=true&equation-list=false&config=false&isRightAssociativityBR=false&isDIVprior2OMUL=false&useComma=false&use$let=false&useMutex=false&useWorker=true&plot2d-Ver=3&decDigit=1&roundDigit-y=0&rows-y=5&roundDigit-x=0&rows-x=5&n_thread=4&canvas-background=black&grid-line-width=0.5&marker-size=5&marker-line-width=0&plot-line-width=2&font-size=12&grid-x-Ni=4&grid-y-Nj=20&kx-adjust=2&marker-colors=Ver.1&legend-kx=0.25&legend-ky=0.1&canvas-globalCompositeOperationLayer=source-over&canvas-globalCompositeOperation=source-over&useComplex=-1&expDigit=-1&useFunc=0&useScopeWith=0&N=26&matSizeMax=1024&depthMax=300&oldPlot2d=false&input-z=ORIGIN{2.5,gray,17}TITLE{geometric weight hierarchy of particles: mu=x**3/sqrt(y*z)}XLABEL{n-th windmill}YLABEL{ln(mu)}p=x*x+4yz=17<24≒FSC_inv@GUT-scale::3:1.5;137@now-scale::5;involution::3;true-vacuum::0;false-vacuum;&last-legend=0&expDigitX=-1&expDigitY=-1&bg-color=&grid-line-color=gray -->
+<polygon fill="black" stroke="none" points="0 0 512 0 512 512 0 512"/>
+<text font-family="sans-serif" font-size="14" fill="gray" stroke="gray" transform="translate(256 14)" x="-189.3" y="0">geometric weight hierarchy of particles: mu=x**3/sqrt(y*z)</text>
+<text font-family="sans-serif" font-size="14" fill="gray" stroke="gray" transform="translate(279.2 486.4)" x="-43.5" y="0">n-th windmill</text>
+<text font-family="sans-serif" font-size="14" fill="gray" stroke="gray" transform="rotate(-90 25.6 232.3) translate(25.6 232.3)" x="-21.8" y="14">ln(mu)</text>
+<text font-family="sans-serif" font-size="17" fill="gray" stroke="gray" transform="translate(84.5 369.4)" x="-6.4" y="0">O</text>
+<line stroke="gray" stroke-width="2.5" stroke-linecap="round" x1="93" y1="435.7" x2="93" y2="28.9"/>
+<line stroke="gray" stroke-width="2.5" stroke-linecap="round" x1="93" y1="354.3" x2="465.4" y2="354.3"/>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="435.7" x2="93" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="89.7" y="459.7">0</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="217.2" y1="435.7" x2="217.2" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="210.5" y="459.7">10</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="341.3" y1="435.7" x2="341.3" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="334.6" y="459.7">20</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="465.4" y1="435.7" x2="465.4" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="458.7" y="459.7">30</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="435.7" x2="465.4" y2="435.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="70.2" y="441.7">-2</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="354.3" x2="465.4" y2="354.3"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="74.4" y="360.3">0</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="272.9" x2="465.4" y2="272.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="74.4" y="278.9">2</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="191.6" x2="465.4" y2="191.6"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="74.4" y="197.6">4</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="110.2" x2="465.4" y2="110.2"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="74.4" y="116.2">6</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="28.9" x2="465.4" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="74.4" y="34.9">8</text>
+<g style="mask:url(#mask_lines_and_gradations)">
+</g>
+<g style="mask:url(#mask_lines_and_gradations)">
+<polyline fill="none" stroke="rgb(255,0,0)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="93 382.5 105.5 382.5 117.9 382.5 130.3 234.3 142.7 234.3"/>
+<line />
+<polyline fill="none" stroke="rgb(255,152,0)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="93 426 105.5 426 117.9 426 130.3 426 142.7 290.7 155.1 290.7 167.5 290.7 179.9 290.7 192.3 290.7 204.8 290.7 217.2 225.7 229.6 225.7 242 225.7 254.4 225.7 266.8 225.7 279.2 225.7 291.6 179.7 304 179.7 316.5 179.7 328.9 179.7 341.3 139.8 353.7 139.8 366.1 139.8 378.5 139.8 390.9 89.9 403.3 89.9 415.8 89.9"/>
+<line />
+<polyline fill="none" stroke="rgb(204,255,0)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="93 426 105.5 290.7 117.9 225.7 130.3 290.7 142.7 426 155.1 426 167.5 225.7 179.9 89.9 192.3 179.7 204.8 225.7 217.2 290.7 229.6 426 242 290.7 254.4 139.8 266.8 139.8 279.2 179.7 291.6 225.7 304 290.7 316.5 89.9 328.9 139.8 341.3 179.7 353.7 225.7 366.1 225.7 378.5 89.9 390.9 139.8 403.3 179.7 415.8 290.7"/>
+<line />
+<polyline fill="none" stroke="rgb(51,255,0)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="93 426 93 290.7 93 225.7 93 290.7 93 426 93 426 93 225.7 93 89.9 93 179.7 93 225.7 93 290.7 93 426 93 290.7 93 139.8 93 139.8 93 179.7 93 225.7 93 290.7 93 89.9 93 139.8 93 179.7 93 225.7 93 225.7 93 89.9 93 139.8 93 179.7 93 290.7"/>
+<line />
+<polyline fill="none" stroke="rgb(0,153,255)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="403.3 426 403.3 290.7 403.3 225.7 403.3 290.7 403.3 426 403.3 426 403.3 225.7 403.3 89.9 403.3 179.7 403.3 225.7 403.3 290.7 403.3 426 403.3 290.7 403.3 139.8 403.3 139.8 403.3 179.7 403.3 225.7 403.3 290.7 403.3 89.9 403.3 139.8 403.3 179.7 403.3 225.7 403.3 225.7 403.3 89.9 403.3 139.8 403.3 179.7 403.3 290.7"/>
+<line />
+</g>
+<defs><mask id="mask_lines_and_gradations"><rect x="93" y="28.8" width="373.3" height="407.8" fill="#ffffff"/></mask></defs>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="93" cy="382.5"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="105.5" cy="382.5"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="117.9" cy="382.5"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="130.3" cy="234.3"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="142.7" cy="234.3"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="93 419.1 87 429.5 99.1 429.5"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="105.5 419.1 99.4 429.5 111.5 429.5"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="117.9 419.1 111.8 429.5 123.9 429.5"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="130.3 419.1 124.2 429.5 136.3 429.5"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="142.7 283.7 136.6 294.2 148.7 294.2"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="155.1 283.7 149.1 294.2 161.1 294.2"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="167.5 283.7 161.5 294.2 173.6 294.2"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="179.9 283.7 173.9 294.2 186 294.2"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="192.3 283.7 186.3 294.2 198.4 294.2"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="204.8 283.7 198.7 294.2 210.8 294.2"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="217.2 218.7 211.1 229.2 223.2 229.2"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="229.6 218.7 223.5 229.2 235.6 229.2"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="242 218.7 235.9 229.2 248 229.2"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="254.4 218.7 248.4 229.2 260.4 229.2"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="266.8 218.7 260.8 229.2 272.9 229.2"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="279.2 218.7 273.2 229.2 285.3 229.2"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="291.6 172.7 285.6 183.2 297.7 183.2"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="304 172.7 298 183.2 310.1 183.2"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="316.5 172.7 310.4 183.2 322.5 183.2"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="328.9 172.7 322.8 183.2 334.9 183.2"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="341.3 132.8 335.2 143.3 347.3 143.3"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="353.7 132.8 347.6 143.3 359.7 143.3"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="366.1 132.8 360.1 143.3 372.2 143.3"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="378.5 132.8 372.5 143.3 384.6 143.3"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="390.9 82.9 384.9 93.3 397 93.3"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="403.3 82.9 397.3 93.3 409.4 93.3"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="415.8 82.9 409.7 93.3 421.8 93.3"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="93 430.2 89.4 423.9 96.7 423.9"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="105.5 294.9 101.8 288.6 109.1 288.6"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="117.9 229.9 114.2 223.6 121.5 223.6"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="130.3 294.9 126.6 288.6 133.9 288.6"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="142.7 430.2 139.1 423.9 146.3 423.9"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="155.1 430.2 151.5 423.9 158.7 423.9"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="167.5 229.9 163.9 223.6 171.1 223.6"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="179.9 94 176.3 87.8 183.6 87.8"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="192.3 183.9 188.7 177.6 196 177.6"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="204.8 229.9 201.1 223.6 208.4 223.6"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="217.2 294.9 213.5 288.6 220.8 288.6"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="229.6 430.2 225.9 423.9 233.2 423.9"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="242 294.9 238.4 288.6 245.6 288.6"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="254.4 144 250.8 137.7 258 137.7"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="266.8 144 263.2 137.7 270.4 137.7"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="279.2 183.9 275.6 177.6 282.9 177.6"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="291.6 229.9 288 223.6 295.3 223.6"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="304 294.9 300.4 288.6 307.7 288.6"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="316.5 94 312.8 87.8 320.1 87.8"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="328.9 144 325.2 137.7 332.5 137.7"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="341.3 183.9 337.7 177.6 344.9 177.6"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="353.7 229.9 350.1 223.6 357.3 223.6"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="366.1 229.9 362.5 223.6 369.7 223.6"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="378.5 94 374.9 87.8 382.1 87.8"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="390.9 144 387.3 137.7 394.6 137.7"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="403.3 183.9 399.7 177.6 407 177.6"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="415.8 294.9 412.1 288.6 419.4 288.6"/>
+<polygon fill="black" stroke="none" points="128 52.7 380.9 52.7 380.9 64.7 128 64.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="164" y="64.7">p=x*x+4yz=17&lt;24≒FSC_inv@GUT-scale</text>
+<line stroke="rgb(255,0,0)" stroke-width="2" stroke-linecap="round" x1="128" y1="58.7" x2="152" y2="58.7"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="140" cy="58.7"/>
+<polygon fill="black" stroke="none" points="128 67.7 252 67.7 252 79.7 128 79.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="164" y="79.7">137@now-scale</text>
+<line stroke="rgb(255,152,0)" stroke-width="2" stroke-linecap="round" x1="128" y1="73.7" x2="152" y2="73.7"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="140 66.7 133.9 77.1 146 77.1"/>
+<polygon fill="black" stroke="none" points="128 82.7 221.1 82.7 221.1 94.7 128 94.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="164" y="94.7">involution</text>
+<line stroke="rgb(204,255,0)" stroke-width="2" stroke-linecap="round" x1="128" y1="88.7" x2="152" y2="88.7"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="140 92.8 136.3 86.6 143.6 86.6"/>
+<polygon fill="black" stroke="none" points="128 97.7 235.7 97.7 235.7 109.7 128 109.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="164" y="109.7">true-vacuum</text>
+<line stroke="rgb(51,255,0)" stroke-width="2" stroke-linecap="round" x1="128" y1="103.7" x2="152" y2="103.7"/>
+<polygon fill="black" stroke="none" points="128 112.7 238.6 112.7 238.6 124.7 128 124.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="164" y="124.7">false-vacuum</text>
+<line stroke="rgb(0,153,255)" stroke-width="2" stroke-linecap="round" x1="128" y1="118.7" x2="152" y2="118.7"/>
+</svg>

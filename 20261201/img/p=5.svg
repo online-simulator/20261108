@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+<!-- online-simulator.github.io.7.546.761.33.205 @ Wed Dec 02 2026 17:11:35 GMT+0900 (日本標準時) @ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 -->
+<!-- plot2d("0","0","n=round(t),prime_Pythagorean=5,prime2arr_xyz(prime_4np1)=<[arr=[],push_xyz(x)=<last{yz=(prime_4np1-x*x)/4,yz%1===0&&&_s((y)=<(yz/y)%1===0&&&arr[#arr].push(x,y,yz/y),1,yz)},_s((x)=<push_xyz(x)=>,1,floor(sqrt(prime_4np1))),=<arr]=>,arr_xyz=prime2arr_xyz(prime_Pythagorean)=>,area_Zagier(x,y,z)=<switch(x<y-z,1:x>2*y,3:1,2),f_Zagier(x,y,z)=<{(x+2*z,z,y-x-z),(2*y-x,y,x-y+z),(x-2*y,x-y+z,y)}[area_Zagier(x,y,z)=>-1],($x,$y,$z)=arr_xyz[n];N_poly=4;rect(a,b,isBlade)=<[(last{z=complex(a,b)/2,z},-z',-z,z',z)+(isBlade&&&z)];v0=rect(x,x,false);arr_z=(v0,NaN);_s((n)=<arr_z.push(rect(y,z,true)*e**(i*2*pi*(n-1)/N_poly)+v0[][n],NaN),,N_poly-1);","tarr_z=arr_z.,tarr_x=real(tarr_z),tarr_y=imag(tarr_z);","0","ORIGIN{2.5,gray,17}TITLE{p=x*x+4yz=5@bounce windmill}1,1,1 -> x=y=z fixed as true=false-vacuum::7:1.5;","tarr_x","tarr_y"," ") -->
+<!-- center=true&wheel=true&drag=false&test-case=false&plot-all=true&relzooming=true&snap=true&legend=false&axis-t=false&axis-x=false&log-x=false&imag-x=false&axis-y=false&log-y=false&imag-y=false&axis-z=true&axis-v=true&config-plot=true&useMatrix=true&useStrict=false&sharedStorage=false&checkError=true&equation-list=false&config=false&isRightAssociativityBR=false&isDIVprior2OMUL=false&useComma=false&use$let=false&useMutex=false&useWorker=true&plot2d-Ver=3&decDigit=1&roundDigit-y=0&rows-y=5&roundDigit-x=0&rows-x=5&n_thread=4&canvas-background=black&grid-line-width=0.5&marker-size=5&marker-line-width=0&plot-line-width=2&font-size=7&grid-x-Ni=6&grid-y-Nj=6&kx-adjust=2&marker-colors=Ver.1&legend-kx=0.25&legend-ky=0.1&canvas-globalCompositeOperationLayer=source-over&canvas-globalCompositeOperation=source-over&useComplex=-1&expDigit=-1&useFunc=0&useScopeWith=0&N=0&matSizeMax=1024&depthMax=300&oldPlot2d=false&input-z=ORIGIN{2.5,gray,17}TITLE{p=x*x+4yz=5@bounce windmill}1,1,1 -> x=y=z fixed as true=false-vacuum::7:1.5;&last-legend=0&expDigitX=-1&expDigitY=-1&bg-color=&grid-line-color=gray -->
+<polygon fill="black" stroke="none" points="0 0 256 0 256 256 0 256"/>
+<text font-family="sans-serif" font-size="9" fill="gray" stroke="gray" transform="translate(128 9)" x="-65.4" y="0">p=x*x+4yz=5@bounce windmill</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="25.6" y1="230.4" x2="25.6" y2="25.5"/>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="76.8" y1="230.4" x2="76.8" y2="25.5"/>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="128" y1="230.4" x2="128" y2="25.5"/>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="179.2" y1="230.4" x2="179.2" y2="25.5"/>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="230.4" y1="230.4" x2="230.4" y2="25.5"/>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="25.6" y1="230.4" x2="230.4" y2="230.4"/>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="25.6" y1="179.2" x2="230.4" y2="179.2"/>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="25.6" y1="128" x2="230.4" y2="128"/>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="25.6" y1="76.8" x2="230.4" y2="76.8"/>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="25.6" y1="25.5" x2="230.4" y2="25.5"/>
+<g style="mask:url(#mask_lines_and_gradations)">
+</g>
+<g style="mask:url(#mask_lines_and_gradations)">
+<polyline fill="none" stroke="rgb(255,0,0)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="153.6 102.4 102.4 102.4 102.4 153.6 153.6 153.6 153.6 102.4"/>
+<line />
+<polyline fill="none" stroke="rgb(255,0,0)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="204.8 153.6 204.8 102.4 153.6 102.4 153.6 153.6 204.8 153.6"/>
+<line />
+<polyline fill="none" stroke="rgb(255,0,0)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="153.6 51.1 102.4 51.1 102.4 102.4 153.6 102.4 153.6 51.1"/>
+<line />
+<polyline fill="none" stroke="rgb(255,0,0)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="51.2 102.4 51.2 153.6 102.4 153.6 102.4 102.4 51.2 102.4"/>
+<line />
+<polyline fill="none" stroke="rgb(255,0,0)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="102.3 204.8 153.6 204.8 153.6 153.6 102.4 153.6 102.3 204.8"/>
+<line />
+</g>
+<defs><mask id="mask_lines_and_gradations"><rect x="25.5" y="25.5" width="205.8" height="205.8" fill="#ffffff"/></mask></defs>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="153.6" cy="102.4"/>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="102.4" cy="102.4"/>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="102.4" cy="153.6"/>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="153.6" cy="153.6"/>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="153.6" cy="102.4"/>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="204.8" cy="153.6"/>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="204.8" cy="102.4"/>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="153.6" cy="102.4"/>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="153.6" cy="153.6"/>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="204.8" cy="153.6"/>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="153.6" cy="51.1"/>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="102.4" cy="51.1"/>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="102.4" cy="102.4"/>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="153.6" cy="102.4"/>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="153.6" cy="51.1"/>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="51.2" cy="102.4"/>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="51.2" cy="153.6"/>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="102.4" cy="153.6"/>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="102.4" cy="102.4"/>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="51.2" cy="102.4"/>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="102.3" cy="204.8"/>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="153.6" cy="204.8"/>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="153.6" cy="153.6"/>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="102.4" cy="153.6"/>
+<circle r="7" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="102.3" cy="204.8"/>
+</svg>

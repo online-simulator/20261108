@@ -219,6 +219,14 @@ In this sequel, we have extended our unified framework of number-theoretic quant
 
 ## 9. Zagier Windmill Geometry and First-Principles Derivation of Gauge Couplings, the 17-Particle Count, and Dimensional Reduction
 
+![p=1](img/p=1.svg)
+![p=5](img/p=5.svg)
+![p=17](img/p=17.svg)
+![p=29](img/p=29.svg)
+![p=113](img/p=113.svg)
+![p=137](img/p=137.svg)
+![p=5+168](img/p=5+168.svg)
+
 ### 9.1 Windmill Partitioning of Pythagorean Primes (\(p \equiv 1 \pmod 4\)) and Matter–Dark Sector Selection
 Pythagorean primes \(p \equiv 1 \pmod 4\) (Dirichlet character \(\chi_4(p) = +1\)), which split in the ring of Gaussian integers \(\mathbb{Z}[i]\), uniquely admit Zagier’s windmill partition \(p = x^2 + 4yz\) into a central square \(x^2\) and four rectangular blades \(4yz\) (Zagier 1990), whereas non-Pythagorean primes \(p \equiv 3 \pmod 4\) (\(\chi_4(p) = -1\)) cannot form windmill configurations. This arithmetic dichotomy governs the cosmic segregation between luminous matter and dark matter:
 
@@ -229,6 +237,8 @@ Pythagorean primes \(p \equiv 1 \pmod 4\) (Dirichlet character \(\chi_4(p) = +1\
 As cosmic expansion stretches the blade aspect ratio \(\text{ratio}(p) = \frac{z_0}{\sqrt{p}} = \frac{(p-1)/4}{\sqrt{p}}\) of the fixed-point windmill \((1, 1, z_0)\) up to Euler’s number \(e\), the elongated true vacuum buckles into an isotropic false vacuum (\(y = z\) square core), triggering **spontaneous parity symmetry breaking** at the critical threshold:
 
 \[\frac{(p-1)/4}{\sqrt{p}} = e \implies p_{\text{crit}} = 1 + 8e^2 + 4e\sqrt{1 + 4e^2} = \mathbf{120.216579}\]
+
+![breaking](../img/fig.9.svg)
 
 The **smallest Pythagorean prime** exceeding this phase-transition bound \(120.22\) (the geometric lower bound of the 120-order cosmological constant problem) is strictly **\(p = 137\)**, matching the invariant combination of the Klein quartic (\(|PSL(2,7)| = 168\)), Leech lattice (\(\dim \Lambda_{24} = 24\)), and genus channels (\(2g+1 = 7\)) established in Part I (Appendix E):
 
@@ -250,6 +260,8 @@ Combining the low-energy boundary \(\alpha_{\text{em}}^{-1}(0) \approx 137\) wit
 Transitioning from the two-plateau GUT phase (\(p_0 = 17 < 24\)) to the present scale (\(p_1 = 137\)) splits the windmill spectrum into **\(N_{\text{windmill}} = 27\)** states—matching the fundamental representation dimension \(\mathbf{27}\) of the exceptional Lie group \(E_6\)—arranged across six discrete geometric weight plateaus \(\mu_{3d} = x^3/\sqrt{yz}\). Using the fixed-point count \(N_{\text{fixed}} = 1\), conjugate pair count \(N_{\text{pair}} = (27 - 1)/2 = 13\), self-conjugate Area-2 count \(N_{\text{area2}} = 7\) (\(1\) fixed point + \(3\) ER=EPR pairs), and Klein quartic genus \(g_{\text{Klein}} = 3\), **two independent topological counting routes strictly yield the exact 17-particle count of the Standard Model**:
 
 \[N_{\text{particle}} = N_{\text{fixed}} + N_{\text{pair}} + g_{\text{Klein}} = 1 + 13 + 3 = \mathbf{17}, \qquad N_{\text{particle}} = N_{\text{windmill}} - N_{\text{area2}} - g_{\text{Klein}} = 27 - 7 - 3 = \mathbf{17}\]
+
+![μ](img/μ.svg)
 
 Furthermore, both the dynamical Zagier map orbit at \(p = 137\) starting from the false vacuum \((11, 2, 2)\) and the spectral trajectory across \(p = 113 \to 137 \to 149\) exhibit an exact two-cycle breathing oscillation **`11 -> 7 -> 11`** in the core coordinate \(x\) before settling onto the true-vacuum fixed point \((1, 1, 34)\). This oscillation records the moduli stabilization between **11-dimensional M-theory (\(D_{\text{M}} = 11\)) and a 7-dimensional compactified internal manifold (\(G_2\) manifold or \(\text{CY}_3 \times S^1\) of dimension \(7\))**, freezing out \(11 - 7 = \mathbf{4}\) observable macroscopic spacetime dimensions.
 
