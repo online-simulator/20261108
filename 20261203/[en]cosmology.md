@@ -24,7 +24,7 @@ Residual dark energy and cosmic expansion emerge when the quasi-modular Eisenste
 
 This pure imaginary component (negative pressure \(p < 0\)) paired with real-part sign inversion (chiral vorticity) drives an irreversible **arrow of time** flowing monotonically from the true vacuum (\(\omega\)) through the saddle point (\(s_{\text{saddle}}\)) toward the cusp (\(y \to \infty\)) (Figure III-1).
 
-> **[Insert Figure III-1 here]**  
+![Figure III-1](../img/fig.5.svg)
 > *Figure III-1: Comparison between holomorphic (quasi-modular) and non-holomorphic (real-analytic) \(\text{Im}(E_4'(s))\). At the saddle point \(y_{\text{saddle}} \approx 2.291\), non-holomorphic UV/IR mixing preserves a finite negative pressure \(-0.8736\), driving monotonic evolution from the true vacuum \(\omega\) (\(y \approx 0.866\)).*
 
 ### 1.2 Adelic Haar Measure and the Euler–Mascheroni Constant \(\gamma_E\)
@@ -32,7 +32,7 @@ Evaluating the normalized adelic Haar measure \(\xi_{\text{adelic}}(s) = \frac{\
 
 \[\text{ZPE}_0 = -\Delta S_0 \ln 2 = \mathbf{0.579938} \approx \gamma_E = \mathbf{0.577216}\]
 
-> **[Insert Figure III-2 here]**  
+![Figure III-2](../img/fig.4.svg)
 > *Figure III-2: Asymptotic convergence of the normalized Shannon capacity margin \(-\Delta S_{\text{margin}}(d, 0)\) across dimension \(d\), matching the baseline quantum \(\text{ZPE}_0 = 0.5799\) and the Euler–Mascheroni constant \(\gamma_E = 0.5772\).*
 
 ### 1.3 Lambert-\(W\) Holographic Coupling and Cubic Dirac Large Number Suppression
@@ -41,7 +41,7 @@ The bare 10D superstring equipartition zero-point energy \(\text{ZPE}_{10} = \fr
 1. **Dimensional Decoupling via Spherical Volume Ratio \(\kappa_G(10, d)\)**: Scaling by the unit-sphere measure ratio \(\kappa_G(10, d) = \frac{\Gamma(d/2)/\pi^{d/2}}{\Gamma(5)/\pi^5}\) traces a non-linear curve reaching a minimum (`0.4630`) at \(d = 7\) (the \(G_2\) internal manifold).
 2. **Holographic Screening via Lambert-\(W\) Branch Ratio \(\kappa_W^{-1}(x)\)**: Coupling bulk modes to horizon entropy through the ratio of the two real branches of the Lambert \(W\) function, \(\kappa_W^{-1}(x) = \frac{W_0(x)}{W_{-1}(x)}\), **locks the coupled ZPE onto the exact quantum parallel-repetition exponent \(\alpha_{\text{SPP}} = \frac{1}{2}\log_2(2\pi/e) = \mathbf{0.604401}\) at the critical dimensions \(d = 3, 4\) and \(d = 11, 12\)**.
 
-> **[Insert Figure III-3 here]**  
+![Figure III-3](../img/fig.7.svg)
 > *Figure III-3: Non-linear decoupled ZPE (cyan curve) versus Lambert-\(W\) holographically coupled ZPE (blue circles) across \(d = 3 \dots 12\), intersecting \(\alpha_{\text{SPP}} = 0.6044\) (red dashed line) at \(d = 3, 4\) and \(d = 11, 12\).*
 
 Holographic horizon projection reduces volumetric bulk degrees of freedom (\(N_{\text{bulk}} \propto R_H^3\)) to area degrees of freedom (\(N_{\text{holo}} \propto R_H^2\)), diluting the residual vacuum energy by the **cube of Dirac’s large number** \(X_{\text{Cheb}}^* = \exp(\sqrt{2\pi}\,\gamma_{1,\chi_4}^2) \approx 2.9126 \times 10^{39}\) (Part IIa, Section 10):
@@ -62,7 +62,7 @@ Evaluating the 2D Dirac/Haldane Berry curvature integral (Haldane 1988) across t
 1. **Spontaneous Parity Breaking at \(y = 0.5\) (\(+1/2 \to -1/2\))**: In the Planck regime (\(y < 0.5\)), \(\Omega = +1/2\); crossing \(y = 0.5\) triggers **spontaneous parity symmetry breaking**, jumping discontinuously to \(\Omega = \mathbf{-1/2}\).
 2. **Topological Homeomorphism of True and False Vacua**: Throughout \(y > 0.5\), both the hexagonal true vacuum (\(\omega, \, y = \frac{\sqrt{3}}{2} \approx 0.866\)) and the false-vacuum saddle point (\(y_{\text{saddle}} = \frac{\sqrt{21}}{2} \approx 2.291\)) share the exact topological invariant **\(\Omega = -1/2\)**. Thus, both vacua belong to the same chiral-vortex topological class, permitting smooth vacuum tunneling and T-dual transitions without topological obstruction.
 
-> **[Insert Figure III-4 here]**  
+![Figure III-4](../img/fig.6.svg)
 > *Figure III-4: Berry-curvature half-Chern number \(\Omega\) along \(y = \text{Im}(s)\), jumping from \(+1/2\) to \(-1/2\) at \(y = 0.5\) and remaining locked at \(\Omega = -1/2\) (red line) across both the true vacuum (green vertical line, \(y \approx 0.866\)) and false vacuum (blue vertical line, \(y \approx 2.291\)).*
 
 Here, the local mass-gap amplitude \(V_0\) and the orthogonal tangent-space velocity parameters \(a, \, d\) at a complex modular point \(s_0 = x_0 + i y_0\) are rigorously defined via partial derivatives of the real and imaginary parts of the non-holomorphic Ramanujan–Serre derivative \(E_4'(s)\):
@@ -89,7 +89,8 @@ to the Friedmann and Klein–Gordon equations yields the complete past-to-future
 | **3. Present Acceleration & Hubble Tension** | \(a_0 = \mathbf{1}, \quad t = 0\) | \(X_0 = 2\sqrt{3K}, \quad V(X_0) > 0\) | Scalar field energy \(V(X_0)\) elevates late-time expansion, accounting for the Hubble tension ratio (\(H_{\text{local}}/H_{\text{CMB}} \approx 73/67.5 = \mathbf{1.0815}\)). |
 | **4. Future Turnaround & AdS Crunch** | \(t_{\text{turn}} \approx \mathbf{69.3}, \quad a_{\max} \approx \mathbf{22730.4}\) | \(X > \sqrt{24} \implies \mathbf{V(X) < 0}\) | Crossing the Leech dimension \(X^2 = 24\) drives \(V(X) < 0\) (AdS valley), halting expansion and initiating contraction toward a cyclic bounce (\(t \approx 127\)). |
 
-> **[Insert Figure III-5 here]**  
+![past](../img/fig.3.svg)
+![Figure III-5](../img/fig.2.svg)
 > *Figure III-5: Coupled Friedmann–Klein–Gordon evolution with the Leech-lattice potential \(V(X) \propto (1 - X^2/24)\) (red circles `solve_deSitter`) compared against a pure fluid parameterization (green triangles `solve_DE`). The full scalar field reaches a turnaround at \(t_{\text{turn}} \approx 69.3\) (\(a_{\max} \approx 22730\)) before contracting toward a subsequent bounce.*
 
 ### 2.3 Observational Predictions: Global Cosmic Rotation Rate \(\omega_0\) and Chiral Asymmetry in Galaxy Spin Directions
@@ -116,7 +117,8 @@ The contracting interior of microscopic AdS black holes (\(a \to 0\), Part I) an
 
 Furthermore, runaway multiverse branching is prevented by the genus geometry of **Beal’s conjecture** (\(A^x + B^y = C^z\) for \(x, y, z \ge 3\); Mauldin 1997) (Figure III-6). While logarithmic Frey–Hellegouarch height bounds \(\ln h(g)\) remain admissible below the Weil horizon \(h_{\text{Weil}} = \ln(209040) \approx 12.25\) up to the Klein quartic (\(g = 3\)), at **critical genus \(g_{\text{crit}} = 5\)** and above, \(\ln h(g)\) drops below the modular boundaries (\(\ln 573, \, \ln 168\)), enforcing \(N_{\text{sol}} = 0\) and closing spacetime into a finite self-replicating quantum-bit network.
 
-> **[Insert Figure III-6 here]**  
+![Pillai](img/Pillai.svg)
+![Figure III-6](img/Beal.svg)
 > *Figure III-6: Diophantine height upper bound \(\ln h(g)\) (blue curve) across genus \(g = 0 \dots 15\) compared with the Weil horizon \(\ln(209040) \approx 12.25\) and modular limits \(\ln 573, \ln 168\), showing strict closure for \(g \ge g_{\text{crit}} = 5\).*
 
 ### 3.2 Unification of the Universal Topological Invariant \(-1/2\) Across All Three Parts
