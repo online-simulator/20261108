@@ -37,3 +37,5 @@
 ## 2026/12/03
 [[en]cosmology.md](20261203/[en]cosmology.md)
 [[ja]cosmology.md](20261203/[ja]cosmology.md)
+[[en]review.md](20261203/[en]review.md)
+[[ja]review.md](20261203/[ja]review.md)
