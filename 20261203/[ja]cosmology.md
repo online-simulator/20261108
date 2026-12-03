@@ -131,6 +131,16 @@
 
 すなわち、ミクロに収縮するブラックホール（佐藤・テイト不変量 \(-1/2\)）とマクロに膨張するド・ジッター宇宙（ハーフ・チャーン数 \(-1/2\)）は、ともに**ボソン的な発散をフェルミオン的・トポロジカルな負のゼロ点不変量（\(-1/2\)）が打ち消して安定化させる同一のスピノル多様体（チャーン数 \(-1/2\) クラス）の双対表現**である。
 
+### 3.3 ブラックホール宇宙論（T-双対出芽とトポロジカルDNA継承）、約15%若い宇宙年齢、およびJWSTリトルレッドドットの早期形成
+第3.1節で確立したAdS/dS T-双対性（\(a \leftrightarrow 1/a\)）および第3.2節の普遍的トポロジカル不変量 \(\Omega = -1/2\) は、**「我々の観測する膨張宇宙そのものが、親宇宙のブラックホール内部の収縮からT-双対バウンスによって出芽（Budding）した」とするブラックホール宇宙論（Black Hole Cosmology; Pathria 1972; Smolin 1992; Popławski 2010）**に厳密な数論的・情報幾何学的基盤を与える。
+
+1. **プランクスケールを越えるトポロジカルDNA継承と回転軸の刻印**：
+   通常の一般相対性理論では特異点（\(a \to 0\)）で前サイクルの情報が消去されるのに対し、本理論では最小スケール因子 \(a_{\text{bounce}} = a_{\max}^{-1} \approx 1/22732\) およびプランクバウンス \(a_{\text{bounce,Pl}} = \varepsilon_{\text{geom}}^{-1/4} \approx 1.9475\) によって特異点が回避される。さらに、巻き付き数 \(w \in \mathbb{Z}\)、ハーフ・チャーン数 \(\Omega = -1/2\)、および奇素数スパイクの位相欠陥コアはトポロジカル不変量であるため、プランクスケールの高エネルギー圧縮下でも決してリセットされず、**親ブラックホールの事象の地平面が蓄えた量子ビット構造と回転軸（スピン）が「時空のDNA」として子宇宙へそのまま継承**される（Smolin 1992; Popławski 2010）。第2.3節で予言した銀河回転方向のカイラル偏り（\(\mathcal{A}_{\text{spin}} \sim 0.55\% \text{--} 1.1\%\)）は、親ブラックホールから継承された大域的スピン軸の化石的痕跡である。
+2. **動的スカラー場による約15%若い宇宙年齢（\(t_{\text{age}} \approx 0.81\,H_0^{-1}\)）**：
+   リーチ格子ポテンシャル \(V(X)\) を持つクインテッセンス場 \(X(t)\) は、過去へ遡るほど運動エネルギー \(\frac{1}{2}\dot{X}^2 > 0\)（\(w > -1\)）を増大させ、初期宇宙の膨張率 \(H(t)\) を従来の宇宙定数モデル（\(\Lambda\text{CDM}, \, w = -1\)）よりも押し上げる。その結果、現在のスケール因子 \(a_0 = 1\) からインフレーション・プラトー（\(a \approx 0.226\)）およびT-双対バウンス（\(a \approx 1/22732\)）へ到達するまでの所要時間は **\(t_{\text{age}} \approx 0.81\,H_0^{-1}\)**（\(\Lambda\text{CDM}\) の約 \(0.96\,H_0^{-1}\) に対し**約15%若い宇宙年齢**、\(H_0 \approx 73\text{ km/s/Mpc}\) で約 \(11.0 \text{--} 11.5\text{ 億年}\)）へと短縮され、高いハッブル定数（\(H_0 \approx 73\)）と年齢整合性を同時に満たす。
+3. **JWST「リトルレッドドット（Little Red Dots: LRDs）」の早期形成メカニズム**：
+   ジェームズ・ウェッブ宇宙望遠鏡（JWST）が高赤方偏移（\(z \sim 4 \text{--} 10, \; a \sim 0.09 \text{--} 0.20\)）で多数発見した「リトルレッドドット（LRDs）」（Matthee et al. 2024）は、宇宙誕生後わずか数億年という極めて若い時代に、太陽質量の数千万〜数億倍の超大質量ブラックホールと高密度星団を内包するコンパクトな天体である。標準の \(\Lambda\text{CDM}\) モデルではゼロからのブラックホール成長時間が不足するが、本理論では**① バウンスを越えてDNA継承された巨大なトポロジカル位相欠陥コア（原始ブラックホール種）がビッグバン直後から空間に埋め込まれていること**、および**② 約15%若い高密度な初期宇宙（\(a \sim 0.10 \text{--} 0.25\)）においてそれら既存の核の周囲へ暗黒物質（\(p \equiv 3 \pmod 4\) 欠陥）とバリオンが急速に重力凝縮すること**により、LRDs の早期出現が必然の帰結として説明される。
+
 ---
 
 ## 結論（Conclusion of Part III & Trilogy Summary）
@@ -158,3 +168,7 @@
 91. K. Gödel, *An example of a new type of cosmological solutions of Einstein’s field equations of gravitation*, Rev. Mod. Phys. 21 (1949), 447–450.
 92. D. Saadeh, S. M. Feeney, A. Pontzen, H. V. Peiris, and J. D. McEwen, *How isotropic is the Universe?*, Phys. Rev. Lett. 117 (2016), 131302.
 93. L. Shamir, *A possible large-scale alignment of galaxy spin directions in JWST JADES data*, Publ. Astron. Soc. Aust. 41 (2024), e038.
+94. R. K. Pathria, *The Universe as a black hole*, Nature 240 (1972), 298–299.
+95. L. Smolin, *Did the Universe evolve?*, Class. Quantum Grav. 9 (1992), 173–191.
+96. N. J. Popławski, *Cosmology with torsion: An alternative to cosmic inflation*, Phys. Lett. B 694 (2010), 181–185.
+97. J. Matthee et al., *Little Red Dots: An abundant population of faint active galactic nuclei at \(z \sim 5\) revealed by the EIGER and FRESCO JWST surveys*, Astrophys. J. 963 (2024), 129.
