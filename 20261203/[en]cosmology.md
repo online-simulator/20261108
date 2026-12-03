@@ -24,6 +24,7 @@ Residual dark energy and cosmic expansion emerge when the quasi-modular Eisenste
 
 This pure imaginary component (negative pressure \(p < 0\)) paired with real-part sign inversion (chiral vorticity) drives an irreversible **arrow of time** flowing monotonically from the true vacuum (\(\omega\)) through the saddle point (\(s_{\text{saddle}}\)) toward the cusp (\(y \to \infty\)) (Figure III-1).
 
+![real(E4')](img/real(E4').svg)
 ![Figure III-1](../img/fig.5.svg)
 > *Figure III-1: Comparison between holomorphic (quasi-modular) and non-holomorphic (real-analytic) \(\text{Im}(E_4'(s))\). At the saddle point \(y_{\text{saddle}} \approx 2.291\), non-holomorphic UV/IR mixing preserves a finite negative pressure \(-0.8736\), driving monotonic evolution from the true vacuum \(\omega\) (\(y \approx 0.866\)).*
 
@@ -62,6 +63,7 @@ Evaluating the 2D Dirac/Haldane Berry curvature integral (Haldane 1988) across t
 1. **Spontaneous Parity Breaking at \(y = 0.5\) (\(+1/2 \to -1/2\))**: In the Planck regime (\(y < 0.5\)), \(\Omega = +1/2\); crossing \(y = 0.5\) triggers **spontaneous parity symmetry breaking**, jumping discontinuously to \(\Omega = \mathbf{-1/2}\).
 2. **Topological Homeomorphism of True and False Vacua**: Throughout \(y > 0.5\), both the hexagonal true vacuum (\(\omega, \, y = \frac{\sqrt{3}}{2} \approx 0.866\)) and the false-vacuum saddle point (\(y_{\text{saddle}} = \frac{\sqrt{21}}{2} \approx 2.291\)) share the exact topological invariant **\(\Omega = -1/2\)**. Thus, both vacua belong to the same chiral-vortex topological class, permitting smooth vacuum tunneling and T-dual transitions without topological obstruction.
 
+![timeline](img/timeline.svg)
 ![Figure III-4](../img/fig.6.svg)
 > *Figure III-4: Berry-curvature half-Chern number \(\Omega\) along \(y = \text{Im}(s)\), jumping from \(+1/2\) to \(-1/2\) at \(y = 0.5\) and remaining locked at \(\Omega = -1/2\) (red line) across both the true vacuum (green vertical line, \(y \approx 0.866\)) and false vacuum (blue vertical line, \(y \approx 2.291\)).*
 
@@ -80,6 +82,9 @@ These values (\(w_0 \approx -0.954, \, w_a \approx -0.046\)) agree with recent D
 
 \[V(X) = \left(1 - \frac{X^2}{24}\right)\rho_0 \exp\left(-\frac{X^2}{4} + 3K\right) \quad (K = -w_a)\]
 
+![V(a)](img/V(a).svg)
+![V(X)](img/V(X).svg)
+
 to the Friedmann and Klein–Gordon equations yields the complete past-to-future cosmic trajectory (Table 1 and Figure III-5).
 
 | Cosmic Epoch | Scale Factor \(a(t)\) / Time \(t\) | Field \(X\) / Potential \(V(X)\) | Physical Mechanism & Observational Match |
@@ -90,6 +95,7 @@ to the Friedmann and Klein–Gordon equations yields the complete past-to-future
 | **4. Future Turnaround & AdS Crunch** | \(t_{\text{turn}} \approx \mathbf{69.3}, \quad a_{\max} \approx \mathbf{22730.4}\) | \(X > \sqrt{24} \implies \mathbf{V(X) < 0}\) | Crossing the Leech dimension \(X^2 = 24\) drives \(V(X) < 0\) (AdS valley), halting expansion and initiating contraction toward a cyclic bounce (\(t \approx 127\)). |
 
 ![past](../img/fig.3.svg)
+![black-hole](img/black-hole.svg)
 ![Figure III-5](../img/fig.2.svg)
 > *Figure III-5: Coupled Friedmann–Klein–Gordon evolution with the Leech-lattice potential \(V(X) \propto (1 - X^2/24)\) (red circles `solve_deSitter`) compared against a pure fluid parameterization (green triangles `solve_DE`). The full scalar field reaches a turnaround at \(t_{\text{turn}} \approx 69.3\) (\(a_{\max} \approx 22730\)) before contracting toward a subsequent bounce.*
 
@@ -140,6 +146,9 @@ The AdS/dS T-duality (\(a \leftrightarrow 1/a\), Section 3.1) and the universal 
    Unlike classical general relativity—where curvature singularities (\(a \to 0\)) erase prior state information—our framework avoids singularities via a finite bounce at \(a_{\text{bounce}} = a_{\max}^{-1} \approx 1/22732\) and \(a_{\text{bounce,Pl}} = \varepsilon_{\text{geom}}^{-1/4} \approx 1.9475\). Because winding numbers \(w \in \mathbb{Z}\), the half-Chern number \(\Omega = -1/2\), and odd-prime topological defect cores are topologically protected invariants, they survive Planck-scale compression without resetting, transmitting the quantum-bit architecture and spin orientation of the parent black hole horizon into the daughter universe as **"spacetime DNA"** (Smolin 1992; Popławski 2010). The chiral galaxy spin asymmetry (\(\mathcal{A}_{\text{spin}} \sim 0.55\% \text{--} 1.1\%\), Section 2.3) directly reflects this inherited parental spin axis.
 2. **~15% Younger Cosmic Age (\(t_{\text{age}} \approx 0.81\,H_0^{-1}\)) from Dynamical Scalar Kinetic Energy**:
    In the Leech-lattice quintessence model \(V(X)\), increasing scalar kinetic energy \(\frac{1}{2}\dot{X}^2 > 0\) (\(w > -1\)) at early times elevates the past expansion rate \(H(t)\) relative to static \(\Lambda\text{CDM}\) (\(w = -1\)). Consequently, tracing \(a_0 = 1\) backward to the inflationary plateau (\(a \approx 0.226\)) and T-dual bounce (\(a \approx 1/22732\)) yields an elapsed cosmic age of **\(t_{\text{age}} \approx 0.81\,H_0^{-1}\)**—**~15% younger** than \(\Lambda\text{CDM}\) (\(\approx 0.96\,H_0^{-1}\)), corresponding to \(\sim 11.0 \text{--} 11.5\text{ Gyr}\) for \(H_0 \approx 73\text{ km/s/Mpc}\)—harmonizing local \(H_0\) measurements with cosmic age bounds.
+
+![a(t)](img/a(t).svg)
+
 3. **Early Formation Mechanism for JWST "Little Red Dots" (LRDs)**:
    High-redshift observations by the James Webb Space Telescope (JWST) have uncovered abundant "Little Red Dots" (LRDs) at \(z \sim 4 \text{--} 10\) (\(a \sim 0.09 \text{--} 0.20\))—ultra-compact red galaxies already hosting \(10^7 \text{--} 10^8\,M_\odot\) supermassive black holes within a few hundred million years of the Big Bang (Matthee et al. 2024). While standard \(\Lambda\text{CDM}\) struggles with insufficient black hole growth time from zero-mass seeds, our framework predicts LRDs naturally: **(i) pre-existing topological defect cores (primordial black hole seeds) inherited across the T-dual bounce** are already embedded in spacetime at Big Bang entry, and **(ii) rapid gravitational infall of dark matter (\(p \equiv 3 \pmod 4\) defects) and baryons** onto these seeds inside a ~15% younger, denser early universe (\(a \sim 0.10 \text{--} 0.25\)) immediately assembles compact, black-hole-dominated LRDs.
 
@@ -149,6 +158,9 @@ The AdS/dS T-duality (\(a \leftrightarrow 1/a\), Section 3.1) and the universal 
 
 ### 4.1 Equivalence of \(w_{\text{CPL}}\) Integration and Leech-Lattice Potential \(V(X)\), and Cycle-Invariant Dark Matter Ratio
 Integrating the dynamical dark energy equation of state \(w(a) = w_0 + w_a(1 - a)\) (CPL parameterization) yields the effective energy density scaling \(f_{\text{DE}}(a) = a^{-3(1 + w_0 + w_a)}\exp\big(3w_a(a - 1)\big)\), which is mathematically equivalent in the low-field regime (\(X \ll \sqrt{24}\)) to the Leech-lattice scalar potential \(V(X) = \left(1 - \frac{X^2}{24}\right)\rho_0 e^{-X^2/4 + 3K}\). Whereas the pure fluid parameterization passes through a coordinate singularity at \(z = -1\) (\(a \to \infty\)) into a negative-energy analytic continuation phase (\(z < -1\)), the Leech-lattice saturation factor \(\left(1 - \frac{X^2}{24}\right)\) regularizes this singularity at a finite turnaround radius \(a_{\max} \approx 22732\), smoothly realizing the cyclic transition between positive expansion and negative AdS contraction half-cycles.
+
+![phalf](img/phalf.svg)
+![nhalf](img/nhalf.svg)
 
 Furthermore, relative to the baryon weight \(P_b = 1.0\), the dark matter weight \(P_{\text{DM}}\) is fixed across the entire cosmic cycle as an invariant topological DNA constant given by the product of the 10D superstring dimension (\(10\)) and the digital information exponent \(\alpha_{\text{SVP}} = 0.546470\):
 

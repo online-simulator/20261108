@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+<!-- online-simulator.github.io.7.546.761.33.205 @ Thu Dec 03 2026 03:11:35 GMT+0900 (日本標準時) @ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 -->
+<!-- plot2d("2","3","x=t,N=25,s_omega_point3=e**(i*(2pi/3)),s_saddle_point=(7+3)/4+i*sqrt(7*3/4),E2k_Lambert(s,k,N)=<[table_Bn={1/1,-1/2,1/6,,-1/30,,1/42,,-1/30,,5/66,,-691/2730,,7/6,,-3617/510,,43867/798,,-174611/330,,854513/138,,-236364091/2730,,8553103/6,,-23749461029/870},factor_Bn=-4*k/table_Bn[2*k],term_mod=k===1&&&-3/(pi*imag(s)),series_q=_s((n)=<n**(2*k-1)*[(qn)=<qn/(1-qn)](exp(2*pi*i*s*n))=>,1,N),=<1+factor_Bn*series_q+term_mod]=>,E4d_Ramanujan_Serre(s,N)=<i*(2*pi/3)*(E2k_Lambert(s,1,N)=>*E2k_Lambert(s,2,N)=>-E2k_Lambert(s,3,N)=>),x;x;x;x;10/4;","eval_Chern_number(s0,N,NI)=<[x0=real(s0),y0=imag(s0),V0=abs(E4d_Ramanujan_Serre(s0,N)=>),h=1e-7,a=_d4((x)=<real(E4d_Ramanujan_Serre(x+i*y0,N)=>),s0,1,h),d=_d4((y)=<imag(E4d_Ramanujan_Serre(x0+i*y,N)=>),s0,1,h),vec(x1,x2)=<(a,d,1)*(x1,x2,V0),Omega=_i0((x1)=<_i0((x2)=<-V0*a*d/(2*norm(vec(x1,x2)=>)**3),-inf,inf,NI),-inf,inf,NI)/(2*pi),=<(V0,a,d,Omega)]=>,eval_Chern_number(x+i*imag(s_omega_point3),N,1e2);eval_Chern_number(x+i*imag(s_omega_point3),N,2e2);eval_Chern_number(x+i*imag(s_saddle_point),N,1e2);eval_Chern_number(x+i*imag(s_saddle_point),N,2e2);","10","ORIGIN{2.5,gray,17}TITLE{half-Chern number as topological invariant along the timeline}XLABEL{real(s)}true-vacuum,N=25,NI=1e2::3:1.5;NI=2e2;false-vacuum,N=25,NI=1e2;NI=2e2;real(s)=10/4::0;"," "," "," ") -->
+<!-- center=true&wheel=true&drag=false&test-case=false&plot-all=true&relzooming=true&snap=true&legend=true&axis-t=false&axis-x=true&log-x=false&imag-x=false&axis-y=true&log-y=false&imag-y=false&axis-z=true&axis-v=true&config-plot=false&useMatrix=true&useStrict=false&sharedStorage=false&checkError=true&equation-list=false&config=false&isRightAssociativityBR=false&isDIVprior2OMUL=false&useComma=false&use$let=false&useMutex=false&useWorker=true&plot2d-Ver=3&decDigit=1&roundDigit-y=0&rows-y=5&roundDigit-x=0&rows-x=5&n_thread=4&canvas-background=black&grid-line-width=0.5&marker-size=5&marker-line-width=0&plot-line-width=2&font-size=12&grid-x-Ni=3&grid-y-Nj=4&kx-adjust=2&marker-colors=Ver.1&legend-kx=0.5&legend-ky=0.1&canvas-globalCompositeOperationLayer=source-over&canvas-globalCompositeOperation=source-over&useComplex=-1&expDigit=-1&useFunc=0&useScopeWith=0&N=10&matSizeMax=1024&depthMax=300&oldPlot2d=false&input-z=ORIGIN{2.5,gray,17}TITLE{half-Chern number as topological invariant along the timeline}XLABEL{real(s)}true-vacuum,N=25,NI=1e2::3:1.5;NI=2e2;false-vacuum,N=25,NI=1e2;NI=2e2;real(s)=10/4::0;&last-legend=0&expDigitX=-1&expDigitY=-1&bg-color=&grid-line-color=gray -->
+<polygon fill="black" stroke="none" points="0 0 512 0 512 512 0 512"/>
+<text font-family="sans-serif" font-size="14" fill="gray" stroke="gray" transform="translate(256 14)" x="-200.6" y="0">half-Chern number as topological invariant along the timeline</text>
+<text font-family="sans-serif" font-size="14" fill="gray" stroke="gray" transform="translate(279.2 486.4)" x="-20.3" y="0">real(s)</text>
+<text font-family="sans-serif" font-size="14" fill="gray" stroke="gray" transform="rotate(-90 25.6 232.3) translate(25.6 232.3)" x="-11.1" y="14">y(t)</text>
+<line stroke="gray" stroke-width="2.5" stroke-linecap="round" x1="93" y1="232.3" x2="465.4" y2="232.3"/>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="435.7" x2="93" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="89.7" y="459.7">2</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="167.5" y1="435.7" x2="167.5" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="159.2" y="459.7">2.2</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="242" y1="435.7" x2="242" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="233.7" y="459.7">2.4</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="316.5" y1="435.7" x2="316.5" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="308.1" y="459.7">2.6</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="390.9" y1="435.7" x2="390.9" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="382.6" y="459.7">2.8</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="465.4" y1="435.7" x2="465.4" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="462.1" y="459.7">3</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="435.7" x2="465.4" y2="435.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="70.2" y="441.7">-1</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="334" x2="465.4" y2="334"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="60.2" y="340">-0.5</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="232.3" x2="465.4" y2="232.3"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="74.4" y="238.3">0</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="130.6" x2="465.4" y2="130.6"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="64.4" y="136.6">0.5</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="28.9" x2="465.4" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="74.4" y="34.9">1</text>
+<g style="mask:url(#mask_lines_and_gradations)">
+</g>
+<g style="mask:url(#mask_lines_and_gradations)">
+<polyline fill="none" stroke="rgb(255,0,0)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="93 130.6 130.3 130.6 167.5 130.6 204.7 334 242 334 279.2 334 316.5 334 353.7 334 390.9 130.6 428.2 130.6 465.4 130.6"/>
+<line />
+<polyline fill="none" stroke="rgb(255,152,0)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="93 130.6 130.3 130.6 167.5 130.6 204.7 334 242 334 279.2 334 316.5 334 353.7 334 390.9 130.6 428.2 130.6 465.4 130.6"/>
+<line />
+<polyline fill="none" stroke="rgb(204,255,0)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="93 133.6 130.3 132.5 167.5 127.3 204.7 337.2 242 332 279.2 330.9 316.5 332 353.7 337.2 390.9 127.3 428.2 132.5 465.4 133.6"/>
+<line />
+<polyline fill="none" stroke="rgb(51,255,0)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="93 130.5 130.3 130.6 167.5 130.5 204.7 334 242 334 279.2 334 316.5 334 353.7 334 390.9 130.5 428.2 130.6 465.4 130.5"/>
+<line />
+<polyline fill="none" stroke="rgb(0,153,255)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="279.2 130.5 279.2 130.6 279.2 130.5 279.2 334 279.2 334 279.2 334 279.2 334 279.2 334 279.2 130.5 279.2 130.6 279.2 130.5"/>
+<line />
+</g>
+<defs><mask id="mask_lines_and_gradations"><rect x="93" y="28.8" width="373.3" height="407.8" fill="#ffffff"/></mask></defs>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="93" cy="130.6"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="130.3" cy="130.6"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="167.5" cy="130.6"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="204.7" cy="334"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="242" cy="334"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="279.2" cy="334"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="316.5" cy="334"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="353.7" cy="334"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="390.9" cy="130.6"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="428.2" cy="130.6"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="465.4" cy="130.6"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="93 126.4 89.4 132.7 96.7 132.7"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="130.3 126.4 126.6 132.7 133.9 132.7"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="167.5 126.4 163.9 132.7 171.1 132.7"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="204.7 329.8 201.1 336.1 208.4 336.1"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="242 329.8 238.4 336.1 245.6 336.1"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="279.2 329.8 275.6 336.1 282.9 336.1"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="316.5 329.8 312.8 336.1 320.1 336.1"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="353.7 329.8 350.1 336.1 357.3 336.1"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="390.9 126.4 387.3 132.7 394.6 132.7"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="428.2 126.4 424.5 132.7 431.8 132.7"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="465.4 126.4 461.8 132.7 469 132.7"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="93 137.8 89.4 131.5 96.7 131.5"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="130.3 136.7 126.6 130.4 133.9 130.4"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="167.5 131.5 163.9 125.2 171.1 125.2"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="204.7 341.4 201.1 335.1 208.4 335.1"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="242 336.2 238.4 329.9 245.6 329.9"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="279.2 335.1 275.6 328.9 282.9 328.9"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="316.5 336.2 312.8 329.9 320.1 329.9"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="353.7 341.4 350.1 335.1 357.3 335.1"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="390.9 131.5 387.3 125.2 394.6 125.2"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="428.2 136.7 424.5 130.4 431.8 130.4"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="465.4 137.8 461.8 131.5 469 131.5"/>
+<polygon fill="none" stroke="rgb(51,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="90.4 127.9 95.7 127.9 95.7 133.2 90.4 133.2"/>
+<polygon fill="none" stroke="rgb(51,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="127.6 127.9 132.9 127.9 132.9 133.2 127.6 133.2"/>
+<polygon fill="none" stroke="rgb(51,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="164.9 127.9 170.2 127.9 170.2 133.2 164.9 133.2"/>
+<polygon fill="none" stroke="rgb(51,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="202.1 331.3 207.4 331.3 207.4 336.6 202.1 336.6"/>
+<polygon fill="none" stroke="rgb(51,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="239.3 331.3 244.6 331.3 244.6 336.6 239.3 336.6"/>
+<polygon fill="none" stroke="rgb(51,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="276.6 331.3 281.9 331.3 281.9 336.6 276.6 336.6"/>
+<polygon fill="none" stroke="rgb(51,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="313.8 331.3 319.1 331.3 319.1 336.6 313.8 336.6"/>
+<polygon fill="none" stroke="rgb(51,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="351 331.3 356.4 331.3 356.4 336.6 351 336.6"/>
+<polygon fill="none" stroke="rgb(51,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="388.3 127.9 393.6 127.9 393.6 133.2 388.3 133.2"/>
+<polygon fill="none" stroke="rgb(51,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="425.5 127.9 430.8 127.9 430.8 133.2 425.5 133.2"/>
+<polygon fill="none" stroke="rgb(51,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="462.7 127.9 468.1 127.9 468.1 133.2 462.7 133.2"/>
+<polygon fill="black" stroke="none" points="256 52.7 437.9 52.7 437.9 64.7 256 64.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="292" y="64.7">true-vacuum,N=25,NI=1e2</text>
+<line stroke="rgb(255,0,0)" stroke-width="2" stroke-linecap="round" x1="256" y1="58.7" x2="280" y2="58.7"/>
+<circle r="3" fill="none" stroke="rgb(255,0,0)" stroke-width="1.5" cx="268" cy="58.7"/>
+<polygon fill="black" stroke="none" points="256 67.7 330.8 67.7 330.8 79.7 256 79.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="292" y="79.7">NI=2e2</text>
+<line stroke="rgb(255,152,0)" stroke-width="2" stroke-linecap="round" x1="256" y1="73.7" x2="280" y2="73.7"/>
+<polygon fill="none" stroke="rgb(255,152,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="268 69.5 264.3 75.7 271.6 75.7"/>
+<polygon fill="black" stroke="none" points="256 82.7 440.8 82.7 440.8 94.7 256 94.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="292" y="94.7">false-vacuum,N=25,NI=1e2</text>
+<line stroke="rgb(204,255,0)" stroke-width="2" stroke-linecap="round" x1="256" y1="88.7" x2="280" y2="88.7"/>
+<polygon fill="none" stroke="rgb(204,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="268 92.8 264.3 86.6 271.6 86.6"/>
+<polygon fill="black" stroke="none" points="256 97.7 330.8 97.7 330.8 109.7 256 109.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="292" y="109.7">NI=2e2</text>
+<line stroke="rgb(51,255,0)" stroke-width="2" stroke-linecap="round" x1="256" y1="103.7" x2="280" y2="103.7"/>
+<polygon fill="none" stroke="rgb(51,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="265.3 101 270.6 101 270.6 106.3 265.3 106.3"/>
+<polygon fill="black" stroke="none" points="256 112.7 358.1 112.7 358.1 124.7 256 124.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="292" y="124.7">real(s)=10/4</text>
+<line stroke="rgb(0,153,255)" stroke-width="2" stroke-linecap="round" x1="256" y1="118.7" x2="280" y2="118.7"/>
+</svg>
