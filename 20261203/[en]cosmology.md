@@ -208,3 +208,5 @@ With Part III, the unified trilogy connecting number-theoretic quantum gravity, 
 98. Y. Minami and E. Komatsu, *New extraction of the cosmic birefringence from the Planck 2018 polarization data*, Phys. Rev. Lett. 125 (2020), 221301.
 99. W. Hu, R. Barkana, and A. Gruzinov, *Fuzzy cold dark matter: The wave properties of ultralight particles*, Phys. Rev. Lett. 85 (2000), 1158–1161.
 100. LiteBIRD Collaboration (E. Allys et al.), *Probing cosmic inflation with the LiteBIRD cosmic microwave background polarization survey*, Prog. Theor. Exp. Phys. 2023 (2023), 042F01.
+101. J. Maldacena and L. Susskind, *Cool horizons for entangled black holes*, Fortschr. Phys. 61 (2013), 781–811.
+102. A. Peres and D. R. Terno, *Quantum information and relativity theory*, Rev. Mod. Phys. 76 (2004), 93–123.
