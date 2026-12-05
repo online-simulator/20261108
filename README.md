@@ -24,17 +24,17 @@
 [[en]P_NP.md](20261126/[en]P_NP.md)
 [[ja]P_NP.md](20261126/[ja]P_NP.md)
 
-## 2026/11/30~12/05
+## 2026/11/30\~12/05
 [[en]gravity.md](20261130/[en]gravity.md)
 [[ja]gravity.md](20261130/[ja]gravity.md)
 
-## 2026/12/01~05
+## 2026/12/01\~05\~06
 [[en]particle.md](20261201/[en]particle.md)
 [[ja]particle.md](20261201/[ja]particle.md)
 [[en]windmill.md](20261201/[en]windmill.md)
 [[ja]windmill.md](20261201/[ja]windmill.md)
 
-## 2026/12/03~05
+## 2026/12/03\~05\~06
 [[en]cosmology.md](20261203/[en]cosmology.md)
 [[ja]cosmology.md](20261203/[ja]cosmology.md)
 [[en]review.md](20261203/[en]review.md)
