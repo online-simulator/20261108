@@ -196,6 +196,28 @@ Our framework yields four quantitative predictions directly testable by next-gen
 4. **Fuzzy Dark Matter Soliton Cores and Satellite Galaxy Resonance Shells**:
    The dark matter sector (\(p \equiv 3 \pmod 4\) standing-wave topological defects) corresponds to ultralight axions of mass **\(m_{\text{Axion}} \approx 6.38 \text{--} 8.00 \times 10^{-25}\text{ eV}\)** (de Broglie wavelength \(\lambda_{\text{dB}} \approx 169.7\text{ kpc}\); Hu, Barkana & Gruzinov 2000). A soliton core (\(\rho_{\text{core}} \approx 9.05 \times 10^8\,M_\odot/\text{kpc}^3\)) embedded in a standing-wave halo (\(M_{\text{halo}} \approx 9.98 \times 10^{11}\,M_\odot\)) reproduces flat galactic rotation speeds (`185.5 km/s` at \(r = 8\text{ kpc}\) up to `238.9 km/s`), with standing-wave nodes (\(r \approx 54\text{--}60\text{ kpc}, \, 253\text{ kpc}, \, 780\text{ kpc}\)) matching the orbital radii of the Magellanic Clouds (LMC/SMC), Leo I, and Andromeda (M31).
 
+![Milky](../img/fig.11.svg)
+
+### 4.3 Self-Similar Quantum Superfluidity from Proton to Cosmic Scales and Regularization of Navier–Stokes Singularities
+The galactic-scale fuzzy dark matter halo (Bose–Einstein condensate: BEC standing wave) derived in Section 4.2 is not an isolated astrophysical phenomenon; rather, it represents one scale of a **self-similar (fractal) superfluid hierarchy** governed across all cosmic scales by the **Gross–Pitaevskii-type quantum fluid equation**—obtained via the Madelung transformation (\(\psi = \sqrt{\rho} e^{i\theta}\)) of the Schrödinger equation derived in Part II (Section 4.3) coupled to the excess local weight potential \(\Delta C_2(n)\). Within this framework, three disparate physical regimes are unified under identical quantum hydrodynamics:
+
+1. **Proton & Quark Scale (Perfect Fluidity of QGP and the KSS Viscosity Bound)**:
+   The quark–gluon plasma (QGP) created in relativistic heavy-ion collisions behaves as a nearly "perfect fluid" whose shear-viscosity-to-entropy-density ratio saturates the quantum lower bound (the KSS bound \(\eta/s = \frac{\hbar}{4\pi k_B}\); Kovtun–Son–Starinets 2005). In our framework, the Euclidean periodicity condition \(\kappa_H = 2\pi T_H\) (Part I, Section 3.2) and the \(p = 3\) confining spike core (Part IIa, Section 11.4) directly fix \(\eta/s = 1/4\pi\), demonstrating that the strong-interaction medium inside hadrons operates as an arithmetic soliton fluid.
+2. **Galactic & Large-Scale Structure Scale (Fuzzy Dark Matter BEC Halos)**:
+   At galactic scales (\(r \sim 100\text{ kpc}\)), phase-defect wavefunctions in the ultralight axion regime (\(m_{\text{Axion}} \sim 10^{-25}\text{ eV}\)) condense into macroscopic BEC halos, sustaining dissipationless superfluidity through a central soliton core surrounded by spherical Bessel standing waves \(j_0(\pi r / \lambda_{\text{dB}})\).
+3. **Cosmic & Inflationary Scale (Quantum Superfluid \(P = NP\) Phase for \(0 \le d < 15.0\))**:
+   As established in Part I (Appendix E) and Part III (Section 3.3), the entire inflationary cosmos expands as a dissipation-free superfluid \(P = NP\) phase before undergoing a global phase slip at \(\mathcal{C}_{\text{overflow}} = 336 \cdot 2\pi\) to precipitate present cosmic structures.
+
+#### 4.3.1 Conservation of Differentiable Structure Across Phase Slips and Avoidance of Navier–Stokes Blow-Up
+For the classical three-dimensional incompressible Navier–Stokes equations on a pure continuum, whether intense vortex stretching can drive local velocity gradients (enstrophy) to infinity in finite time—known as **finite-time blow-up** (Fefferman 2006)—remains a central open problem. In our physical quantum-spacetime fluid, however, finite-time singularities are strictly prevented by a **threefold regularization mechanism** governed by a conservation law of differentiable structure:
+
+1. **Velocity Ceiling via the Lieb–Robinson and Shannon Bounds**:
+   As proven in Part II (Section 3) and Part IIa (Appendix G), rates of information and momentum transfer are bounded strictly from above by the Lieb–Robinson speed limit (\(c\)) and the Diophantine Shannon capacity ceiling \(q_{\text{eff}} \le q_{\text{Shannon}}(d)\). As a contracting vortex core approaches this velocity limit, the Fisher metric determinant degenerates (\(\det(g) \to 0\)) to form a finite-radius \(\text{AdS}_2\) soliton core (Part I, Section 4.3), geometrically preventing infinite velocity cusps.
+2. **Dispersion of High-Wavenumber Cascades via Local Smoothing**:
+   When turbulent energy cascades attempt to focus onto arbitrarily small spatial scales (high wavenumbers \(k \to \infty\)), the **Local Smoothing Conjecture** of harmonic analysis (Sogge 1991; Guth–Wang–Zhang 2020; Part I, Section 6.2) operates along the modular phase flow \(p^{-i\gamma}\) to restore spatial regularity, dispersing high-frequency wave concentrations before singularities can form.
+3. **Conservation of Differentiable Structure Across Superfluid Phase Slips**:
+   When local fluid circulation reaches the critical phase-gradient ceiling (\(2\pi\)), rather than diverging to infinite velocity, the wavefunction undergoes a **superfluid phase slip**, snapping back by \(2\pi\) and shedding excess kinetic energy into discrete quantized vortices (topological defects) with integer winding numbers \(w \in \mathbb{Z}\). Crucially, the lost smoothness of the continuous velocity field is not destroyed; instead, it is **isomorphically transferred and conserved as differential twists (non-unknottable 2-knots) in the 4D exotic smooth structure of spacetime** (Part II, Section 1.3). Consequently, the transition obeys an exact topological conservation law—**breakdown of local continuum fluid smoothness (phase slip) \(\iff\) generation of 4D exotic differentiable structure (conserved topological charge)**—regularizing potential infinite fluid blow-up into finite, quantized topological invariants.
+
 ---
 
 ## Conclusion of Part III & Trilogy Summary
@@ -231,3 +253,5 @@ With Part III, the unified trilogy connecting number-theoretic quantum gravity, 
 98. Y. Minami and E. Komatsu, *New extraction of the cosmic birefringence from the Planck 2018 polarization data*, Phys. Rev. Lett. 125 (2020), 221301.
 99. W. Hu, R. Barkana, and A. Gruzinov, *Fuzzy cold dark matter: The wave properties of ultralight particles*, Phys. Rev. Lett. 85 (2000), 1158–1161.
 100. LiteBIRD Collaboration (E. Allys et al.), *Probing cosmic inflation with the LiteBIRD cosmic microwave background polarization survey*, Prog. Theor. Exp. Phys. 2023 (2023), 042F01.
+108. P. Kovtun, D. T. Son, and A. O. Starinets, *Viscosity in strongly interacting quantum field theories from black hole physics*, Phys. Rev. Lett. 94 (2005), 111601.
+109. C. L. Fefferman, *Existence and smoothness of the Navier–Stokes equation*, in *The Millennium Prize Problems*, Clay Mathematics Institute, Amer. Math. Soc., 2006, pp. 57–67.
