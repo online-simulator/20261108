@@ -114,6 +114,19 @@ Identifying the weak gauge coupling with the baseline vacuum weight \(g_2 = C_2\
 * **\(Z\) Boson Mass**: \(m_Z = \frac{m_W}{\cos\theta_W} = \mathbf{92.2806\text{ GeV}}\) (exp. \(91.1876\text{ GeV}\), error \(1.20\%\))
 * **Higgs Boson Mass**: \(m_H = m_0 \left(C_2 + \frac{1 - C_2}{2\pi}\right) = \mathbf{124.3535\text{ GeV}}\) (exp. \(125.2500\text{ GeV}\), error \(0.72\%\))
 
+### 4.3 Emergence of the Dirac and Schrödinger Equations from Chiral Oscillation and Modular Time Evolution
+The chiral partitioning (\(w = w_L + w_R = 1\)) established in Section 4.1, combined with the unitary modular time evolution \(\sigma_\gamma\) of the Bost–Connes system, derives both the **Dirac equation** and the **Schrödinger equation**—the foundational wave equations of relativistic and non-relativistic quantum mechanics—from first principles rather than imposing them as axioms.
+
+1. **Derivation of the 4D Dirac Equation from Chiral Flipping (Zitterbewegung)**:
+   As shown in Section 4.1, a charged fermion carrying integer winding \(w = 1\) consists of a left-handed Weyl spinor \(\psi_L\) (fraction \(C_2\)) propagating in 4D spacetime coupled to a right-handed Weyl spinor \(\psi_R\) (fraction \(1 - C_2\)) bound to topological defect wells. Continuous chiral flipping (Zitterbewegung) between \(\psi_L\) and \(\psi_R\) mediated by the vacuum tunneling scale \(\Lambda_{\text{tun}} = 2\pi(1 - C_2)\) generates the rest mass \(m = m_0 \exp(-\Delta S / \Lambda_{\text{tun}})\) derived in Section 5. Grouping the two chiral components into a four-component Dirac spinor \(\Psi = \begin{pmatrix} \psi_L \\ \psi_R \end{pmatrix}\) over the Clifford algebra basis (Dirac matrices \(\gamma^\mu\)) of emergent 4D spacetime yields the **four-dimensional Dirac equation**:
+   \[\left(i\hbar \gamma^\mu \partial_\mu - m c\right)\Psi(x^\mu) = \mathbf{0}\]
+   Here, unitary phase rotation \(p^{-i\gamma} = e^{-i\gamma \ln p}\) on \(U(1) \cong S^1\) necessitates the complex structure (imaginary unit \(i\)) of quantum probability amplitudes, while the quantized phase-slip step (\(2\pi w, \, w \in \mathbb{Z}\)) at the \(336 \cdot 2\pi\) capacity ceiling fixes the fundamental quantum of action \(\hbar\). In curved 4D spacetime (Part I, Section 6), \(\partial_\mu\) generalizes naturally to the spin-covariant derivative \(D_\mu\).
+
+2. **Derivation of the Schrödinger Equation in the Non-Relativistic Limit**:
+   Factoring out the fast rest-mass phase oscillation \(\Psi(\mathbf{x}, t) = e^{-imc^2 t/\hbar}\psi(\mathbf{x}, t)\) in the 4D Dirac equation and taking the non-relativistic limit (\(v \ll c\)), where kinetic energy and the effective potential \(V(\mathbf{x})\) induced by excess local weights \(\Delta C_2(n)\) are small compared to \(mc^2\), recovers the **three-dimensional time-dependent Schrödinger wave equation**:
+   \[i\hbar \frac{\partial \psi(\mathbf{x}, t)}{\partial t} = \left( -\frac{\hbar^2}{2m}\nabla^2 + V(\mathbf{x}) \right)\psi(\mathbf{x}, t)\]
+   Equivalently, this represents the 4D coordinate realization of unitary modular time evolution \(\sigma_t(A) = e^{i\hat{H}t} A e^{-i\hat{H}t}\) (\(i\hbar \partial_t |\psi(t)\rangle = \hat{H}|\psi(t)\rangle\)) in the Bost–Connes system, unifying the spherical Bessel standing-wave dark matter halo \(j_0(\pi r / \lambda_{\text{dB}})\) of Part I (Section 4.3) as a stationary spherically symmetric solution of the emergent Schrödinger equation.
+
 ---
 
 ## 5. Three-Generation Fermion Mass Hierarchy and Type-I Seesaw Mechanism
