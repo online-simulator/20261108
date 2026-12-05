@@ -322,10 +322,10 @@ Parameterizing cosmic evolution by logarithmic time \(d = \ln(t/t_p)\) relative 
 
 | Log Time \(d = \ln(t/t_p)\) | Cosmic Time \(t\) [s] | Critical Horizon & Capacity Metric | Physical Phase & Complexity Regime |
 | :---: | :---: | :--- | :--- |
-| **\(d < 12.2503\)** | \(t < 1.13 \times 10^{-38}\) | \(dS_{\text{NP}} < dS_{\text{P}} \ll 336\cdot 2\pi\) | **Quantum-Coherent Inflation**: Ample bandwidth across all 336 channels enables reversible, superfluid parallel repetition (effective **\(P = NP\) phase**). |
+| **\(d < 12.2503\)** | \(t < 1.13 \times 10^{-38}\) | \(dS_{\text{NP}} < dS_{\text{P}} \ll 336\cdot 2\pi\) | **Quantum-Coherent Inflation (Dynamic Decompactification of 10D/11D Moduli)**: Ample bandwidth across all 336 channels allows 10D superstring and 11D M-theory moduli to remain dynamically liberated while prime modes execute reversible, superfluid parallel repetition (effective **\(P = NP\) phase**). |
 | **\(d = 12.2503\)** | \(1.13 \times 10^{-38}\) | Weil Horizon \(h_{\text{Weil}} = \ln(209040)\) | Saturation of rational-point sieve partitioning on arithmetic curves. |
 | **\(d = 14.7887\)** | \(1.43 \times 10^{-37}\) | SVP Entropic Horizon \(h_{\text{SVP}} \approx 14.79\) | Exponential demand \(dS_{\text{NP}}\) overtakes polynomial supply \(dS_{\text{P}}\), rapidly approaching bandwidth saturation. |
-| **\(d_{\text{end}} = 15.0\)** | **\(1.762 \times 10^{-37}\)** | **Capacity Overflow** (\(dS_{\text{NP}}(15) = 2105.3 \to 2111.15\)) | **End of Inflation**: Full \(2\pi\) phase bandwidth across all 336 channels is exhausted, triggering a global phase slip (decoherence). |
+| **\(d_{\text{end}} = 15.0\)** | **\(1.762 \times 10^{-37}\)** | **Capacity Overflow** (\(dS_{\text{NP}}(15) = 2105.3 \to 2111.15\)) | **End of Inflation & Refreezing into 4D Spacetime**: Full \(2\pi\) phase bandwidth across all 336 channels is exhausted, triggering a global phase slip (decoherence) that compactifies extra-dimensional moduli and locks in observable 4D spacetime (\(D = 11 - 7 = 4\)). |
 | **\(d_{\text{reheat}} = 15.1743\)** | \(t_0 + \mathcal{O}(10^{-38})\) | Min. Reheating \(\ln(2e^{15} - e^{h_{\text{SVP}}})\) | **Reheating, Strong Washout (\(K \approx 400\)), & Physical \(P \neq NP\) Freeze-Out**: Overflow energy thermalizes, locking in irreversible causality and cosmic matter ratios. |
 
 ### E.3 Unified Picture: 336-Channel Saturation, Superfluid Phase Slip, and \(P \neq NP\) Emergence Under Polignac’s Conjecture

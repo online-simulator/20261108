@@ -24,7 +24,7 @@
 [[en]P_NP.md](20261126/[en]P_NP.md)
 [[ja]P_NP.md](20261126/[ja]P_NP.md)
 
-## 2026/11/30
+## 2026/11/30~12/05
 [[en]gravity.md](20261130/[en]gravity.md)
 [[ja]gravity.md](20261130/[ja]gravity.md)
 
