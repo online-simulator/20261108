@@ -28,13 +28,13 @@
 [[en]gravity.md](20261130/[en]gravity.md)
 [[ja]gravity.md](20261130/[ja]gravity.md)
 
-## 2026/12/01
+## 2026/12/01~05
 [[en]particle.md](20261201/[en]particle.md)
 [[ja]particle.md](20261201/[ja]particle.md)
 [[en]windmill.md](20261201/[en]windmill.md)
 [[ja]windmill.md](20261201/[ja]windmill.md)
 
-## 2026/12/03
+## 2026/12/03~05
 [[en]cosmology.md](20261203/[en]cosmology.md)
 [[ja]cosmology.md](20261203/[ja]cosmology.md)
 [[en]review.md](20261203/[en]review.md)
