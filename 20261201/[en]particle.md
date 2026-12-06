@@ -127,6 +127,13 @@ The chiral partitioning (\(w = w_L + w_R = 1\)) established in Section 4.1, comb
    \[i\hbar \frac{\partial \psi(\mathbf{x}, t)}{\partial t} = \left( -\frac{\hbar^2}{2m}\nabla^2 + V(\mathbf{x}) \right)\psi(\mathbf{x}, t)\]
    Equivalently, this represents the 4D coordinate realization of unitary modular time evolution \(\sigma_t(A) = e^{i\hat{H}t} A e^{-i\hat{H}t}\) (\(i\hbar \partial_t |\psi(t)\rangle = \hat{H}|\psi(t)\rangle\)) in the Bost–Connes system, unifying the spherical Bessel standing-wave dark matter halo \(j_0(\pi r / \lambda_{\text{dB}})\) of Part I (Section 4.3) as a stationary spherically symmetric solution of the emergent Schrödinger equation.
 
+3. **Grid-Independent Zitterbewegung via Strongly Coupled RK4 Evolution and Geometric Determination of \(\hbar\) and the Planck Scale**:
+   Evolving the spatial projection of the emergent Dirac equation from a maximally coherent chiral initial spinor \(\Psi(x, 0) \propto \{\psi_0, i\psi_0, -\psi_0, -i\psi_0\}\) using strongly coupled spatial differencing and fourth-order Runge–Kutta (RK4) unitary integration yields a grid-spacing-independent continuum solution exhibiting **Zitterbewegung oscillations of peak-to-peak width \(h_{\text{Dirac}} = 1.0\) (in natural units) and a half-integer centroid shift (\(x_{\text{center}} = x_0 + h_{\text{Dirac}}/2 = x_0 + 0.5\))** (Figure II-1). Along with reproducing the relativistic oscillation frequency \(\omega_{\text{ZB}} = 2mc^2/\hbar = 2\) (period \(T_{\text{ZB}} = \pi \approx 3.14\), giving \(\sim 1.6\text{--}1.75\) cycles over \(T = 5\)) and wavepacket dispersion damping, the universal fluctuation width \(h_{\text{Dirac}}\) identifies directly with the reduced Compton wavelength \(\lambdabar_C = \frac{\hbar}{mc}\):
+   \[h_{\text{Dirac}} = \frac{\hbar}{mc} = 1 \quad \xrightarrow{m \to M_{\text{Pl}}} \quad h_{\text{Dirac}} = \ell_p = \sqrt{\frac{\hbar G}{c^3}}, \qquad \Delta x_{\text{shift}} = +\frac{h_{\text{Dirac}}}{2} = +\frac{\ell_p}{2}\]
+   The strict grid independence of \(h_{\text{Dirac}}\) under arbitrary mesh refinement \(\Delta x \to 0\) demonstrates that the fundamental quantum of action \(\hbar = h_{\text{Dirac}} m c\) and the minimum spatial length scale (the Planck length \(\ell_p\) at \(m \to M_{\text{Pl}}\)) are geometrically fixed by relativistic spinor dynamics, while the \(+h_{\text{Dirac}}/2\) centroid shift manifests the universal half-integer (\(1/2\)) fermionic zero-point invariant.
+
+![Figure II-1](img/Dirac_Zitterbewegung_dx^2.svg)
+
 ---
 
 ## 5. Three-Generation Fermion Mass Hierarchy and Type-I Seesaw Mechanism
