@@ -138,6 +138,8 @@ Remarkably, the muon-to-tau mass ratio emerges without adjustable parameters fro
 
 \[\frac{m_\mu}{m_\tau} = \exp\left(-\frac{\gamma_{1, \chi_4}}{2\pi(1 - C_2)}\right) = \mathbf{0.059620} \quad (\text{PDG experimental value: } 0.059463)\]
 
+Furthermore, why the number of fermion generations equals exactly \(N_{\text{gen}} = 3\) follows independently from the **Atiyah–Singer Index Theorem** applied to the nine-dimensional transverse internal space of 11-dimensional M-theory (\(D_{\perp, M} = 11 - 2 = 9\)). Multiplying the chiral partitioning asymmetry \(\Delta_{\text{chiral}} = f_L - f_R = \frac{2}{3} - \frac{1}{3} = \frac{1}{3}\) established in Section 4.1 by the nine transverse internal dimensions yields a topological zero-mode index of exactly **\(N_{\text{gen}} = (f_L - f_R) \cdot D_{\perp, M} = \frac{1}{3} \times 9 = \mathbf{3}\)**, matching the Klein quartic genus \(g = 3\) without discrepancy.
+
 #### 5.1.1 Unification of \(N_{\text{sol}}\) and the 17-Particle Mass Spectrum via the Modular Partition Function
 The exponential suppression law \(\exp(-\Delta S / \Lambda_{\text{tun}})\) above represents the four-dimensional observational manifestation of the exact same **Bost–Connes canonical partition function (Boltzmann weight)** governing the Szpiro packable cell count \(N_{\text{sol}}(s, d, g) = \exp(-\Delta S)\) introduced in Part I (Appendix E.2.1, where \(\Delta S \to 0 \implies N_{\text{sol}} \to 1\) in the spacetime continuum limit \(x = s \to 2\)).
 

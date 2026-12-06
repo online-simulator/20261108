@@ -3,9 +3,9 @@ import numpy as np
 from scipy.integrate import quad
 from scipy.special import gamma, lambertw, zeta
 
-print("=" * 92)
-print("  数論的統一理論 第III部 第4章：CMBバルク不変量・BAO・観測宇宙論 一括検証スイート")
-print("=" * 92)
+print("=" * 94)
+print("  数論的統一理論 第III部 第4章：CMBバルク不変量・BAO・巨大宇宙構造・3世代指数 一括検証スイート")
+print("=" * 94)
 
 # 1. 基本幾何学・数論定数 (latest.txt 準拠)
 d_Boson = 24
@@ -13,6 +13,7 @@ g = 3
 N_spacetime = 4
 N_superstring = 10
 N_M_theory = 11
+N_transverse_M = N_M_theory - 2  # 9次元横方向空間
 S_spacetime = 8
 N_spinor = 64
 total_channels = d_Boson * N_spinor  # 1536
@@ -142,7 +143,6 @@ print(
 
 # 4. BAO (バリオン音響振動) の音速と第1〜第3音響ピーク検証
 c_BAO = 1.0 / math.sqrt(3.0)
-# 2D (d=2, g=3) の情報損失微分 -d(log10 N_sol)/dx
 sharp_2d = 2 * (2 * g + 1) * 2  # 28
 q_sh_2d = 1.0 + 1.0 / (2.0 * math.log2(3.0))
 dS_2d = sharp_2d * (
@@ -173,3 +173,26 @@ for m_idx in range(3):
       f" 理論予測 = {l_obs[m_idx]:6.2f} | Planck実測 = {planck_peaks[m_idx]:6.1f}"
       f" (誤差 {err:.2f}%)"
   )
+
+# 5. 宇宙の巨大構造スケール (スーパーボイド・ビッグリング・ジャイアントアーク)
+print("\n=== 4. 宇宙大規模構造の定在波節スケール（巨大ボイド・ビッグリング・ジャイアントアーク） ===")
+dend_inflation = 15.0
+# 16次元超空間とワインバーグ角結合 (sin^2 θ_W = 0.203245, cos^2 θ_W = 0.796755)
+sin2_W_holo = 0.20324496579471535
+cos2_W_holo = 1.0 - sin2_W_holo
+d_causal_Gly = 27.516278520995513  # 因果地平面直径 [10億光年]
+
+d_supervoid_Gly = d_causal_Gly * (dend_inflation / M_max) * alpha_SVP
+d_bigring_Gly = d_supervoid_Gly * cos2_W_holo
+d_giantarc_Gly = d_bigring_Gly * 2.0
+
+print(f"・スーパーボイド直径 (KBCボイド/コールドスポット規模) = {d_supervoid_Gly * 10:.2f} 億光年 ({d_supervoid_Gly:.3f} Gly)")
+print(f"・ビッグリング直径   (Big Ring 実測 ~13億光年)        = {d_bigring_Gly * 10:.2f} 億光年 ({d_bigring_Gly:.3f} Gly)")
+print(f"・ジャイアントアーク (Giant Arc 実測 ~33億光年)       = {d_giantarc_Gly * 10:.2f} 億光年 ({d_giantarc_Gly:.3f} Gly)")
+
+# 6. アティヤ・シンガー指数定理による3世代数 N_gen = 3 の導出
+f_L = 2.0 / 3.0
+f_R = 1.0 / 3.0
+N_gen_AS = (f_L - f_R) * N_transverse_M
+print("\n=== 5. アティヤ・シンガー指数定理による3世代数の導出 ===")
+print(f"・N_gen = (f_L - f_R) * D_perp(M-theory) = (2/3 - 1/3) * 9 = {N_gen_AS:.1f} 世代")
