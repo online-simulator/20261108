@@ -138,6 +138,18 @@ Remarkably, the muon-to-tau mass ratio emerges without adjustable parameters fro
 
 \[\frac{m_\mu}{m_\tau} = \exp\left(-\frac{\gamma_{1, \chi_4}}{2\pi(1 - C_2)}\right) = \mathbf{0.059620} \quad (\text{PDG experimental value: } 0.059463)\]
 
+#### 5.1.1 Unification of \(N_{\text{sol}}\) and the 17-Particle Mass Spectrum via the Modular Partition Function
+The exponential suppression law \(\exp(-\Delta S / \Lambda_{\text{tun}})\) above represents the four-dimensional observational manifestation of the exact same **Bost–Connes canonical partition function (Boltzmann weight)** governing the Szpiro packable cell count \(N_{\text{sol}}(s, d, g) = \exp(-\Delta S)\) introduced in Part I (Appendix E.2.1, where \(\Delta S \to 0 \implies N_{\text{sol}} \to 1\) in the spacetime continuum limit \(x = s \to 2\)). Specifically, in a modular thermal state at inverse temperature \(\beta_{\text{tun}} = \Lambda_{\text{tun}}^{-1} = \big(2\pi(1 - C_2)\big)^{-1}\), the Yukawa tunneling amplitude for degrees of freedom localized on extra-dimensional spikes to leak into observable 4D spacetime across an action barrier \(\Delta S_i\) collapses into a single universal mass formula valid across all 17 Standard Model particles:
+
+\[m_i = m_0 \cdot \mathcal{G}_i(C_2) \cdot \exp\left(-\frac{\Delta S_i}{\Lambda_{\text{tun}}}\right), \qquad m_0 = \frac{v_{\text{EW}}}{\sqrt{2}} \approx 174.1038\text{ GeV}, \quad \Lambda_{\text{tun}} = 2\pi(1 - C_2) \approx 2.135263\]
+
+Every entry in Table 2 is uniquely determined by combining just **three universal structural factors**:
+1. **Electroweak Reference Scale \(m_0\)**: The common symmetry-breaking unit shared by all 17 particles.
+2. **Geometric & Color Coupling Factor \(\mathcal{G}_i(C_2)\)**: Rational powers of the topological partition weights \(C_2\) and \(1 - C_2\) encoding chiral and \(SU(3)_C\) color localization (\(\mathcal{G}_{\gamma, g} = 0\) for \(w = 0\) massless gauge bosons; \(C_2^{1/10}\) for the top-quark anchor; \(C_2^{1/2}, C_2^{\pm 1/3}\) for color-confined quarks; and \(1 - C_2\) for the tau lepton).
+3. **Spectral Tunneling Action \(\Delta S_i\)**: Action barriers fixed by Riemann zeros \(\gamma_k\) and Dirichlet zeros \(\gamma_{k, \chi_4}\) (\(\gamma_{1,\chi_4}, \gamma_{2,\chi_4}\) for charged leptons; \(\gamma_{1,\chi_4}, \gamma_{2,\chi_4}/2\) for down-type quarks; \(\gamma_1/3, \gamma_2\) for up-type quarks; and the Type-I seesaw action \(\sqrt{2\pi}\gamma_1 - |\Delta_{\text{Cheb}}|\) for Majorana neutrinos).
+
+Thus, the geometric state density \(N_{\text{sol}} = \exp(-\Delta S)\) in the \(x \to 2\) continuum limit and the elementary particle mass hierarchy \(m_i \propto \exp(-\Delta S_i / \Lambda_{\text{tun}})\) emerge as dual representations of a single underlying modular partition function.
+
 ### 5.2 Type-I Seesaw Mechanism and Chebyshev Suppression for Neutrinos
 For neutrinos carrying half-integer winding number (\(w = 1/2\), Majorana degrees of freedom), pure Dirac tunneling suppression without a seesaw mechanism yields \(\Sigma m_\nu = 12.09\text{ eV}\), violating the cosmological upper bound (\(\Sigma m_\nu < 0.12\text{ eV}\)). Incorporating a **Type-I seesaw mechanism** in which the Gaussian periodic action of the first Riemann zero (\(\gamma_1 = 14.134725\)) modulated by Chebyshev’s bias (\(|\Delta_{\text{Cheb}}| = 4.292764\)) sets the heavy right-handed Majorana scale (\(S_{\nu_3} = \sqrt{2\pi}\gamma_1 - |\Delta_{\text{Cheb}}| \approx 31.14\)) suppresses the heaviest neutrino mass to \(m_{\nu_3} \approx 0.0052\text{ eV}\) (\(\Sigma m_\nu \approx 0.0052\text{ eV} < 0.12\text{ eV}\)), fully consistent with normal mass ordering and cosmological bounds (Table 2).
 
