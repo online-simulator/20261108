@@ -140,6 +140,14 @@
 
 ![Figure II-1](img/Dirac_Zitterbewegung_dx^2.svg)
 ![Figure II-1a](img/Dirac_Zitterbewegung_dx^4.svg)
+![Figure II-1b](img/Dirac_Zitterbewegung_kV=0_dx^4.svg)
+
+4. **スカラー・スパイク井戸 \(V_{\text{spike}}(x)\beta\) による動的局在化（波束の自己収束）と量子観測問題への帰結**：
+   さらに、上記のディラック方程式に奇素数スパイク \(p \mid n\) に対応する空間依存スカラー質量井戸 \(V_{\text{spike}}(x)\beta = k_V\big(1 - e^{-(x - x_0)^2/(2a^2)}\big)\beta\) を導入してユニタリ時間発展を行うと、自由空間（\(k_V = 0\)）での拡散減衰とは真逆の**動的局在化（Dynamic Localization / 波束の自己収束）**が創発する（図II-2）。井戸の深さ \(k_V\) を増大させるにつれて、初期状態で広く分布していたガウス波束の裾野が外側の有効質量障壁（クライン・トンネルを禁止するスカラー結合）によって中心へと押し戻され、確率密度ピークが初期値（\(0.113\)）の数倍（\(0.26 \to 0.58\)）へと鋭く尖鋭化しつつ、井戸の底に局在した非減衰のツィッターベヴェーグング定在波へと凝縮する。これは、量子力学の**観測問題（波束の収縮）**に対し、特別な非ユニタリ射影公理を外部から仮定することなく、**「広がった量子波束が物質・測定器を構成する奇素数スパイク井戸 \(V_{\text{spike}}(x)\beta\) と結合することで、ユニタリ時間発展のまま一点の粒子像へと動的に自己収束する物理過程」**としての明快な幾何学的メカニズムを与える。
+
+![Figure II-2](img/Dirac_get_Bx_kV=2_dx^4.svg)
+![Figure II-2a](img/Dirac_get_Bx_kV=5_dx^4.svg)
+![Figure II-2b](img/Dirac_dynamic_localization_kV=5_dx^4.svg)
 
 ---
 

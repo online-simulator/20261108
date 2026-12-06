@@ -138,6 +138,14 @@ The chiral partitioning (\(w = w_L + w_R = 1\)) established in Section 4.1, comb
 
 ![Figure II-1](img/Dirac_Zitterbewegung_dx^2.svg)
 ![Figure II-1a](img/Dirac_Zitterbewegung_dx^4.svg)
+![Figure II-1b](img/Dirac_Zitterbewegung_kV=0_dx^4.svg)
+
+4. **Dynamic Localization (Wavepacket Self-Focusing) via the Scalar Spike Well \(V_{\text{spike}}(x)\beta\) and Implications for the Quantum Measurement Problem**:
+   Introducing a spatially varying scalar mass well \(V_{\text{spike}}(x)\beta = k_V\big(1 - e^{-(x - x_0)^2/(2a^2)}\big)\beta\) representing an odd-prime spike \(p \mid n\) into the emergent Dirac equation reverses free-space dispersion and induces **dynamic localization (wavepacket self-focusing)** under strictly unitary time evolution (Figure II-2). As the well depth \(k_V\) increases, the outer tails of the initially broad Gaussian wavepacket are reflected inward by the scalar mass barrier—which forbids Klein tunneling—sharpening the central probability density peak from \(0.113\) up to \(0.26 \to 0.58\) and condensing it into a non-decaying Zitterbewegung standing wave pinned at the core. This provides a transparent physical mechanism for the **quantum measurement problem (wavefunction collapse)** without invoking ad hoc non-unitary projection postulates: **an extended quantum wavepacket dynamically self-focuses into a localized particle state through unitary interaction with the odd-prime scalar spike wells \(V_{\text{spike}}(x)\beta\) constituting macroscopic matter and detectors**.
+
+![Figure II-2](img/Dirac_get_Bx_kV=2_dx^4.svg)
+![Figure II-2a](img/Dirac_get_Bx_kV=5_dx^4.svg)
+![Figure II-2b](img/Dirac_dynamic_localization_kV=5_dx^4.svg)
 
 ---
 
