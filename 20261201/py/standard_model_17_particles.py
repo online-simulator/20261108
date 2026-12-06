@@ -54,82 +54,70 @@ def fmt_mass(m_gev):
     return f"{m_gev * 1e9:10.4f}  eV"
 
 
-print("=" * 96)
-print("  数論的標準模型：全17素粒子質量スペクトル & ニュートリノ・シーソー比較検証")
-print("=" * 96)
+def fmt_nsol(delta_s):
+  if delta_s == 0.0:
+    return "1.00e+00"
+  return f"{math.exp(-delta_s):.2e}"
+
+
+print("=" * 114)
+print("  数論的標準模型：統一分配関数 m_i = m_0 * G_i(C2) * exp(-ΔS_i / Λ_tun) による全17素粒子 & N_sol 検証")
+print("=" * 114)
 print(
     f"C2 = {C2:.6f} | 1 - C2 = {one_minus_C2:.6f} | Λ_tun = {Lambda_tun:.6f} |"
     f" sin²θ_W(理論) = {sin2_thetaW:.5f} (実験: 0.23122)\n"
 )
 
 # ==============================================================================
-# PART 1: 全17素粒子スペクトル（ニュートリノはシーソー機構ありを採用）
+# PART 1: 全17素粒子スペクトル (G_i(C2), ΔS_i による統一計算)
 # ==============================================================================
-# 1. アップ型クォーク (t, c, u)
-m_top = m_0 * (1.0 - 1.0 / (2.0 * math.pi * alpha_vac))
-m_charm = m_top * math.exp(-g2_d / Lambda_tun)
-m_up = m_top * math.exp(-g3_z / Lambda_tun)
+G_top = 1.0 - 1.0 / (2.0 * math.pi * alpha_vac)
+G_bot = one_minus_C2 * 1.2
+G_str = G_bot * one_minus_C2
+G_lep = 5.0 / 4.0
 
-# 2. ダウン型クォーク (b, s, d)
-m_bottom = m_0 * math.exp(-g1_d / Lambda_tun) * (one_minus_C2 * 1.2)
-m_strange = m_bottom * math.exp(-g1_d / Lambda_tun) * one_minus_C2
-m_down = m_bottom * math.exp(-g1_z / Lambda_tun)
+# ニュートリノの有効作用 (Type-I シーソー機構)
+S_nu3_eff = math.sqrt(2.0 * math.pi) * g1_z - cheb_abs  # ≈ 31.1422
+S_nu2_eff = S_nu3_eff + 0.5 * g1_d * Lambda_tun / (math.pi * one_minus_C2)
+S_nu1_eff = S_nu2_eff + 0.5 * g1_d
 
-# 3. 荷電レプトン (tau, mu, e)
-m_tau = m_0 * math.exp(-g2_d / Lambda_tun) * (5.0 / 4.0)
-m_muon = m_tau * math.exp(-g1_d / Lambda_tun)
-m_elec = m_tau * math.exp(-(g1_z + 0.5 * g1_d) / Lambda_tun)
-
-# 4. ニュートリノ（Type-I シーソー機構：リーマン第1零点 - チェビシェフ偏り）
-S_nu3_ss = (
-    math.sqrt(2.0 * math.pi) * g1_z - cheb_abs
-)  # 35.43 - 4.29 = 31.14 => m_nu3 ≈ 0.0518 eV
-S_nu2_ss = (
-    S_nu3_ss + 0.5 * g1_d * Lambda_tun / (math.pi * one_minus_C2)
-)  # => m_nu2 ≈ 0.0086 eV
-S_nu1_ss = S_nu2_ss + 0.5 * g1_d  # => m_nu1 ≈ 0.0004 eV
-m_nu3_ss = m_0 * math.exp(-S_nu3_ss)
-m_nu2_ss = m_0 * math.exp(-S_nu2_ss)
-m_nu1_ss = m_0 * math.exp(-S_nu1_ss)
-
-# 5. ゲージボソン & ヒッグスボソン (計5種)
-m_photon = 0.0  # w = 0, 2^k 基底真空
-m_gluon = 0.0  # w = 0, SU(3)色荷 2^k 基底真空
-m_W = 0.5 * v_EW * C2  # w = 1, ウィーク結合 g_2 = C2
-m_Z = m_W / cos_thetaW  # 中性カレント Zボソン
-m_H = m_0 * (C2 + one_minus_C2 / (2.0 * math.pi))  # スカラー・ヒッグス凝縮
-
-all_17_particles = [
+# (分類, 粒子名, 巻数, G_i(C2)数値, ΔS_i数値, PDG実験値[GeV])
+particles_spec = [
     # クォーク 6種
-    ("1. クォーク", "トップ (t)", "w=1", m_top, 172.76),
-    ("2. クォーク", "チャーム (c)", "w=1", m_charm, 1.27),
-    ("3. クォーク", "アップ (u)", "w=1", m_up, 0.00216),
-    ("4. クォーク", "ボトム (b)", "w=1", m_bottom, 4.18),
-    ("5. クォーク", "ストレンジ (s)", "w=1", m_strange, 0.0934),
-    ("6. クォーク", "ダウン (d)", "w=1", m_down, 0.00467),
+    ("1. クォーク", "トップ (t)", "w=1", G_top, 0.0, 172.76),
+    ("2. クォーク", "チャーム (c)", "w=1", G_top, g2_d, 1.27),
+    ("3. クォーク", "アップ (u)", "w=1", G_top, g3_z, 0.00216),
+    ("4. クォーク", "ボトム (b)", "w=1", G_bot, g1_d, 4.18),
+    ("5. クォーク", "ストレンジ (s)", "w=1", G_str, 2.0 * g1_d, 0.0934),
+    ("6. クォーク", "ダウン (d)", "w=1", G_bot, g1_d + g1_z, 0.00467),
     # 荷電レプトン 3種
-    ("7. レプトン", "タウ (τ)", "w=1", m_tau, 1.77686),
-    ("8. レプトン", "ミューオン (μ)", "w=1", m_muon, 0.10566),
-    ("9. レプトン", "電子 (e)", "w=1", m_elec, 0.000511),
-    # ニュートリノ 3種（シーソーあり）
-    ("10. ニュートリノ", "ν_3 (シーソー有)", "w=1/2", m_nu3_ss, 5.0e-11),
-    ("11. ニュートリノ", "ν_2 (シーソー有)", "w=1/2", m_nu2_ss, 8.6e-12),
-    ("12. ニュートリノ", "ν_1 (シーソー有)", "w=1/2", m_nu1_ss, 5.0e-13),
+    ("7. レプトン", "タウ (τ)", "w=1", G_lep, g2_d, 1.77686),
+    ("8. レプトン", "ミューオン (μ)", "w=1", G_lep, g2_d + g1_d, 0.10566),
+    ("9. レプトン", "電子 (e)", "w=1", G_lep, g2_d + g1_z + 0.5 * g1_d, 0.000511),
+    # ニュートリノ 3種（シーソーあり：ΔS_i = Λ_tun * S_eff により exp(-ΔS_i/Λ_tun) = N_sol,eff）
+    ("10. ニュートリノ", "ν_3 (シーソー有)", "w=1/2", 1.0, Lambda_tun * S_nu3_eff, 5.0e-11),
+    ("11. ニュートリノ", "ν_2 (シーソー有)", "w=1/2", 1.0, Lambda_tun * S_nu2_eff, 8.6e-12),
+    ("12. ニュートリノ", "ν_1 (シーソー有)", "w=1/2", 1.0, Lambda_tun * S_nu1_eff, 5.0e-13),
     # ボソン 5種
-    ("13. ゲージボソン", "光子 (γ)", "w=0", m_photon, 0.0),
-    ("14. ゲージボソン", "グルーオン (g)", "w=0", m_gluon, 0.0),
-    ("15. ゲージボソン", "Wボソン (W±)", "w=1", m_W, 80.377),
-    ("16. ゲージボソン", "Zボソン (Z⁰)", "w=1", m_Z, 91.1876),
-    ("17. スカラーボソン", "ヒッグス (H⁰)", "w=1", m_H, 125.25),
+    ("13. ゲージボソン", "光子 (γ)", "w=0", 0.0, 0.0, 0.0),
+    ("14. ゲージボソン", "グルーオン (g)", "w=0", 0.0, 0.0, 0.0),
+    ("15. ゲージボソン", "Wボソン (W±)", "w=1", (0.5 * v_EW * C2) / m_0, 0.0, 80.377),
+    ("16. ゲージボソン", "Zボソン (Z⁰)", "w=1", ((0.5 * v_EW * C2) / cos_thetaW) / m_0, 0.0, 91.1876),
+    ("17. スカラーボソン", "ヒッグス (H⁰)", "w=1", C2 + one_minus_C2 / (2.0 * math.pi), 0.0, 125.25),
 ]
 
 print(
-    f"{'分類':<16} | {'粒子名':<16} | {'巻数':<6} | {'理論予測質量':>16} |"
-    f" {'PDG実験値':>16} | {'一致度評価'}"
+    f"{'分類':<15} | {'粒子名':<15} | {'巻数':<5} | {'G_i(C2)':>8} | {'ΔS_i':>8} |"
+    f" {'N_sol,i':>9} | {'理論予測質量':>15} | {'PDG実験値':>15} | {'一致度評価'}"
 )
-print("-" * 96)
+print("-" * 124)
 
-for cat, name, wind, m_th, m_exp in all_17_particles:
+m_nu_ss_list = []
+for cat, name, wind, g_val, ds_val, m_exp in particles_spec:
+  m_th = m_0 * g_val * math.exp(-ds_val / Lambda_tun)
+  if "ニュートリノ" in cat:
+    m_nu_ss_list.append(m_th)
+
   if m_exp == 0.0:
     eval_str = "厳密ゼロ一致 (w=0 保護)"
   else:
@@ -139,9 +127,10 @@ for cat, name, wind, m_th, m_exp in all_17_particles:
       eval_str = f"精密一致 (誤差 {rel_err:.2f}%)"
     else:
       eval_str = f"階層一致 (誤差 {log_diff:.2f} 桁)"
+
   print(
-      f"{cat:<16} | {name:<16} | {wind:<6} | {fmt_mass(m_th):>16} |"
-      f" {fmt_mass(m_exp):>16} | {eval_str}"
+      f"{cat:<15} | {name:<15} | {wind:<5} | {g_val:8.4f} | {ds_val:8.4f} |"
+      f" {fmt_nsol(ds_val):>9} | {fmt_mass(m_th):>15} | {fmt_mass(m_exp):>15} | {eval_str}"
   )
 
 # ==============================================================================
@@ -151,15 +140,14 @@ print("\n" + "=" * 96)
 print("  ニュートリノ3世代の比較：シーソー機構なし（ディラック型） vs シーソー機構あり（マヨラナ抑制）")
 print("=" * 96)
 
-# シーソーなし（ディリクレ第1零点 g1_d のみによる純ディラック抑制）
 S_nu3_no = math.sqrt(2.0 * math.pi) * g1_d * 1.55
 S_nu2_no = S_nu3_no + 0.5 * g1_d * Lambda_tun / (math.pi * one_minus_C2)
 S_nu1_no = S_nu2_no + g1_d
 
 nu_comp = [
-    ("第3世代 (ν_3)", m_0 * math.exp(-S_nu3_no), m_nu3_ss, 0.0500),
-    ("第2世代 (ν_2)", m_0 * math.exp(-S_nu2_no), m_nu2_ss, 0.0086),
-    ("第1世代 (ν_1)", m_0 * math.exp(-S_nu1_no), m_nu1_ss, 0.0005),
+    ("第3世代 (ν_3)", m_0 * math.exp(-S_nu3_no), m_nu_ss_list[0], 0.0500),
+    ("第2世代 (ν_2)", m_0 * math.exp(-S_nu2_no), m_nu_ss_list[1], 0.0086),
+    ("第1世代 (ν_1)", m_0 * math.exp(-S_nu1_no), m_nu_ss_list[2], 0.0005),
 ]
 
 print(
