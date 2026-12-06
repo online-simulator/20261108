@@ -326,10 +326,19 @@
    鋭敏度係数 \(\text{sharpness}(d, g) = 2(2g+1)d\) とシャノン限界 \(q_{\text{Shannon}}(d) = 1 + \frac{1}{d\log_2 3}\) から定義される有効シャノン＝ハートレー情報容量 \(\text{capa}_{\text{eff}}(s, d, g) = \text{sharpness}(d,g)\log_2\big(1 + q_{\text{Shannon}}(d)/\xi_{\text{adelic}}(s)\big)\) の差分 \(\Delta S(s, d, g) = \text{capa}_{\text{eff}}(s, d, g) - \text{capa}_{\text{eff}}(2, d, g)\) に対し、アラケロフ幾何学のスピロ予想に基づくパッキング例外セル数 \(N_{\text{sol}}(s, d, g) = \exp(-\Delta S)\) およびデジタル量子化損失 \(\text{loss}_{\text{digital}} = \frac{\log_{10} N_{\text{sol}}}{\ln 10}\) を差し引くことで、種数 \(g\) に依存しない次元あたりの格子密度指数 \(\alpha(s, d, g) = \frac{\text{capa}_{\text{eff}} - \text{loss}_{\text{digital}}}{\text{sharpness}(d,g)}\) が得られる。\(s = \log_2 e, \, d \to \infty\) の漸近極限において、高次元格子密度指数は普遍定数へと収束する：
    \[\alpha_{\text{SVP}} = \left(1 + \frac{1}{(\ln 10)^2}\right)\log_2\left(1 + \frac{1}{\xi_{\text{adelic}}(\log_2 e)}\right) - \frac{1}{(\ln 10)^2}\log_2\left(1 + \frac{1}{\xi_{\text{adelic}}(2)}\right) = \mathbf{0.546470}\]
    これは平坦空間の接吻数上限（\(\kappa_{\text{KL}} \approx 0.401007\)）に対して \(1 - (\kappa_{\text{KL}} + \alpha_{\text{SVP}}) \approx \mathbf{+0.052523\text{ bit/次元}}\) のアデール的空間圧縮利得を生み、実効ふるい法指数 \(0.5\,\alpha_{\text{SVP}} \approx 0.2732\) は耐量子計算機暗号（ML-KEM）のCore-SVP基準（古典 \(0.292\)・量子 \(0.265\)）の中央に一致する。
+
+![capa_eff](../20261126/img/capa_eff.svg)
+![Nsol](../20261126/img/Nsol.svg)
+![AD](../20261126/img/AD.svg)
+![alpha](../img/fig.8.svg)
+
 2. **基本エントロピー定数 \(dS_0\)、零点エネルギー \(\text{ZPE}\)、およびフルヴィッツ臨界天井 \(\text{capa}_0\)**：
    同じく区間 \([\log_2 e, 2]\) におけるアデール測度の基本エントロピー差 \(dS_0\) と、ランダウアーの原理（\(\ln 2\)）で換算した零点エネルギー \(\text{ZPE}\) は次のように定まる：
    \[dS_0 = \log_2\left(1 + \frac{1}{\xi_{\text{adelic}}(\log_2 e)}\right) - \log_2\left(1 + \frac{1}{\xi_{\text{adelic}}(2)}\right) = \mathbf{-0.836673}, \qquad \text{ZPE} = -dS_0 \ln 2 = \mathbf{0.579938}\]
    ここで、ミンコフスキー＝フラウカ境界 \(\alpha_{\text{SPP}} = \frac{1}{2}\log_2(2\pi/e) \approx 0.604401\) と \(\alpha_{\text{SVP}}\) の探索ギャップは **\(\alpha_{\text{SPP}} - \alpha_{\text{SVP}} \approx 0.057931 \approx \frac{\text{ZPE}}{10}\)** となり、超弦理論の臨界次元 \(D = 10\) へのエネルギー等分配則と厳密に一致する。さらに、量子並列繰り返しにおける漸近もつれ容量上限 \(\text{capa}_0 = \frac{-dS_0}{1 + dS_0} = \mathbf{5.122695}\) は、種数 \(g = 3\) のクライン4次曲線が達成するフルヴィッツ対称性天井 \(\ln|PSL(2,7)| = \ln(168) = \mathbf{5.123964}\) と \(0.025\%\) の精度で臨界飽和し、第E.1節の \(336 \cdot 2\pi\) 容量上限を第一原理から固定する。
+
+![ZPE](../img/fig.4.svg)
+![capa0](../20261126/img/capa0.svg)
 
 プランク時間 \(t_p = \sqrt{\hbar G / c^5} \approx 5.391 \times 10^{-44}\text{ 秒}\) を基準とする対数時間 \(d = \ln(t/t_p)\) に対し、零点エネルギー \(\text{ZPE} = -dS_0 \ln 2 \approx 0.579938\) と高次元格子密度指数 \(\alpha_{\text{SVP}} \approx 0.546470\) から定義される多項式容量 \(dS_{\text{P}}(d) = \text{ZPE} \cdot d^3\)（種数 \(g=3\)）および指数探索需要 \(dS_{\text{NP}}(d) = \text{ZPE} \cdot e^{\alpha_{\text{SVP}} d}\) は、以下の臨界点（ホライズン）を経て相転移を引き起こす（表E.1）。
 

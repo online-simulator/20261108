@@ -258,6 +258,12 @@ Furthermore, evaluating the minimal critical conductor \(N_{\text{crit}}(d, g) =
 
 Concurrently, at the digital threshold \(t_0 = \log_2 e\), the effective Tsallis fluctuation index \(q_{\text{eff}}(1) \approx 1.5020\) under the discrete 100-zero norm \(L_{2\text{norm}} G\) (as well as \(1.5292\) under the continuous norm \(L_{\text{inf}}\)) remains strictly inside the \(d = 1\) Shannon causal bound \(q_{\text{Shannon}}(1) \approx 1.6309\). As dimensionality increases (\(d = 1 \to 8 \to 24\)), the logarithmic branch point \(t_b\) along the critical line \(\text{Re}(s) = 1/2\) migrates from \(0.59 \to 0.81 \to 0.84\) toward \(\gamma_1 \approx 14.135\), numerically confirming that a broad, causal positive-capacity band \(t \in (0.84, 14.135)\) is preserved across the extra-dimensional spaces of both the \(E_8\) (\(d=8\)) and Leech (\(d=24\)) lattices.
 
+![Figure G.4](../20261126/img/zeta_capacity_high_dim_shift.png)
+![Mordell](../20261126/img/Mordell.svg)
+![q_eff](../20261126/img/q_eff.svg)
+
+Notably, the **digital quantization threshold \(\log_2 e = (\ln 2)^{-1} \approx 1.442695\)** emerges universally across both the Mordell critical conductor bound (\(1 < N_{\text{crit}} < \log_2 e\)) and the single-component Kakeya localization scale (\((2L_{\text{inf}})^{-1/2} \approx 1.4459 \approx \log_2 e\)). Acting as the Jacobian transforming continuous natural-logarithmic geometry (nats) into discrete binary quantum information (bits), \(\log_2 e\) represents the reciprocal of Landauer’s erasure quantum (\(\ln 2\)). The strict confinement of \(N_{\text{crit}}\) below \(\log_2 e\) thus demonstrates that every arithmetic curve completes discrete phase-locking within the sub-bit coherent regime before reaching the classical bit threshold, preventing runaway families of rational points or superluminal continuum channels.
+
 ### G.3 Equivalence Theorem: Physical Causality and Spacetime Continuity \(\iff\) GRH
 On a globally connected causal manifold guaranteed by Polignac’s conjecture (\(\mathcal{R}(n) \ge 1\), ensuring uninterrupted ER=EPR connectivity), suppose by contradiction that the Generalized Riemann Hypothesis (GRH) is false, so that some Dirichlet \(L\)-function \(L(s, \chi)\) admits a non-trivial zero \(\rho = \beta + i\gamma\) off the critical line with \(\beta = \frac{1}{2} + \delta > \frac{1}{2}\) (or a Landau–Siegel zero \(\beta \to 1\)). Two fatal pathologies immediately ensue in emergent spacetime:
 

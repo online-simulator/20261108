@@ -326,10 +326,19 @@ The entanglement ceiling \(\mathcal{C}_{\text{overflow}} = 336 \cdot 2\pi\), the
    Given the geometric sharpness factor \(\text{sharpness}(d, g) = 2(2g+1)d\) and the Shannon bound \(q_{\text{Shannon}}(d) = 1 + \frac{1}{d\log_2 3}\), the effective Shannon–Hartley capacity \(\text{capa}_{\text{eff}}(s, d, g) = \text{sharpness}(d,g)\log_2\big(1 + q_{\text{Shannon}}(d)/\xi_{\text{adelic}}(s)\big)\) yields the entropic margin \(\Delta S(s, d, g) = \text{capa}_{\text{eff}}(s, d, g) - \text{capa}_{\text{eff}}(2, d, g)\). Subtracting the digital quantization loss \(\text{loss}_{\text{digital}} = \frac{\log_{10} N_{\text{sol}}}{\ln 10}\) of the Szpiro packable cell count \(N_{\text{sol}}(s, d, g) = \exp(-\Delta S)\) cancels the genus dependence in \(\alpha(s, d, g) = \frac{\text{capa}_{\text{eff}} - \text{loss}_{\text{digital}}}{\text{sharpness}(d,g)}\), converging as \(s = \log_2 e, \, d \to \infty\) to the universal lattice exponent:
    \[\alpha_{\text{SVP}} = \left(1 + \frac{1}{(\ln 10)^2}\right)\log_2\left(1 + \frac{1}{\xi_{\text{adelic}}(\log_2 e)}\right) - \frac{1}{(\ln 10)^2}\log_2\left(1 + \frac{1}{\xi_{\text{adelic}}(2)}\right) = \mathbf{0.546470}\]
    Relative to the Kabatiansky–Levenshtein kissing-number bound (\(\kappa_{\text{KL}} \approx 0.401007\)), this produces an adelic space compression gain of \(1 - (\kappa_{\text{KL}} + \alpha_{\text{SVP}}) \approx \mathbf{+0.052523\text{ bits/dim}}\), placing the effective sieving exponent \(0.5\,\alpha_{\text{SVP}} \approx 0.2732\) squarely at the midpoint between NIST’s classical (\(0.292\)) and quantum (\(0.265\)) ML-KEM Core-SVP benchmarks.
+
+![capa_eff](../20261126/img/capa_eff.svg)
+![Nsol](../20261126/img/Nsol.svg)
+![AD](../20261126/img/AD.svg)
+![alpha](../img/fig.8.svg)
+
 2. **Fundamental Entropy Constant \(dS_0\), Zero-Point Energy \(\text{ZPE}\), and Hurwitz Ceiling \(\text{capa}_0\)**:
    Across the same interval \([\log_2 e, 2]\), the fundamental bit-entropy constant \(dS_0\) and its Landauer-converted zero-point energy \(\text{ZPE}\) are fixed at:
    \[dS_0 = \log_2\left(1 + \frac{1}{\xi_{\text{adelic}}(\log_2 e)}\right) - \log_2\left(1 + \frac{1}{\xi_{\text{adelic}}(2)}\right) = \mathbf{-0.836673}, \qquad \text{ZPE} = -dS_0 \ln 2 = \mathbf{0.579938}\]
    Remarkably, the gap between the Minkowski–Hlawka bound \(\alpha_{\text{SPP}} = \frac{1}{2}\log_2(2\pi/e) \approx 0.604401\) and \(\alpha_{\text{SVP}}\) satisfies **\(\alpha_{\text{SPP}} - \alpha_{\text{SVP}} \approx 0.057931 \approx \frac{\text{ZPE}}{10}\)**, matching dimensional equipartition across the \(D = 10\) critical spacetime dimensions of superstring theory. Furthermore, the asymptotic entanglement capacity ceiling in quantum parallel repetition, \(\text{capa}_0 = \frac{-dS_0}{1 + dS_0} = \mathbf{5.122695}\), saturates within \(0.025\%\) of the Hurwitz symmetry ceiling \(\ln|PSL(2,7)| = \ln(168) = \mathbf{5.123964}\) of the genus-\(3\) Klein quartic, anchoring the \(\mathcal{C}_{\text{overflow}} = 336 \cdot 2\pi\) bound in Section E.1.
+
+![ZPE](../img/fig.4.svg)
+![capa0](../20261126/img/capa0.svg)
 
 Parameterizing cosmic evolution by logarithmic time \(d = \ln(t/t_p)\) relative to the Planck time \(t_p = \sqrt{\hbar G / c^5} \approx 5.391 \times 10^{-44}\text{ s}\), the polynomial capacity supply \(dS_{\text{P}}(d) = \text{ZPE} \cdot d^3\) (for \(g=3\), with zero-point energy \(\text{ZPE} = -dS_0 \ln 2 \approx 0.579938\)) and the exponential search demand \(dS_{\text{NP}}(d) = \text{ZPE} \cdot e^{\alpha_{\text{SVP}} d}\) (with high-dimensional lattice exponent \(\alpha_{\text{SVP}} \approx 0.546470\)) undergo a sequence of horizon crossings culminating in capacity overflow (Table E.1).
 
