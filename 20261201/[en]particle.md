@@ -163,6 +163,29 @@ The chiral partitioning (\(w = w_L + w_R = 1\)) established in Section 4.1, comb
 ![Figure II-3c](img/Dirac_soliton_kV=5_dx^4_T=10_last.svg)
 > *Figure II-3: Long-time unitary evolution ($T = 10.0, \; N = 501, \; \Delta x = 0.2$) inside a deep scalar spike well ($k_V = 5$). (Left) Full trajectory from $t = 0 \to 10$, showing infinite blow-up arrested at the critical spike ceiling ($|\psi|^2_{\max} \approx 0.62$). (Right) Final profile at $T = 10$, where the wavepacket splits into four discrete soliton standing-wave peaks completely confined within the well.*
 
+7. **Frequency Response of the Periodic Schrödinger Equation (Phase Transition from Kapitza Averaging to Landau–Bragg Resonance)**:
+   In the non-relativistic limit (the emergent Schrödinger equation of Section 4.3), evaluating the frequency response under periodic boundary conditions ($L = 100, \; N = 201, \; \Delta x = 0.5$, fourth-order spatial differencing with adaptive RKF45 up to $T = 10.0$) subject to a traveling periodic lattice potential $V(x, t) = k_V \cos(k_0 x + 2\pi f_V t) + V_0$ ($k_0 = 8\pi/L \approx 0.2513$) reveals a sharp dynamical phase transition as the driving frequency $|f_V|$ decreases (Figure II-5):
+   * **(i) High-Frequency Regime ($|f_V| \ge 1$): Dynamical Symmetry Protection via Kapitza Averaging**: At $|f_V| = 10$ and $1$, the driving angular frequency $2\pi|f_V|$ far exceeds the lattice recoil frequency $f_R = \hbar k_0^2/(4\pi m) \approx 0.0050$. Unable to follow the rapid potential oscillation, the wavefunction experiences only the time-averaged uniform background $\langle V(x, t) \rangle_t = V_0$ (**Kapitza effect**), preserving the initial symmetric cosine profile through $T = 10$.
+   * **(ii) Intermediate Regime ($|f_V| = 0.1$): Doppler Asymmetrization via Traveling-Wave Drag**: Below $|f_V| < 1$ (at $|f_V| = 0.1$), the potential phase velocity $v_p = 2\pi |f_V| / k_0 = 2.5$ slows toward the quantum wavepacket group velocity, dragging the fluid into an asymmetric, shock-like sawtooth profile.
+   * **(iii) Critical Resonance ($|f_V| = f_{\text{crit}} \approx 0.01$): Multi-Soliton Splitting via Landau Critical Velocity and Bragg Resonance**: At the critical frequency
+     \[f_{\text{crit}} = \frac{\hbar k_0^2}{2\pi m} \approx \mathbf{0.01005}\]
+     ($|f_V| = 0.01$), the potential phase velocity ($v_p = 0.25$) matches the quantum group velocity of the $k_0$ mode ($v_g = \hbar k_0 / m \approx 0.2513$), satisfying the **Landau critical velocity and first-order Bragg resonance condition**. This phase-locked resonance cascades energy into higher harmonics ($\pm 2k_0, \pm 3k_0, \dots$), fracturing the symmetric wave into sharp multi-soliton standing peaks. Furthermore, a non-zero uniform background $V_0$ induces constructive interference with the $k = 0$ mode, amplifying peak probability density from $\approx 4.1$ ($V_0 = 0$) up to $\approx 81$ ($V_0 = 3$). This confirms that while high-frequency modular fluctuations ($|f_V| \ge 1$) average out into an effective smooth vacuum, low-frequency modes at or below $f_{\text{crit}}$ resonate with the odd-prime periodic lattice to nucleate localized matter solitons.
+
+![Figure II-5](img/Schrödinger_fV=10.svg)
+![Figure II-5a](img/Schrödinger_fV=-10.svg)
+![Figure II-5b](img/Schrödinger_fV=-1.svg)
+![Figure II-5c](img/Schrödinger_fV=-0.1.svg)
+![Figure II-5d](img/Schrödinger_fV=-0.01.svg)
+![Figure II-5e](img/Schrödinger_fV=0.01_V0=0.svg)
+
+![Figure II-5f](img/Schrödinger_fV=10_last.svg)
+![Figure II-5g](img/Schrödinger_fV=-10_last.svg)
+![Figure II-5h](img/Schrödinger_fV=-1_last.svg)
+![Figure II-5i](img/Schrödinger_fV=-0.1_last.svg)
+![Figure II-5j](img/Schrödinger_fV=-0.01_last.svg)
+![Figure II-5k](img/Schrödinger_fV=0.01_V0=0_last.svg)
+> *Figure II-5: Frequency response of the periodic Schrödinger equation ($L = 100, \; N = 201, \; \Delta x = 0.5, \; k_V = 1, \; T = 10.0$) to the traveling potential $V(x,t) = k_V \cos(k_0 x + 2\pi f_V t) + V_0$. High frequencies ($|f_V| = 10, 1$) preserve symmetry via Kapitza averaging, $|f_V| = 0.1$ initiates asymmetric sawtooth drag, and the critical frequency $|f_V| = 0.01 \approx \hbar k_0^2/(2\pi m)$ triggers Landau–Bragg resonance and multi-soliton splitting.*
+
 ---
 
 ## 5. Three-Generation Fermion Mass Hierarchy and Type-I Seesaw Mechanism
