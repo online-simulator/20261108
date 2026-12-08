@@ -288,6 +288,9 @@ Consequently, over a Polignac-connected manifold, taking information-geometric c
 
 Crucially, this global spacetime continuity guaranteed by GRH forms a seamless complementarity with the **disproof of the Smooth 4D Poincaré Conjecture (the existence of exotic 4-spheres \(S^4_{\text{exotic}}\) and non-unknottable 2-knots)** established in Part II (Section 1.3): whereas GRH prevents curvature blow-ups to preserve a smooth four-dimensional manifold, the irreducible exotic differentiable structures unique to \(D = 4\) prevent topological defects (luminous and dark matter) etched onto that manifold from being smoothed away into the flat vacuum. Together, these twin pillars ensure a causal, continuous universe capable of sustaining permanent matter.
 
+> **Remark on Alignment with Recent Developments in Pure Number Theory:**
+> The logical architecture established in this appendix (and Appendix E)—deriving number-field $abc$/Szpiro bounds, effective Mordell bounds, and Vojta's conjecture in a unified chain from the Generalized Riemann Hypothesis (GRH) via definitions governed by field degree $d$, genus $g$, and adelic information capacity—aligns closely with recent developments in pure number theory (specifically, the December 2026 unrefereed statement announcements by Alpoge et al., linking GRH to uniform $abc$/Szpiro, effective Mordell, and Vojta conjectures via an underlying definition rooted in absolute shtuki and Stepanov-type methods). All proofs and quantitative bounds in the present work (such as $1 < N_{\text{crit}}(d,g) < \log_2 e$) remain entirely self-contained and independent of external unrefereed manuscripts.
+
 ---
 
 ## Conclusion of Part IIa
