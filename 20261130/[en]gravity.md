@@ -453,5 +453,5 @@ Thus, the microscopic suppression of states induced by fermionic parity (\(-1/2\
 41. R. Penrose, *Gravitational collapse: The role of general relativity*, Riv. Nuovo Cimento 1 (1969), 252–276.
 42. C. D. Sogge, *Propagation of singularities and maximal functions in the plane*, Invent. Math. 104 (1991), 349–376.
 43. L. Guth, H. Wang, and R. Zhang, *A sharp square function estimate for the cone in \(\mathbb{R}^3\)*, Ann. of Math. 192 (2020), 551–581.
-130. R. A. Wilson, *Octonions and the Leech lattice*, J. Algebra 322 (2009), 2186–2190.
-131. J. F. Duncan, *Super-moonshine for Conway's largest sporadic group*, Duke Math. J. 139 (2007), 255–315.
+133. R. A. Wilson, *Octonions and the Leech lattice*, J. Algebra 322 (2009), 2186–2190.
+134. J. F. Duncan, *Super-moonshine for Conway's largest sporadic group*, Duke Math. J. 139 (2007), 255–315.

@@ -217,7 +217,7 @@
 
 \[w_{\text{excited}}(p) = w_{\text{cusp}}(p) \cdot \mathcal{R}(p) = \left(1 - \frac{1}{(p-1)^2}\right) \left(\frac{p-1}{p-2}\right) = \frac{p(p-2)}{(p-1)^2} \cdot \frac{p-1}{p-2} = \frac{p}{p-1} = 1 + \frac{1}{p-1} = w_{\text{cryst}}(p)\]
 
-この恒等式は、**「仮想対の負の自己エネルギー項 \(-\frac{1}{(p-1)^2}\) が、対消滅の位相ロック（\(p \equiv q \pmod p\)）を経て、正のトポロジカル励起エネルギー \(+\frac{1}{p-1}\)（結晶状態 `weight_baseline2crystalline`）へと不連続に持ち上げられる」**ことを示している。さらに、チェビシェフの偏り（\(\Delta_{\text{Cheb}} = -4.292764 < 0\)）により反物質モード（\(p \equiv 3 \pmod 4\)）がわずかに優勢であるため、完全な相殺が起きず、対消滅の跡地（\(p \mid n\)）に非ゼロのトポロジカル位相欠陥（＝暗黒物質の質量源）が永続的に固定される。
+この恒等式は、**「仮想対の負の自己エネルギー項 \(-\frac{1}{(p-1)^2}\) が、対消滅の位相ロック（\(p \equiv q \pmod p\)）を経て、正のトポロジカル励起エネルギー \(+\frac{1}{p-1}\)（結晶状態 \(w_{\text{cryst}}\)）へと不連続に持ち上げられる」**ことを示している。さらに、チェビシェフの偏り（\(\Delta_{\text{Cheb}} = -4.292764 < 0\)）により反物質モード（\(p \equiv 3 \pmod 4\)）がわずかに優勢であるため、完全な相殺が起きず、対消滅の跡地（\(p \mid n\)）に非ゼロのトポロジカル位相欠陥（＝暗黒物質の質量源）が永続的に固定される。
 
 ---
 
@@ -453,5 +453,5 @@
 41. R. Penrose, *Gravitational collapse: The role of general relativity*, Riv. Nuovo Cimento 1 (1969), 252–276.
 42. C. D. Sogge, *Propagation of singularities and maximal functions in the plane*, Invent. Math. 104 (1991), 349–376.
 43. L. Guth, H. Wang, and R. Zhang, *A sharp square function estimate for the cone in \(\mathbb{R}^3\)*, Ann. of Math. 192 (2020), 551–581.
-130. R. A. Wilson, *Octonions and the Leech lattice*, J. Algebra 322 (2009), 2186–2190.
-131. J. F. Duncan, *Super-moonshine for Conway's largest sporadic group*, Duke Math. J. 139 (2007), 255–315.
+133. R. A. Wilson, *Octonions and the Leech lattice*, J. Algebra 322 (2009), 2186–2190.
+134. J. F. Duncan, *Super-moonshine for Conway's largest sporadic group*, Duke Math. J. 139 (2007), 255–315.

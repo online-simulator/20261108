@@ -345,10 +345,10 @@ GUTスケール（\(p_0 = 17 < 24\)）の2段縮退プラトーから現在ス�
 113. H. Wang and J. Zahl, *Volume estimates for unions of convex sets, and the Kakeya set conjecture in three dimensions*, preprint (2025), arXiv:2502.17655.
 114. G. 't Hooft, *Magnetic monopoles in unified gauge theories*, Nucl. Phys. B 79 (1974), 276–284.
 115. A. M. Polyakov, *Particle spectrum in quantum field theory*, JETP Lett. 20 (1974), 194–195.
-123. F. Hirzebruch, *Arithmetic genera and the theorem of Riemann–Roch for algebraic varieties*, Proc. Natl. Acad. Sci. U.S.A. 40 (1954), 110–114.
-124. M. F. Atiyah and I. M. Singer, *The index of elliptic operators on compact manifolds*, Bull. Amer. Math. Soc. 69 (1963), 422–433.
-125. M. F. Atiyah, *The Fine Structure Constant*, Heidelberg Laureate Forum Lecture (September 2018).
-126. P. A. M. Dirac, *The cosmological constants*, Nature 139 (1937), 323.
-127. G. Faltings, *Endlichkeitssätze für abelsche Varietäten über Zahlkörpern*, Invent. Math. 73 (1983), 349–366.
-128. E. Reyssat, *Approximation algébrique de nombres liés aux fonctions elliptiques et exponentielle*, Bull. Soc. Math. France 115 (1987), 353–370.
-129. L. Alpoge et al., Statements on GRH, uniform abc/Szpiro, effective Mordell, and Vojta conjectures via absolute shtuki and Stepanov methods, preprint (December 2026), https://alpo.ge.
+126. F. Hirzebruch, *Arithmetic genera and the theorem of Riemann–Roch for algebraic varieties*, Proc. Natl. Acad. Sci. U.S.A. 40 (1954), 110–114.
+127. M. F. Atiyah and I. M. Singer, *The index of elliptic operators on compact manifolds*, Bull. Amer. Math. Soc. 69 (1963), 422–433.
+128. M. F. Atiyah, *The Fine Structure Constant*, Heidelberg Laureate Forum Lecture (September 2018).
+129. P. A. M. Dirac, *The cosmological constants*, Nature 139 (1937), 323.
+130. G. Faltings, *Endlichkeitssätze für abelsche Varietäten über Zahlkörpern*, Invent. Math. 73 (1983), 349–366.
+131. E. Reyssat, *Approximation algébrique de nombres liés aux fonctions elliptiques et exponentielle*, Bull. Soc. Math. France 115 (1987), 353–370.
+132. L. Alpoge et al., Statements on GRH, uniform abc/Szpiro, effective Mordell, and Vojta conjectures via absolute shtuki and Stepanov methods, preprint (December 2026), https://alpo.ge.
