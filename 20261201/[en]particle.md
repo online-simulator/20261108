@@ -1,4 +1,4 @@
-# Part II: Number-Theoretic Gauge Theory, Emergence of Quantum Mechanics, and the Origin of Elementary Particle Mass Hierarchies
+# Number-Theoretic Unified Theory — Part II: Number-Theoretic Gauge Theory, Emergence of Quantum Mechanics, and the Origin of Elementary Particle Mass Hierarchies
 **— Unified Derivation of Winding Numbers \(w \in \mathbb{Z}\), Photon Masslessness, Constancy of the Speed of Light, Numerical and Analytical Proofs of the Dirac/Schrödinger Equations and Foundational Quantum Principles, the 17-Particle Standard Model Mass Spectrum, and PMNS/CKM Flavor Mixing —**
 
 **Author:** [Author Name]  

@@ -1,4 +1,4 @@
-# Unified Theory of Number-Theoretic Quantum Gravity and Cosmic Emergence
+# Number-Theoretic Unified Theory — Part I: Unified Theory of Number-Theoretic Quantum Gravity and Cosmic Emergence
 **— Derivation of 4D Rotating Spacetime, Dark Matter, Baryon Asymmetry, Microscopic Black Hole Entropy, and Physical \(P \neq NP\) Spacetime via Polignac’s Local Weights, the Bost–Connes System, and Information Geometry —**
 
 **Author:** [Author Name]  
