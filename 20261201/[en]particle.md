@@ -193,6 +193,28 @@ The chiral partitioning (\(w = w_L + w_R = 1\)) established in Section 4.1, comb
 ![Figure II-5k](img/Schrödinger_fV=0.01_V0=0_last.svg)
 > *Figure II-5: Frequency response of the periodic Schrödinger equation ($L = 100, \; N = 201, \; \Delta x = 0.5, \; k_V = 1, \; T = 10.0$) to the traveling potential $V(x,t) = k_V \cos(k_0 x + 2\pi f_V t) + V_0$. High frequencies ($|f_V| = 10, 1$) preserve symmetry via Kapitza averaging, $|f_V| = 0.1$ initiates asymmetric sawtooth drag, and the critical frequency $|f_V| = 0.01 \approx \hbar k_0^2/(2\pi m)$ triggers Landau–Bragg resonance and multi-soliton splitting. (Note: Although the initial wavefunction is unnormalized—so vertical probability densities scale with the conserved initial norm $\mathcal{N}_0 = \int_0^L |\psi(x,0)|^2 dx$, equal to $50$ for $V_0 = 0$ and $950$ for $V_0 = 3$—linearity and exact unitarity of the Schrödinger evolution guarantee that all waveform structures, symmetry-breaking transitions, and the critical resonance threshold $f_{\text{crit}}$ are mathematically identical to those of $L^2$-normalized states.)*
 
+### 4.4 Emergence of the Heisenberg Uncertainty Principle and Pauli Exclusion Principle
+
+From the emergent 4D Dirac equation, the minimum spatial localization width $h_{\text{Dirac}} = \hbar/(mc)$, and the universal half-integer invariant ($1/2$) established in Section 4.3, both **Heisenberg's Uncertainty Principle** and **Pauli's Exclusion Principle (the Spin–Statistics Theorem)** follow directly from first principles without external axiomatic postulates.
+
+#### 1. Uncertainty Principle from Adelic Fourier Duality and the Minimum Scale $h_{\text{Dirac}}$
+Within our framework, observable spatial coordinates $x$ and canonical momenta $p = \hbar k$ are linked by Fourier duality over the adelic manifold (relating spatial localization profiles to prime spectral frequencies). As demonstrated analytically and numerically in Section 4.3 (Items 3 and 6), even under arbitrarily strong scalar confinement ($k_V \to k_{V,\max}$), a relativistic fermion cannot be compressed below the reduced Compton wavelength $h_{\text{Dirac}} = \hbar/(mc)$, locking its half-width (and time-averaged centroid shift) to $\Delta x_{\min} = \frac{h_{\text{Dirac}}}{2} = \frac{\hbar}{2mc}$. Since confining a wavepacket to this scale excites a characteristic relativistic momentum spread $\Delta p = mc$, the elementary phase-space cell area is bounded strictly from below by **Heisenberg's uncertainty relation**:
+
+\[\Delta x \cdot \Delta p \;\ge\; \Delta x_{\min} \cdot (mc) = \left(\frac{\hbar}{2mc}\right)(mc) = \frac{\hbar}{2}\]
+
+Moreover, as $m \to M_{\text{Pl}}$ locks the minimum spatial width to the Planck length $\ell_p = \sqrt{\hbar G/c^3}$, this bound naturally generalizes to the quantum-gravitational Generalized Uncertainty Principle (GUP: $\Delta x \ge \frac{\hbar}{2\Delta p} + \beta_{\text{GUP}}\ell_p^2 \frac{\Delta p}{\hbar}$). The uncertainty principle is thus not merely an observational limitation, but the **geometric phase-space quantization law preventing relativistic spinor fields from collapsing into sub-$h_{\text{Dirac}}$ (or sub-Planckian) singularities**.
+
+#### 2. Pauli Exclusion Principle from Spinor Double Cover and Binary Cell Occupancy
+The emergent Dirac spinor $\Psi$ transforms under the universal double cover $\text{Spin}(1,3) \cong SL(2,\mathbb{C})$ of the Lorentz group, carrying half-integer spin ($s = 1/2$) that acquires a minus sign under a $2\pi$ spatial rotation (a single modular phase slip $w = 1$):
+
+\[\Psi \xrightarrow{\theta = 2\pi} e^{i s (2\pi)} \Psi = e^{i\pi} \Psi = -\Psi\]
+
+Because exchanging the spatial coordinates of two identical fermions ($x_1 \leftrightarrow x_2$) is topologically equivalent to a relative $\pi$ rotation (worldline braiding), the two-particle wavefunction $\Psi(x_1, x_2)$ must be strictly antisymmetric (**Spin–Statistics Theorem**):
+
+\[\Psi(x_1, x_2) = -\Psi(x_2, x_1) \quad \Longrightarrow \quad \Psi(x, x) = 0 \quad (\text{Pauli Exclusion Principle})\]
+
+This antisymmetric nodal structure directly mirrors the numerical simulations in Section 4.3 (Items 5 and 6), where wavepackets compressed inside deep scalar wells ($k_V = 5, 25, 50$) refuse to collapse onto a single point and instead split into discrete multi-soliton standing waves separated by zero-density nodes. Information-theoretically, this enforces **strict 1-bit binary occupation ($\{0, 1\}$)** per prime-channel phase-space cell below the digital quantization threshold $\log_2 e$, generating fermionic degeneracy pressure that—together with 4D exotic smooth structures (Part II, Section 1.3)—guarantees the spatial extension and permanence of matter.
+
 ---
 
 ## 5. Three-Generation Fermion Mass Hierarchy and Type-I Seesaw Mechanism
