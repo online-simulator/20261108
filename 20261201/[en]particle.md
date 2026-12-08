@@ -184,7 +184,7 @@ The chiral partitioning (\(w = w_L + w_R = 1\)) established in Section 4.1, comb
 ![Figure II-5i](img/Schrödinger_fV=-0.1_last.svg)
 ![Figure II-5j](img/Schrödinger_fV=-0.01_last.svg)
 ![Figure II-5k](img/Schrödinger_fV=0.01_V0=0_last.svg)
-> *Figure II-5: Frequency response of the periodic Schrödinger equation ($L = 100, \; N = 201, \; \Delta x = 0.5, \; k_V = 1, \; T = 10.0$) to the traveling potential $V(x,t) = k_V \cos(k_0 x + 2\pi f_V t) + V_0$. High frequencies ($|f_V| = 10, 1$) preserve symmetry via Kapitza averaging, $|f_V| = 0.1$ initiates asymmetric sawtooth drag, and the critical frequency $|f_V| = 0.01 \approx \hbar k_0^2/(2\pi m)$ triggers Landau–Bragg resonance and multi-soliton splitting.*
+> *Figure II-5: Frequency response of the periodic Schrödinger equation ($L = 100, \; N = 201, \; \Delta x = 0.5, \; k_V = 1, \; T = 10.0$) to the traveling potential $V(x,t) = k_V \cos(k_0 x + 2\pi f_V t) + V_0$. High frequencies ($|f_V| = 10, 1$) preserve symmetry via Kapitza averaging, $|f_V| = 0.1$ initiates asymmetric sawtooth drag, and the critical frequency $|f_V| = 0.01 \approx \hbar k_0^2/(2\pi m)$ triggers Landau–Bragg resonance and multi-soliton splitting. (Note: Although the initial wavefunction is unnormalized—so vertical probability densities scale with the conserved initial norm $\mathcal{N}_0 = \int_0^L |\psi(x,0)|^2 dx$, equal to $50$ for $V_0 = 0$ and $950$ for $V_0 = 3$—linearity and exact unitarity of the Schrödinger evolution guarantee that all waveform structures, symmetry-breaking transitions, and the critical resonance threshold $f_{\text{crit}}$ are mathematically identical to those of $L^2$-normalized states.)*
 
 ---
 
