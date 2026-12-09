@@ -349,3 +349,27 @@
 3. **離散と連続の分離および120桁問題抑制の数学的起源（モジュラー完結 \(E_2^*\)）**：第4章および第5.4節で明確化した通り、モジュラー完結 \(E_2^*(s) = E_2(s) - \frac{3}{\pi \text{Im}(s)}\) と正則アイゼンシュタイン基底 \(E_{2, N}(s)\) の厳密有理数解 \((\alpha_2, \alpha_5, \alpha_{10}) = (-27/76, -5/19, 61/228)\) により、フラクタル状態密度（DOS）の主要項とカスプ形式の誤差項が直交分離された。この UV（離散和）と IR（連続幾何学）のモジュラー結合（UV/IR ミキシング）こそが、第III部において真の真空 \(\omega\) で裸のゼロ点エネルギーを相殺し、偽の真空鞍点に残留する微弱な負圧（\(\text{Im}(E_4') = -0.8736\)）から観測宇宙定数（120桁問題の解決）を導く数学的起源である。
 4. **偽の真空の鞍点と最急降下評価の統一**：最小いとこ素数 \((7, 3)\) から生じる半整数鞍点 \(s_{\text{saddle}} = 2.5 + i\frac{\sqrt{21}}{2}\) が、保型形式のスペクトルギャップ（\(\le 39/64\)）と極（\(1\)）の間で最急降下評価（\(\sigma_{\text{saddle}} \approx 0.7826\)）を完結させてポリニャック予想の無限性を導くとともに、第IIa部・第III部（`cosmology.md`）における偽の真空の鞍点（複合判別式 \(D = (-3)\times(-7)\times(-4) = -84\)、最適打切り \(N_{\text{opt}} = 13\)）と全桁一致する統一基準点であることが証明された。
 5. **順序付きゴールドバッハ予想の無限性証明（主定理2）と対消滅・暗黒物質析出の完結**：第6章および第7章で確立した通り、差 \(p-q\) を和 \(p+q = 2N\) へ双対変換することで、双曲線が単位円の上半円へと写像され、結晶重みスイッチによる特異級数 \(2C_{\text{GB}}(2N) \ge 2C_2 > 0\)（主要項の発散）と、モジュラー楕円点鞍点 \(\rho_{\pm} = \pm \frac{1}{2} + i\frac{\sqrt{3}}{2}\) による逆向き畳み込み和の最急降下評価（誤差項 \(|E_{\text{GB}}(2N)| = O((2N)^{0.75}) \ll M_{\text{GB}}(2N)\)）の結合により、すべての十分大きな偶数に対する順序付き分割数 \(R_2(2N) > 0\) および \(R_2(2N) \to \infty\)（**ゴールドバッハ予想の成立と無限性**）が証明された。これにより、第I部（付録A）における初期宇宙の物質・反物質対消滅チャネルの完備性、その跡地での結晶位相欠陥（暗黒物質）の析出、および再加熱期の共鳴熱化メカニズムが数論的に完結した。
+
+---
+
+## 参考文献（References for Part 0）
+
+1. C. Goldbach and L. Euler, *Correspondence on the representation of even integers as sums of two primes* (Letter from C. Goldbach to L. Euler, June 7, 1742; Reply from L. Euler, June 30, 1742), in *Correspondance Mathématique et Physique* (P. H. Fuss, ed.), St. Petersburg, 1843.
+2. A. de Polignac, *Recherches nouvelles sur les nombres premiers*, C. R. Acad. Sci. Paris 29 (1849), 397–401.
+3. F. Klein, *Über die Transformation siebenter Ordnung der elliptischen Funktionen*, Math. Ann. 14 (1878), 428–471.
+4. G. H. Hardy and J. E. Littlewood, *Some problems of 'Partitio numerorum'; I: A new solution of Waring's problem*, Nachr. Ges. Wiss. Göttingen Math.-Phys. Kl. (1920), 33–54.
+5. G. H. Hardy and J. E. Littlewood, *Some problems of 'Partitio numerorum'; III: On the expression of a number as a sum of primes*, Acta Math. 44 (1923), 1–70.
+6. I. M. Vinogradov, *Representation of an odd number as a sum of three primes*, C. R. (Dokl.) Acad. Sci. URSS 15 (1937), 169–172.
+7. A. Selberg, *On the estimation of Fourier coefficients of modular forms*, Proc. Symp. Pure Math. 8 (1965), 1–15.
+8. J. R. Chen, *On the representation of a larger even integer as the sum of a prime and the product of at most two primes*, Sci. Sinica 16 (1973), 157–176.
+9. P. Deligne, *La conjecture de Weil. I*, Publ. Math. Inst. Hautes Études Sci. 43 (1974), 273–307.
+10. H. H. Kim, *Functoriality for the exterior square of \(\mathrm{GL}_4\) and the symmetric fourth of \(\mathrm{GL}_2\)* (with Appendix 1 by D. Ramakrishnan and Appendix 2 by H. H. Kim and P. Sarnak), J. Amer. Math. Soc. 16 (2003), 139–183.
+11. J. H. Bruinier and J. Funke, *On two geometric theta lifts*, Duke Math. J. 125 (2004), 45–90.
+12. P. Michel, *The subconvexity problem for Rankin–Selberg \(L\)-functions and equidistribution of Heegner points*, Ann. of Math. 160 (2004), 185–236.
+13. F. Diamond and J. Shurman, *A First Course in Modular Forms*, Graduate Texts in Mathematics Vol. 228, Springer, 2005.
+14. D. Zagier, *Elliptic modular forms and their applications*, in *The 1-2-3 of Modular Forms*, Universitext, Springer, 2008, pp. 1–103.
+15. H. A. Helfgott, *The ternary Goldbach conjecture is true*, preprint (2013), arXiv:1312.7748.
+16. Y. Zhang, *Bounded gaps between primes*, Ann. of Math. 179 (2014), 1121–1174.
+17. D. H. J. Polymath, *Variants of the Selberg sieve, and bounded intervals containing many primes*, Res. Math. Sci. 1 (2014), 12.
+18. J. Maynard, *Small gaps between primes*, Ann. of Math. 181 (2015), 383–413.
+19. M. V. Berry, *Asymptotics, superasymptotics, hyperasymptotics...*, in *Asymptotics Beyond All Orders*, NATO ASI Series B 284, Plenum, 1991, pp. 1–14.
