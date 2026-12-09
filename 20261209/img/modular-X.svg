@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+<!-- online-simulator.github.io.7.546.765.33.206 @ Wed Dec 09 2026 20:58:50 GMT+0900 (日本標準時) @ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 -->
+<!-- plot2d("2","10","p_minus_q=round(t),p_minus_q;","10;7;absD_pq(p,q)=<2*(2/3)*p*q/(p-q),absD_pq((::5,3::7,3::11,5::11,3::13,3)[p_minus_q]);","4","ORIGIN{2.5,gray,17}TITLE{|D|*3/4=p*q/(p-q) -> |D|=2*(2/3)*p*q/(p-q)}XLABEL{p-q}YLABEL{|D|}X(10) of modular curve -> twin primes::0;X(7) of Kleinian quartic -> cousin primes;|Dmin|::3:1.5:1.5;"," "," "," ") -->
+<!-- center=true&wheel=true&drag=false&test-case=false&plot-all=true&relzooming=true&snap=true&legend=true&axis-t=false&axis-x=true&log-x=false&imag-x=false&axis-y=true&log-y=false&imag-y=false&axis-z=true&axis-v=true&config-plot=true&useMatrix=true&useStrict=false&sharedStorage=false&checkError=true&equation-list=false&config=false&isRightAssociativityBR=false&isDIVprior2OMUL=false&useComma=false&use$let=false&useMutex=false&useWorker=true&plot2d-Ver=3&decDigit=1&roundDigit-y=0&rows-y=5&roundDigit-x=0&rows-x=5&n_thread=4&canvas-background=black&grid-line-width=0.5&marker-size=5&marker-line-width=0&plot-line-width=2&font-size=12&grid-x-Ni=4&grid-y-Nj=5&kx-adjust=2&marker-colors=Ver.1&legend-kx=0.25&legend-ky=0.1&canvas-globalCompositeOperationLayer=source-over&canvas-globalCompositeOperation=source-over&useComplex=-1&expDigit=-1&useFunc=0&useScopeWith=0&N=4&matSizeMax=1024&depthMax=300&oldPlot2d=false&input-z=ORIGIN{2.5,gray,17}TITLE{|D|*3/4=p*q/(p-q) -> |D|=2*(2/3)*p*q/(p-q)}XLABEL{p-q}YLABEL{|D|}X(10) of modular curve -> twin primes::0;X(7) of Kleinian quartic -> cousin primes;|Dmin|::3:1.5:1.5;&last-legend=0&expDigitX=-1&expDigitY=-1&bg-color=&grid-line-color=gray -->
+<polygon fill="black" stroke="none" points="0 0 512 0 512 512 0 512"/>
+<text font-family="sans-serif" font-size="14" fill="gray" stroke="gray" transform="translate(256 14)" x="-134.6" y="0">|D|*3/4=p*q/(p-q) -&gt; |D|=2*(2/3)*p*q/(p-q)</text>
+<text font-family="sans-serif" font-size="14" fill="gray" stroke="gray" transform="translate(279.2 486.4)" x="-11.2" y="0">p-q</text>
+<text font-family="sans-serif" font-size="14" fill="gray" stroke="gray" transform="rotate(-90 25.6 232.3) translate(25.6 232.3)" x="-8.6" y="14">|D|</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="435.7" x2="93" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="89.7" y="459.7">2</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="186.1" y1="435.7" x2="186.1" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="182.8" y="459.7">4</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="279.2" y1="435.7" x2="279.2" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="275.9" y="459.7">6</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="372.3" y1="435.7" x2="372.3" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="369" y="459.7">8</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="465.4" y1="435.7" x2="465.4" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="458.7" y="459.7">10</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="435.7" x2="465.4" y2="435.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="74.4" y="441.7">4</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="354.3" x2="465.4" y2="354.3"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="74.4" y="360.3">6</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="272.9" x2="465.4" y2="272.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="74.4" y="278.9">8</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="191.6" x2="465.4" y2="191.6"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="67.7" y="197.6">10</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="110.2" x2="465.4" y2="110.2"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="67.7" y="116.2">12</text>
+<line stroke="gray" stroke-width="0.5" stroke-linecap="round" x1="93" y1="28.9" x2="465.4" y2="28.9"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="67.7" y="34.9">14</text>
+<g style="mask:url(#mask_lines_and_gradations)">
+</g>
+<g style="mask:url(#mask_lines_and_gradations)">
+<polyline fill="none" stroke="rgb(255,0,0)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="93 191.6 186.1 191.6 279.2 191.6 372.3 191.6 465.4 191.6"/>
+<line />
+<polyline fill="none" stroke="rgb(255,255,0)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="93 313.6 186.1 313.6 279.2 313.6 372.3 313.6 465.4 313.6"/>
+<line />
+<polyline fill="none" stroke="rgb(0,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="93 191.6 186.1 313.6 279.2 101.2 372.3 374.6 465.4 386.9"/>
+<line />
+</g>
+<defs><mask id="mask_lines_and_gradations"><rect x="93" y="28.8" width="373.3" height="407.8" fill="#ffffff"/></mask></defs>
+<polygon fill="none" stroke="rgb(0,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="93 195.8 89.4 189.5 96.7 189.5"/>
+<polygon fill="none" stroke="rgb(0,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="186.1 317.8 182.5 311.5 189.8 311.5"/>
+<polygon fill="none" stroke="rgb(0,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="279.2 105.4 275.6 99.1 282.9 99.1"/>
+<polygon fill="none" stroke="rgb(0,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="372.3 378.8 368.7 372.6 375.9 372.6"/>
+<polygon fill="none" stroke="rgb(0,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="465.4 391 461.8 384.8 469 384.8"/>
+<polygon fill="black" stroke="none" points="128 52.7 373 52.7 373 64.7 128 64.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="164" y="64.7">X(10) of modular curve -&gt; twin primes</text>
+<line stroke="rgb(255,0,0)" stroke-width="2" stroke-linecap="round" x1="128" y1="58.7" x2="152" y2="58.7"/>
+<polygon fill="black" stroke="none" points="128 67.7 384.9 67.7 384.9 79.7 128 79.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="164" y="79.7">X(7) of Kleinian quartic -&gt; cousin primes</text>
+<line stroke="rgb(255,255,0)" stroke-width="2" stroke-linecap="round" x1="128" y1="73.7" x2="152" y2="73.7"/>
+<polygon fill="black" stroke="none" points="128 82.7 200.4 82.7 200.4 94.7 128 94.7"/>
+<text font-family="sans-serif" font-size="12" fill="gray" stroke="gray" x="164" y="94.7">|Dmin|</text>
+<line stroke="rgb(0,255,0)" stroke-width="1.5" stroke-linecap="round" x1="128" y1="88.7" x2="152" y2="88.7"/>
+<polygon fill="none" stroke="rgb(0,255,0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="140 92.8 136.3 86.6 143.6 86.6"/>
+</svg>

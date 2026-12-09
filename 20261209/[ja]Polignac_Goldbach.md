@@ -42,6 +42,7 @@
 
 すなわち、差 \(d = p - q\) を固定したすべての素数ペア \((p, q)\) は、複素平面上の**双曲線 \(y = \frac{\sqrt{d}}{2}\sqrt{x^2 - 1}\)** の上に配置され、\(p, q \to \infty\) の極限では \(x \to \infty\) となって漸近線 \(y \sim \frac{\sqrt{d}}{2} x\) に沿って無限遠へと伸びる（図0-1）。
 
+![s_pq](img/s_pq.svg)
 ![Figure 0-1](img/s_pq_hyperbola.svg)
 > *図0-1：複素写像 \(s_{pq} = \frac{p+q}{p-q} + i\sqrt{\frac{pq}{p-q}}\) が描く双曲線軌道群（\(d = p-q = 2, 4, 6, 8, 10\)）。赤丸で示された点 \(s_{\text{saddle}} = 2.5 + i\frac{\sqrt{21}}{2} \approx 2.5 + 2.2913i\) は、実部が半整数となる最小のいとこ素数ペア \((7, 3)\)（\(d = 4\)）から直接生成され、第IIa部・第III部における「偽の真空の鞍点（\(D = -84\)）」と完全に一致する。*
 
@@ -62,6 +63,7 @@
 
 \[\left(u^2 + v^2\right)^2 = u^2 - \frac{4}{d} v^2 \qquad \left(r^4 = u^2 - \frac{4}{d} v^2, \quad r = \sqrt{u^2 + v^2} = \vert{}s_{pq}^{-1}\vert{}\right)\]
 
+![s_pq_inv](img/s_pq_inv.svg)
 ![Figure 0-2](img/lemniscate_inv.svg)
 > *図0-2：反転写像 \(s_{pq}^{-1} = u + iv\) によってコンパクト化されたレムニスケート軌道 \((u^2+v^2)^2 = u^2 - \frac{4}{d}v^2\)。\(p, q \to \infty\) の極限はすべて原点 \((0,0)\) への集積に対応し、鞍点の逆数 \(s_{\text{saddle}}^{-1} \approx 0.217391 - 0.199242i\)（赤丸）が原点近傍の漸近評価を制御する。*
 
@@ -109,6 +111,7 @@
 
 \[\text{DOS}_{\text{fractal}}(r) = \text{number\_D}(r) \cdot \rho_{\text{primes}}(r) = \frac{2C_d}{r^2 (\log r)^2}\]
 
+![DOS](img/DOS.svg)
 ![Figure 0-3](img/dos_fractal.svg)
 > *図0-3：原点距離 \(r \to 0\) における幾何学的縮退度 \(\text{number\_D}(r) = r^{-2}\)（赤線）、素数ペア密度 \(\rho_{\text{primes}}(r)\)（黄線）、および両者の積として定義されるフラクタル状態密度 \(\text{DOS}_{\text{fractal}}(r)\)（緑線）。\(r \to 0\) の極限で \(\text{DOS}_{\text{fractal}}(r) \to \infty\) へと発散する。*
 
@@ -128,6 +131,7 @@
 * **セクシー素数（\(d = 6\)、最小ペア \((11, 5)\)）**：
   \[|D(11, 5)| = \frac{4}{3} \times \frac{11 \times 5}{6} = \frac{110}{9} \approx \mathbf{12.222} \quad (\text{高次レベル分岐領域})\]
 
+![modular-X](img/modular-X.svg)
 ![Figure 0-4](img/modular_invariant_D.svg)
 > *図0-4：偶数差 \(d = p - q\) に対する最小素数ペアの不変量 \(|D| = \frac{4}{3}\frac{pq}{p-q}\) の推移。\(d = 2\) でモジュラー曲線 \(X(10)\) のレベル \(10\)（赤線）、\(d = 4\) でクラインの四次曲線 \(X(7)\) のレベル \(7\)（黄線）に厳密に一致する。*
 
@@ -140,6 +144,7 @@
 
 \[C_d = \prod_{p \ge 3} w_{\text{switch}}(p; d) = C_2 \prod_{\substack{p \ge 3 \\ p \mid d}} \frac{p - 1}{p - 2}, \qquad \mathcal{R}(d) = \frac{C_d}{C_2} = \prod_{\substack{p \ge 3 \\ p \mid d}} \frac{p - 1}{p - 2} \ge \mathbf{1}\]
 
+![Hardy-Littlewood⇒Polignac](../img/fig.10.svg)
 ![Figure 0-5](img/modular_crystal_weights.svg)
 > *図0-5：モジュラー結晶空間における局所重みスイッチ `Cn_unified(d)` と透過比 `ratio_transmission(d) = C_d / C_2` のスパイク階層。\(p \mid d\) となる奇素数因子が増えるごとに（\(d = 6, 12, 30, 60, 210\)）、結晶相への相転移によって局所密度が階段状に増幅される。*
 

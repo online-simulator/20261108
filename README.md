@@ -39,3 +39,7 @@
 [[ja]cosmology.md](20261203/[ja]cosmology.md)
 [[en]review.md](20261203/[en]review.md)
 [[ja]review.md](20261203/[ja]review.md)
+
+## 2026/12/09\~10
+[[ja]Polignac_Goldbach](20261209/[ja]Polignac_Goldbach.md)
+[[ja]index](20261209/[ja]index.md)
