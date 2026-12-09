@@ -291,14 +291,15 @@
 
 ### 6.3 ポリニャック予想とゴールドバッハ予想の完全双対対応表
 
-| 比較項目 | ポリニャック予想（差の理論） | ゴールドバッハ予想（和の理論・順序付き） |
+| 比較項目 | ポリニャック予想（差の理論：主定理1） | ゴールドバッハ予想（和の理論・順序付き：主定理2） |
 | :--- | :--- | :--- |
 | **基本拘束条件** | 差 \(d = p - q \in 2\mathbb{N}\) を固定（\(p, q \to \infty\)） | 和 \(2N = p + q\) を固定（\(N \to \infty\)） |
 | **複素パラメータ \(s_{pq}\)** | \(s_{pq}^{\text{Pol}} = \dfrac{p+q}{p-q} + i\sqrt{\dfrac{pq}{p-q}}\) | \(\tilde{s}_{pq}^{\text{GB}} = \dfrac{p-q}{2N} + i\dfrac{2\sqrt{pq}}{2N}\) |
 | **幾何学的軌道** | **双曲線** \(x^2 - \frac{4}{d}y^2 = 1\)（反転写像 \(s_{pq}^{-1}\) で原点へコンパクト化） | **単位円の上半円** \(X^2 + Y^2 = 1, \; Y > 0\)（最初からコンパクト） |
 | **ユニバーサル鞍点** | 最小いとこ素数 \((7, 3)\) 基底：<br>\(s_{\text{saddle}} = 2.5 + i\dfrac{\sqrt{21}}{2} \approx 2.5 + 2.291288i\) | モジュラー楕円点（1の原始6乗根）：<br>\(\rho_{\pm} = \pm \dfrac{1}{2} + i\dfrac{\sqrt{3}}{2} = e^{i\pi/3}, \; e^{2\pi i/3}\) |
 | **特異級数（結晶重み）** | \(2C_d = 2C_2 \displaystyle\prod_{p \mid d,\, p \ge 3} \frac{p-1}{p-2} \ge 2C_2\) | \(2C_{\text{GB}}(2N) = 2C_2 \displaystyle\prod_{p \mid N,\, p \ge 3} \frac{p-1}{p-2} \ge 2C_2\) |
-| **スペクトル誤差評価** | シフト畳み込み和 \(\sum \lambda_f(n)\lambda_f(n+d)\)（\(\sigma_{\text{saddle}} \approx 0.7826\)） | 逆向き畳み込み和 \(\sum \lambda_f(n)\lambda_f(2N-n)\)（楕円点停留評価） |
+| **スペクトル誤差評価とバウンド** | シフト畳み込み和 \(\sum \lambda_f(n)\lambda_f(n+d)\)<br>誤差上限：\(|E_d(R)| = O_d\big(R^{-\sigma_{\text{saddle}}}\big)\)（\(\sigma_{\text{saddle}} = \frac{36}{46} \approx 0.7826\)） | 逆向き畳み込み和 \(\sum \lambda_f(n)\lambda_f(2N-n)\)<br>誤差上限：\(|E_{\text{GB}}(2N)| = O\big((2N)^{0.75}\big)\)（図0-10で実証） |
+| **無限性の帰結** | \(\lim_{R \to 0} \frac{|E_d(R)|}{M_d(R)} = 0 \implies\) 任意の偶数差 \(d\) で素数ペアが無限個存在 | \(\lim_{N \to \infty} \frac{|E_{\text{GB}}(2N)|}{M_{\text{GB}}(2N)} = 0 \implies\) すべての十分大きな偶数で \(R_2(2N) > 0\) かつ \(R_2(2N) \to \infty\) |
 | **全3部作での物理的役割** | **第I部 `gravity.md`**：ER=EPR橋の連結性（\(\mathcal{R}(d) \ge 1\)）と時空曲率の源泉<br>**第IIa部・第III部**：偽の真空の鞍点 \(D = -84\) | **第I部 付録A**：初期宇宙の物質・反物質対消滅（\(p + q \to 2N\) 放射転換）とトポロジカル位相欠陥の析出 |
 
 ---
