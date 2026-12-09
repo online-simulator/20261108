@@ -1,0 +1,118 @@
+# Number-Theoretic Unified Theory (Part 0 to Part III + Appendices A–G): Master Table of Contents & Cross-Reference Index
+
+This document provides a comprehensive index of the complete treatise deriving quantum gravity, the Standard Model of particle physics, and macroscopic cosmology from pure number theory and information geometry (**Part 0, Part I, Part II, Part IIa, and Part III**), detailing chapter outlines, primary mathematical invariants, and inter-part logical dependencies.
+
+---
+
+## 1. Overall Architecture & Role of Each Part
+
+| Part | Title & Core Theme | Foundational Mathematical & Physical Role |
+| :--- | :--- | :--- |
+| **Part 0**<br>Number-Theoretic Foundations | Unified Proof Construction of the Twin Prime, Polignac, and Goldbach Conjectures via Complex Lemniscate Maps, Modular Crystal Space, and False-Vacuum Saddle Points | Establishes the infinitude of prime pairs (\(\mathcal{R}(d) \ge 1\) and Goldbach \(R_2(2N) \to \infty\)), orthogonal separation of discrete/continuous sectors via \(E_2^*(s)\), and the universal saddle \(s_{\text{saddle}}(7,3)\). |
+| **Part I**<br>Quantum Gravity & Cosmic Emergence | Unified Theory of Number-Theoretic Quantum Gravity and Cosmic Emergence | Derives Einstein’s equations from the Fisher information metric, \(\text{AdS}_2\) wormholes (ER=EPR), dark matter, baryogenesis, black hole entropy, and Physical \(P \neq NP\) spacetime via the \(336 \cdot 2\pi\) entanglement capacity limit. |
+| **Part II**<br>Standard Model & Quantum Foundations | Emergence of Number-Theoretic Gauge Theory, Quantum Mechanics, and the Origin of Particle Mass Hierarchies | Derives photon masslessness and constancy of \(c\) from winding numbers \(w \in \mathbb{Z}\), the Dirac/Schrödinger equations, Heisenberg Uncertainty, Pauli Exclusion, wavepacket self-focusing, all 17 particle masses, and PMNS/CKM mixing matrices. |
+| **Part IIa**<br>Index Theory, Hierarchy, & GRH | Zagier Windmill Geometry, Index-Theoretic Locking of \(\alpha^{-1}\) and GRH, the Hierarchy Problem, and Equivalence of Information-Geometric Causality and GRH | Fixes \(\alpha^{-1}(0) = 137.0361\) via \(p=137\) and Todd-class fiber integration (\(\int \text{Td} = 24\)), resolves the GUT monopole problem via \(g=n=3\) splitting, derives the 30-order mass hierarchy, Yang–Mills mass gap, and the GRH Equivalence Theorem. |
+| **Part III**<br>Macroscopic Cosmology & Synthesis | Integration of Macroscopic Cosmology, the 120-Order Problem, Modular de Sitter Dynamics, and AdS/dS T-Duality | Resolves the 120-order problem via non-holomorphic \(E_4'\) UV/IR mixing and cubic Dirac numbers, establishes half-Chern number \(\Omega = -1/2\) bounce cosmology, AdS/dS T-duality, CMB/BAO/JWST tests, and Navier–Stokes singularity regularization. |
+
+---
+
+## 2. Master Table of Contents
+
+### 【Part 0】 Number-Theoretic Foundations (Twin Prime, Polignac, & Goldbach Duality)
+* **Section 1: Introduction: Bridging Number Theory to Gravity & Cosmology**
+  * 1.1 Three Fundamental Questions Spanning Parts I–III (Source of Gravity, False-Vacuum Saddle Point, and Non-Holomorphic Term \(-\frac{3}{\pi \text{Im}(s)}\))
+* **Section 2: Complex Hyperbolic–Lemniscate Mapping of Prime Pairs and Emergence of the False-Vacuum Saddle Point**
+  * 2.1 Complex Parameter \(s_{pq}\) and Hyperbolic Trajectories (Figure 0-1)
+  * 2.2 First-Principles Derivation of the False-Vacuum Saddle Point \(s_{\text{saddle}} = 2.5 + i\frac{\sqrt{21}}{2}\) from Minimal Cousin Primes \((7, 3)\)
+  * 2.3 Lemniscate Compactification via the Inversion Map \(s_{pq}^{-1}\) (Figure 0-2)
+  * 2.4 Modular Inversion \(s_{pq} \leftrightarrow s_{pq}^{-1}\) and Correspondence with AdS/dS T-Duality in `cosmology.md`
+* **Section 3: Fractal Density of States (DOS) and Hierarchy of Modular Invariants \(\lvert D \rvert\)**
+  * 3.1 Divergence of the Near-Origin Fractal Density of States \(\text{DOS}_{\text{fractal}}(r)\) (Lemma 1, Figure 0-3)
+  * 3.2 Modular Invariants \(\lvert D \rvert\) of Minimal Prime Pairs and Identification of \(X(10)\) and \(X(7)\) (Figure 0-4)
+  * 3.3 Modular Crystal Weight Switch and Emergence of Gravitational Curvature (Figure 0-5)
+* **Section 4: Modular Completion \(E_2^*(s)\) and Exact Rational Construction of Holomorphic Eisenstein Bases**
+  * 4.1 Restoration of Modularity via the Non-Holomorphic Term \(-\frac{3}{\pi \text{Im}(s)}\)
+  * 4.2 Cancellation of the Non-Holomorphic Term to Construct Holomorphic Bases \(E_{2, N}(s)\)
+  * 4.2.1 Extension to Modular Completions \(E_{2, \chi}^*(s)\) Twisted by Dirichlet Characters \(\chi \pmod N\)
+  * 4.3 Exact Rational Solution \((\alpha_2, \alpha_5, \alpha_{10}) = (-27/76, -5/19, 61/228)\) at Level \(N = 10\) and Derivation of \(2C_2\) (Lemma 2, Figure 0-6)
+* **Section 5: Breaking the Parity Problem and Bounding Polignac Error Terms via Half-Integer Saddle Points**
+  * 5.1 Spectral Decomposition into Automorphic Form Spaces and Parity Breaking
+  * 5.2 Pinching Between the Spectral Gap (\(\le 39/64\)) and Main-Term Pole via the Half-Integer Saddle \(s_{\text{saddle}}(7, 3)\) (Lemma 3) & Exclusion of Landau–Siegel Zeros
+  * 5.3 Main Theorem 1: Infinitude of Twin and Polignac Prime Pairs + **Corollary 1 (Proof by Contradiction via Non-Vanishing Asymptotic Density)** (Figures 0-7 & 0-8)
+  * 5.4 Mathematical Origin of UV/IR Mixing and 120-Order Suppression (`cosmology.md`, Section 1.1) & Connection to GRH Provability
+* **Section 6: Dual Transformation to the Ordered Goldbach Conjecture and Unified Synthesis**
+  * 6.1 Geometric Dual Transformation from Hyperbola to Unit Upper Semicircle and Modular Elliptic Saddles \(\rho_{\pm} = \pm \frac{1}{2} + i\frac{\sqrt{3}}{2}\)
+  * 6.2 Agreement of the Goldbach Singular Series \(2C_{\text{GB}}(2N)\) via the Modular Crystal Weight Switch (Figure 0-9)
+  * 6.2.1 Error Bounding via Elliptic Saddles \(\rho_{\pm}\) and Main Theorem 2 (Infinitude of Goldbach Partitions, Figure 0-10)
+  * 6.3 Complete Duality Table Between the Polignac and Goldbach Conjectures
+* **Section 7: Physical Significance of the Goldbach Conjecture: Primordial Matter–Antimatter Pair Annihilation and Topological Defect Precipitation**
+  * 7.1 Completeness of Annihilation Channels
+  * 7.2 Asymmetric Annihilation on the Unit Circle and Coupling to Chebyshev’s Bias (Dark Matter Precipitation & Baryogenesis)
+  * 7.3 Primorial "\(30k\)" Resonance Peaks and Primordial Reheating
+* **Section 8: Conclusion (Conclusion of Part 0)** & **References (1–19: Goldbach–Euler, Polignac, Hardy–Littlewood, Kim–Sarnak, Harmonic Maass Forms, etc.)**
+
+### 【Part I】 Unified Theory of Number-Theoretic Quantum Gravity and Cosmic Emergence
+* **Section 1: Introduction** (Local weight excitations, ER=EPR, quantum error correction & GUE chaos, causality from prime factorization)
+* **Section 2: Number-Theoretic Foundation** (Singular series \(C_2(n)\), topological partitioning \(1 - C_2 \approx 1/3\))
+* **Section 3: Emergence of 2D \(\text{AdS}_2\) Spacetime and ER=EPR via Information Geometry** (Fisher metric, Ricci scalar, Euclidean periodicity \(\kappa_H = 2\pi T_H\))
+* **Section 4: Nature of Dark Matter and Cosmic Thermal History** (Topological defect excitations, KS entropy equilibrium \(h_{\text{KS}} \approx \alpha_{\text{vac}}\), freeze-out \(T_{\text{mod}}^* \approx 105.2\), flat galaxy rotation curves & core-cusp resolution)
+* **Section 5: Baryon Asymmetry and Chebyshev’s Bias** (CP-violation factor \(\mathcal{A}_{\text{CP}}\), derivation of \(\eta_B \approx 7.93 \times 10^{-10}\) in strong washout)
+* **Section 6: Extension to 4D Spacetime: QNM Analysis of Schwarzschild & Kerr Black Holes** (Regge–Wheeler equation, Motl–Neitzke \(\ln 3\) asymptotics, spin emergence from off-diagonal \(g_{n\gamma}\) & Weak Cosmic Censorship)
+* **Section 7: Conclusion (Conclusion of Part I)**
+* **Appendices A–F**:
+  * Appendix A: Algebraic lift of local weights via pair annihilation (cuspidal vacuum \(\to\) crystalline excitation identity)
+  * Appendix B: Number-theoretic derivation of the 1-loop black hole quantum correction \(106/45\)
+  * Appendix C: Hawking radiation, leading Bekenstein–Hawking area law \(A/(4G)\), and Page curve
+  * Appendix D: Skewes’ number, Chebyshev macro-attractor, and Dirac’s large number (\(X_{\text{Cheb}}^* \sim 10^{39}\))
+  * Appendix E: Inflationary entanglement capacity ceiling (\(336 \cdot 2\pi\)) and emergence of Physical \(P \neq NP\) spacetime
+  * Appendix F: Ramanujan \(\tau\)-function (\(\eta^{24}\) and Klein–Macbeath bridge \(E_8 \to \Lambda_{24}\)) and Sato–Tate invariant \(S_{\text{base}} = -1/2\)
+
+### 【Part II】 Emergence of Number-Theoretic Gauge Theory, Quantum Mechanics, and Origin of Particle Mass Hierarchies
+* **Section 1: Topological Phase Slips and Manifold Winding Numbers \(w \in \mathbb{Z}\)** (\(U(1)\) fundamental group, permanence of matter via 4D exotic smooth structures \(S^4_{\text{exotic}}\) and 2-knots)
+* **Section 2: Symmetry of the Baseline Vacuum and Exact Masslessness of the Photon (\(m_\gamma = 0\))**
+* **Section 3: Information-Geometric Null Geodesics and the Constancy of the Speed of Light** (Lieb–Robinson bound, compatibility with ER=EPR No-Communication Theorem)
+* **Section 4: Topological Higgs Mechanism and Emergence of Foundational Quantum Principles**
+  * 4.1 Chiral partitioning of winding numbers \(w\) and electroweak symmetry breaking
+  * 4.2 Weinberg angle (\(\sin^2\theta_W = C_2(1-C_2)\)) and \(W, Z, H\) boson masses
+  * 4.3 Derivation of the **4D Dirac and Schrödinger equations** from chiral oscillations & high-resolution numerical verification (Zitterbewegung, dynamic localization, four-soliton splitting, \(k_V^{1/4}\) saturation, Kapitza–Landau–Bragg resonance)
+  * 4.4 Derivation of **Heisenberg’s Uncertainty Principle** (minimum width \(h_{\text{Dirac}}\)) and **Pauli’s Exclusion Principle** (spinor double cover)
+* **Section 5: Three-Generation Fermion Mass Hierarchy and Type-I Seesaw Mechanism** ($N_{\text{gen}} = 3$ via Atiyah–Singer Index Theorem, modular partition function for all 17 particle masses)
+* **Section 6: Klein Quartic Symmetry $PSL(2,7) \supset S_4$ and Derivation of the Neutrino PMNS Matrix**
+* **Section 7: Fritzsch-Type Quark Mass Matrices, CKM Mixing Matrix, and Cabibbo Angle**
+* **Section 8: Conclusion of Part II**
+
+### 【Part IIa】 Zagier Windmill Geometry, Index Theory, Hierarchy Problem, and GRH Equivalence
+* **Section 9: Zagier Windmill Geometry and First-Principles Derivation of Gauge Couplings, 17 Particles, and Dimensional Reduction**
+  * 9.1 Windmill partitioning $p = x^2 + 4yz$ of Pythagorean primes ($p \equiv 1 \pmod 4$) and luminous/dark sector selection
+  * 9.2 Aspect-ratio phase transition ($p > 120.22 \implies p = 137$) and locking of $\alpha^{-1}$ and GRH via **Todd-class fiber integration ($\int_{\text{fiber}} \text{Td} = 24$) & Index Theorem**
+  * 9.3 Electroweak couplings ($\alpha_{\text{em}}, \alpha_W, \alpha_s$), **three-way GUT splitting** at $g = n = 3$ ($\alpha_{\text{GUT}}^{-1} \approx 24$), and **resolution of the GUT magnetic monopole problem**
+  * 9.4 Derivation of all 17 elementary particles from 27 states of $p = 137$ and dual $11 \leftrightarrow 7$ dimensional reduction oscillation
+  * 9.5 Two-square decomposition $137 = 4^2 + 11^2$ and vacuum structure of the Eisenstein potential $V_4(s)$
+  * 9.6 Dual derivation of $\alpha_{\text{em}}^{-1}(0) = 137.0361$ via modular saddle potential $V_4(s_{\text{saddle}})$ and standard QED RG running
+  * 9.7 Optimal truncation of Ramanujan–Serre derivative $E_4'$ ($N_{\text{opt}} = 13, \, D = -84$) and non-perturbative Heegner bound ($D = -163$)
+* **Section 10: Resolution of the Gauge Hierarchy Problem and Mass Scales from Dirac’s Large Number** (Planck-to-proton ratio $1.3011 \times 10^{19}$, full 30-order mass hierarchy, time-invariance of $G$)
+* **Section 11: Fractional Quark Charge Quantization, Color Confinement, Nucleon Stability, and Yang–Mills Mass Gap** ($\mathbb{Z}_3$ center symmetry, proton stability, glueball mass gap $\Delta_{\text{YM}} \approx 1.56\text{ GeV}$)
+* **Appendix G: Duality Between Multi-Mesh Error Cancellation and Optimal Truncation, and Equivalence of Information-Geometric Causality and GRH** ($GL_n$ phase diagram $d_{\text{crit}} \approx 2.045$, Catalan pair $(2,3)$ bound $q_{\text{eff}} \le q_{\text{Shannon}}$, critical conductor $1 < N_{\text{crit}} < \log_2 e$, GRH Equivalence Theorem)
+
+### 【Part III】 Macroscopic Cosmology, 120-Order Problem, Modular de Sitter Dynamics, & AdS/dS T-Duality
+* **Section 1: Resolution of the 120-Order Problem: Non-Holomorphic $E_4'$ UV/IR Mixing and Holographic ZPE Renormalization** (Cancellation via $E_4(\omega)=0$, $\text{Im}(E_4'(s_{\text{saddle}})) = -0.8736$, Lambert-$W$ branch ratio, cubic Dirac scaling $(X_{\text{Cheb}}^*)^3 \sim 10^{121}$)
+* **Section 2: Half-Chern Number $\Omega = -1/2$ and Modular de Sitter Bounce Dynamics** (Parity-breaking plateau, Leech-lattice potential $V(X)$, dynamic dark energy $w_0 = -0.9537, w_a = -0.0463$, Hubble tension relief, cosmic rotation $\omega_0/H_0 \approx 2.99 \times 10^{-11}$ & chiral galaxy spin asymmetry)
+* **Section 3: T-Duality Between AdS Black Holes and de Sitter Universe, Beal Conjecture, and Universal $-1/2$ Invariant** (Scale-factor inversion $a \leftrightarrow 1/a$, Beal critical genus $g_{\text{crit}} = 5$, black hole cosmology yielding ~15% younger universe & JWST Little Red Dots)
+* **Section 4: Observational Cosmological Tests and Singularity Regularization via Self-Similar Quantum Superfluidity** (Single-cycle density evolution, primordial gravitational waves $r_{\text{obs}} \approx 0.00080$, cosmic birefringence $\beta_{\text{obs}} \approx 0.273^\circ$, CMB temperature $2.7259\text{ K}$, $n_s = 0.96586$, BAO peaks, Big Ring/Giant Arc, and Navier–Stokes blow-up regularization via phase-slip conservation and positive-characteristic $\mathbb{F}_p$ resolution)
+* **Conclusion (Conclusion of Part III & Trilogy Summary)** & **Complete Bibliography (References 1–134)**
+
+---
+
+## 3. Cross-Reference Index of Major Invariants & Concepts
+
+| Mathematical / Physical Invariant or Concept | Origin & Definition (Foundation) | Physical Application & Consequences |
+| :--- | :--- | :--- |
+| **Twin Prime Constant $C_2 \approx 0.660162$ & Crystal Weight $\mathcal{R}(d) \ge 1$** | **Part 0**, Secs. 3.3 & 4.3 (derived from rational level-10 Eisenstein basis) | **Part I**, Secs. 2–3 (vacuum partitioning $1-C_2 \approx 1/3$ & $\text{AdS}_2$ gravity emergence)<br>**Part II**, Secs. 4–7 (Weinberg angle $\sin^2\theta_W = C_2(1-C_2)$, 17 particle masses, PMNS/CKM mixing) |
+| **Complex Inversion $s_{pq} \leftrightarrow s_{pq}^{-1}$ (Hyperbola $\leftrightarrow$ Lemniscate)** | **Part 0**, Secs. 2.1, 2.3, & 2.4 | **Part III**, Sec. 3.1 (**AdS/dS T-Duality** $a \leftrightarrow 1/a$ linking AdS black hole interiors $a \to 0$ to expanding de Sitter space $a \to \infty$) |
+| **Modular Completion $E_2^*(s) = E_2(s) - \frac{3}{\pi \text{Im}(s)}$** | **Part 0**, Secs. 4.1–4.2 & 5.4 (separation of continuous DOS and discrete divisor sums) | **Part IIa**, Sec. 9.7 (construction of Ramanujan–Serre derivative $E_4'$)<br>**Part III**, Sec. 1.1 (**UV/IR mixing** cancelling bare zero-point energy and resolving the 120-order problem) |
+| **Half-Integer Saddle $s_{\text{saddle}}(7,3) = 2.5 + i\frac{\sqrt{21}}{2}$** | **Part 0**, Secs. 2.2 & 5.2 (generated by minimal cousin primes $(7,3)$ to bound Polignac errors) | **Part IIa**, Secs. 9.5–9.7 (composite CM discriminant $D = -84$, optimal truncation $N_{\text{opt}} = 13$, QED RG anchor)<br>**Part III**, Secs. 1.1 & 2.2 (false-vacuum saddle, negative pressure $\text{Im}(E_4') = -0.8736$, evolving dark energy $w_0, w_a$, & Hubble tension relief) |
+| **Ordered Goldbach Duality & Main Theorem 2 (Unit Circle & Elliptic Saddles $\rho_{\pm}$)** | **Part 0**, Sec. 6 (Sec. 6.2.1: error bound $O((2N)^{0.75})$ & Fig. 0-10) & Sec. 7 (upper-semicircle compactification & $30k$ peaks) | **Part I**, Secs. 4–5 & App. A (completeness of primordial pair-annihilation channels, crystalline dark matter defect precipitation, & resonant reheating) |
+| **Universal Half-Integer Invariant $\pm 1/2$** | **Part 0**, Secs. 2.2 & 6.1 (half-integer real parts $2.5, \pm 0.5$)<br>**Part I**, Secs. 1, 5, & App. F | **Part I**: critical line $\text{Re}(\rho)=1/2$, Chebyshev bias $-1/2$, Sato–Tate invariant $S_{\text{base}} = -1/2$<br>**Part II**, Secs. 4.4 & 5 (fermion zero-point shift $+h_{\text{Dirac}}/2$, neutrino winding $w=1/2$)<br>**Part III**, Sec. 2.1 (de Sitter half-Chern number $\Omega = -1/2$) |
+| **Klein Quartic ($\lvert PSL(2,7) \rvert = 168$) & Leech Lattice ($\dim \Lambda_{24} = 24$)** | **Part 0**, Sec. 3.2 (minimal cousin invariant $\lvert D \rvert = 7 \to X(7)$)<br>**Part I**, Apps. E & F ($E_8 \to \Lambda_{24}$ bridge) | **Part I**, App. E (entanglement capacity ceiling $336 \cdot 2\pi$ & end of inflation $d_{\text{end}} = 15.0$)<br>**Part II**, Sec. 6 (PMNS large mixing angles via $PSL(2,7) \supset S_4$)<br>**Part IIa**, Secs. 9.2–9.3 ($\alpha^{-1}(0) = 168 - 24 - 7 = 137$, Todd-class fiber integral $24$, GUT three-way splitting $\alpha_{\text{GUT}}^{-1} = 24$) |
+| **Dirac Large Number $X_{\text{Cheb}}^* = \exp(\sqrt{2\pi}\gamma_{1,\chi_4}^2) \sim 10^{39}$** | **Part I**, App. D (Gaussian period action integral of first Dirichlet zero $\gamma_{1,\chi_4}$) | **Part IIa**, Sec. 10.1 (Planck-to-proton ratio $\sqrt{X_{\text{Cheb}}^*}/\alpha_{\text{vac}} = 1.3011 \times 10^{19}$ & 30-order hierarchy)<br>**Part III**, Secs. 1.3 & 2.3 (cubic law $(X_{\text{Cheb}}^*)^3 \sim 10^{121}$ solving 120-order problem, cosmic rotation $\omega_0/H_0$) |
+| **4D Exotic Smooth Structures ($S^4_{\text{exotic}}$ & 2-Knots)** | **Part II**, Sec. 1.3 (disproof of Smooth 4D Poincaré Conjecture)<br>**Part IIa**, Sec. 9.4 ($D=4$ freeze-out via $11 \leftrightarrow 7$ reduction) | **Part IIa**, Secs. 9.3.2 & 11.4 (transmutation of GUT magnetic monopoles, existence of Yang–Mills mass gap)<br>**Part III**, Secs. 3.3 & 4.3 ("spacetime DNA" inheritance across bounces, Navier–Stokes regularization via phase-slip conservation) |
