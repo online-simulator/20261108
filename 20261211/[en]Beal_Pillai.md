@@ -188,7 +188,20 @@ $$\ln h_{\mathrm{opt}}(g, k) = \ln(168 + 2\pi) + \frac{8\pi}{K_{\mathrm{noise}}(
 ---
 
 ## 5. Conclusion
-In this work, we have established a unified, parameter-free quantitative framework for the ABC, Szpiro, effective Mordell, Beal, and Pillai conjectures grounded solely in pure first-principles constants ($\pi, e, \ln 2, \ln 3, 168$) and the topological locking mechanism of the half-Chern number $-1/2$. Through cross-family benchmarks spanning the ABC@home dataset ($\approx 23.83$ million triples), higher-degree number fields ($d=2, 3$), genus-$2$ hyperelliptic curves, cuspless Shimura curves ($D_B = 6, 10, 14, 15$), and Fermat curves ($n = 3 \dots 11$), we demonstrated that this formulation provides universal predictive bounds rather than post-hoc curve fitting.
+
+In this work, we have established a unified, parameter-free quantitative framework for the ABC, Szpiro, effective Mordell, Beal, and Pillai conjectures grounded solely in pure first-principles constants ($\pi, e, \ln 2, \ln 3, 168$) and the topological locking mechanism of the half-Chern number $-1/2$. Table 7 summarizes the governing first-principles equations and critical thresholds across all target conjectures and curve families.
+
+#### Table 7: Summary of Governing First-Principles Formulas and Critical Predictions
+
+| Conjecture / Curve Family | First-Principles Governing Formula | Critical Threshold / Prediction |
+| :--- | :--- | :--- |
+| **ABC Conjecture** | $q_{\mathrm{Shannon}}(1) = 1 + \frac{1}{\log_2 3}$ | Global ceiling **1.63093** locked at $\|3^2 - 2^3\| = 1$ |
+| **Szpiro Conjecture** | $\sigma_{\mathrm{global}}(d,g) = 1 + \frac{1}{d\log_2 3} - \frac{1}{2\sqrt{2}(2g+1)d}$ | **1.5131** ($d=1,g=1$), **1.2565** ($d=2$), **1.1710** ($d=3$) |
+| **Beal Conjecture** | $\ln h(d,g) = \ln(168 + 2\pi) + \frac{8\pi}{K(d,g)}$ | Crosses below modular bound $\ln(573)$ at $g_{\mathrm{crit}} = 5 \sim 6$ |
+| **Pillai's Conjecture** | $\ln h_{\mathrm{opt}}(g,k) = \ln(168 + 2\pi) + \frac{8\pi}{K_{\mathrm{noise}}(1,g,k)} - \ln 2$ | Drops below minimal floor $\ln(4^3 k)$ at **$g_{\mathrm{crit}} = 3 \parallel 4$** ($N_{\mathrm{sol}} = 0$) |
+| **Fermat Curves** | $g_n = \frac{(n-1)(n-2)}{2}, \quad n \ge 5 \implies g_n \ge 6$ | Rapid convergence toward Klein floor $\ln(168 + 2\pi) \approx 5.1607$ |
+
+Through cross-family benchmarks spanning the ABC@home dataset ($\approx 23.83$ million triples), higher-degree number fields ($d=2, 3$), genus-$2$ hyperelliptic curves, cuspless Shimura curves ($D_B = 6, 10, 14, 15$), and Fermat curves ($n = 3 \dots 11$), we demonstrated that this formulation provides universal predictive bounds rather than post-hoc curve fitting.
 
 ---
 
