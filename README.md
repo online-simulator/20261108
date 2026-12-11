@@ -45,3 +45,6 @@
 [[ja]Polignac_Goldbach](20261209/[ja]Polignac_Goldbach.md)
 [[en]index](20261209/[en]index.md)
 [[ja]index](20261209/[ja]index.md)
+
+## 2026/12/11
+[[ja]Beal_Pillai](20261211/[ja]Beal_Pillai.md)
