@@ -73,6 +73,8 @@ $$k_{L,\max} = (q_{\max} - q_{\mathrm{ep}}) q_{\mathrm{ep}} = (2 - \log_2 3)\log
 
 最良近似 $(x, y)$ 上において、コンマ誤差 $|x \ln 3 - y \ln 2|$ を最小化しつつ軌道を維持する標準的なシフト配列は、増分 $\Delta a_j \in \{1, 2\}$ が最も均一に配置された**準周期クリストッフェル基底列（Christoffel word）** $a_j^{(0)} = \lfloor j y / x \rfloor$（$j = 0, 1, \dots, x-1$）として一意に定まる。
 
+![図1: アデール・チャネル直交化による定数抑制とlog2(3)平均律コンマ共鳴](img/fig1_collatz_orthogonality_comma.png)
+
 ---
 
 ## 第3章 準周期クリストッフェル列における不規則素数・$p$ 進共鳴ロック（補題 A〜E）
@@ -185,7 +187,7 @@ $$I(\log_2 3) = \log_2 3 \cdot \ln\bigl(2(\log_2 3 - 1)\bigr) - \ln\left(\frac{\
 
 *任意の正の整数 $n_0 \ge 3$ の軌道は、摂動ランク $R$ の大きさに応じて次の2つの相（二分法）のいずれかに属し、双方において非自明ループおよび無限発散が完全に封印される。*
 1. **秩序相（$R \le c_1 \ln x$）：** 定理1（不規則素数ロックおよびアデール・チャネル直交化 $C_{\mathrm{orth}} = \mathcal{O}(\ln x (\ln \ln x)^2)$）により、非自明ループおよび品質超過 $q_{\mathrm{Collatz}} > q_{\mathrm{Shannon}}(1) \approx 1.63093$ が代数的に禁止される。
-2. **無秩序相（$R > c_1 \ln x$）：** Sanov の大偏差定理および転送作用素のスペクトルギャップにより、途中ステップで $n_m < n_0$ に降下しない生存初期値のハール測度は $\mathbb{P}_{\mathrm{Haar}} \le \exp(-x \cdot I(\log_2 3) + \mathcal{O}(\ln x)) \approx 2^{-0.081704 x}$ と指数的に減衰する（付録B.3）。したがって、初期ビット長 $m_0 = \lfloor \log_2 n_0 \rfloor + 1$ に対し、臨界ステップ数 $x_{\mathrm{crit}}(m_0) = \frac{m_0 \ln 2}{I(\log_2 3)} \approx 12.2387 \, m_0$ 以内に生存状態数は $\lfloor 2^{m_0} \cdot 2^{-0.081704 x} \rfloor = 0$ となり、必ず $n_x < n_0$ へ降下する。
+2. **無秩序相（$R > c_1 \ln x$）：** Sanov の大偏差定理および転送作用素のスペクトルギャップにより、途中ステップで $n_m < n_0$ に降下しない生存初期値のハール測度は $\mathbb{P}_{\mathrm{Haar}} \le \exp(-x \cdot I(\log_2 3) + \mathcal{O}(\ln x)) \approx 2^{-0.0793186 x}$ と指数的に減衰する（付録B.3）。したがって、初期ビット長 $m_0 = \lfloor \log_2 n_0 \rfloor + 1$ に対し、臨界ステップ数 $x_{\mathrm{crit}}(m_0) = \frac{m_0 \ln 2}{I(\log_2 3)} \approx 12.6074 \, m_0$ 以内に生存状態数は $\lfloor 2^{m_0} \cdot 2^{-0.0793186 x} \rfloor = 0$ となり、必ず $n_x < n_0$ へ降下する。
 
 *以上より、すべての正の整数 $n \ge 1$ は有限回の操作で必ず自明サイクル $4 \to 2 \to 1$ へ帰着する。*
 
@@ -225,6 +227,10 @@ $$m_{\mathrm{crit}} = \left\lceil \frac{\log_2 3}{1 + \log_2 3 - (\log_2 3)^2} \
 
 表4の実測値が示す通り、$n_0 \to \infty$（$m_0 \to \infty$）の高導手極限においては有限サイズ補正項 $1/m_0 \to 0$ となるため、秩序相の漸近包絡線は厳密に $\log_2 3 < q_{\mathrm{Shannon}}(1)$ の内側へ収束し、持続的な品質超過や発散は完全に封印される。
 
+![図2: 極値ビット列における過渡ピークの1/m0減衰曲線と2^20近傍スパイク](img/fig2_collatz_transient_decay.png)
+
+![quality](img/quality.svg)
+
 ### 5.4 整数全体 $\mathbb{Z}$ への拡張：$3n-1$ 写像の完全封印（系1）
 負の整数 $-n$ に対する $3(-n)+1 = -(3n-1)$ の同型性により、コラッツ予想の整数全体 $\mathbb{Z} \setminus \{0\}$ への拡張は、符号パラメータ $\sigma \in \{+1, -1\}$ を導入した一般化シラキュース方程式
 
@@ -257,6 +263,8 @@ $$I(\log_2 M) = \ln\left(\frac{2}{\log_2 M}\right) + (\log_2 M - 1)\ln\left(2\le
 | **$9n+1$** | **3.1699250** | **$+1.1699250$** | **0.2210818** | **発散継続**（超膨張領域） | **発散継続**（超膨張領域） | **超発散相** |
 
 表5の通り、$M=3$ と $M=5$ の間に存在する情報理論的相転移（$\log_2 M = 2$）は、`Beal_Pillai.md` における種数 $g_{\mathrm{crit}} = 5 \sim 6$ のモジュラー境界交差と双対な臨界構造を形成している。
+
+![図3: KL大偏差レート関数と一般化写像Mn+1の収束・発散相転移](img/fig3_collatz_kl_phase_transition.png)
 
 ---
 
@@ -300,7 +308,7 @@ $R > c_1 \ln x$ の領域では、増分列 $\{\Delta a_j\}$ は準周期性を�
 
 $$\mathbb{P}_{\mathrm{Haar}} \;\le\; \exp\bigl(-x \cdot I(\log_2 3) + \mathcal{O}(\ln x)\bigr) \approx 2^{-0.0793186 x}, \qquad x_{\mathrm{crit}}(m_0) = \frac{m_0 \ln 2}{I(\log_2 3)} \approx 12.6074 \, m_0$$
 
-で抑えられる。初期ビット長 $m_0 = \lfloor \log_2 n_0 \rfloor + 1$ に対して離散状態数は $2^{m_0}$ 個のみであるため、$x > \frac{m_0 \ln 2}{I(\log_2 3)} \approx 12.2387 \, m_0$ で生存軌道数の上界が $1$ 未満（すなわち厳密に $0$）となり、すべての軌道が有限ステップで $n_x < n_0$ へ降下する。$\blacksquare$
+で抑えられる。初期ビット長 $m_0 = \lfloor \log_2 n_0 \rfloor + 1$ に対して離散状態数は $2^{m_0}$ 個のみであるため、$x > \frac{m_0 \ln 2}{I(\log_2 3)} \approx 12.6074 \, m_0$ で生存軌道数の上界が $1$ 未満（すなわち厳密に $0$）となり、すべての軌道が有限ステップで $n_x < n_0$ へ降下する。$\blacksquare$
 
 ---
 
