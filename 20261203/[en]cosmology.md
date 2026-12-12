@@ -131,6 +131,8 @@ Furthermore, runaway multiverse branching is prevented by the genus geometry of 
 ![Figure III-6](img/Beal.svg)
 > *Figure III-6: Diophantine height upper bound \(\ln h(g)\) (blue curve) across genus \(g = 0 \dots 15\) compared with the Weil horizon \(\ln(209040) \approx 12.25\) and modular limits \(\ln 573, \ln 168\), showing strict closure for \(g \ge g_{\text{crit}} = 5\).*
 
+Furthermore, combining this spatial scale inversion \(a \leftrightarrow 1/a\) (**T-duality**) with the strong–weak coupling inversion \(\alpha_{\mathrm{eff}} \leftrightarrow \alpha_{\mathrm{eff}}^{-1}\) (**S-duality**) established in Part IIa (Section 9.3.3 and Figure IIa-1) forms the full **U-duality** symmetry of M/F-theory. Whereas T-duality geometrically links contracting microscopic AdS black hole interiors (\(a \to 0\)) to the expanding macroscopic de Sitter horizon (\(a \to \infty\)), S-duality bridges weakly coupled luminous matter and perturbative spacetime (\(\alpha_{\mathrm{em}}(0) \approx 1/137 \ll 1\)) with the strongly coupled Planck bounce regime (\(\alpha(M_{\mathrm{Pl}}) \to 1\)) and the superheavy atomic ceiling \(Z_{\max} = 5 + 168 = 173\) (\(\alpha_{\mathrm{eff}} \to 1\)), regularizing strong-coupling gravitational singularities at the bounce into topological phase defects (the magnetic/nonabelian dual sector).
+
 ### 3.2 Unification of the Universal Topological Invariant \(-1/2\) Across All Three Parts
 Finally, Table 2 synthesizes the universal appearance of the half-integer invariant **\(-1/2\)** across Parts I, II, and III.
 
