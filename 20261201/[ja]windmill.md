@@ -365,3 +365,4 @@ GUTスケール（\(p_0 = 17 < 24\)）の2段縮退プラトーから現在ス�
 130. G. Faltings, *Endlichkeitssätze für abelsche Varietäten über Zahlkörpern*, Invent. Math. 73 (1983), 349–366.
 131. E. Reyssat, *Approximation algébrique de nombres liés aux fonctions elliptiques et exponentielle*, Bull. Soc. Math. France 115 (1987), 353–370.
 132. L. Alpoge et al., Statements on GRH, uniform abc/Szpiro, effective Mordell, and Vojta conjectures via absolute shtuki and Stepanov methods, preprint (December 2026), https://alpo.ge.
+135. C. Montonen and D. I. Olive, *Magnetic monopoles as gauge particles?*, Phys. Lett. B **72** (1977), 117–120.
