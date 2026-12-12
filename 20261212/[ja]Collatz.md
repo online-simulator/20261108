@@ -397,5 +397,18 @@ $$\mathbb{P}_{\mathrm{Haar}} \;\le\; \exp\bigl(-x \cdot I(\log_2 3) + \mathcal{O
 3. T. Tao, *Almost all orbits of the Collatz map attain almost bounded values*, Forum Math. Pi **10** (2022), e12.
 4. E. M. Matveev, *An explicit lower bound for a homogeneous rational linear form in logarithms of algebraic numbers. II*, Izv. Math. **64** (2000), 1217–1269.
 5. L. C. Washington, *Introduction to Cyclotomic Fields*, 2nd ed., Graduate Texts in Mathematics **83**, Springer-Verlag, New York, 1997.
-6. J. Steiner, *A theorem on the syracuse problem*, in Proceedings of the 7th Manitoba Conference on Numerical Mathematics (1977), 553–559.
+6. J. Steiner, *A theorem on the syracuse problem*, in *Proceedings of the 7th Manitoba Conference on Numerical Mathematics* (1977), 553–559.
 7. P. Mihăilescu, *Primary cyclotomic units and a proof of Catalan's conjecture*, J. Reine Angew. Math. **572** (2004), 167–195.
+8. I. N. Sanov, *On the probability of large deviations of random variables*, Mat. Sb. (N.S.) **42(84)** (1957), 11–44.
+9. S. Kullback and R. A. Leibler, *On information and sufficiency*, Ann. Math. Statist. **22** (1951), 79–86.
+10. H. L. Montgomery, *The pair correlation of zeros of the zeta function*, Proc. Symp. Pure Math. **24** (1973), 181–193.
+11. F. J. Dyson, *Statistical theory of the energy levels of complex systems. I–III*, J. Math. Phys. **3** (1962), 140–175.
+12. Y. Y. Atas, E. Bogomolny, O. Giraud, and G. Roux, *Distribution of the ratio of consecutive level spacings in random matrix ensembles*, Phys. Rev. Lett. **110** (2013), 084101.
+13. R. Raz, *A parallel repetition theorem*, SIAM J. Comput. **27** (1998), 763–803.
+14. H. Yuen, *A parallel repetition theorem for all entangled games*, in *Proceedings of the 48th Annual ACM Symposium on Theory of Computing (STOC)* (2016), 774–786.
+15. R. Landauer, *Irreversibility and heat generation in the computing process*, IBM J. Res. Dev. **5** (1961), 183–191.
+16. F. Klein, *Über die Transformation siebenter Ordnung der elliptischen Funktionen*, Math. Ann. **14** (1878), 428–471.
+17. C. E. Shannon, *A mathematical theory of communication*, Bell Syst. Tech. J. **27** (1948), 379–423.
+18. H. Wang and J. Zahl, *Volume estimates for unions of convex sets, and the Kakeya set conjecture in three dimensions*, preprint (2025), arXiv:2502.17655.
+19. K. R. Matthews, *Generalized $3x + 1$ mappings: Markov chains and ergodic theory*, in *The Ultimate Challenge: The $3x+1$ Problem* (J. C. Lagarias, ed.), Amer. Math. Soc., Providence, RI, 2010, pp. 79–103.
+20. J.-B. Bost and A. Connes, *Hecke algebras, type III factors and phase transitions with spontaneous symmetry breaking in number theory*, Selecta Math. (N.S.) **1** (1995), 411–457.

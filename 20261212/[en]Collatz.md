@@ -369,6 +369,8 @@ The rigorous proof of Adelic Channel Orthogonalization invoked in Theorem 1 is d
 ### B.1 Relative Entropy (KL Divergence) and Rate Function of Admissible Shift Sequences
 For fixed odd step count $x$ and total right shifts $y$, let $\hat{\mu}_x(m) = \frac{1}{x} \#\{j \mid \Delta a_j = m\}$ denote the empirical distribution of shift increments $\Delta a_j = a_{j+1} - a_j \in \{1, 2, 3, \dots\}$ ($\sum_{j=0}^{x-1} \Delta a_j = y$). Relative to the stationary Haar measure distribution $\mu_{\mathrm{Haar}}(m) = 2^{-m}$ (mean $2$) on $\mathbb{Z}_2$, the Kullback–Leibler divergence of any empirical distribution $\hat{\mu}_x$ realizing mean slope $\bar{\alpha} = y/x$ is minimized at the tilted geometric maximum-entropy distribution $\mu_\theta(m) = (e^\theta - 1)e^{-\theta m}$ ($e^{-\theta} = 1 - x/y$), yielding the exact rate function lower bound:
 
+$$D_{\mathrm{KL}}\bigl(\hat{\mu}_x \,\Vert{}\, \mu_{\mathrm{Haar}}\bigr) \;\ge\; I(\log_2 3) = \ln\left(\frac{2}{\log_2 3}\right) + (\log_2 3 - 1)\ln\left(2\left(1 - \frac{1}{\log_2 3}\right)\right) \approx 0.0549795 > 0$$
+
 ### B.2 Proof of Lemma C (Rank Decomposition via Elementary Swaps)
 Let $\mathcal{W}_1(\mathbf{a}, \mathbf{a}^{(0)}) = \frac{1}{x} \sum_{j=0}^{x-1} |a_j - a_j^{(0)}|$ be the Wasserstein-$1$ distance between any total-shift-preserving sequence $\mathbf{a}$ and the Christoffel baseline $\mathbf{a}^{(0)}$. Transforming $\mathbf{a}^{(0)}$ into $\mathbf{a}$ decomposes uniquely into $R = x \cdot \mathcal{W}_1(\mathbf{a}, \mathbf{a}^{(0)})$ adjacent increment swaps $\sigma_j: (\Delta a_j, \Delta a_{j+1}) \mapsto (\Delta a_j \pm 1, \Delta a_{j+1} \mp 1)$. Because each elementary swap perturbs only a single term of $S_x$, repeated application of Weyl's eigenvalue interlacing theorem bounds the number of depressed channels in $I_{\mathrm{diag}}$ by at most $R$. $\blacksquare$
 
@@ -387,5 +389,18 @@ Since an initial bit-length $m_0 = \lfloor \log_2 n_0 \rfloor + 1$ encompasses e
 3. T. Tao, *Almost all orbits of the Collatz map attain almost bounded values*, Forum Math. Pi **10** (2022), e12.
 4. E. M. Matveev, *An explicit lower bound for a homogeneous rational linear form in logarithms of algebraic numbers. II*, Izv. Math. **64** (2000), 1217–1269.
 5. L. C. Washington, *Introduction to Cyclotomic Fields*, 2nd ed., Graduate Texts in Mathematics **83**, Springer-Verlag, New York, 1997.
-6. J. Steiner, *A theorem on the syracuse problem*, in Proceedings of the 7th Manitoba Conference on Numerical Mathematics (1977), 553–559.
+6. J. Steiner, *A theorem on the syracuse problem*, in *Proceedings of the 7th Manitoba Conference on Numerical Mathematics* (1977), 553–559.
 7. P. Mihăilescu, *Primary cyclotomic units and a proof of Catalan's conjecture*, J. Reine Angew. Math. **572** (2004), 167–195.
+8. I. N. Sanov, *On the probability of large deviations of random variables*, Mat. Sb. (N.S.) **42(84)** (1957), 11–44.
+9. S. Kullback and R. A. Leibler, *On information and sufficiency*, Ann. Math. Statist. **22** (1951), 79–86.
+10. H. L. Montgomery, *The pair correlation of zeros of the zeta function*, Proc. Symp. Pure Math. **24** (1973), 181–193.
+11. F. J. Dyson, *Statistical theory of the energy levels of complex systems. I–III*, J. Math. Phys. **3** (1962), 140–175.
+12. Y. Y. Atas, E. Bogomolny, O. Giraud, and G. Roux, *Distribution of the ratio of consecutive level spacings in random matrix ensembles*, Phys. Rev. Lett. **110** (2013), 084101.
+13. R. Raz, *A parallel repetition theorem*, SIAM J. Comput. **27** (1998), 763–803.
+14. H. Yuen, *A parallel repetition theorem for all entangled games*, in *Proceedings of the 48th Annual ACM Symposium on Theory of Computing (STOC)* (2016), 774–786.
+15. R. Landauer, *Irreversibility and heat generation in the computing process*, IBM J. Res. Dev. **5** (1961), 183–191.
+16. F. Klein, *Über die Transformation siebenter Ordnung der elliptischen Funktionen*, Math. Ann. **14** (1878), 428–471.
+17. C. E. Shannon, *A mathematical theory of communication*, Bell Syst. Tech. J. **27** (1948), 379–423.
+18. H. Wang and J. Zahl, *Volume estimates for unions of convex sets, and the Kakeya set conjecture in three dimensions*, preprint (2025), arXiv:2502.17655.
+19. K. R. Matthews, *Generalized $3x + 1$ mappings: Markov chains and ergodic theory*, in *The Ultimate Challenge: The $3x+1$ Problem* (J. C. Lagarias, ed.), Amer. Math. Soc., Providence, RI, 2010, pp. 79–103.
+20. J.-B. Bost and A. Connes, *Hecke algebras, type III factors and phase transitions with spontaneous symmetry breaking in number theory*, Selecta Math. (N.S.) **1** (1995), 411–457.
