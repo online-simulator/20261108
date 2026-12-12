@@ -67,6 +67,19 @@ $$\mathcal{N}_{\mathrm{exc}}(X, \varepsilon; d, g) \le \left\lfloor \left(\frac{
 | $\sigma_E > 1.5000$ | 0.5000 | 38.230 | 1.066e-19 | **0** | Record curves (2–4) |
 | $\sigma_E > 1.5131$ | 0.5131 | $\infty$ | 0 | **0** | 0 (Strictly forbidden) |
 
+#### 3.1.1 Uniqueness of the Catalan Ceiling $q_{\mathrm{Shannon}}(1) = 1 + 1/\log_2 3$ and Optimal Asymptotic Approach to $\log_2 e$ (Connection to Effective Mordell Bounds)
+Comparing the baseline critical conductor $N_{\mathrm{crit}}(1,1) = \exp\bigl(C_{q\min} / I_{\mathrm{Fisher}}(1,1)\bigr)$ (at $\mathrm{sharpness}(1,1) = 6$) across alternative candidate ceilings confirms from a variational standpoint why $q_{\mathrm{Shannon}}(1) = 1 + \frac{1}{\log_2 3} \approx 1.63093$, locked at the Catalan boundary $|3^2 - 2^3| = 1$, is uniquely selected:
+
+1. **Selection by the Digital Quantization Boundary $\log_2 e$ and Maximal Capacity Packing:**
+   Adopting the golden ratio $\phi = \frac{1+\sqrt{5}}{2} \approx 1.61803$ or the sphere-packing ceiling $1 + \alpha_{\mathrm{SPP}} \approx 1.60367$ yields $N_{\mathrm{crit}}(1,1) \approx 1.46336$ and $1.489$, respectively, breaching the adelic digital boundary $\log_2 e \approx 1.44270$ and violating information-geometric causality ($1 < N_{\mathrm{crit}} < \log_2 e$; Part IIa, Appendix G). Conversely, among candidates satisfying $N_{\mathrm{crit}}(1,1) < \log_2 e$, the Catalan boundary $q_{\mathrm{Shannon}}(1) = 1 + 1/\log_2 3$ achieves **$N_{\mathrm{crit}}(1,1) \approx 1.44099$—approaching $\log_2 e$ to within $0.118\%$**, closer than both the round-robin allocation $(5/6)\times 2 \approx 1.66667$ ($N_{\mathrm{crit}} \approx 1.387$) and the geometric equipartition body $\sqrt{8/3} \approx 1.63299$ ($N_{\mathrm{crit}} \approx 1.43757$, $0.355\%$ below $\log_2 e$). Thus, maximal channel packing (minimal dissipation) below the digital boundary is uniquely realized by the arithmetic Catalan pair $(2, 3)$.
+2. **Arakelov–Shannon Height Bound and Effective Mordell Intersection:**
+   Evaluating the resulting Arakelov–Shannon discriminant bound $\ln D(d,g,N,X) = \mathrm{ratio}(d,g)\ln N + 12 H_{\mathrm{Faltings}}(X)$ at $X = 0$ across $(d,g) \in \{1,2\}^2$ demonstrates a clean intersection with the Mordell–Weil sieve record height $h_{\mathrm{Weil}} = \ln(209040) \approx 12.2503$ at $N \approx 3.8$ for $(d,g)=(1,1)$, unifying effective Szpiro and effective Mordell height bounds within a single Shannon-geometric framework (Figure 3b).
+
+![Mordell](../20261126/img/Mordell.svg)
+
+![Figure 3b](img/effective_mordell_arakelov_shannon.png)
+> *Figure 3b: Effective Mordell conjecture height bounds $\ln D(d,g,N,0)$ derived via Arakelov–Shannon geometry compared against the Mordell–Weil sieve record height $h_{\mathrm{Weil}} = \ln(209040)$ (red horizontal line), highlighting the critical conductor $N_{\mathrm{crit}}(1,1) \approx 1.4410$ locked immediately beneath the digital boundary $\log_2 e \approx 1.4427$.*
+
 ### 3.2 Blind Predictive Benchmarks (ABC@home Statistics and Extrapolation to Degree $d=2, 3$)
 To evaluate the predictive power of our model without post-hoc tuning, we conducted (A) a statistical comparison against the **ABC@home public dataset** ($c < 10^{18}$, cumulative histogram of $\approx 23.83$ million triples; Table 4 and Figure 4(a)), and (B) a blind extrapolation of the rational ($d=1$) ceiling formula to **LMFDB record elliptic curves over quadratic and cubic number fields ($d=2, 3$)** (Table 5 and Figure 4(b)).
 

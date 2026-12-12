@@ -46,7 +46,7 @@
 [[en]index](20261209/[en]index.md)
 [[ja]index](20261209/[ja]index.md)
 
-## 2026/12/11
+## 2026/12/11\~13
 [[en]Beal_Pillai](20261211/[en]Beal_Pillai.md)
 [[ja]Beal_Pillai](20261211/[ja]Beal_Pillai.md)
 
