@@ -50,7 +50,7 @@
 [[en]Beal_Pillai](20261211/[en]Beal_Pillai.md)
 [[ja]Beal_Pillai](20261211/[ja]Beal_Pillai.md)
 
-## 2026/12/12
+## 2026/12/12\~13
 [[en]Collatz](20261212/[en]Collatz.md)
 [[ja]Collatz](20261212/[ja]Collatz.md)
 [[en]index2](20261212/[en]index2.md)

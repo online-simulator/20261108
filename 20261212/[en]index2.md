@@ -55,8 +55,9 @@ This document provides a comprehensive index of the sequel treatise extending th
 * **Section 2: First-Principles Definitions and the Adelic Channel Orthogonalization Lemma**
   * 2.1 First-Principles Invariants on Adelic Spaces ($\mathrm{sharpness}(d,g) = 2(2g+1)d$, $q_{\mathrm{Shannon}}(d) = 1 + \frac{1}{d \log_2 3}$, $\delta_{\mathrm{ZPE}} = \mathrm{ZPE} - \gamma \approx 0.00272203 > 0$, $C_{q\min}$, $C_{0,\mathrm{digital}} = 1/\sqrt{2}$)
   * 2.2 **Lemma 1 (Worst-Case Locking at the Catalan Boundary $|3^2 - 2^3| = 1$)** & **Lemma 2 (Adelic Channel Orthogonalization: $C_{\mathrm{orth}}(k) = \mathcal{O}(k \ln^2 k)$)** (Figure 1)
-* **Section 3: Effective Szpiro Conjecture, High-Conductor Cutoff, and Cross-Family Benchmarks**
+* **Section 3: Effective Szpiro Conjecture, Effective Mordell Bounds, High-Conductor Cutoff, and Cross-Family Benchmarks**
   * 3.1 Universality of Critical Conductor $N_{\mathrm{crit}}(g)$, **Theorem 1 (Effective Szpiro Exception Count Bound $\mathcal{N}_{\mathrm{exc}}$)**, and **Theorem 2 (High-Conductor Cutoff $X_{\mathrm{cutoff}}(\varepsilon)$ & Complete Finiteness)**
+  * 3.1.1 **Uniqueness of the Catalan Ceiling $q_{\mathrm{Shannon}}(1) = 1 + 1/\log_2 3$ and Optimal Asymptotic Approach to $\log_2 e$ ($N_{\mathrm{crit}}(1,1) \approx 1.44099$ vs. $\log_2 e \approx 1.44270$) & Effective Mordell Height Intersection ($h_{\mathrm{Weil}} = \ln 209040$)** (Figure 3b)
   * 3.2 Blind Predictive Benchmarks: ABC@home Cumulative Distribution ($\approx 23.83$M triples) & Extrapolation to Quadratic/Cubic Fields ($d = 2, 3$) (Figure 4)
   * 3.3 Unified Cross-Family Benchmark: Genus-$2$ Hyperelliptic Curves, Cuspless Shimura Curves ($D_B = 6, 10, 14, 15$), and Fermat Curves ($n = 3 \dots 11$) (Table 6 & Figure 5)
 * **Section 4: Klein Quartic Minimal Cell Packing and Half-Chern Topological Locking**
