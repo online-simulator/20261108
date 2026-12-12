@@ -289,6 +289,8 @@ Furthermore, evaluating the minimal critical conductor \(N_{\text{crit}}(d, g) =
 
 \[\mathbf{1 < N_{\text{crit}}(d, g) < \log_2 e \approx 1.442695} \quad \big(\text{e.g., } N_{\text{crit}}(1, 1) \approx 1.4410, \; N_{\text{crit}}(1, 2) \approx 1.2451\big)\]
 
+Notably, for $(d,g) = (1,1)$, the critical conductor $N_{\mathrm{crit}}(1,1) \approx 1.44099$ avoids breaching the digital quantization boundary $\log_2 e \approx 1.44270$—unlike the golden ratio $\phi$ ($1.463$) or sphere-packing bound ($1.489$)—while approaching $\log_2 e$ even more tightly ($0.118\%$ margin) than the geometric equipartition body $\sqrt{8/3}$ ($1.43757$), uniquely fixing the Arakelov–Shannon height bounds for the effective Szpiro and effective Mordell conjectures (see `Beal_Pillai.md`, Section 3.1.1 and Figure 3b).
+
 Concurrently, at the digital threshold \(t_0 = \log_2 e\), the effective Tsallis fluctuation index \(q_{\text{eff}}(1) \approx 1.5020\) under the discrete 100-zero norm \(L_{2\text{norm}} G\) (as well as \(1.5292\) under the continuous norm \(L_\infty\)) remains strictly inside the \(d = 1\) Shannon causal bound \(q_{\text{Shannon}}(1) \approx 1.6309\). As dimensionality increases (\(d = 1 \to 8 \to 24\)), the logarithmic branch point \(t_b\) along the critical line \(\text{Re}(s) = 1/2\) migrates from \(0.59 \to 0.81 \to 0.84\) toward \(\gamma_1 \approx 14.135\), numerically confirming that a broad, causal positive-capacity band \(t \in (0.84, 14.135)\) is preserved across the extra-dimensional spaces of both the \(E_8\) (\(d=8\)) and Leech (\(d=24\)) lattices.
 
 ![Figure G.4](../20261126/img/zeta_capacity_high_dim_shift.png)
