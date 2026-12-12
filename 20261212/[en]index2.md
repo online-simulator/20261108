@@ -1,0 +1,108 @@
+# Number-Theoretic Unified Theory — Sequel Series (Open Conjectures & Computational Complexity): Master Table of Contents & Cross-Reference Index
+
+This document provides a comprehensive index of the sequel treatise extending the **Number-Theoretic Unified Theory (Parts 0–III)** to major open problems in additive number theory, Diophantine geometry, discrete dynamical systems, automorphic phase transitions, and quantum computational complexity (**`Polignac_Goldbach.md`**, **`Beal_Pillai.md`**, **`Collatz.md`**, alongside **`universe.md`** and **`P_NP.md`**), detailing chapter outlines, primary first-principles invariants, and cross-series dependencies.
+
+---
+
+## 1. Overall Architecture & Role of Each Work in the Sequel Series
+
+| Work / File | Title & Core Theme | Foundational Mathematical & Physical Role |
+| :--- | :--- | :--- |
+| **Paper S1**<br>`Polignac_Goldbach.md` | Unified Proof Construction of the Twin Prime, Polignac, and Goldbach Conjectures via Complex Lemniscate Maps, Modular Crystal Space, and False-Vacuum Saddle Points | Establishes **infinite generation** of prime pairs ($2C_d \ge 2C_2 > 0$, $R_2(2N) \to \infty$) via lemniscate/unit-circle duality, modular completion $E_2^*(s)$, level-10 rational Eisenstein bases, and steepest-descent saddle bounds ($\sigma_{\mathrm{saddle}} \approx 0.7826$, $\sigma_{\mathrm{GB}} \le 0.75$). |
+| **Paper S2**<br>`Beal_Pillai.md` | First-Principles Formulation of the Effective ABC, Szpiro, Beal, and Pillai Conjectures via Adelic Channel Orthogonalization and Klein Quartic Minimal Cell Packing | Establishes **finite sealing** of Diophantine exceptions via Adelic Channel Orthogonalization ($C_{\mathrm{orth}}(k) = \mathcal{O}(k \ln^2 k)$), zero-point stability gap $\delta_{\mathrm{ZPE}} > 0$, Klein quartic $X(7)$ minimal cell volume $\ln(168+2\pi)$, and half-Chern $-1/2$ topological locking ($g_{\mathrm{crit}} = 5 \sim 6$ for Beal; $g_{\mathrm{crit}} = 3 \parallel 4$ for Pillai). |
+| **Paper S3**<br>`Collatz.md` | First-Principles Formulation of the Collatz Conjecture via Adelic Channel Orthogonalization, Irregular Prime Locks, and Large-Deviation Dichotomy | Establishes **global orbital convergence** over $\mathbb{Z} \setminus \{0\}$ ($3n \pm 1$) via equal-temperament comma convergents of $\log_2 3$, Kummer–Voronoi irregular prime locks, Kullback–Leibler large-deviation dichotomy ($x_{\mathrm{crit}} \approx 12.6074 m_0$), a **Dual Proof** via Quantum Parallel Repetition ($\mathrm{capa}_0 \approx 5.1227 < \ln 168$), and GUE quantum chaos verification ($\langle r \rangle = 0.5993 \approx 0.5996$). |
+| **Companion S4**<br>`universe.md` & `P_NP.md` | Arithmetic Phase Transitions ($GL_n$, Landau–Siegel Zeros, Kakeya Bounds) & Quantum Parallel Repetition / Physical $P \neq NP$ | Unifies localization–diffusion thresholds ($d_{\mathrm{crit}} = L_{\mathrm{inf}}^{-1/2} \approx 2.0448$) and entanglement capacity saturation ($\mathrm{capa}_0 \approx 5.1227$) with Landauer irreversibility in the Physical $P \neq NP$ universe. |
+
+---
+
+## 2. Master Table of Contents
+
+### 【Paper S1】 `Polignac_Goldbach.md` (Infinite Generation: Twin Prime, Polignac, & Goldbach Conjectures)
+* **Section 1: Introduction: Bridging Number Theory to Gravity & Cosmology**
+  * 1.1 Three Fundamental Questions Spanning Parts I–III (Source of Gravity, False-Vacuum Saddle Point, and Non-Holomorphic Term $-\frac{3}{\pi \mathrm{Im}(s)}$)
+* **Section 2: Complex Hyperbolic–Lemniscate Mapping of Prime Pairs and Emergence of the False-Vacuum Saddle Point**
+  * 2.1 Complex Parameter $s_{pq}$ and Hyperbolic Trajectories (Figure 0-1)
+  * 2.2 First-Principles Derivation of the False-Vacuum Saddle Point $s_{\mathrm{saddle}} = 2.5 + i\frac{\sqrt{21}}{2}$ from Minimal Cousin Primes $(7, 3)$
+  * 2.3 Lemniscate Compactification via the Inversion Map $s_{pq}^{-1}$ & **Near-Origin $\mathcal{O}(r^2)$ Asymptotic Phase Angle Convergence** (Figures 0-2 & 0-2b)
+  * 2.4 Modular Inversion $s_{pq} \leftrightarrow s_{pq}^{-1}$ and Correspondence with AdS/dS T-Duality in `cosmology.md`
+* **Section 3: Fractal Density of States (DOS) and Hierarchy of Modular Invariants $\lvert D \rvert$**
+  * 3.0 Explicit First-Principles Derivation of the Hardy–Littlewood Singular Series and Density Model from Modular Crystal Space (Non-Circular Formulation)
+  * 3.1 Divergence of the Near-Origin Fractal Density of States $\mathrm{DOS}_{\mathrm{fractal}}(r)$ (Lemma 1, Figure 0-3)
+  * 3.2 Modular Invariants $\lvert D \rvert$ of Minimal Prime Pairs and Identification of $X(10)$ and $X(7)$ (Figure 0-4)
+  * 3.3 Hierarchy of Modular Crystalline Spikes and Emergence of Gravitational Curvature (Link to `gravity.md`, Figure 0-5)
+* **Section 4: Modular Completion $E_2^*(s)$ and Exact Rational Construction of Holomorphic Eisenstein Bases**
+  * 4.1 Restoration of Modularity via the Non-Holomorphic Term $-\frac{3}{\pi \mathrm{Im}(s)}$
+  * 4.2 Cancellation of the Non-Holomorphic Term to Construct Holomorphic Bases $E_{2, N}(s)$ & Twisted Extensions $E_{2, \chi}^*(s)$ (4.2.1)
+  * 4.3 Exact Rational Solution $(\alpha_2, \alpha_5, \alpha_{10}) = (-27/76, -5/19, 61/228)$ at Level $N = 10$ and Derivation of $2C_2$ (Lemma 2, Figure 0-6)
+* **Section 5: Breaking the Parity Problem and Bounding Polignac Error Terms via Half-Integer Saddle Points**
+  * 5.1 Spectral Decomposition into Automorphic Form Spaces ($M_2 = E_2 \oplus S_2$) and Parity Breaking
+  * 5.2 Pinching Between the Spectral Gap ($\le 39/64$) and Main-Term Pole via $s_{\mathrm{saddle}}(7, 3)$ (Lemma 3) & Exclusion of Landau–Siegel Zeros
+  * 5.3 **Main Theorem 1: Infinitude of Twin and Polignac Prime Pairs** + **Primorial & Sexy Prime Verification ($d = 6, 30$)** + **Corollary 1** (Figures 0-7, 0-8, & 0-8b)
+  * 5.4 Mathematical Origin of UV/IR Mixing, 120-Order Suppression, and Connection to GRH Provability
+* **Section 6: Dual Transformation to the Ordered Goldbach Conjecture and Unified Synthesis**
+  * 6.1 Geometric Dual Transformation from Hyperbola to Unit Upper Semicircle and Modular Elliptic Saddles $\rho_{\pm} = \pm \frac{1}{2} + i\frac{\sqrt{3}}{2}$
+  * 6.2 Agreement of the Goldbach Singular Series $2C_{\mathrm{GB}}(2N)$ via the Modular Crystal Weight Switch (Figure 0-9)
+  * 6.2.1 **Main Theorem 2: Error Bounding via Elliptic Saddles ($\lvert E_{\mathrm{GB}}(2N) \rvert = O((2N)^{0.75})$) & Base-Vacuum Lower Envelope Verification ($2N = 2p$)** (Figures 0-10 & 0-10b)
+  * 6.3 Complete Duality Table Between the Polignac and Goldbach Conjectures
+  * 6.4 **Duality of "Generation and Sealing" with Subsequent Works (`Beal_Pillai.md` and `Collatz.md`)**
+* **Section 7: Physical Significance of the Goldbach Conjecture** (Primordial Pair Annihilation, Dark Matter Defect Precipitation, Baryogenesis, and "$30k$" Reheating)
+* **Section 8: Conclusion of Part 0** & **References (1–19)**
+
+---
+
+### 【Paper S2】 `Beal_Pillai.md` (Finite Sealing: Effective ABC, Szpiro, Beal, & Pillai Conjectures)
+* **Section 1: Introduction** (Elimination of empirical fitting variables; overcoming exponential Matveev constant explosion $30^k \prod \ln p_i$)
+* **Section 2: First-Principles Definitions and the Adelic Channel Orthogonalization Lemma**
+  * 2.1 First-Principles Invariants on Adelic Spaces ($\mathrm{sharpness}(d,g) = 2(2g+1)d$, $q_{\mathrm{Shannon}}(d) = 1 + \frac{1}{d \log_2 3}$, $\delta_{\mathrm{ZPE}} = \mathrm{ZPE} - \gamma \approx 0.00272203 > 0$, $C_{q\min}$, $C_{0,\mathrm{digital}} = 1/\sqrt{2}$)
+  * 2.2 **Lemma 1 (Worst-Case Locking at the Catalan Boundary $|3^2 - 2^3| = 1$)** & **Lemma 2 (Adelic Channel Orthogonalization: $C_{\mathrm{orth}}(k) = \mathcal{O}(k \ln^2 k)$)** (Figure 1)
+* **Section 3: Effective Szpiro Conjecture, High-Conductor Cutoff, and Cross-Family Benchmarks**
+  * 3.1 Universality of Critical Conductor $N_{\mathrm{crit}}(g)$, **Theorem 1 (Effective Szpiro Exception Count Bound $\mathcal{N}_{\mathrm{exc}}$)**, and **Theorem 2 (High-Conductor Cutoff $X_{\mathrm{cutoff}}(\varepsilon)$ & Complete Finiteness)**
+  * 3.2 Blind Predictive Benchmarks: ABC@home Cumulative Distribution ($\approx 23.83$M triples) & Extrapolation to Quadratic/Cubic Fields ($d = 2, 3$) (Figure 4)
+  * 3.3 Unified Cross-Family Benchmark: Genus-$2$ Hyperelliptic Curves, Cuspless Shimura Curves ($D_B = 6, 10, 14, 15$), and Fermat Curves ($n = 3 \dots 11$) (Table 6 & Figure 5)
+* **Section 4: Klein Quartic Minimal Cell Packing and Half-Chern Topological Locking**
+  * 4.1 Klein Quartic $X(7)$ ($V_{\mathrm{analog,Klein}} = \ln(168 + 2\pi) \approx 5.16068$, $S_{\mathrm{total}} = 8\pi$) & Half-Chern Number $-1/2$ Locking (Origin of the $-\ln 2$ Shift, Figure 6)
+  * 4.2 **Theorem 3: First-Principles Height Bound for the Beal Conjecture** (Crosses below modular limit $\ln(573)$ at $g_{\mathrm{crit}} = 5 \sim 6$, Figure 2)
+  * 4.3 **Theorem 4: Dynamic Height Inversion for Pillai's Conjecture** (Smooth-number spikes at $g=0$; sealed below $\ln(4^3 k)$ at $g_{\mathrm{crit}} = 3 \parallel 4$, Figure 3)
+* **Section 5: Conclusion & Unified Summary Table (Table 7)**
+* **Appendix A: Rigorous Proof of Rank-1 Matrix Perturbation (Weyl Interlacing) & Minkowski Logarithmic Lattice Lower Bounds** & **References (1–11)**
+
+---
+
+### 【Paper S3】 `Collatz.md` (Global Convergence: Collatz Conjecture $3n \pm 1$ & Dual Proof)
+* **Section 1: Introduction** (Overcoming prime-factor explosion of the additive term $S_x(\mathbf{a})$ in $2^y n_x - 3^x n_0 = \sigma \cdot S_x$)
+* **Section 2: First-Principles Invariants, Adelic Orthogonalization, and Syracuse Information Geometry**
+  * 2.1 First-Principles Constants & Adelic Channel Orthogonalization (from `Beal_Pillai.md`)
+  * 2.2 Binary Bit Entropy $m(n) = \log_2 n$, Trajectory Quality $q_{\mathrm{Collatz}}(n_0)$, and Expected Right Shift $\mathbb{E}_m[v_2] \to 2 > \log_2 3$
+  * 2.3 Equal-Temperament Comma Approximations of $\log_2 3$ ($12$-EDO, $53$-EDO, $16$th/$17$th convergents) and Christoffel Words $a_j^{(0)} = \lfloor j y / x \rfloor$ (Table 1 & Figure 1)
+* **Section 3: Irregular Prime and $p$-Adic Resonance Locks on Quasi-Periodic Sequences (Lemmas A–E)**
+  * 3.1 **Lemma A** ($p$-Adic Riemann Sum Expansion) & **Lemma B'** (Simultaneous Resonance Condition and Kummer–Voronoi Irregular Prime Lock $p \in \mathcal{P}_{\mathrm{irreg}}$)
+  * 3.2 **Lemma C** (Perturbation Rank $R$ Dipole Decomposition), **Lemma D** (Wieferich–Mirimanoff Non-Simultaneity Lock), and **Lemma E** (Finite Fourier & Mahler $p$-Adic Remainder Bounds)
+* **Section 4: Ultra-Large Modular Verification and Perturbation Benchmarks**
+  * 4.1 Square-Freeness ($v_p(S_x) \le 1$) and $k_{\mathrm{eff}} = 0$ Scan up to the $17$th Convergent ($x = 53,715,833$, $L = 138,853,414$) (Table 2)
+  * 4.2 Local Shift Perturbation Benchmarks on $12$-EDO and $53$-EDO (Table 3)
+* **Section 5: Complete Sealing of the Collatz Conjecture via Dichotomy Theorems & Dual Proof**
+  * 5.1 **Theorem 1: Logarithmic Compression of Effective Prime Channels ($k_{\mathrm{eff}}(x) = \mathcal{O}(\ln x)$)**
+  * 5.2 **Theorem 2: Ordered–Disordered Dichotomy** (Ordered Phase $R \le c_1 \ln x$ sealed by irregular primes; Disordered Phase $R > c_1 \ln x$ sealed by KL rate $I(\log_2 3) \approx 0.0549795$ within $x_{\mathrm{crit}} \approx 12.6074 \, m_0$)
+  * 5.3 Transient Spikes in the Finite Bit-Length Regime: Exact $1/m_0$ Decay Law $q_{3n+1}(2^{m_0}-1) = \log_2 3 + 1/m_0$ & Critical Bit-Length $m_{\mathrm{crit}} = 22$ (Table 4 & Figure 2)
+  * 5.4 **Corollary 1: Extension to the Entire Ring $\mathbb{Z} \setminus \{0\}$** ($3n-1$ reduction to periods $L = 2, 5, 18$)
+  * 5.5 Phase Transition in Generalized $Mn \pm 1$ Maps ($M=3$ vs. $M \ge 5$) & **Generalized Base-$N$ Threshold $M_{\mathrm{crit}}(N) = N^{N/(N-1)}$ ($N = 2, 3, 5$)** (Table 5, Figures 3 & 6)
+  * 5.6 **Dual Proof via Quantum Parallel Repetition (Lemma QPR-1 & Theorem QPR-2)**: Entanglement capacity saturation $\mathrm{capa}_0 \approx 5.122695 < \ln(168)$ extinguishing correlations at $x_{\mathrm{QPR}} \approx 0.38253 \, m_0$
+  * 5.7 **Eigenphase Spacing Statistics of Quantum Syracuse Operator**: Emergence of **GUE Quantum Chaos ($\langle r \rangle = 0.5993 \approx 0.5996$)**, Poisson Condensation ($\langle r \rangle = 0.3886$), Dyson–Montgomery $R_2(u)$ Overlay, and Delay Record Holders vs. $12.6074 \, m_0$ (Figures 4 & 5)
+* **Section 6: Conclusion & Unified Synthesis**
+  * 6.1 Unified Perspective with $GL_n$ Arithmetic Phase Transitions & Kakeya Bounds (`universe.md`) via Double Inequality Chain $q_{\mathrm{ep}} < q_{\mathrm{Shannon}}(1) < q_{\max}$
+  * 6.2 Correspondence with QPR Saturation & Physical $P \neq NP$ Phase (`P_NP.md`)
+  * 6.3 Correspondence with the Trilogy (GRH Equivalence Theorem & GUE Quantum Chaos)
+* **Appendix A (Channel Orthogonalization Summary)**, **Appendix B (B.1–B.3: Exact KL Divergence & Sanov Survival Proofs)**, & **References (1–20)**
+
+---
+
+## 3. Cross-Reference Index of Shared Invariants Across Trilogy & Sequel Series
+
+| First-Principles Invariant / Mechanism | Origin in Trilogy (Parts 0–III) | Role in Sequel Series (`Polignac_Goldbach`, `Beal_Pillai`, `Collatz`, `universe`, `P_NP`) |
+| :--- | :--- | :--- |
+| **Shannon Capacity Limit $q_{\mathrm{Shannon}}(1) = 1 + \frac{1}{\log_2 3} \approx 1.63093$** | **Part IIa**, App. G.3 (GRH Equivalence bound $q_{\mathrm{eff}} \le q_{\mathrm{Shannon}}(d)$) | **`Beal_Pillai.md`**: Worst-case ceiling locked at Catalan boundary $\|3^2 - 2^3\| = 1$ (Lemma 1)<br>**`Collatz.md`**: Left bound in double inequality chain $q_{\mathrm{ep}} < q_{\mathrm{Shannon}}(1) < q_{\max}$ ($m_{\mathrm{crit}} = 22$) |
+| **Zero-Point Energy Gap $\delta_{\mathrm{ZPE}} = \mathrm{ZPE} - \gamma \approx 0.00272203 > 0$** | **Part I**, Sec. 2 & **Part III**, Sec. 1 (holographic ZPE renormalization) | **`Beal_Pillai.md`**: Enforces high-conductor cutoff $X_{\mathrm{cutoff}}(\varepsilon)$ and complete finiteness (Theorem 2)<br>**`P_NP.md` & `Collatz.md`**: Drives Landauer dissipation in Physical $P \neq NP$ phase |
+| **Klein Quartic $X(7)$ ($\lvert PSL(2,7) \rvert = 168$) & Half-Chern $-1/2$** | **Part 0**, Sec. 3.2; **Part II**, Sec. 6; **Part IIa**, Sec. 9; **Part III**, Sec. 2 | **`Beal_Pillai.md`**: Minimal cell volume $\ln(168+2\pi)$ & $-\ln 2$ shift sealing Beal ($g_{\mathrm{crit}}=5\sim 6$) & Pillai ($g_{\mathrm{crit}}=3\parallel 4$)<br>**`P_NP.md` & `Collatz.md`**: Hurwitz symmetry ceiling $\ln(168) \approx 5.124$ bounding QPR capacity $\mathrm{capa}_0 \approx 5.1227$ |
+| **Half-Integer Saddle $s_{\mathrm{saddle}}(7,3) = 2.5 + i\frac{\sqrt{21}}{2}$ & Elliptic $\rho_{\pm}$** | **Part 0**, Secs. 2.2, 5.2, & 6.1; **Part IIa**, Sec. 9.7; **Part III**, Sec. 1.1 | **`Polignac_Goldbach.md`**: Steepest-descent exponents $\sigma_{\mathrm{saddle}} = \frac{36}{46} \approx 0.7826$ (Polignac) & $\sigma_{\mathrm{GB}} \le 0.75$ (Goldbach) proving infinite prime-pair generation |
+| **GUE Random Matrix Chaos & Adjacent Gap Ratio $\langle r \rangle \approx 0.5996$** | **Part I**, Sec. 1 & App. C (Riemann zeros & black hole horizon scrambling) | **`Polignac_Goldbach.md`**: Governs cuspidal error sector $S_2$ oscillations<br>**`Collatz.md`**: Verified directly on quantum Syracuse operator ($\langle r \rangle = 0.5993$, $R_2(u)$ overlay) before Poisson remnant condensation ($\langle r \rangle = 0.3886$) |
+| **Zeta Zero-Spacing Norm $L_{\mathrm{inf}} \approx 0.23916324$** | **Part IIa**, App. G.1.1 ($GL_n$ critical localization dimension $d_{\mathrm{crit}} = L_{\mathrm{inf}}^{-1/2} \approx 2.0448$) | **`universe.md` & `Collatz.md`**: Unifies Landau–Siegel zero prohibition, Kakeya dimension bounds, and Collatz disordered diffusion via $(2L_{\mathrm{inf}})^{-1/2} \approx \log_2 e = x_{\mathrm{digital}}$ |
