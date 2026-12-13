@@ -10,7 +10,7 @@ This document provides a comprehensive index of the complete treatise deriving q
 | :--- | :--- | :--- |
 | **Part 0**<br>Number-Theoretic Foundations | Unified Proof Construction of the Twin Prime, Polignac, and Goldbach Conjectures via Complex Lemniscate Maps, Modular Crystal Space, and False-Vacuum Saddle Points | Establishes the infinitude of prime pairs (\(\mathcal{R}(d) \ge 1\) and Goldbach \(R_2(2N) \to \infty\)), orthogonal separation of discrete/continuous sectors via \(E_2^*(s)\), and the universal saddle \(s_{\text{saddle}}(7,3)\). |
 | **Part I**<br>Quantum Gravity & Cosmic Emergence | Unified Theory of Number-Theoretic Quantum Gravity and Cosmic Emergence | Derives Einstein’s equations from the Fisher information metric, \(\text{AdS}_2\) wormholes (ER=EPR), dark matter, baryogenesis, black hole entropy, and Physical \(P \neq NP\) spacetime via the \(336 \cdot 2\pi\) entanglement capacity limit. |
-| **Part II**<br>Standard Model & Quantum Foundations | Emergence of Number-Theoretic Gauge Theory, Quantum Mechanics, and the Origin of Particle Mass Hierarchies | Derives photon masslessness and constancy of \(c\) from winding numbers \(w \in \mathbb{Z}\), the Dirac/Schrödinger equations, Heisenberg Uncertainty, Pauli Exclusion, wavepacket self-focusing, all 17 particle masses, and PMNS/CKM mixing matrices. |
+| **Part II**<br>Standard Model & Quantum Foundations | Emergence of Number-Theoretic Gauge Theory, Quantum Mechanics, and the Origin of Particle Mass Hierarchies | Derives photon/graviton masslessness and constancy of $c$ ($v_{\mathrm{GW}} = c$) from winding numbers $w \in \mathbb{Z}$, the Dirac/Schrödinger equations, Heisenberg Uncertainty, Pauli Exclusion, wavepacket self-focusing, all 17 particle masses (+ graviton, $17+1=18$), and PMNS/CKM mixing matrices. |
 | **Part IIa**<br>Index Theory, Hierarchy, & GRH | Zagier Windmill Geometry, Index-Theoretic Locking of \(\alpha^{-1}\) and GRH, the Hierarchy Problem, and Equivalence of Information-Geometric Causality and GRH | Fixes \(\alpha^{-1}(0) = 137.0361\) via \(p=137\) and Todd-class fiber integration (\(\int \text{Td} = 24\)), resolves the GUT monopole problem via \(g=n=3\) splitting, derives the 30-order mass hierarchy, Yang–Mills mass gap, and the GRH Equivalence Theorem. |
 | **Part III**<br>Macroscopic Cosmology & Synthesis | Integration of Macroscopic Cosmology, the 120-Order Problem, Modular de Sitter Dynamics, and AdS/dS T-Duality | Resolves the 120-order problem via non-holomorphic \(E_4'\) UV/IR mixing and cubic Dirac numbers, establishes half-Chern number \(\Omega = -1/2\) bounce cosmology, AdS/dS T-duality, CMB/BAO/JWST tests, and Navier–Stokes singularity regularization. |
 
@@ -71,13 +71,13 @@ This document provides a comprehensive index of the complete treatise deriving q
 ### 【Part II】 Emergence of Number-Theoretic Gauge Theory, Quantum Mechanics, and Origin of Particle Mass Hierarchies
 * **Section 1: Topological Phase Slips and Manifold Winding Numbers \(w \in \mathbb{Z}\)** (\(U(1)\) fundamental group, permanence of matter via 4D exotic smooth structures \(S^4_{\text{exotic}}\) and 2-knots)
 * **Section 2: Symmetry of the Baseline Vacuum and Exact Masslessness of the Photon (\(m_\gamma = 0\))**
-* **Section 3: Information-Geometric Null Geodesics and the Constancy of the Speed of Light** (Lieb–Robinson bound, compatibility with ER=EPR No-Communication Theorem)
+* **Section 3: Information-Geometric Null Geodesics and the Constancy of the Speed of Light** (Lieb–Robinson bound, compatibility with ER=EPR No-Communication Theorem, **Section 3.4: Speed-of-Light Limit of Gravitons and Gravitational Waves $v_{\mathrm{GW}} = c$ & GW170817 Verification [Figure II-0]**)
 * **Section 4: Topological Higgs Mechanism and Emergence of Foundational Quantum Principles**
   * 4.1 Chiral partitioning of winding numbers \(w\) and electroweak symmetry breaking
   * 4.2 Weinberg angle (\(\sin^2\theta_W = C_2(1-C_2)\)) and \(W, Z, H\) boson masses
   * 4.3 Derivation of the **4D Dirac and Schrödinger equations** from chiral oscillations & high-resolution numerical verification (Zitterbewegung, dynamic localization, four-soliton splitting, \(k_V^{1/4}\) saturation, Kapitza–Landau–Bragg resonance)
   * 4.4 Derivation of **Heisenberg’s Uncertainty Principle** (minimum width \(h_{\text{Dirac}}\)) and **Pauli’s Exclusion Principle** (spinor double cover)
-* **Section 5: Three-Generation Fermion Mass Hierarchy and Type-I Seesaw Mechanism** ($N_{\text{gen}} = 3$ via Atiyah–Singer Index Theorem, modular partition function for all 17 particle masses)
+* **Section 5: Three-Generation Fermion Mass Hierarchy and Type-I Seesaw Mechanism** ($N_{\text{gen}} = 3$ via Atiyah–Singer Index Theorem, modular partition function for all 17 Standard Model particles + graviton [$17+1=18 = n_1$; Table 2])
 * **Section 6: Klein Quartic Symmetry $PSL(2,7) \supset S_4$ and Derivation of the Neutrino PMNS Matrix**
 * **Section 7: Fritzsch-Type Quark Mass Matrices, CKM Mixing Matrix, and Cabibbo Angle**
 * **Section 8: Conclusion of Part II**
@@ -87,7 +87,7 @@ This document provides a comprehensive index of the complete treatise deriving q
   * 9.1 Windmill partitioning $p = x^2 + 4yz$ of Pythagorean primes ($p \equiv 1 \pmod 4$) and luminous/dark sector selection
   * 9.2 Aspect-ratio phase transition ($p > 120.22 \implies p = 137$) and locking of $\alpha^{-1}$ and GRH via **Todd-class fiber integration ($\int_{\text{fiber}} \text{Td} = 24$) & Index Theorem**
   * 9.3 Electroweak couplings ($\alpha_{\text{em}}, \alpha_W, \alpha_s$), **three-way GUT splitting** at $g = n = 3$ ($\alpha_{\text{GUT}}^{-1} \approx 24$), **resolution of the GUT magnetic monopole problem**, and **S-Duality ($\alpha_{\mathrm{eff}} \leftrightarrow \alpha_{\mathrm{eff}}^{-1}$) unifying the Planck scale and superheavy limit $Z_{\max} = 173$** (Section 9.3.3 & Figure IIa-1)
-  * 9.4 Derivation of all 17 elementary particles from 27 states of $p = 137$ and dual $11 \leftrightarrow 7$ dimensional reduction oscillation
+  * 9.4 Derivation of all 17 Standard Model particles from 27 states of $p = 137$ (+ graviton $= 18 = n_1$) and dual $11 \leftrightarrow 7$ dimensional reduction oscillation
   * 9.5 Two-square decomposition $137 = 4^2 + 11^2$ and vacuum structure of the Eisenstein potential $V_4(s)$
   * 9.6 Dual derivation of $\alpha_{\text{em}}^{-1}(0) = 137.0361$ via modular saddle potential $V_4(s_{\text{saddle}})$ and standard QED RG running
   * 9.7 Optimal truncation of Ramanujan–Serre derivative $E_4'$ ($N_{\text{opt}} = 13, \, D = -84$) and non-perturbative Heegner bound ($D = -163$)
