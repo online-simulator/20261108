@@ -98,6 +98,8 @@ Transitioning from the two-plateau GUT phase (\(p_0 = 17 < 24\)) to the present 
 
 \[N_{\text{particle}} = N_{\text{fixed}} + N_{\text{pair}} + g_{\text{Klein}} = 1 + 13 + 3 = \mathbf{17}, \qquad N_{\text{particle}} = N_{\text{windmill}} - N_{\text{area2}} - g_{\text{Klein}} = 27 - 7 - 3 = \mathbf{17}\]
 
+Notably, these \(17\) states enumerate the internal gauge and matter degrees of freedom of the Standard Model propagating over a fixed 4D background metric \(\eta_{\mu\nu}\); adding the single transverse-traceless metric quantum—the **graviton (spin \(s = 2\), winding \(w = 0\), massless; Part II, Section 3.4 and Table 2)**—yields a total fundamental particle count of \(17 + 1 = \mathbf{18}\), matching the baseline Euclidean quantum-gravity black hole core \(n_1 = \mathbf{18}\) (\(\kappa_H = 2\pi T_H\)) established in Part I (Section 3.2 and Appendix B).
+
 ![μ](img/μ.svg)
 
 Furthermore, tracking the central core coordinate \(x\) of the false vacuum (\(y = z\) square core) immediately across the aspect-ratio phase transition (\(\text{ratio} \ge e \implies p > 120.22\), see the symmetry-breaking plot in Section 9.2) uncovers a **strictly dual two-cycle breathing oscillation (\(11 \leftrightarrow 7\)) operating simultaneously along the vertical dynamical axis (Zagier map iteration) and the horizontal spectral axis (prime transitions)**:
