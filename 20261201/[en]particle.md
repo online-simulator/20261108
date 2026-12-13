@@ -87,6 +87,17 @@ As established in Part I (Section 4, Appendix B) and Part IIa (Section 9.4), whe
 
 Consequently, **non-local ER=EPR quantum entanglement and Einstein’s constancy of the speed of light coexist without contradiction**, emerging jointly from the Fisher information metric and the Shannon capacity bound.
 
+### 3.4 Speed-of-Light Limit of Gravitons and Gravitational Waves (\(v_{\mathrm{GW}} = c\)) and GW170817 Verification
+The masslessness of \(w = 0\) baseline-vacuum excitations (Section 2) and the universal maximum computational speed \(c\) fixed by the null geodesic \(ds^2 = 0\) of the Fisher metric (Section 3.2) apply not only to spin-\(1\) photons, but equally to **spin-\(2\) gravitons and four-dimensional gravitational waves**:
+
+1. **Masslessness of \(w = 0\) Metric Perturbations (\(m_g = 0\)) and Null-Geodesic Identity**:
+   Once radiated from strong-gravity spike cores, gravitational waves propagate across the flat \(2^k\) baseline vacuum (\(\Delta C_2(2^k) = 0\)) as unknotted transverse-traceless tensor metric ripples \(h_{\mu\nu}\) (\(w = 0, \, s = 2\)). Consequently, just like photons (\(w = 0, \, s = 1\)), they have identically vanishing mass coupling (\(m_g = 0\)) and propagate along the identical null geodesic \(ds^2 = 0\) bounded by the Diophantine–Shannon speed ceiling \(q_{\mathrm{Shannon}}(4)\) (Figure II-0, left).
+2. **Asymptotic Convergence in Regge–Wheeler Scattering and GW170817 Consistency**:
+   In the 4D Regge–Wheeler potential (Part I, Section 6.1), the fractional group-velocity deviation between quadrupole gravitational waves (\(p = 5 \implies l = 2, \, s = 2\)) and electromagnetic waves (\(s = 1\)) decays as \(\lvert v_{\mathrm{GW}} - v_{\mathrm{EM}} \rvert / c \propto (r_s / r)^2\), reaching \(\lvert \Delta v / c \rvert \sim 10^{-41} \ll 10^{-15}\) at the binary neutron star merger distance of **GW170817** (\(r / r_s \approx 1.4 \times 10^{20}\)), reproducing the observed equality of gravitational and electromagnetic wave speeds from first principles (Figure II-0, right).
+
+![Figure II-0](img/graviton_gw_light_speed_verification.png)
+> *Figure II-0: Verification of the speed-of-light limit for gravitons and gravitational waves (\(v_{\mathrm{GW}} = c\)). (Left) Unknotted \(w = 0\) photons (blue solid) and gravitons (green dashed) propagate strictly at \(v_g = c\) across all wavenumbers, whereas \(w = 1\) massive modes remain subluminal (\(v_g < c\)). (Right) \((r_s/r)^2\) decay of fractional group-velocity deviation between gravitational and electromagnetic waves in Regge–Wheeler scattering, satisfying the GW170817 bound (\(\lvert \Delta v/c \rvert < 10^{-15}\), red dashed).*
+
 ---
 
 ## 4. Topological Higgs Mechanism and Mass Generation of All 17 Standard Model Particles
