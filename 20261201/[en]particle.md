@@ -248,27 +248,28 @@ Specifically, in a modular thermal state at inverse temperature \(\beta_{\text{t
 
 This decomposition cleanly partitions the 17-particle mass spectrum (Table 2) into three structural components: **(i) the electroweak reference scale \(m_0\)**, **(ii) the geometric and color coupling factor \(\mathcal{G}_i(C_2)\)**, and **(iii) the spectral tunneling action \(\Delta S_i\)** determined by Riemann zeros \(\gamma_k\) and Dirichlet zeros \(\gamma_{k, \chi_4}\). Notably, for neutrinos (\(w = 1/2\)) whose gauge-singlet right-handed components remain frozen on extra-dimensional spikes without 4D projection relaxation (\(1/\Lambda_{\text{tun}}\)), the bare higher-dimensional cell count \(N_{\text{sol}, \nu} = \exp(-\Delta S_\nu)\) acts directly as the Type-I seesaw suppression factor.
 
-#### Table 2: Unified Mass Spectrum of All 17 Standard Model Particles (\(m_i = m_0 \cdot \mathcal{G}_i(C_2) \cdot \exp(-\Delta S_i / \Lambda_{\text{tun}}), \; m_0 \approx 174.1038\text{ GeV}, \; \Lambda_{\text{tun}} \approx 2.135263\))
+#### Table 2: Unified Mass Spectrum of All 17 Standard Model Particles (+ Graviton) (\(m_i = m_0 \cdot \mathcal{G}_i(C_2) \cdot \exp(-\Delta S_i / \Lambda_{\text{tun}}), \; m_0 \approx 174.1038\text{ GeV}, \; \Lambda_{\text{tun}} \approx 2.135263\))
 
-| Sector | Particle | Winding \(w\) | Geometric & Color Factor \(\mathcal{G}_i(C_2)\) | Spectral Tunneling Action \(\Delta S_i\) (with \(N_{\text{sol}, i}\)) | Theoretical Mass | PDG Experimental Value | Agreement Assessment |
-| :--- | :--- | :---: | :--- | :--- | :---: | :---: | :--- |
-| **1. Quark** | Top (\(t\)) | `1` | \(1 - \frac{1}{2\pi \alpha_{\text{vac}}}\) | `0` (\(N_{\text{sol}} = 1\)) | **`167.4235 GeV`** | `172.7600 GeV` | Precision match (`3.09%` error) |
-| **2. Quark** | Charm (\(c\)) | `1` | \(\mathcal{G}_t\) | \(\gamma_{2,\chi_4}\) (\(N_{\text{sol}} \approx 3.56 \times 10^{-5}\)) | **`1.3814 GeV`** | `1.2700 GeV` | Precision match (`8.77%` error) |
-| **3. Quark** | Up (\(u\)) | `1` | \(\mathcal{G}_t\) | \(\gamma_3\) (\(N_{\text{sol}} \approx 1.37 \times 10^{-11}\)) | **`1.3703 MeV`** | `2.1600 MeV` | Hierarchy match (`0.20 dex`) |
-| **4. Quark** | Bottom (\(b\)) | `1` | \(\frac{6}{5}(1 - C_2)\) | \(\gamma_{1,\chi_4}\) (\(N_{\text{sol}} \approx 2.43 \times 10^{-3}\)) | **`4.2330 GeV`** | `4.1800 GeV` | Precision match (`1.27%` error) |
-| **5. Quark** | Strange (\(s\)) | `1` | \(\frac{6}{5}(1 - C_2)^2\) | \(2\gamma_{1,\chi_4}\) (\(N_{\text{sol}} \approx 5.89 \times 10^{-6}\)) | **`85.7654 MeV`** | `93.4000 MeV` | Precision match (`8.17%` error) |
-| **6. Quark** | Down (\(d\)) | `1` | \(\frac{6}{5}(1 - C_2)\) | \(\gamma_{1,\chi_4} + \gamma_1\) (\(N_{\text{sol}} \approx 1.76 \times 10^{-9}\)) | **`5.6463 MeV`** | `4.6700 MeV` | Hierarchy match (`0.08 dex`) |
-| **7. Lepton** | Tau (\(\tau\)) | `1` | \(\frac{5}{4}\) (Color-singlet) | \(\gamma_{2,\chi_4}\) (\(N_{\text{sol}} \approx 3.56 \times 10^{-5}\)) | **`1.7957 GeV`** | `1.7769 GeV` | Precision match (`1.06%` error) |
-| **8. Lepton** | Muon (\(\mu\)) | `1` | \(\frac{5}{4}\) (Parameter-free ratio) | \(\gamma_{2,\chi_4} + \gamma_{1,\chi_4}\) (\(N_{\text{sol}} \approx 8.64 \times 10^{-8}\)) | **`107.0561 MeV`** | `105.6600 MeV` | Precision match (`1.32%` error) |
-| **9. Lepton** | Electron (\(e\)) | `1` | \(\frac{5}{4}\) | \(\gamma_{2,\chi_4} + \gamma_1 + \frac{1}{2}\gamma_{1,\chi_4}\) (\(N_{\text{sol}} \approx 1.27 \times 10^{-12}\)) | **`0.5848 MeV`** | `0.5110 MeV` | Hierarchy match (`0.06 dex`) |
-| **10. Neutrino** | \(\nu_3\) (Seesaw) | `1/2` | `1` (Direct cell projection) | \(\Lambda_{\text{tun}}\big(\sqrt{2\pi}\gamma_1 - |\Delta_{\text{Cheb}}|\big)\) (\(N_{\text{sol}} \approx 1.33 \times 10^{-29}\)) | **`0.0052 eV`** | `~0.0500 eV` | Normal hierarchy & cosmo bound |
-| **11. Neutrino** | \(\nu_2\) (Seesaw) | `1/2` | `1` (Direct cell projection) | \(\Delta S_{\nu_3} + \frac{\gamma_{1,\chi_4}\Lambda_{\text{tun}}^2}{2\pi(1-C_2)}\) (\(N_{\text{sol}} \approx 3.48 \times 10^{-35}\)) | **`~1.3 × 10⁻⁵ eV`** | `~0.0086 eV` | Sequential dominance suppression |
-| **12. Neutrino** | \(\nu_1\) (Seesaw) | `1/2` | `1` (Direct cell projection) | \(\Delta S_{\nu_2} + \frac{1}{2}\gamma_{1,\chi_4}\Lambda_{\text{tun}}\) (\(N_{\text{sol}} \approx 5.62 \times 10^{-38}\)) | **`~6.4 × 10⁻⁷ eV`** | `<0.001 eV` | Nearly massless (\(m_1 \to 0\) limit) |
-| **13. Gauge Boson** | Photon (\(\gamma\)) | `0` | `0` (\(w = 0\) baseline protected) | `0` (\(N_{\text{sol}} = 1, \, \Delta C_2(2^k) = 0\)) | **`0.0000 GeV`** | `0.0000 GeV` | Exact zero |
-| **14. Gauge Boson** | Gluon (\(g\)) | `0` | `0` (\(w = 0\) color-singlet protected) | `0` (\(N_{\text{sol}} = 1, \, \Delta C_2(2^k) = 0\)) | **`0.0000 GeV`** | `0.0000 GeV` | Exact zero |
-| **15. Gauge Boson** | \(W\) Boson (\(W^\pm\)) | `1` | \(\frac{1}{\sqrt{2}} C_2\) | `0` (\(N_{\text{sol}} = 1\)) | **`81.2726 GeV`** | `80.3770 GeV` | Precision match (`1.11%` error) |
-| **16. Gauge Boson** | \(Z\) Boson (\(Z^0\)) | `1` | \(\frac{C_2}{\sqrt{2[1 - C_2(1-C_2)]}}\) | `0` (\(N_{\text{sol}} = 1\)) | **`92.2806 GeV`** | `91.1876 GeV` | Precision match (`1.20%` error) |
-| **17. Scalar Boson** | Higgs (\(H^0\)) | `1` | \(C_2 + \frac{1 - C_2}{2\pi}\) | `0` (\(N_{\text{sol}} = 1\)) | **`124.3535 GeV`** | `125.2500 GeV` | Precision match (`0.72%` error) |
+| Sector | Particle | Winding \(w\) | Spin \(s\) | Geometric / Color Factor \(\mathcal{G}_i(C_2)\) | Spectral Action \(\Delta S_i\) (and \(N_{\text{sol}, i}\)) | Theoretical Mass | PDG Experimental Value | Agreement Assessment |
+| :--- | :--- | :---: | :---: | :--- | :--- | :---: | :---: | :--- |
+| **1. Quark** | Top (\(t\)) | `1` | `1/2` | \(1 - \frac{1}{2\pi \alpha_{\text{vac}}}\) | `0` (\(N_{\text{sol}} = 1\)) | **`167.4235 GeV`** | `172.7600 GeV` | Precise (`3.09%` error) |
+| **2. Quark** | Charm (\(c\)) | `1` | `1/2` | \(\mathcal{G}_t\) | \(\gamma_{2,\chi_4}\) (\(N_{\text{sol}} \approx 3.56 \times 10^{-5}\)) | **`1.3814 GeV`** | `1.2700 GeV` | Precise (`8.77%` error) |
+| **3. Quark** | Up (\(u\)) | `1` | `1/2` | \(\mathcal{G}_t\) | \(\gamma_3\) (\(N_{\text{sol}} \approx 1.37 \times 10^{-11}\)) | **`1.3703 MeV`** | `2.1600 MeV` | Order-of-magnitude (`0.20 dex`) |
+| **4. Quark** | Bottom (\(b\)) | `1` | `1/2` | \(\frac{6}{5}(1 - C_2)\) | \(\gamma_{1,\chi_4}\) (\(N_{\text{sol}} \approx 2.43 \times 10^{-3}\)) | **`4.2330 GeV`** | `4.1800 GeV` | Precise (`1.27%` error) |
+| **5. Quark** | Strange (\(s\)) | `1` | `1/2` | \(\frac{6}{5}(1 - C_2)^2\) | \(2\gamma_{1,\chi_4}\) (\(N_{\text{sol}} \approx 5.89 \times 10^{-6}\)) | **`85.7654 MeV`** | `93.4000 MeV` | Precise (`8.17%` error) |
+| **6. Quark** | Down (\(d\)) | `1` | `1/2` | \(\frac{6}{5}(1 - C_2)\) | \(\gamma_{1,\chi_4} + \gamma_1\) (\(N_{\text{sol}} \approx 1.76 \times 10^{-9}\)) | **`5.6463 MeV`** | `4.6700 MeV` | Order-of-magnitude (`0.08 dex`) |
+| **7. Lepton** | Tau (\(\tau\)) | `1` | `1/2` | \(\frac{5}{4}\) (color-singlet) | \(\gamma_{2,\chi_4}\) (\(N_{\text{sol}} \approx 3.56 \times 10^{-5}\)) | **`1.7957 GeV`** | `1.7769 GeV` | Precise (`1.06%` error) |
+| **8. Lepton** | Muon (\(\mu\)) | `1` | `1/2` | \(\frac{5}{4}\) (unadjusted ratio) | \(\gamma_{2,\chi_4} + \gamma_{1,\chi_4}\) (\(N_{\text{sol}} \approx 8.64 \times 10^{-8}\)) | **`107.0561 MeV`** | `105.6600 MeV` | Precise (`1.32%` error) |
+| **9. Lepton** | Electron (\(e\)) | `1` | `1/2` | \(\frac{5}{4}\) | \(\gamma_{2,\chi_4} + \gamma_1 + \frac{1}{2}\gamma_{1,\chi_4}\) (\(N_{\text{sol}} \approx 1.27 \times 10^{-12}\)) | **`0.5848 MeV`** | `0.5110 MeV` | Order-of-magnitude (`0.06 dex`) |
+| **10. Neutrino** | \(\nu_3\) (Seesaw) | `1/2` | `1/2` | `1` (direct cell projection) | \(\Lambda_{\text{tun}}\big(\sqrt{2\pi}\gamma_1 - |\Delta_{\text{Cheb}}|\big)\) (\(N_{\text{sol}} \approx 1.33 \times 10^{-29}\)) | **`0.0052 eV`** | `~0.0500 eV` | Normal ordering & cosmo bound |
+| **11. Neutrino** | \(\nu_2\) (Seesaw) | `1/2` | `1/2` | `1` (direct cell projection) | \(\Delta S_{\nu_3} + \frac{\gamma_{1,\chi_4}\Lambda_{\text{tun}}^2}{2\pi(1-C_2)}\) (\(N_{\text{sol}} \approx 3.48 \times 10^{-35}\)) | **`~1.3 × 10⁻⁵ eV`** | `~0.0086 eV` | Hierarchical suppression |
+| **12. Neutrino** | \(\nu_1\) (Seesaw) | `1/2` | `1/2` | `1` (direct cell projection) | \(\Delta S_{\nu_2} + \frac{1}{2}\gamma_{1,\chi_4}\Lambda_{\text{tun}}\) (\(N_{\text{sol}} \approx 5.62 \times 10^{-38}\)) | **`~6.4 × 10⁻⁷ eV`** | `<0.001 eV` | Nearly massless (\(m_1 \to 0\)) |
+| **13. Gauge Boson** | Photon (\(\gamma\)) | `0` | `1` | `0` (\(w=0\) baseline lock) | `0` (\(N_{\text{sol}} = 1, \, \Delta C_2(2^k) = 0\)) | **`0.0000 GeV`** | `0.0000 GeV` | Exact zero (\(v_{\mathrm{EM}} = c\)) |
+| **14. Gauge Boson** | Gluon (\(g\)) | `0` | `1` | `0` (\(w=0\) color lock) | `0` (\(N_{\text{sol}} = 1, \, \Delta C_2(2^k) = 0\)) | **`0.0000 GeV`** | `0.0000 GeV` | Exact zero |
+| **15. Gauge Boson** | \(W\) Boson (\(W^\pm\)) | `1` | `1` | \(\frac{1}{\sqrt{2}} C_2\) | `0` (\(N_{\text{sol}} = 1\)) | **`81.2726 GeV`** | `80.3770 GeV` | Precise (`1.11%` error) |
+| **16. Gauge Boson** | \(Z\) Boson (\(Z^0\)) | `1` | `1` | \(\frac{C_2}{\sqrt{2[1 - C_2(1-C_2)]}}\) | `0` (\(N_{\text{sol}} = 1\)) | **`92.2806 GeV`** | `91.1876 GeV` | Precise (`1.20%` error) |
+| **17. Scalar Boson** | Higgs (\(H^0\)) | `1` | `0` | \(C_2 + \frac{1 - C_2}{2\pi}\) | `0` (\(N_{\text{sol}} = 1\)) | **`124.3535 GeV`** | `125.2500 GeV` | Precise (`0.72%` error) |
+| **18. Metric Quantum** | **Graviton (\(G\))** | **`0`** | **`2`** | **`0` (metric \(g_{\mu\nu}\) baseline)** | **`0` (\(N_{\text{sol}} = 1, \, \Delta C_2(2^k) = 0\))** | **`0.0000 GeV`** | **`0.0000 GeV`** | **Exact zero (\(v_{\mathrm{GW}} = c\): Sec. 3.4)** |
 
 ---
 
