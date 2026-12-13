@@ -294,6 +294,10 @@ $$x_{\mathrm{QPR}}(m_0) = \frac{m_0}{-\log_2(1 + dS_0)} \approx \mathbf{0.38253 
 
 *we obtain $\mathcal{N}_{\mathrm{corr}}(m_0, x) < 1$ (identically $0$ as an integer count), completely extinguishing ordered correlations (on the minimal Klein quartic cell $g=3$, the sevenfold sensitivity factor $2g+1 = 7$ accelerates saturation to $x_{\mathrm{QPR}}(m_0) \approx 0.05465 \, m_0$). The system then undergoes irreversible entropic contraction ($\mathbb{E}[v_2] = 2 > \log_2 3$), forcing every integer in $\mathbb{Z} \setminus \{0\}$ to converge to the known finite base cycles.* $\blacksquare$
 
+Furthermore, tracking tensor correlation decay governed by $\mathrm{capa}_0 \approx 5.122695$ (maximum bond dimension $\chi_{\max} = \lfloor e^{\mathrm{capa}_0} \rfloor = 167 < 168$) across $m_0 = 22, 64, 128, 1024$-bit registers confirms that all correlated states drop below the discrete extinction threshold $\mathcal{N}_{\mathrm{corr}} = 1$ at $x_{\mathrm{QPR}}(m_0) \approx 0.38253 \, m_0$ steps, obeying the identical tensor-closure law governing the cosmic inflation ceiling $\mathcal{C}_{\mathrm{overflow}} = 336 \cdot 2\pi$ ($d_{\mathrm{end}} = 15.0$) and Physical $P \neq NP$ freeze (Figure 7).
+
+![Figure 7: Unified Verification of Collatz QPR Tensor Correlation Extinction (Sec. 5.6) and Physical P ≠ NP Freeze at the Cosmic Inflation Ceiling 336·2π](../20261213/img/collatz_and_inflation_tensor_closure.png)
+
 ### 5.7 Eigenphase Spacing Statistics of the Quantum Syracuse Operator: GUE Quantum Chaos and Poisson Condensation
 To numerically verify that carry-propagation scrambling in the disordered phase (Section 5.2) obeys the same spectral statistics as the Riemann zeta zeros and black hole event horizons in the Arithmetic Unified Theory (Part I, Section 1 and Appendix C), we construct the unitary quantum Syracuse evolution operator $U_{\mathrm{Syr}}$ over the odd residue space modulo $2^m$ (dimension $N = 2^{m-1}$) and evaluate its normalized eigenphase spacing distribution $P(s)$ and mean adjacent gap ratio $\langle r \rangle = \left\langle \frac{\min(s_j, s_{j-1})}{\max(s_j, s_{j-1})} \right\rangle$.
 
