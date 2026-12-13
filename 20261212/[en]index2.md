@@ -87,7 +87,7 @@ This document provides a comprehensive index of the sequel treatise extending th
   * 5.3 Transient Spikes in the Finite Bit-Length Regime: Exact $1/m_0$ Decay Law $q_{3n+1}(2^{m_0}-1) = \log_2 3 + 1/m_0$ & Critical Bit-Length $m_{\mathrm{crit}} = 22$ (Table 4 & Figure 2)
   * 5.4 **Corollary 1: Extension to the Entire Ring $\mathbb{Z} \setminus \{0\}$** ($3n-1$ reduction to periods $L = 2, 5, 18$)
   * 5.5 Phase Transition in Generalized $Mn \pm 1$ Maps ($M=3$ vs. $M \ge 5$) & **Generalized Base-$N$ Threshold $M_{\mathrm{crit}}(N) = N^{N/(N-1)}$ ($N = 2, 3, 5$)** (Table 5, Figures 3 & 6)
-  * 5.6 **Dual Proof via Quantum Parallel Repetition (Lemma QPR-1 & Theorem QPR-2)**: Entanglement capacity saturation $\mathrm{capa}_0 \approx 5.122695 < \ln(168)$ extinguishing correlations at $x_{\mathrm{QPR}} \approx 0.38253 \, m_0$
+  * 5.6 **Dual Proof via Quantum Parallel Repetition (Lemma QPR-1 & Theorem QPR-2)**: Entanglement capacity saturation $\mathrm{capa}_0 \approx 5.122695 < \ln(168)$ extinguishing correlations at $x_{\mathrm{QPR}} \approx 0.38253 \, m_0$, unified with tensor-closure freeze at $336 \cdot 2\pi$ (Figure 7)
   * 5.7 **Eigenphase Spacing Statistics of Quantum Syracuse Operator**: Emergence of **GUE Quantum Chaos ($\langle r \rangle = 0.5993 \approx 0.5996$)**, Poisson Condensation ($\langle r \rangle = 0.3886$), Dyson–Montgomery $R_2(u)$ Overlay, and Delay Record Holders vs. $12.6074 \, m_0$ (Figures 4 & 5)
 * **Section 6: Conclusion & Unified Synthesis**
   * 6.1 Unified Perspective with $GL_n$ Arithmetic Phase Transitions & Kakeya Bounds (`universe.md`) via Double Inequality Chain $q_{\mathrm{ep}} < q_{\mathrm{Shannon}}(1) < q_{\max}$
