@@ -127,6 +127,11 @@ $$\begin{aligned}
 
 ![past](../img/fig.3.svg)
 ![black-hole](img/black-hole.svg)
+![Figure III-5a](img/t_duality_hubble_tension_verification.png)
+> *図III-5a：T双対性（過去バウンス $\leftrightarrow$ 未来ターンアラウンド）とハッブル緊張緩和の2パネル統合検証。（左：`[past]`）現在時刻 $a = 1$ におけるハッブル膨張率 $H_0 = 1.0799$（青丸）が局所／CMB観測の緊張比 $H_{\mathrm{local}}/H_{\mathrm{CMB}} \approx 1.0815$（青破線）と $0.14\%$ の精度で一致し、過去方向へ遡ると $a_{\mathrm{plat}} \approx 0.2259$ で極大プラトー $V(0) = 1.0000$（緑丸）へ到達した後、$a \to 0$ で $V(a=0) = 0$ へ滑らかに帰着する。（右：`[black-hole]`）未来方向では $a \approx 17,261$ でポテンシャルが負（AdS谷）へ反転し、極小点 $a \approx 21,461$ を経て $a_{\max} \approx 22,732$（$t_{\mathrm{turn}} \approx 69.5$）で $H = 0$ のターンアラウンドを迎え、T双対最小スケール $a_{\mathrm{bounce}} = 1/a_{\max} \approx 4.40 \times 10^{-5}$ へ向かうハッブル反摩擦（$-3H\dot{X}$）収縮へ移行する。*
+
+特に図III-5a（左）において描画範囲を $a \to 0$ の原点まで拡張したことで、ポテンシャル $V(X)$ がビッグバン極限 $a \to 0$ で $V(0) = 0$ へと帰着することが明瞭に可視化された。これにより、本モデルは**「過去側の $V = 0$ ゼロ交差（$a \to 0$）$\to$ インフレーション・プラトー $V = 1$（$a_{\mathrm{plat}} \approx 0.2259$）$\to$ 現在 $a = 1$（ハッブル緊張比 $1.0799 \approx 1.0815$）$\to$ 未来側の $V = 0$ ゼロ交差（$a \approx 17,261$）$\to$ ターンアラウンド $a_{\max} \approx 22,732$」という完全なT双対（$a \leftrightarrow 1/a$）の鏡像ループ**を形成していることが実証される。さらに、未来最大半径と過去プラトー半径の比が $\frac{a_{\max}}{a_{\mathrm{plat}}} = \frac{22732.42}{0.2259} \approx \mathbf{1.0063 \times 10^5}$（3次元空間体積比 $(a_{\max}/a_{\mathrm{plat}})^3 \approx \mathbf{10^{15}}$）となる事実は、インフレーション・プラトー頂点 $a_{\mathrm{plat}} \approx 0.2259$ が量子もつれ容量限界 $\mathcal{C}_{\mathrm{overflow}} = 336 \cdot 2\pi$ に到達する臨界対数時間 **$d_{\mathrm{end}} = \mathbf{15.0}$**（第I部 付録E）の幾何学的射影であることを数値的にも裏付けている。
+
 ![Figure III-5](../img/fig.2.svg)
 > *図III-5：リーチ格子ポテンシャル \(V(X) \propto (1 - X^2/24)\) を伴う連立フリードマン・クライン・ゴルドン方程式の解（赤丸曲線 `solve_deSitter`）と、ポテンシャル反転を含まない流体近似解（黄緑三角曲線 `solve_DE`）の比較。実場解は \(t_{\text{turn}} \approx 69.3\) で最大半径 \(a_{\max} \approx 22730\) に達した後、収縮・バウンスサイクルへ移行する。*
 
