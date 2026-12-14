@@ -239,7 +239,16 @@ K_b(z) &= k_b P_b (1 + z)^3, \qquad K_{\mathrm{DM}}(z) = k_b P_{\mathrm{DM}} (1 
 K_{\mathrm{DE}}(z) &= k_{\mathrm{DE,pure}} P_{\mathrm{DE}} \exp\left(3\int_z^0 \bigl[1 + w_{\mathrm{CPL}}(z')\bigr]\,dz'\right), \qquad w_{\mathrm{CPL}}(z) = -1 - \delta_g^2 \left(1 - \frac{1}{1+z}\right)
 \end{aligned}$$
 
-ここでチャネル正規化定数は $k_b = \frac{r_M \alpha_{\mathrm{Kepler}}}{\omega_{\mathrm{norm}}} \approx 6.2951, \; k_{\mathrm{DM}} \approx 8.2150, \; k_{\mathrm{DE,pure}} \approx 2.4092$ であり、各成分の相対重みは $P_b = 1.0, \; P_{\mathrm{DM}} = 10\,\alpha_{\mathrm{SVP}} \approx 5.4647, \; P_{\mathrm{DE}} = \frac{N_{\max}}{r_M}e^{-a_{\mathrm{DE}}\mathrm{ZPE}} \approx 36.9443, \; P_{r,\mathrm{obs}} \approx 0.001911$ とすべて第一原理定数のみで固定される。
+ここで、チャネル正規化定数（$k_b, \, k_{\mathrm{DM}}, \, k_{\mathrm{DE,pure}}$）および相対重み（$P_b, \, P_{\mathrm{DM}}, \, P_{\mathrm{DE}}, \, P_{r,\mathrm{obs}}$）は、低エネルギーの微細構造定数 $\alpha_{\mathrm{em}}^{-1}$ における微小なQEDループ補正を除き、実験データのフィッティングを一切伴わない**純粋なトポロジー次元数（$D_{\mathrm{spacetime}}=4, \, D_{\mathrm{superstring}}=10, \, d_{\mathrm{Boson}}=24, \, g=3, \, N_{\mathrm{spinor}}=64$）と幾何学的情報定数（$\pi, e, \gamma_E, \alpha_{\mathrm{Kepler}}, \alpha_{\mathrm{SVP}}, \alpha_{\mathrm{SPP}}$）のみ**から以下の閉形式で一意に演繹される：
+
+$$\begin{aligned}
+\omega_{\mathrm{norm}} &= \frac{d_{\mathrm{Boson}}}{N_{\mathrm{ch}}}\pi = \frac{\pi}{64}, \qquad k_{\mathrm{tot}} = \left(\frac{N_{\mathrm{ch}}}{\mathrm{sharpness}_{\mathrm{GUT}}} d_{\mathrm{Boson}}\pi\right)\omega_{\mathrm{norm}} = \frac{12\pi^2}{7} \approx 16.9193, \\
+k_b &= \frac{r_M \alpha_{\mathrm{Kepler}}}{\omega_{\mathrm{norm}}} \approx 6.2951, \qquad k_{\mathrm{DM}} = \frac{64^2}{24\pi}(1 - r_M)(1 - \alpha_{\mathrm{Kepler}}) \approx 8.2150, \qquad k_{\mathrm{DE,pure}} = k_{\mathrm{tot}} - k_b - k_{\mathrm{DM}} \approx 2.4092, \\
+P_b &= 1.0, \qquad P_{\mathrm{DM}} = D_{\mathrm{superstring}} \cdot \alpha_{\mathrm{SVP}} = 10\,\alpha_{\mathrm{SVP}} \approx \mathbf{5.4647}, \\
+P_{\mathrm{DE}} &= \frac{N_{\max}}{r_M}\exp\bigl(-a_{\mathrm{DE}}\mathrm{ZPE}\bigr) \approx 36.9443, \qquad P_{r,\mathrm{obs}} = \frac{5}{5-3}\left(\frac{C_{0,\mathrm{dig}}}{\alpha_{\mathrm{em}}^{-1}}\frac{\alpha_{\mathrm{Kepler}}}{1 - \delta_g^2}\frac{1}{5}\right) \approx 0.001911
+\end{aligned}$$
+
+この第一原理展開式から、宇宙論における2つの根源的な謎に対して重要な物理的示唆が導かれる。第一に、暗黒物質とバリオンの比率 $P_{\mathrm{DM}} = D_{\mathrm{superstring}} \cdot \alpha_{\mathrm{SVP}} = \mathbf{5.4647}$ は、初期宇宙の熱的凍結反応の偶発的産物ではなく、**全ホログラフィック・チャネル容量の配分（$k_{\mathrm{DM}} / k_b \approx 1.305$）自体はほぼ対等でありながら、4次元時空への射影時に暗黒物質セクターが10次元超弦バルク全体の情報充填指数（$10\,\alpha_{\mathrm{SVP}}$）を背負うことで約5.46倍の重力質量として観測される**という幾何学的起源を示している。第二に、保存則 $k_{\mathrm{DE,pure}} = k_{\mathrm{tot}} - k_b - k_{\mathrm{DM}}$ は、リーチ格子・スピノル空間の全情報容量 $k_{\mathrm{tot}} = 12\pi^2/7$ をバリオン・暗黒物質・ダークエネルギーの3者で厳密に分け合うゼロサム構造を表しており、現在宇宙において $\Omega_{\mathrm{DE}}$ と $\Omega_m$ が同程度のオーダー（$0.686$ 対 $0.314$）で共存する**宇宙論的コインシデンス問題**を自動的に解消する。
 
 この連立系は、**標準 $\Lambda\text{CDM}$ 模型を複素赤方偏移 $z$ およびランベルト $W$ 関数の全分枝（$W_{-1} \leftrightarrow W_0$）へ大域的に解析接続した完備化モデル**として機能し、以下の2つの決定的な物理的意義を持つ：
 1. **$\Lambda\text{CDM}$ との精密一致の意義（$\delta_g^2 \sim 7.4 \times 10^{-6}$ ロック）**：正の半サイクル（$-1 < z \lesssim 10^6$）において、ダークエネルギー状態方程式の $-1$ からのズレはゼロ点残差の2乗 $\delta_g^2 = (\mathrm{ZPE} - \gamma_E)^2 \approx 7.41 \times 10^{-6}$ に抑え込まれるため、CMB・BAO・超新星観測で確立された $\Lambda\text{CDM}$ 模型の成功を完全に継承しつつ、従来は経験的フィッティングに委ねられていた現在の宇宙組成比（`0.0485 : 0.2652 : 0.6862`）を自由パラメータなしで導出する。
