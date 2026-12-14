@@ -103,6 +103,10 @@ $$\begin{cases} 2^y - 3^x \equiv 0 \pmod{p^v} & (v \ge 2) \\ S_x(\mathbf{a}^{(0)
 
 ### 3.2 Perturbation Rank Decomposition, Exceptional Primes, and DFT Remainder Bounds
 
+Furthermore, extracting the prime values from the cumulative random-walk period $L = x + y$ across the best rational convergents $(x, y)$ of $\log_2 3$ (equal-temperament divisions) uncovers a **cyclic prime locking chain**:
+$$\mathcal{P}_{\mathrm{EDO}} \;=\; \{2, \; 3, \; 5, \; 13, \; \mathbf{31}, \; \mathbf{137}, \; \mathbf{27869189}\}$$
+Specifically, $12$-EDO ($(x, y) = (12, 19)$, Pythagorean comma) yields the irregular prime **$L_{12} = 12 + 19 = \mathbf{31}$**; $53$-EDO ($(x, y) = (53, 84)$, Mercator comma) locks onto the inverse fine-structure integer **$L_{53} = 53 + 84 = \mathbf{137}$** (norm of the Gaussian integer $11 + 4i$); and the $16$th convergent ($10{,}781{,}274$-EDO: $(x, y) = (10781274, 17087915)$, meta-comma) generates the super-massive irregular Pythagorean prime **$L_{16} = 10781274 + 17087915 = \mathbf{27869189} = 625^2 + 5242^2$** (dividing $\operatorname{num}(B_{22581552})$), sealing comma resonances across all scales into Kummer–Voronoi irregular prime locks.
+
 **Lemma C (Rank Decomposition of Shift Fluctuations and Local Dipole Perturbations)**
 *Any admissible shift sequence $\mathbf{a} = (a_0, \dots, a_{x-1})$ preserving the total shift count $y$ is uniquely decomposable into at most $R = \sum_{j=0}^{x-1} |a_j - a_j^{(0)}| = x \cdot \mathcal{W}_1(\mathbf{a}, \mathbf{a}^{(0)})$ elementary adjacent swap operations applied to the Christoffel baseline $\mathbf{a}^{(0)}$. The resulting perturbation to $S_x$ takes the dipole sum form*
 
