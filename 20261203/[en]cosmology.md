@@ -108,7 +108,15 @@ These values (\(w_0 \approx -0.954, \, w_a \approx -0.046\)) agree with recent D
 ![V(a)](img/V(a).svg)
 ![V(X)](img/V(X).svg)
 
-to the Friedmann and Klein–Gordon equations yields the complete past-to-future cosmic trajectory (Table 1 and Figure III-5).
+to the following **coupled Friedmann–Klein–Gordon system of ordinary differential equations** for the state vector $\mathbf{y}(t) = (a, X, \dot{X}, H)^\top$ yields the complete past-to-future cosmic trajectory (Table 1 and Figure III-5):
+
+$$\begin{aligned}
+\frac{da}{dt} &= a H, \qquad \frac{dX}{dt} = \dot{X}, \\
+\frac{d\dot{X}}{dt} &= -3 H \dot{X} - V'(X), \qquad V'(X) = \left(-\frac{7}{12}X + \frac{1}{48}X^3\right)\rho_0 \exp\left(-\frac{X^2}{4} + 3K\right), \\
+\frac{dH}{dt} &= -\frac{3}{2}\bigl(\rho_m(a) + \dot{X}^2\bigr), \qquad \rho_m(a) = \Omega_{m0} a^{-3}
+\end{aligned}$$
+
+Imposing the exact Hamiltonian constraint $H_0 = \sqrt{\rho_m(a_0) + \frac{1}{2}\dot{X}_0^2 + V(X_0)} \approx \mathbf{1.079931}$ at $t = 0$ ($a_0 = 1, \, \Omega_{m0} = 0.3, \, \Omega_{\mathrm{DE},0} = 0.7, \, X_0 = 2\sqrt{3K}, \, \dot{X}_0 = \sqrt{\Omega_{\mathrm{DE},0} K}, \, \rho_0 = e^{-3K}$) and integrating the **second Friedmann (Raychaudhuri) equation $\dot{H} = -\frac{3}{2}(\rho_m + \dot{X}^2)$ directly** rather than taking $H = \pm\sqrt{\rho}$ completely avoids coordinate freezing at the $H = 0$ turnaround point, enabling seamless autonomous reversal from expansion ($H > 0$) to contraction ($H < 0$). During contraction ($H < 0$), the damping term $-3H\dot{X}$ reverses sign into **Hubble anti-friction**, exponentially amplifying the scalar kinetic energy $\frac{1}{2}\dot{X}^2 \propto a^{-6}$ toward the next bounce.
 
 | Cosmic Epoch | Scale Factor \(a(t)\) / Time \(t\) | Field \(X\) / Potential \(V(X)\) | Physical Mechanism & Observational Match |
 | :--- | :---: | :---: | :--- |
