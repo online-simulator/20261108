@@ -49,9 +49,9 @@ All theorems and critical phase boundaries are corroborated against massive empi
 
 ## 4. Dualities Spanning the Trilogy & Sequel Series and Structural Comparison with Modern Pure Number Theory
 
-### 4.1 Eight Fundamental Dualities Discovered Across the Trilogy and Sequel Series
+### 4.1 Nine Fundamental Dualities Discovered Across the Trilogy and Sequel Series
 
-Between the preceding trilogy (quantum gravity, particle physics, and cosmology) and the sequel series (open mathematical conjectures and computational complexity), eight exact mathematical dualities emerge:
+Between the preceding trilogy (quantum gravity, particle physics, and cosmology) and the sequel series (open mathematical conjectures and computational complexity), nine exact mathematical dualities emerge:
 
 | Duality Name | Manifestation in Trilogy (Physics, Gravity, & Cosmology) | Manifestation in Sequel Series (Number Theory, Dynamics, & Complexity) | Shared Invariant / Mathematical Core |
 | :--- | :--- | :--- | :--- |
@@ -63,6 +63,7 @@ Between the preceding trilogy (quantum gravity, particle physics, and cosmology)
 | **6. UV/IR Mixing & Local–Global Phase Transitions** | Non-holomorphic modular forms $E_2^*, E_4'$ linking ultraviolet (micro) and infrared (macro 120-order cosmological constant) regimes across critical temperatures (**Part III, Sec. 1.1**). | Ordered–disordered dichotomy in `Collatz.md` (micro irregular prime locks vs. macro KL large-deviation drift) and localization–diffusion transition in `universe.md` ($d_{\mathrm{crit}} \approx 2.045$). | Non-holomorphic completion $-\frac{3}{\pi \mathrm{Im}(s)}$ & KL rate $I(\pi)$ |
 | **7. GUE Quantum Chaos & Remnant Condensation** | GUE random matrix scrambling across black hole event horizons (Page curve) followed by condensation into topological phase-defect remnants (**Part I, Sec. 1 & App. C**). | Emergence of **GUE statistics** ($\langle r \rangle = 0.5993 \approx 0.5996$) in transient carry scrambling of the quantum Syracuse operator, transitioning to **Poisson condensation** ($\langle r \rangle = 0.3886$) upon global convergence (`Collatz.md`, Sec. 5.7). | Dyson–Montgomery two-point correlation $R_2(u) = 1 - (\frac{\sin \pi u}{\pi u})^2$ |
 | **8. Universal $\pm 1/2$ Invariant & Computational Limits** | Riemann critical line $1/2$, Chebyshev bias $-1/2$, Sato–Tate $-1/2$, neutrino winding $w=1/2$, and de Sitter half-Chern number $-1/2$ (**Part III, Sec. 3.2**). | Geometric distribution $2^{-r}$ (common ratio $1/2$) driving expected shift $2 > \log_2 3$, half-Chern $-1/2$ enforcing the $-\ln 2$ Pillai shift, and Landauer $1$-bit erasure limit $\ln 2$ (`P_NP.md`). | Digital quantization threshold $x_{\mathrm{digital}} = \log_2 e = (\ln 2)^{-1}$ |
+| **9. Mass-Spectrum Suppression vs. Diophantine Exception Sealing**<br>($N_{\mathrm{sol}, i} \leftrightarrow \mathcal{N}_{\mathrm{exc}}$) | State-survival tunneling factor $N_{\mathrm{sol}, i} = \exp(-\Delta S_i / \Lambda_{\mathrm{tun}})$ diluting baseline mass $m_0$ along the internal spectral-action axis to generate the hierarchical fermion mass spectrum (**Part II, `particle.md`, Table 2**). | Identical cell state density $N_{\mathrm{sol}}(\log_2 e, d, g) = \exp(-\Delta S)$ raised to power $(2 - s(X))\Phi(\varepsilon)C_K\log_{10} e$ along the external conductor-volume axis to compress $\mathcal{N}_{\mathrm{exc}}$ below unity (**`Beal_Pillai.md`, Sec. 3.1 & App. B**). | Adelic Haar entropic margin $\Delta S(s,d,g)$ & Boltzmann cell density $N_{\mathrm{sol}} = \exp(-\Delta S)$ |
 
 ---
 
