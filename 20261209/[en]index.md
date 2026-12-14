@@ -54,7 +54,7 @@ This document provides a comprehensive index of the complete treatise deriving q
 
 ### 【Part I】 Unified Theory of Number-Theoretic Quantum Gravity and Cosmic Emergence
 * **Section 1: Introduction** (Four-stage causal chain: Polignac spikes $\to$ ER=EPR connectivity $\to$ holographic stabilizers & GUE chaos $\to$ factorization decoherence as the arrow of time, **plus noncommutative Haar wedge product $\hbar_{\mathrm{arithmetic}} = 1/\log c$ and Dixmier trace foundation**)
- **Section 2: Number-Theoretic Foundation** (Singular series \(C_2(n)\), topological partitioning \(1 - C_2 \approx 1/3\))
+* **Section 2: Number-Theoretic Foundation** (Singular series \(C_2(n)\), topological partitioning \(1 - C_2 \approx 1/3\))
 * **Section 3: Emergence of 2D \(\text{AdS}_2\) Spacetime and ER=EPR via Information Geometry** (Fisher metric, Ricci scalar, Euclidean periodicity \(\kappa_H = 2\pi T_H\))
 * **Section 4: Nature of Dark Matter and Cosmic Thermal History** (Topological defect excitations, KS entropy equilibrium \(h_{\text{KS}} \approx \alpha_{\text{vac}}\), freeze-out \(T_{\text{mod}}^* \approx 105.2\), flat galaxy rotation curves & core-cusp resolution)
 * **Section 5: Baryon Asymmetry and Chebyshev’s Bias** (CP-violation factor \(\mathcal{A}_{\text{CP}}\), derivation of \(\eta_B \approx 7.93 \times 10^{-10}\) in strong washout)
