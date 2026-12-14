@@ -244,6 +244,40 @@ $$\|\mathbf{m}\|_{\Lambda_{\mathrm{log}}}^2 = \sum_{i=1}^k m_i^2 (\log_2 p_i)^2 
 
 ---
 
+## 付録 B：素粒子質量抑制因子（$N_{\mathrm{sol}, i}$）と例外曲線個数上界（$\mathcal{N}_{\mathrm{exc}}$）の統一的アデール起源と双対性
+
+前作第II部（`particle.md` 表2）における標準模型素粒子質量スペクトルの状態生存確率因子 $N_{\mathrm{sol}, i}$ と、本稿第3.1節（定理1）における有効シュピロ・ABC予想の例外曲線個数上界 $\mathcal{N}_{\mathrm{exc}}(X, \varepsilon; d, g)$ は、ともに同一のアデール・ハール測度上のエントロピー差分 $\Delta S(s, d, g)$ から導出される双対的物理量である。前者がこのエントロピー抑制を内部の質量階層軸へ射影したものであるのに対し、後者は同一の抑制因子を外部の導手空間軸へ射影してディオファントス例外解を封印する役割を担っている。
+
+### B.1 共通する情報幾何学的母関数（ハール測度エントロピー差分 $\Delta S$）
+アデール空間の有効シャノン＝ハートレー容量 $\mathrm{capa}_{\mathrm{eff}}(s, d, g) = \mathrm{sharpness}(d, g)\log_2\bigl(1 + q_{\mathrm{Shannon}}(d)/\xi_{\mathrm{adelic}}(s)\bigr)$ に対し、アナログ調和境界（$s = 2$）からのエントロピー差分 $\Delta S(s, d, g) = \mathrm{capa}_{\mathrm{eff}}(s, d, g) - \mathrm{capa}_{\mathrm{eff}}(2, d, g)$ をとることで、ボルツマン因子型の基本セル状態密度（許容セル数）が定義される：
+
+$$N_{\mathrm{sol}}(s, d, g) \;=\; \exp\bigl(-\Delta S(s, d, g)\bigr)$$
+
+この基本状態密度 $N_{\mathrm{sol}}$ が、内部のスペクトル作用軸（素粒子質量スペクトル）へ射影されるか、外部の導手体積軸（代数曲線族）へ射影されるかによって、それぞれ $N_{\mathrm{sol}, i}$ と $\mathcal{N}_{\mathrm{exc}}$ へと分岐する。
+
+### B.2 `particle.md`（表2の $N_{\mathrm{sol}, i}$）と `Beal_Pillai.md`（定理1の $\mathcal{N}_{\mathrm{exc}}$）の双対対照表
+
+| 比較軸 | `particle.md` 表2の $N_{\mathrm{sol}, i}$<br>（素粒子質量スペクトル） | `Beal_Pillai.md` 定理1の $\mathcal{N}_{\mathrm{exc}}$<br>（例外曲線個数上界） |
+| :--- | :--- | :--- |
+| **物理的・数論的役割** | **状態生存確率（トンネル抑制因子）**：基準スケール $m_0 \approx 174.1\text{ GeV}$ から各素粒子 $i$ の質量 $m_i$ へ減衰させる無次元抑制比。 | **例外解の許容個数上界**：超過閾値 $\varepsilon > 0$ および導手 $N \le X$ の範囲内で生存を許されるディオファントス例外曲線（または $abc$ 三つ組）の最大整数個数。 |
+| **指数の駆動変数** | モジュラースペクトル作用積分 $\Delta S_i$（リーマン零点 $\gamma_k$ とディリクレ零点 $\gamma_{k,\chi_4}$ の共鳴エネルギー）。 | 超過品質 $\varepsilon$ のシャノン限界への接近度 $\Phi(\varepsilon) = \frac{\varepsilon}{\varepsilon_{\mathrm{global}}(d,g) - \varepsilon}$ および対数導手スケール $s(X; d, g)$。 |
+| **具体的な定義式** | $N_{\mathrm{sol}, i} = \exp\left(-\frac{\Delta S_i}{\Lambda_{\mathrm{tun}}}\right) \quad (\Lambda_{\mathrm{tun}} \approx 2.135263)$<br>質量公式：$m_i = m_0 \cdot \mathcal{G}_i(C_2) \cdot N_{\mathrm{sol}, i}$ | $\mathcal{N}_{\mathrm{exc}}(X, \varepsilon; d, g) \le \left\lfloor V_{\mathrm{base}}(X; d, g) \cdot 10^{-K(d,g)(2 - s(X))\Phi(\varepsilon)} \right\rfloor$<br>（※指数減衰因子は基底 $e$ 表記で $N_{\mathrm{sol}}$ の一般化） |
+| **臨界極限での振る舞い** | 作用積分 $\Delta S_i$ が増大するほど（第3世代 $\to$ 第1世代 $\to$ ニュートリノ）指数的に減少し、$N_{\mathrm{sol}, \nu_1} \sim 10^{-38}$ の超軽量質量を生成。 | 閾値 $\varepsilon \to \varepsilon_{\mathrm{global}}$ または高導手 $X \ge X_{\mathrm{cutoff}}(\varepsilon)$ に近づくと $1$ 未満となり、床関数 $\lfloor \cdot \rfloor$ によって **$\mathcal{N}_{\mathrm{exc}} = 0$（完全封印）** にロック。 |
+
+### B.3 厳密な数学的対応関係（ブリッジ方程式）
+デジタル量子化損失 $\mathrm{loss}_{\mathrm{digital}}(s,d,g) = \frac{\log_{10} N_{\mathrm{sol}}(s,d,g)}{\ln 10}$ と、1デケード（10進1桁）あたりの減衰係数 $K(d,g)$ を仲介すると、両者の間には以下の厳密な変換関係が成立する：
+
+1. **減衰定数 $K(d,g)$ と基本エントロピー差 $\Delta S(\log_2 e, d, g)$ の直結：**
+   第3.1節の減衰定数 $K(d,g)$ は、デジタル・アナログ境界 $[\log_2 e, 2]$ における基本エントロピー差 $\Delta S(\log_2 e, d, g)$ に、10進対数変換係数 $C_K = \frac{\log_{10} e}{2 - \log_2 e} \approx 0.779276$ を乗じた値に厳密に一致する：
+   $$K(d, g) \;=\; -C_K \cdot \Delta S(\log_2 e, d, g) \;=\; C_K \ln N_{\mathrm{sol}}(\log_2 e, d, g)$$
+2. **「連続的トンネル抑制（$N_{\mathrm{sol}, i}$）」から「離散的個数封印（$\mathcal{N}_{\mathrm{exc}}$）」への写像：**
+   定理1における指数減衰因子は、基本セル状態密度 $N_{\mathrm{sol}}(\log_2 e, d, g)$ を底とするべき乗則として次のように書き換えられる：
+   $$10^{-K(d,g) \cdot (2 - s(X)) \cdot \Phi(\varepsilon)} \;=\; \Bigl[N_{\mathrm{sol}}(\log_2 e, d, g)\Bigr]^{(2 - s(X)) \cdot \Phi(\varepsilon) \cdot C_K \log_{10} e}$$
+
+すなわち、素粒子物理（`particle.md`）においては、1つの基準状態 $m_0$ がスペクトル作用 $\Delta S_i$ によって $N_{\mathrm{sol}, i} = e^{-\Delta S_i / \Lambda_{\mathrm{tun}}}$ の比率で希釈されることで軽量フェルミオンの質量階層を生み出し、ディオファントス幾何学（`Beal_Pillai.md`）においては、導手空間の体積 $(\ln X / \ln N_{\mathrm{crit}})^{(2g+1)d(1 - \varepsilon/\varepsilon_{\mathrm{global}})}$ に同一の基本状態密度 $N_{\mathrm{sol}}(\log_2 e, d, g)$ のべき乗が掛かることで例外解の期待個数 $\mathcal{N}_{\mathrm{exc}}$ を $1$ 未満（整数個数 $0$）へと押し潰すという、完全な双対構造が成立している。
+
+---
+
 ## 参考文献（References）
 1. J. Oesterlé, *Nouvelles approches du « théorème » de Fermat*, Séminaire Bourbaki, Exp. No. 694, Astérisque **161–162** (1988), 165–186.
 2. D. W. Masser, *Open problems*, in Proceedings of the Symposium on Analytic Number Theory (W. W. L. Chen, ed.), Imperial College, London, 1985.
