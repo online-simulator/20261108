@@ -10,9 +10,23 @@
 
 ## 第1章 序論（Introduction）
 
+### 1.1 算術幾何学的背景と第一原理的定式化の課題
 整数の加法構造と乗法構造の深い非両立性を規定する **ABC予想**［1, 2］および楕円曲線の最小判別式と導手を結ぶ **シュピロ予想**［3］は、現代数論幾何学の中心に位置する。近年の数論幾何学では、一元体 $\mathbb{F}_1$ 上の空間や絶対シュトゥーカ（absolute shtuka）による圏論的アプローチ［4, 5］が進展する一方、具体的なディオファントス方程式の完全解決においては、**「一切の経験的調整パラメータ（フィッティング変数）を排した純粋な第一原理定数のみから、現実的な有効上界を導出できるか」**が理論の真価を問う試金石となる。
 
 特に、古典的な超越数論（ベイカー＝スチュワート＝ティードマン＝マットヴェーエフ法［6, 7］）を用いて多項対数一次形式 $\Lambda_k = \sum_{i=1}^k b_i \ln p_i$ を下から評価する場合、素因数の個数 $k = \omega(abc)$ に対して結合定数が $30^k \prod_{i=1}^k \ln p_i$ のように階乗的・指数的に膨張する。本稿では、コンヌ＝コンサーニのスケーリング・サイト［8］および時間・周波数制限作用素［9］、アラケロフ幾何学［10］、そしてメタプレクティック群 $\mathrm{Mp}_2$ による半整数位相ロック（ハーフ・チャーン数 $-1/2$）を情報幾何学の統一言語で結合し、自由パラメータをゼロに固定した上で、幾何学的・情報理論的基本定数（$\pi, e, \ln 2, \ln 3, 168$）のみから全予想の定量的評価を演繹する。
+
+### 1.2 非可換幾何学（ディクスミエ・トレース）とハール測度ウェッジ積による $q_{\mathrm{eff}}(\varepsilon)$ の基礎づけ
+本理論における実効 quality 上界 $q_{\mathrm{eff}}(\varepsilon)$ およびシャノン限界 $q_{\mathrm{Shannon}}(d)$ が、経験的仮定ではなく幾何学的必然として $1$ からの加算増分として導かれる根拠は、アデール空間 $\mathbb{A}_{\mathbb{Q}}$ 上の非可換幾何学に根差している：
+
+1. **非可換交換子積と算術的プランクセル（ハール測度ウェッジ積）**：
+   素数固有状態の重ね合わせ $\lvert\Psi_x\rangle = \sum_{p \mid x} \omega(x)^{-1/2}\lvert p\rangle$ に対し、乗法演算子 $\mathbb{M}\lvert\Psi_x\rangle = \ln(\operatorname{rad}(x))\lvert\Psi_x\rangle$ と加法拘束演算子 $\mathbb{A}\lvert\Psi_a, \Psi_b\rangle = \ln(c)\lvert\Psi_a, \Psi_b\rangle$（$a + b = c$）は順序交換ができず、非可換交換子積 $[\mathbb{A}, \mathbb{M}] = i\,\hbar_{\mathrm{arithmetic}}\,\Delta S$ を満たす。このとき、算術的プランク定数 $\hbar_{\mathrm{arithmetic}}(c)$ は、実数加法群 $\mathbb{R}$ のハール測度 $d\mu_{\mathrm{add}} = dx$ と乗法群 $\mathbb{R}^\times$ のハール測度 $d\mu_{\mathrm{mul}} = dx/x$ のウェッジ積（最小プランクセル面積）として厳密に定義される：
+   $$\hbar_{\mathrm{arithmetic}}(c) \;=\; \oint_{\mathbb{A}_{\mathbb{Q}}/\mathbb{Q}} d\mu_{\mathrm{add}} \wedge d\mu_{\mathrm{mul}} \;=\; \left(\int_1^c \frac{dx}{x}\right)^{-1} \;=\; \frac{1}{\log c}$$
+2. **対数プッシュフォワードとアラン・コンヌのディクスミエ・トレース正規化**：
+   上記のハール測度ウェッジ積 $d\mu_{\mathrm{add}} \wedge d\mu_{\mathrm{mul}}$ を対数座標 $[u, v] = [\log x_{\mathrm{add}}, \log x_{\mathrm{mul}}]$ へヤコビ行列式によって変数変換（プッシュフォワード）すると、最小プランクセルは情報エントロピーの体積要素へと純粋化される。アラン・コンヌ（Alain Connes）の非可換幾何学におけるディクスミエ・トレース（Dixmier Trace $\mathrm{Tr}_\omega$）の正規化要請に基づき、ミクロな量子トンネルゆらぎ $P_{\mathrm{tunnel}}(\varepsilon) = \exp(-U_{\mathrm{barrier}}(\varepsilon))$ の累積体積はマクロ空間の有効ハウスドルフ次元（対数容量比）の膨張率に直接対応する。したがって、全領域積分値が quality $q$ の $1$ からの増分へとそのまま換算される線形関係：
+   $$q_{\mathrm{eff}}(\varepsilon) \;=\; 1 + \int_0^\varepsilon P_{\mathrm{tunnel}}(\varepsilon')\,d\varepsilon'$$
+   が対数双対性の帰結として一意に確立される。
+3. **ディオファントス格子量子化ノイズとカタラン・クリーン極限**：
+   互いに素な素数べき乗間のズレをディオファントス格子量子化ノイズ $D = \lvert A^x - B^y \rvert \ge 1$ と定義するとき、ノイズ減衰因子 $\bigl(1 - \frac{\ln D}{\ln(B^y)}\bigr)$ は最近接クリーン条件 $D = \lvert 3^2 - 2^3 \rvert = \lvert 2^1 - 3^1 \rvert = 1$（$\ln D = 0$）で完全に消滅し、実効上限は基準シャノン限界 $q_{\mathrm{Shannon}}(1) = 1 + \log_3 2 = 1 + \frac{1}{\log_2 3} \approx \mathbf{1.63093}$ にロックされる。
 
 ---
 
