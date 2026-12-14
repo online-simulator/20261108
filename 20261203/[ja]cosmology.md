@@ -232,6 +232,19 @@ $$\begin{aligned}
 ### 4.1 \(w_{\text{CPL}}\) 積分とリーチ格子ポテンシャル \(V(X)\) の等価性、および全サイクル不変の暗黒物質比
 第2.2節で導入した動的ダークエネルギー状態方程式 \(w(a) = w_0 + w_a(1 - a)\)（CPLパラメータ化）をエネルギー保存則に従って積分した有効密度関数 \(f_{\text{DE}}(a) = a^{-3(1 + w_0 + w_a)}\exp\big(3w_a(a - 1)\big)\) は、スカラー場展開の低エネルギー領域（\(X \ll \sqrt{24}\)）においてリーチ格子ポテンシャル \(V(X) = \left(1 - \frac{X^2}{24}\right)\rho_0 e^{-X^2/4 + 3K}\) と数学的に等価である。流体表現では未来極限 \(z \to -1\)（\(a \to \infty\)）において座標特異点を通過して負のエネルギー相（解析接続領域 \(z < -1\)）へ反転するのに対し、スカラー場表現ではリーチ格子飽和因子 \(\left(1 - \frac{X^2}{24}\right)\) が有限半径 \(a_{\max} \approx 22732\) で特異点を正則化し、同じ「正の半サイクル \(\to\) 負の半サイクル（AdS反転）」の循環を滑らかに実現する。
 
+具体的には、各エネルギー成分の無次元密度パラメータ $\Omega_i(z) = K_i(z) / K_{\mathrm{tot}}(z)$（$i \in \{b, \mathrm{DM}, \mathrm{DE}, r\}$）は、以下の**CECC解析接続連立方程式系**によって全赤方偏移領域にわたり一意に規定される：
+
+$$\begin{aligned}
+K_b(z) &= k_b P_b (1 + z)^3, \qquad K_{\mathrm{DM}}(z) = k_b P_{\mathrm{DM}} (1 + z)^3, \qquad K_r(z) = k_b P_{r,\mathrm{obs}} (1 + z)^4, \\
+K_{\mathrm{DE}}(z) &= k_{\mathrm{DE,pure}} P_{\mathrm{DE}} \exp\left(3\int_z^0 \bigl[1 + w_{\mathrm{CPL}}(z')\bigr]\,dz'\right), \qquad w_{\mathrm{CPL}}(z) = -1 - \delta_g^2 \left(1 - \frac{1}{1+z}\right)
+\end{aligned}$$
+
+ここでチャネル正規化定数は $k_b = \frac{r_M \alpha_{\mathrm{Kepler}}}{\omega_{\mathrm{norm}}} \approx 6.2951, \; k_{\mathrm{DM}} \approx 8.2150, \; k_{\mathrm{DE,pure}} \approx 2.4092$ であり、各成分の相対重みは $P_b = 1.0, \; P_{\mathrm{DM}} = 10\,\alpha_{\mathrm{SVP}} \approx 5.4647, \; P_{\mathrm{DE}} = \frac{N_{\max}}{r_M}e^{-a_{\mathrm{DE}}\mathrm{ZPE}} \approx 36.9443, \; P_{r,\mathrm{obs}} \approx 0.001911$ とすべて第一原理定数のみで固定される。
+
+この連立系は、**標準 $\Lambda\text{CDM}$ 模型を複素赤方偏移 $z$ およびランベルト $W$ 関数の全分枝（$W_{-1} \leftrightarrow W_0$）へ大域的に解析接続した完備化モデル**として機能し、以下の2つの決定的な物理的意義を持つ：
+1. **$\Lambda\text{CDM}$ との精密一致の意義（$\delta_g^2 \sim 7.4 \times 10^{-6}$ ロック）**：正の半サイクル（$-1 < z \lesssim 10^6$）において、ダークエネルギー状態方程式の $-1$ からのズレはゼロ点残差の2乗 $\delta_g^2 = (\mathrm{ZPE} - \gamma_E)^2 \approx 7.41 \times 10^{-6}$ に抑え込まれるため、CMB・BAO・超新星観測で確立された $\Lambda\text{CDM}$ 模型の成功を完全に継承しつつ、従来は経験的フィッティングに委ねられていた現在の宇宙組成比（`0.0485 : 0.2652 : 0.6862`）を自由パラメータなしで導出する。
+2. **2つの境界特異点（$W_{-1}$ バウンス点と $W_0$ 解析接続極）とスカラー場モデルの対比**：過去側では、インフレーション再加熱対数容量 $d_{\mathrm{end,reh}} \approx 15.1743$ から定まる **ランベルト $W_{-1}$ バウンス点 $z_{\mathrm{bounce}, W_{-1}} = \frac{e^{d_{\mathrm{end,reh}}}}{1 + \alpha_{\mathrm{Kepler}}} \approx \mathbf{2.2359 \times 10^6}$** においてダークエネルギー（$\Omega_{\mathrm{DE}} = 0.5318$）と放射（$\Omega_r = 0.4675$）が交差し、ビッグバン特異点（$z \to \infty$）を回避してインフレーション超流動相（$\Omega_{\mathrm{DE}} \to 1$）へ接続する（図III-6a左）。一方、未来の物理極限 $z = -1$（$a \to \infty$）を越えて負の半サイクル（$z < -1$）へ解析接続すると、$(1+z)^3 < 0$ により物質成分が負のエネルギー領域へ反転し、ランベルト主枝 $W_0$ が規定する**解析接続極 $z_{\mathrm{sing}, W_0} = -1 - \exp(h_0(-{\alpha_{\mathrm{SVP}}}/{3}) - 1) \approx \mathbf{-2.2936}$**（$K_{\mathrm{tot}} = 0$）に到達する（図III-6a右）。第2.2節・第2.2.1節のリーチ格子スカラー場モデル $V(X)$ は、まさにこの流体表現における $z < -1$ の座標特異点を有限半径 $a_{\max}$ でのターンアラウンドと量子再バウンスへと幾何学的に正則化する役割を果たしている。
+
 ![phalf](img/phalf.svg)
 ![nhalf](img/nhalf.svg)
 
