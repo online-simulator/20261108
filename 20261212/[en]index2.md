@@ -67,7 +67,7 @@ This document provides a comprehensive index of the sequel treatise extending th
   * 4.2 **Theorem 3: First-Principles Height Bound for the Beal Conjecture** (Crosses below modular limit $\ln(573)$ at $g_{\mathrm{crit}} = 5 \sim 6$, Figure 2)
   * 4.3 **Theorem 4: Dynamic Height Inversion for Pillai's Conjecture** (Smooth-number spikes at $g=0$; sealed below $\ln(4^3 k)$ at $g_{\mathrm{crit}} = 3 \parallel 4$, Figure 3)
 * **Section 5: Conclusion & Unified Summary Table (Table 7)**
-* **Appendix A: Rigorous Proof of Rank-1 Matrix Perturbation (Weyl Interlacing) & Minkowski Logarithmic Lattice Lower Bounds** & **References (1–11)**
+* **Appendix A: Rigorous Proof of Rank-1 Matrix Perturbation (Weyl Interlacing) & Minkowski Logarithmic Lattice Lower Bounds**, **Appendix B: Unified Adelic Origin and Duality Between Particle Mass Suppression ($N_{\mathrm{sol}, i}$) and Exceptional Curve Bounds ($\mathcal{N}_{\mathrm{exc}}$)**, & **References (1–11)**
 
 ---
 
