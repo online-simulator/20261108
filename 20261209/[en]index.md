@@ -53,8 +53,8 @@ This document provides a comprehensive index of the complete treatise deriving q
 * **Section 8: Conclusion (Conclusion of Part 0)** & **References (1–19: Goldbach–Euler, Polignac, Hardy–Littlewood, Kim–Sarnak, Harmonic Maass Forms, etc.)**
 
 ### 【Part I】 Unified Theory of Number-Theoretic Quantum Gravity and Cosmic Emergence
-* **Section 1: Introduction** (Local weight excitations, ER=EPR, quantum error correction & GUE chaos, causality from prime factorization)
-* **Section 2: Number-Theoretic Foundation** (Singular series \(C_2(n)\), topological partitioning \(1 - C_2 \approx 1/3\))
+* **Section 1: Introduction** (Four-stage causal chain: Polignac spikes $\to$ ER=EPR connectivity $\to$ holographic stabilizers & GUE chaos $\to$ factorization decoherence as the arrow of time, **plus noncommutative Haar wedge product $\hbar_{\mathrm{arithmetic}} = 1/\log c$ and Dixmier trace foundation**)
+ **Section 2: Number-Theoretic Foundation** (Singular series \(C_2(n)\), topological partitioning \(1 - C_2 \approx 1/3\))
 * **Section 3: Emergence of 2D \(\text{AdS}_2\) Spacetime and ER=EPR via Information Geometry** (Fisher metric, Ricci scalar, Euclidean periodicity \(\kappa_H = 2\pi T_H\))
 * **Section 4: Nature of Dark Matter and Cosmic Thermal History** (Topological defect excitations, KS entropy equilibrium \(h_{\text{KS}} \approx \alpha_{\text{vac}}\), freeze-out \(T_{\text{mod}}^* \approx 105.2\), flat galaxy rotation curves & core-cusp resolution)
 * **Section 5: Baryon Asymmetry and Chebyshev’s Bias** (CP-violation factor \(\mathcal{A}_{\text{CP}}\), derivation of \(\eta_B \approx 7.93 \times 10^{-10}\) in strong washout)
@@ -83,7 +83,7 @@ This document provides a comprehensive index of the complete treatise deriving q
 * **Section 8: Conclusion of Part II**
 
 ### 【Part IIa】 Zagier Windmill Geometry, Index Theory, Hierarchy Problem, and GRH Equivalence
-* **Section 9: Zagier Windmill Geometry and First-Principles Derivation of Gauge Couplings, 17 Particles, and Dimensional Reduction**
+* **Section 9: Zagier’s Windmill Geometry ($p = x^2 + 4yz$), Modular Saddle Points, & Fine-Structure Constant $\alpha^{-1}(0) = 137.0361$** (Including Gaussian integer closed form $z = 11 + 4i \implies z\bar{z} + \frac{\mathrm{Im}(z)}{10\,\mathrm{Re}(z)} = 137.03636\dots$)
   * 9.1 Windmill partitioning $p = x^2 + 4yz$ of Pythagorean primes ($p \equiv 1 \pmod 4$) and luminous/dark sector selection
   * 9.2 Aspect-ratio phase transition ($p > 120.22 \implies p = 137$) and locking of $\alpha^{-1}$ and GRH via **Todd-class fiber integration ($\int_{\text{fiber}} \text{Td} = 24$) & Index Theorem**
   * 9.3 Electroweak couplings ($\alpha_{\text{em}}, \alpha_W, \alpha_s$), **three-way GUT splitting** at $g = n = 3$ ($\alpha_{\text{GUT}}^{-1} \approx 24$), **resolution of the GUT magnetic monopole problem**, and **S-Duality ($\alpha_{\mathrm{eff}} \leftrightarrow \alpha_{\mathrm{eff}}^{-1}$) unifying the Planck scale and superheavy limit $Z_{\max} = 173$** (Section 9.3.3 & Figure IIa-1)
@@ -91,7 +91,7 @@ This document provides a comprehensive index of the complete treatise deriving q
   * 9.5 Two-square decomposition $137 = 4^2 + 11^2$ and vacuum structure of the Eisenstein potential $V_4(s)$
   * 9.6 Dual derivation of $\alpha_{\text{em}}^{-1}(0) = 137.0361$ via modular saddle potential $V_4(s_{\text{saddle}})$ and standard QED RG running
   * 9.7 Optimal truncation of Ramanujan–Serre derivative $E_4'$ ($N_{\text{opt}} = 13, \, D = -84$) and non-perturbative Heegner bound ($D = -163$)
-* **Section 10: Resolution of the Gauge Hierarchy Problem and Mass Scales from Dirac’s Large Number** (Planck-to-proton ratio $1.3011 \times 10^{19}$, full 30-order mass hierarchy, time-invariance of $G$)
+* **Section 10: Resolution of the Large Hierarchy Problem (30 Orders) and 72-Order Quantum Hierarchy ($10^{-43} \to 10^{-16}\text{ eV}$)** (Including 9-dimensional M-theory transverse steps and prompt NLSP decay $\tau_{\mathrm{NLSP}} \approx 2.00 \times 10^{-85}\text{ s} \ll t_p$ to gravitino LSP)
 * **Section 11: Fractional Quark Charge Quantization, Color Confinement, Nucleon Stability, and Yang–Mills Mass Gap** ($\mathbb{Z}_3$ center symmetry, proton stability, glueball mass gap $\Delta_{\text{YM}} \approx 1.56\text{ GeV}$)
 * **Appendix G: Duality Between Multi-Mesh Error Cancellation and Optimal Truncation, Irregular Prime $p = 691$ Locking & Phase Resonance Test, and Equivalence of Information-Geometric Causality and GRH** ($GL_n$ phase diagram $d_{\text{crit}} \approx 2.045$, Catalan pair $(2,3)$ bound $q_{\text{eff}} \le q_{\text{Shannon}}$, critical conductor $1 < N_{\text{crit}} < \log_2 e$, **Kummer–Voronoi irregular prime $p = 691$ lock on $\Delta = \eta^{24}$ [Figure G.5] & zero prime–zero phase resonance $\lvert S_{100}(691) \rvert = 0.07492$ [Figure G.6]**, GRH Equivalence Theorem)
 
@@ -100,7 +100,7 @@ This document provides a comprehensive index of the complete treatise deriving q
 * **Section 1: Resolution of the 120-Order Problem: Non-Holomorphic $E_4'$ UV/IR Mixing and Holographic ZPE Renormalization** (Cancellation via $E_4(\omega)=0$, $\text{Im}(E_4'(s_{\text{saddle}})) = -0.8736$, Lambert-$W$ branch ratio, cubic Dirac scaling $(X_{\text{Cheb}}^*)^3 \sim 10^{121}$)
 * **Section 2: Half-Chern Number $\Omega = -1/2$ and Modular de Sitter Bounce Dynamics** (Parity-breaking plateau, Leech-lattice potential $V(X)$, dynamic dark energy $w_0 = -0.9537, w_a = -0.0463$, Hubble tension relief, cosmic rotation $\omega_0/H_0 \approx 2.99 \times 10^{-11}$ & chiral galaxy spin asymmetry)
 * **Section 3: T-Duality Between AdS Black Holes and de Sitter Universe, U-Duality (T × S), Beal Conjecture, and Universal $-1/2$ Invariant** (Scale-factor inversion $a \leftrightarrow 1/a$, coupling inversion $\alpha_{\mathrm{eff}} \leftrightarrow \alpha_{\mathrm{eff}}^{-1}$, U-dual fixed point $V_U(1,1) = 4 = D_{\mathrm{spacetime}}$ [Figure III-7], Beal critical genus $g_{\text{crit}} = 5$, black hole cosmology yielding ~15% younger universe & JWST Little Red Dots)
-* **Section 4: Observational Cosmological Tests and Singularity Regularization via Self-Similar Quantum Superfluidity** (Single-cycle density evolution, primordial gravitational waves $r_{\text{obs}} \approx 0.00080$, cosmic birefringence $\beta_{\text{obs}} \approx 0.273^\circ$, CMB temperature $2.7259\text{ K}$, $n_s = 0.96586$, BAO peaks, Big Ring/Giant Arc, and **3D Navier–Stokes blow-up regularization via differentiable-structure conservation across phase slips [3D Taylor–Green benchmark, Figure III-8]** and positive-characteristic $\mathbb{F}_p$ resolution)
+* **Section 4: Observational Cosmological Tests and Singularity Regularization via Self-Similar Quantum Superfluidity** (Single-cycle density evolution, primordial gravitational waves $r_{\text{obs}} \approx 0.00080$, cosmic birefringence $\beta_{\text{obs}} \approx 0.273^\circ$, CMB temperature $2.7259\text{ K}$, $n_s = 0.96586$, BAO peaks, Big Ring/Giant Arc, **cross-power spectra $C_{\ell=24}^{\beta\beta}, C_{\ell=24}^{\beta H_0}, C_{\ell=24}^{GG}$ for Simons Observatory & JWST LRDs**, and 3D Navier–Stokes blow-up regularization [3D Taylor–Green benchmark, Figure III-8])
 * **Conclusion (Conclusion of Part III & Trilogy Summary)** & **Complete Bibliography (References 1–137)**
 
 ---
