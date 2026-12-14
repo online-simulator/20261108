@@ -189,6 +189,15 @@ GUTスケール（\(p_0 = 17 < 24\)）の2段縮退プラトーから現在ス�
 ### 10.3 万有引力定数 \(G\) の不変性に対する解答
 ディラック（Dirac 1937）は当初、大数 \(N_D \sim 10^{39}\) を宇宙年齢の関数とみなし、万有引力定数 \(G\) が時間とともに減少すると推測したが、精密な天文観測は \(G\) の時間変化を否定している。本理論において大数 \(X_{\text{Cheb}}^* = \exp(\sqrt{2\pi}\,\gamma_{1,\chi_4}^2)\) は、宇宙年齢ではなく**ディリクレ \(L\) 関数の第1零点 \(\gamma_{1,\chi_4}\) という純粋数学的スペクトル不変量**によって固定されているため、プランク階層比と基礎物理定数は宇宙誕生の相転移以降、厳密に不変な定数として保たれる。
 
+### 10.4 M理論横方向次元 $9$ 刻みの72桁量子階層性とグラビティーノLSPへの即時崩壊（LHC未発見の理由）
+さらに、ホログラフィック情報ノイズ指数 $M_{\text{noise}} = \log_{10}(V_{\text{macro}}) \cdot \frac{1536}{64} = 3 \times 24 = \mathbf{72}$（$24 \times 3 = 9 \times 8$）が、M理論の横方向空間次元 $N_{\text{transverse, M}} = 11 - 2 = \mathbf{9}$ 刻みで均等分割されることで、プランクエネルギー（$E_{\text{Pl}} \approx 1.22 \times 10^{28}\text{ eV} \sim 10^{29}\text{ eV}$）から地平面ダークエネルギー量子に至る全72桁のエネルギースペクトルが、以下の4段階の準安定プラトー（$-52 + 9k \text{ [eV]}, \; k = 1 \dots 4$）として一意に配列される：
+1. **地平面ダークエネルギー量子（$10^{-43}\text{ eV}$）**：$m_{\text{Hubble}} = E_{\text{Pl}} (10^{M_{\max}})^{-\alpha_{\text{SVP}}} \delta_g \approx \mathbf{9.94 \times 10^{-43}\text{ eV}}$（宇宙地平面の最小エネルギー量子）。
+2. **有効超対称性（SUSY）破れスケール（$10^{-34}\text{ eV}$）**：$m_{\text{soft}} = \sqrt{\rho_{\text{DE}}} / E_{\text{Pl}} \approx \mathbf{2.02 \times 10^{-34}\text{ eV}}$（幾何平均 $\sqrt{m_{\text{Axion}} m_{\text{Hubble}}} \approx 8.0 \times 10^{-34}\text{ eV}$ に一致）。
+3. **バルク暗黒物質・超軽量アクシオン質量（$10^{-25}\text{ eV}$）**：$m_{\text{Axion}} \approx \mathbf{6.38 \text{--} 8.00 \times 10^{-25}\text{ eV}}$（銀河ハローのBEC定在波を形成；第III部 第4.2節）。
+4. **超軽量グラビティーノLSP質量（$10^{-16}\text{ eV}$）**：$m_{\tilde{G}} = m_{\text{soft}} \cdot (m_{\text{Axion}} / m_{\text{Hubble}}) \approx \mathbf{1.29 \text{--} 1.62 \times 10^{-16}\text{ eV}}$（最も軽い超対称性粒子 LSP）。
+
+このとき、超重力理論（SUGRA）の有効破れスケール $F_{\text{SUGRA}} = \sqrt{\rho_{\text{DE}}} \approx 2.46 \times 10^{-6}\text{ eV}^2$ が極めて小さいため、コライダーエネルギー領域（$\sim 1\text{ TeV}$）の次軽超対称性粒子（ニュートラリーノ NLSP）からグラビティーノ LSP と即発光子への崩壊幅は $\Gamma(\tilde{\chi}_1^0 \to \tilde{G} + \gamma) = \frac{m_{\text{NLSP}}^5}{16\pi F_{\text{SUGRA}}^2} \approx 3.28 \times 10^{69}\text{ eV}$ に達し、その崩壊寿命は **$\tau_{\text{NLSP}} = \hbar / \Gamma \approx \mathbf{2.00 \times 10^{-85}\text{ 秒}} \ll t_p \approx 5.39 \times 10^{-44}\text{ 秒}$** とプランク時間より41桁も短くなる。すなわち、高エネルギー衝突で生成された超対称性粒子は時空セルを通過する間もなくプランク時間以下で即座に不可視のグラビティーノ LSP へ崩壊するため、LHC 等の地上加速器実験において長寿命の超対称性粒子が直接観測されない物理的理由が第一原理から説明される。
+
 ---
 
 ## 11. クォークの分数電荷量子化・色荷閉じ込め・核子安定性の導出
