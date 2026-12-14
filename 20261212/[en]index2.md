@@ -51,7 +51,9 @@ This document provides a comprehensive index of the sequel treatise extending th
 ---
 
 ### 【Paper S2】 `Beal_Pillai.md` (Finite Sealing: Effective ABC, Szpiro, Beal, & Pillai Conjectures)
-* **Section 1: Introduction** (Elimination of empirical fitting variables; overcoming exponential Matveev constant explosion $30^k \prod \ln p_i$)
+* **Section 1: Introduction**
+  * 1.1 Arithmetic-Geometric Context and the Parameter-Free Challenge
+  * 1.2 **Noncommutative-Geometric Foundation via Haar Wedge Products and Dixmier Trace** ($\hbar_{\mathrm{arithmetic}}(c) = \oint d\mu_{\mathrm{add}} \wedge d\mu_{\mathrm{mul}} = 1/\log c$, logarithmic push-forward establishing $q_{\mathrm{eff}}(\varepsilon) = 1 + \int_0^\varepsilon P_{\mathrm{tunnel}}(\varepsilon')\,d\varepsilon'$, and Catalan clean limit $D = \lvert 3^2 - 2^3 \rvert = 1$)
 * **Section 2: First-Principles Definitions and the Adelic Channel Orthogonalization Lemma**
   * 2.1 First-Principles Invariants on Adelic Spaces ($\mathrm{sharpness}(d,g) = 2(2g+1)d$, $q_{\mathrm{Shannon}}(d) = 1 + \frac{1}{d \log_2 3}$, $\delta_{\mathrm{ZPE}} = \mathrm{ZPE} - \gamma \approx 0.00272203 > 0$, $C_{q\min}$, $C_{0,\mathrm{digital}} = 1/\sqrt{2}$)
   * 2.2 **Lemma 1 (Worst-Case Locking at the Catalan Boundary $|3^2 - 2^3| = 1$)** & **Lemma 2 (Adelic Channel Orthogonalization: $C_{\mathrm{orth}}(k) = \mathcal{O}(k \ln^2 k)$)** (Figure 1)
@@ -75,9 +77,9 @@ This document provides a comprehensive index of the sequel treatise extending th
   * 2.1 First-Principles Constants & Adelic Channel Orthogonalization (from `Beal_Pillai.md`)
   * 2.2 Binary Bit Entropy $m(n) = \log_2 n$, Trajectory Quality $q_{\mathrm{Collatz}}(n_0)$, and Expected Right Shift $\mathbb{E}_m[v_2] \to 2 > \log_2 3$
   * 2.3 Equal-Temperament Comma Approximations of $\log_2 3$ ($12$-EDO, $53$-EDO, $16$th/$17$th convergents) and Christoffel Words $a_j^{(0)} = \lfloor j y / x \rfloor$ (Table 1 & Figure 1)
-* **Section 3: Irregular Prime and $p$-Adic Resonance Locks on Quasi-Periodic Sequences (Lemmas A–E)**
-  * 3.1 **Lemma A** ($p$-Adic Riemann Sum Expansion) & **Lemma B'** (Simultaneous Resonance Condition and Kummer–Voronoi Irregular Prime Lock $p \in \mathcal{P}_{\mathrm{irreg}}$)
-  * 3.2 **Lemma C** (Perturbation Rank $R$ Dipole Decomposition), **Lemma D** (Wieferich–Mirimanoff Non-Simultaneity Lock), and **Lemma E** (Finite Fourier & Mahler $p$-Adic Remainder Bounds)
+* **Section 3: Irregular Prime Locks, Equal-Temperament Comma Resonances, & Modular Scans up to the $17$th Convergent**
+  * 3.1 Equal-Temperament Comma Convergents of $\log_2 3$ ($12$-EDO Pythagorean, $53$-EDO Mercator, & $10{,}781{,}274$-EDO)
+  * 3.2 Kummer–Voronoi Congruences, Irregular Prime Locks (Lemmas A–E), & **Cyclic Prime Locking Chain $\{2, 3, 5, 13, 31, 137, 27869189\}$**
 * **Section 4: Ultra-Large Modular Verification and Perturbation Benchmarks**
   * 4.1 Square-Freeness ($v_p(S_x) \le 1$) and $k_{\mathrm{eff}} = 0$ Scan up to the $17$th Convergent ($x = 53,715,833$, $L = 138,853,414$) (Table 2)
   * 4.2 Local Shift Perturbation Benchmarks on $12$-EDO and $53$-EDO (Table 3)
