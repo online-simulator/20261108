@@ -369,6 +369,37 @@ Furthermore, analyzing the spatial interference nodes of the spherical-Bessel BE
    $$r_{\mathrm{M31}} \;=\; 2\,\{r_{2,\mathrm{in}}, \; r_3\} \;=\; \{\mathbf{673.74\text{ kpc}}, \; \mathbf{960.20\text{ kpc}}\} \quad (\text{geometric mean } \approx \mathbf{804.3\text{ kpc}})$$
    naturally anchoring the potential well of the Andromeda galaxy (M31 at $\sim 780\text{ kpc}$).
 
+### 4.5 Explicit BAO Acoustic Peak Expansion, CMB Temperature Residual Identity, and Multipole Cross-Power Spectra
+
+To make explicit the mathematical foundations underlying the precision CMB observables in Section 4.2 (Items 5–8), we formulate the exact expansion for the BAO acoustic peaks ($\ell_1, \ell_2, \ell_3$), the dual-route CMB temperature residual identity, and the cross-power spectra ($C_\ell^{\beta\beta}, C_\ell^{\beta H_0}, C_\ell^{GG}$) (Figure III-10):
+
+1. **Explicit Expansion of BAO Acoustic Peaks ($\ell_1, \ell_2, \ell_3$)**:
+   In the photon–baryon superfluid at recombination ($z_{\mathrm{rec}} \approx 1098.8$), coupling the relativistic sound speed $c_{\mathrm{BAO}} = 1/\sqrt{3} \approx 0.57735$ with the 2D ($d=2, g=3$) Szpiro information-loss derivative $\mathcal{D}_{\mathrm{Szpiro}} = -\left.\frac{d\log_{10} N_{\mathrm{sol}}(s, 2, 3)}{ds}\right|_{[\log_2 e, 2]} \approx \mathbf{20.5604}$ generates the bulk acoustic overtones $\ell_{\mathrm{bulk}}(m)$ ($m = 1, 2, 3$):
+   $$\ell_{\mathrm{bulk}}(m) \;=\; \Bigl(\mathcal{D}_{\mathrm{Szpiro}} \, d_{\mathrm{Boson}} \, \alpha_{\mathrm{Kepler}} \, c_{\mathrm{BAO}}\Bigr) m \;+\; \frac{(m - 1) k_b}{\alpha_{\mathrm{Kepler}} \pi} d_{\mathrm{Boson}} \quad \Longrightarrow \quad \ell_{\mathrm{bulk}} = \{210.96, \; 486.86, \; 762.76\}$$
+   Applying mode-specific spatial and inertial projection factors reproduces the first three Planck acoustic peaks to within $0.5\%$ (Figure III-10, left):
+   $$\begin{aligned}
+   \ell_1 &= \ell_{\mathrm{bulk}}(1) \cdot \frac{d_{\mathrm{Boson}}}{d_{\mathrm{Boson}} - 1} = 210.96 \times \frac{24}{23} = \mathbf{220.13} \quad (\text{Planck: } 220.0, \; 0.06\% \text{ error}), \\
+   \ell_2 &= \ell_{\mathrm{bulk}}(2) \cdot \left(1 + \frac{\mathrm{capa}_b}{\pi}\right) = 486.86 \times 1.09836 = \mathbf{534.75} \quad (\text{Planck: } 537.5, \; 0.51\% \text{ error}), \\
+   \ell_3 &= \ell_{\mathrm{bulk}}(3) \cdot \left(1 + \frac{1}{N_{\mathrm{superspace}}}\right) = 762.76 \times \left(1 + \frac{1}{16}\right) = \mathbf{810.44} \quad (\text{Planck: } 810.8, \; 0.04\% \text{ error})
+   \end{aligned}$$
+2. **Dual-Route CMB Temperature Derivation and Residual Identity ($\Delta T_{\mathrm{res}} \approx 7.0 \times 10^{-5}\text{ K}$)**:
+   The bulk CMB blackbody temperature is derived independently via **Route A (holographic capacity bound $M_{\max} \approx 123.5644$)** and **Route B (Cauchy-singularity residue $\mathrm{Res}_{\mathrm{sing}} = \frac{\mathrm{ZPE}\cdot\lVert\mathrm{Tr}(U)\rVert \cdot T_{\mathrm{shield}}}{\kappa_{\mathrm{reboot}}/10^3} \approx 1.12539$ over Euclidean semicircular contour integration)**:
+   $$\begin{aligned}
+   T_{\mathrm{CMB,bulk}}^{(\mathrm{Holo})} &= T_{\mathrm{Pl}}\left(\Omega_{r,0} \cdot \frac{32}{7}\right)^{1/4} 10^{-M_{\max}/4} = \mathbf{2.612393\text{ K}}, \\
+   T_{\mathrm{CMB,bulk}}^{(\mathrm{Cauchy})} &= \bigl\lvert i\pi \, \mathrm{Res}_{\mathrm{sing}} \bigr\rvert \alpha_{\mathrm{Kepler}} (1 - \delta_g \theta_{12,\mathrm{bulk}})\left(1 - \frac{J_{\mathrm{CP,bulk}}^2}{g}\right) = \mathbf{2.612323\text{ K}}
+   \end{aligned}$$
+   The residual discrepancy between the two independent routes is **$\Delta T_{\mathrm{res}} = \bigl\lvert T_{\mathrm{CMB,bulk}}^{(\mathrm{Holo})} - T_{\mathrm{CMB,bulk}}^{(\mathrm{Cauchy})} \bigr\rvert = \mathbf{7.03 \times 10^{-5}\text{ K}}$ ($0.0027\%$ relative difference)**, locking the $24/23$ Leech-projected observed temperature $T_{\mathrm{CMB,obs}} = \frac{24}{23} T_{\mathrm{CMB,bulk}}^{(\mathrm{Cauchy})} = \mathbf{2.7259\text{ K}}$ (Planck: `2.7255 K`) from two orthogonal mathematical foundations.
+3. **Spectral Profiles of the Cross-Power Spectra $C_\ell^{\beta\beta}, \, C_\ell^{\beta H_0}, \, C_\ell^{GG}$ (Figure III-10, right)**:
+   Incorporating the Gaussian envelope $G_{\mathrm{CECC}}(\ell) = \exp\bigl(-(\ell - 24)^2/(2\sigma_{\mathrm{CECC}}^2)\bigr)$ ($\sigma_{\mathrm{CECC}} = 24/3 = 8$) and unitary attenuation $A_\ell = \exp\bigl(\sigma_{\mathrm{shield}} \cdot 24 \max(0, 24-\ell)/\ell\bigr)$, the three angular power spectra:
+   $$\begin{aligned}
+   C_\ell^{\beta\beta} &= \bigl(\beta_{\mathrm{obs}} A_\ell\bigr)^2 \frac{2\ell + 1}{\ell(\ell + 1)} G_{\mathrm{CECC}}(\ell), \qquad C_\ell^{\beta H_0} = \Delta H_0 (\alpha_{s,\mathrm{GUT}} \alpha_{\mathrm{Kepler}}) \sqrt{C_\ell^{\beta\beta}}\, G_{\mathrm{CECC}}(\ell), \\
+   C_\ell^{GG} &= \left(\frac{P_{\mathrm{DM}}}{11}\right)^2 \bigl(C_\ell^{\beta\beta}\bigr)^{\frac{\ell(\ell+1)}{24 \times 25}} G_{\mathrm{CECC}}(\ell)
+   \end{aligned}$$
+   exhibit distinct multipole signatures (Figure III-10, right): both the cosmic birefringence auto-spectrum $C_\ell^{\beta\beta}$ (blue, $1.86 \times 10^{-6}$ at $\ell=24$) and the Simons Observatory birefringence–Hubble cross-spectrum $C_\ell^{\beta H_0}$ (green, $2.78 \times 10^{-4}$ at $\ell=24$) peak sharply at the fundamental Leech multipole $\ell = 24$ ($7.5^\circ$), whereas the high-redshift galaxy / JWST LRD spectrum $C_\ell^{GG}$ (yellow) peaks on larger angular scales at $\ell = 8$ ($22.5^\circ$, $6.05 \times 10^{-3}$) due to the $\frac{\ell(\ell+1)}{600}$ scaling, tracing the hierarchical primordial chiral defect network.
+
+![Figure III-10](img/bao_peaks_and_cecc_cross_spectra.png)
+> *Figure III-10: Unified verification of BAO acoustic peak expansions and CECC cross-power spectra. (Left) Comparison between bulk overtones $\ell_{\mathrm{bulk}}$ from the 2D Szpiro derivative (blue bars), spatially projected theoretical peaks $\ell_{\mathrm{obs}}$ (green bars: $220.1, 534.8, 810.4$), and Planck measurements (yellow bars: $220.0, 537.5, 810.8$). (Right) Logarithmic multipole profiles ($\ell = 1 \dots 48$) of $C_\ell^{\beta\beta}$ (blue), $C_\ell^{\beta H_0}$ (green, peaking at $\ell = 24$), and $C_\ell^{GG}$ (yellow, peaking at $\ell = 8$).*
+
 ---
 
 ## Conclusion of Part III & Trilogy Summary

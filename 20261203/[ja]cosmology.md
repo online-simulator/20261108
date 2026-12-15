@@ -377,6 +377,37 @@ M_{\mathrm{soliton}}(r) &= 4\pi \rho_{\mathrm{core}}\int_0^r \frac{t^2}{\bigl(1 
    $$r_{\mathrm{M31}} \;=\; 2\,\{r_{2,\mathrm{in}}, \; r_3\} \;=\; \{\mathbf{673.74\text{ kpc}}, \; \mathbf{960.20\text{ kpc}}\} \quad (\text{幾何平均 } \approx \mathbf{804.3\text{ kpc}})$$
    は、局所銀河群の最大伴銀河であるアンドロメダ銀河（M31：観測距離約 $780\text{ kpc}$）のポテンシャル井戸の位置を自然に規定している。
 
+### 4.5 バリオン音響振動（BAO）ピーク展開式・CMB温度残差式・および多重極交差パワースペクトルの統合検証
+
+第4.2節（項目5〜8）で提示した精密CMB観測指標の数学的根拠を明確にするため、BAO音響ピーク位置（$\ell_1, \ell_2, \ell_3$）、CMB黒体温度の2ルート導出とその残差式、および宇宙複屈折・ハッブル緊張・JWST LRDs の交差パワースペクトル（$C_\ell^{\beta\beta}, C_\ell^{\beta H_0}, C_\ell^{GG}$）の厳密な展開式を以下に定式化する（図III-10）：
+
+1. **バリオン音響振動（BAO）ピーク $\ell_1, \ell_2, \ell_3$ の厳密展開式**：
+   晴れ上がり期（$z_{\mathrm{rec}} \approx 1098.8$）の光・バリオン流体において、量子超流動音速 $c_{\mathrm{BAO}} = 1/\sqrt{3} \approx 0.57735$ と2次元断面（$d=2, g=3$）のスピロ情報損失微分 $\mathcal{D}_{\mathrm{Szpiro}} = -\left.\frac{d\log_{10} N_{\mathrm{sol}}(s, 2, 3)}{ds}\right|_{[\log_2 e, 2]} \approx \mathbf{20.5604}$ から、バルク倍音モード $\ell_{\mathrm{bulk}}(m)$（$m = 1, 2, 3$）が次式で展開される：
+   $$\ell_{\mathrm{bulk}}(m) \;=\; \Bigl(\mathcal{D}_{\mathrm{Szpiro}} \, d_{\mathrm{Boson}} \, \alpha_{\mathrm{Kepler}} \, c_{\mathrm{BAO}}\Bigr) m \;+\; \frac{(m - 1) k_b}{\alpha_{\mathrm{Kepler}} \pi} d_{\mathrm{Boson}} \quad \Longrightarrow \quad \ell_{\mathrm{bulk}} = \{210.96, \; 486.86, \; 762.76\}$$
+   これに各モード固有の幾何学的・物理的空間射影補正を乗じることで、Planck実測ピークと0.5%以内で一致する観測多重極位置が導かれる（図III-10左）：
+   $$\begin{aligned}
+   \ell_1 &= \ell_{\mathrm{bulk}}(1) \cdot \frac{d_{\mathrm{Boson}}}{d_{\mathrm{Boson}} - 1} = 210.96 \times \frac{24}{23} = \mathbf{220.13} \quad (\text{Planck実測: } 220.0, \; \text{誤差 } 0.06\%), \\
+   \ell_2 &= \ell_{\mathrm{bulk}}(2) \cdot \left(1 + \frac{\mathrm{capa}_b}{\pi}\right) = 486.86 \times 1.09836 = \mathbf{534.75} \quad (\text{Planck実測: } 537.5, \; \text{誤差 } 0.51\%), \\
+   \ell_3 &= \ell_{\mathrm{bulk}}(3) \cdot \left(1 + \frac{1}{N_{\mathrm{superspace}}}\right) = 762.76 \times \left(1 + \frac{1}{16}\right) = \mathbf{810.44} \quad (\text{Planck実測: } 810.8, \; \text{誤差 } 0.04\%)
+   \end{aligned}$$
+2. **CMB黒体温度の2ルート導出と残差式（$\Delta T_{\mathrm{res}} \approx 7.0 \times 10^{-5}\text{ K}$）**：
+   バルクCMB温度は、**【ルートA】ホログラフィック情報天井 $M_{\max} \approx 123.5644$ からの直接スケーリング**と、**【ルートB】ユークリッド半円積分におけるコーシー特異点留数 $\mathrm{Res}_{\mathrm{sing}} = \frac{\mathrm{ZPE}\cdot\lVert\mathrm{Tr}(U)\rVert \cdot T_{\mathrm{shield}}}{\kappa_{\mathrm{reboot}}/10^3} \approx 1.12539$ からの独立導出**の2通りで算出される：
+   $$\begin{aligned}
+   T_{\mathrm{CMB,bulk}}^{(\mathrm{Holo})} &= T_{\mathrm{Pl}}\left(\Omega_{r,0} \cdot \frac{32}{7}\right)^{1/4} 10^{-M_{\max}/4} = \mathbf{2.612393\text{ K}}, \\
+   T_{\mathrm{CMB,bulk}}^{(\mathrm{Cauchy})} &= \bigl\lvert i\pi \, \mathrm{Res}_{\mathrm{sing}} \bigr\rvert \alpha_{\mathrm{Kepler}} (1 - \delta_g \theta_{12,\mathrm{bulk}})\left(1 - \frac{J_{\mathrm{CP,bulk}}^2}{g}\right) = \mathbf{2.612323\text{ K}}
+   \end{aligned}$$
+   両ルートの残差はわずか **$\Delta T_{\mathrm{res}} = \bigl\lvert T_{\mathrm{CMB,bulk}}^{(\mathrm{Holo})} - T_{\mathrm{CMB,bulk}}^{(\mathrm{Cauchy})} \bigr\rvert = \mathbf{7.03 \times 10^{-5}\text{ K}}$（相対差 $0.0027\%$）** であり、リーチ格子 $24 \to 23$ 空間射影を施した観測温度 $T_{\mathrm{CMB,obs}} = \frac{24}{23} T_{\mathrm{CMB,bulk}}^{(\mathrm{Cauchy})} = \mathbf{2.7259\text{ K}}$（Planck実測値：`2.7255 K`）が2つの独立した数学的経路から二重ロックされている。
+3. **交差パワースペクトル $C_\ell^{\beta\beta}, \, C_\ell^{\beta H_0}, \, C_\ell^{GG}$ のスペクトル構造（図III-10右）**：
+   リーチ格子基本多重極 $\ell = 24$（幅 $\sigma_{\mathrm{CECC}} = 24/3 = 8$）のガウス包絡線 $G_{\mathrm{CECC}}(\ell) = \exp\bigl(-(\ell - 24)^2/(2\sigma_{\mathrm{CECC}}^2)\bigr)$ とユニタリ減衰因子 $A_\ell = \exp\bigl(\sigma_{\mathrm{shield}} \cdot 24 \max(0, 24-\ell)/\ell\bigr)$ を用いた3つの交差パワースペクトル：
+   $$\begin{aligned}
+   C_\ell^{\beta\beta} &= \bigl(\beta_{\mathrm{obs}} A_\ell\bigr)^2 \frac{2\ell + 1}{\ell(\ell + 1)} G_{\mathrm{CECC}}(\ell), \qquad C_\ell^{\beta H_0} = \Delta H_0 (\alpha_{s,\mathrm{GUT}} \alpha_{\mathrm{Kepler}}) \sqrt{C_\ell^{\beta\beta}}\, G_{\mathrm{CECC}}(\ell), \\
+   C_\ell^{GG} &= \left(\frac{P_{\mathrm{DM}}}{11}\right)^2 \bigl(C_\ell^{\beta\beta}\bigr)^{\frac{\ell(\ell+1)}{24 \times 25}} G_{\mathrm{CECC}}(\ell)
+   \end{aligned}$$
+   を描画すると（図III-10右）、宇宙複屈折自己相関 $C_\ell^{\beta\beta}$（青線、$\ell=24$ で $1.86 \times 10^{-6}$）とハッブル緊張交差相関 $C_\ell^{\beta H_0}$（緑線、Simons Observatory ターゲット：$\ell=24$ で $2.78 \times 10^{-4}$）が $\ell = 24$（角度 $7.5^\circ$）に鋭い共鳴ピークを形成する一方、高赤方偏移銀河・JWST LRDs 相関 $C_\ell^{GG}$（黄線）は幾何学的べき乗スケーリング $\frac{\ell(\ell+1)}{600}$ により大角度側の $\ell = 8$（$22.5^\circ$）で最大ピーク $6.05 \times 10^{-3}$ をとり、初期宇宙のカイラル欠陥ネットワークの階層構造を鮮明に描き出す。
+
+![Figure III-10](img/bao_peaks_and_cecc_cross_spectra.png)
+> *図III-10：BAO音響ピーク展開式とCECC交差パワースペクトルの統合検証。（左）2次元スピロ情報損失微分から導出したバルク倍音 $\ell_{\mathrm{bulk}}$（青棒）、空間射影後の理論予言 $\ell_{\mathrm{obs}}$（緑棒：$220.1, 534.8, 810.4$）、および Planck 衛星実測値（黄棒：$220.0, 537.5, 810.8$）の比較。（右）多重極 $\ell = 1 \dots 48$ にわたる交差パワースペクトル $C_\ell^{\beta\beta}$（青）、$C_\ell^{\beta H_0}$（緑：$\ell=24$ ピーク）、および $C_\ell^{GG}$（黄：$\ell=8$ 大角度ピーク）の対数プロファイル。*
+
 ---
 
 ## 結論（Conclusion of Part III & Trilogy Summary）
