@@ -349,8 +349,8 @@ M_{\mathrm{soliton}}(r) &= 4\pi \rho_{\mathrm{core}}\int_0^r \frac{t^2}{\bigl(1 
 
 1. **全ハロー質量の厳密解析解（$M_{\mathrm{Axion}}(\infty) = \mathbf{9.982 \times 10^{11}\,M_\odot} \approx 1\text{ 兆太陽質量}$）**：
    球ベッセル定在波とガウス空間遮蔽の積を無限遠まで積分した全ハロー質量は、初等関数による厳密解析解として閉じる：
-   $$M_{\mathrm{Axion}}(\infty) \;=\; \rho_{\mathrm{DM}}\,\lambda_{\mathrm{dB}}^3\,\frac{1 - e^{-\pi^2}}{\sqrt{\pi}} \;=\; \mathbf{9.982 \times 10^{11}\,M_\odot} \quad （ソリトン全質量 $M_{\mathrm{soliton}}(\infty) \approx \mathbf{9.10 \times 10^9\,M_\odot}$、バリオン円盤・バルジ込みの総ビリアル質量 $M_{\mathrm{tot}}(\infty) \approx \mathbf{1.08 \times 10^{12}\,M_\odot}$）
-   これは遠方球状星団や衛星銀河の軌道力学から推定される天の川銀河のビリアル総質量（約 $0.8 \text{--} 1.2 \times 10^{12}\,M_\odot$）と精密に一致する。
+   $$M_{\mathrm{Axion}}(\infty) \;=\; \rho_{\mathrm{DM}}\,\lambda_{\mathrm{dB}}^3\,\frac{1 - e^{-\pi^2}}{\sqrt{\pi}} \;=\; \mathbf{9.982 \times 10^{11}\,M_\odot}$$
+   （ソリトン全質量 $M_{\mathrm{soliton}}(\infty) \approx \mathbf{9.10 \times 10^9\,M_\odot}$、バリオン円盤・バルジ込みの総ビリアル質量 $M_{\mathrm{tot}}(\infty) \approx \mathbf{1.08 \times 10^{12}\,M_\odot}$）。
 2. **ソリトンコアと定在波ハローの2成分分離の第一原理的根拠**：
    第I部 付録A.2の「対消滅による結晶励起状態 $w_{\mathrm{cryst}}(p) = 1 + \frac{1}{p-1}$」と第4.1節の「10次元バルク情報指数 $P_{\mathrm{DM}} = 10\,\alpha_{\mathrm{SVP}}$」の双対構造に対応し、グロス・ピタエフスキー＝ポアソン方程式の解は自然に2成分へ分岐する。すなわち、バリオン重力ポテンシャルが深い銀河中心部（$r \lesssim 3\text{ kpc}$）では非線形自己重力によって**ソリトンコア（対消滅結晶核 $w_{\mathrm{cryst}}$）**が凝縮して太陽系半径（$r = 8\text{ kpc}$）での回転速度を $185.5\text{ km/s}$ へと引き上げつつ中心カスプ発散を回避し、外縁部（$r \gg 10\text{ kpc}$）では**球ベッセル定在波ハロー（10次元情報充填指数 $10\,\alpha_{\mathrm{SVP}}$ の巨視的BEC場）**が広い空間にわたる質量分布を担う。
 3. **暗黒物質の球対称分布（$SO(3)$ 対称性）の物理的妥当性**：
