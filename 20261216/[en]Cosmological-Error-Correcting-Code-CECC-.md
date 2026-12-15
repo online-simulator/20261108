@@ -40,6 +40,18 @@ $$N_{\mathrm{tot}} \;=\; d_{\mathrm{Boson}} \times N \;=\; 24 \times 64 \;=\; \m
 2. **Orthogonal Syndrome Dissipation Space (`DISSIPATION_DIM` $= 1536 - 256 = \mathbf{1280\text{ Bits}}$, $83.33\% = 5/6$):**
    * Orthogonal dark-energy heat-sink absorbing environmental decoherence entropy.
 
+#### Scaling Allocation Roadmap Across Present and Future Quantum Processors
+Hardware architects can scale the base spinor matrix dimension $N$ (total physical channels $N_{\mathrm{tot}} = 24 \times N$) seamlessly to match current NISQ devices through future large-scale Fault-Tolerant Quantum Computers (FTQCs). Because $d_{\mathrm{Boson}} = 24$ is divisible by both $6$ and $4$, **for any choice of $N$, the active rank $R = N_{\mathrm{tot}}/6 = 4N$ and logical payload $\mathrm{LOGICAL\_DIM} = R/4 = N$ scale identically with $N$**, preserving the $1 : 5$ holographic partition ($5/6 \approx 83.33\%$ passive ceiling) across every hardware generation:
+
+| Hardware Generation / Target Scale | Base Dim $N$ | Total Qubits<br>($N_{\mathrm{tot}} = 24N$) | Active Rank<br>(`RANK_TARGET` $= 4N$) | Logical Payload<br>(`LOGICAL_DIM` $= N$) | Boson Padding<br>(`PADDING_DIM` $= 3N$) | Dissipation Sink<br>(`DISSIPATION` $= 20N$) | Klein Cycles<br>($\lfloor N_{\mathrm{tot}}/168 \rfloor$) | Target Deployment & Physical Correspondence |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| **Near-Term NISQ Prototype** | **`12`** | `288 ch` | `48 bits` | **`12 bits`** | `36 bits` | `240 bits` | `1 cycle` ($+120$) | Early superconducting / ion-trap hardware validation |
+| **GUT Baseline Scale (Exact Cycle)** | **`32`**<br>*(or `35`)* | `768 ch`<br>*(`840 ch`)* | `128 bits`<br>*(`140 bits`)* | **`32 bits`**<br>*(4 bytes)* | `96 bits`<br>*(`105 bits`)* | `640 bits`<br>*(`700 bits`)* | `4 cycles`<br>*(`5` exact cycles)* | GUT-scale anchor node ($\mu = 336.0$) & early fault-tolerance tests |
+| **Standard Cosmological Register (Default)** | **`64`**<br>*(or `63`)* | **`1,536 ch`**<br>*(`1,512 ch`)* | **`256 bits`**<br>*(`252 bits`)* | **`64 bits`**<br>*(8 bytes)* | **`192 bits`** | **`1,280 bits`** | `9 cycles` ($1512 + 24$) | **Default register** ($24 \times 64$; verified at $100\%$ recovery across 500 seeds) |
+| **1st-Gen FTQC (Logical Register)** | **`128`**<br>*(or `126`)* | `3,072 ch`<br>*(`3,024 ch`)* | `512 bits`<br>*(`504 bits`)* | **`128 bits`**<br>*(16 bytes)* | `384 bits`<br>*(`378 bits`)* | `2,560 bits`<br>*(`2,520 bits`)* | `18 cycles` ($3024 + 48$) | 128-bit cryptographic registers & quantum chemistry blocks |
+| **Large-Scale FTQC (Multi-Thousand Qubits)** | **`256`** | `6,144 ch` | `1,024 bits` | **`256 bits`**<br>*(32 bytes)* | `768 bits` | `5,120 bits` | `36 cycles` ($6048 + 96$) | 256-bit post-quantum security & high-density quantum memory |
+| **Hyperscale Quantum Backbone (~100k Qubits)** | **`4,096`** | `98,304 ch` | `16,384 bits` | **`4,096 bits`**<br>*(512 bytes)* | `12,288 bits` | `81,920 bits` | `585 cycles` | Quantum internet backbone nodes & $M$-hop stochastic resonance links |
+
 ### 2.2 Deterministic Generation of $(H_X, H_Z, G_{\mathrm{decode}})$ Over $\mathbb{F}_2$
 1. **Zeta-Phase & Klein Cyclic Tiling ($H_X \in \mathbb{F}_2^{256 \times 1536}$):**
    Using Riemann zero phases $\{\gamma_k\}_{k=1}^{256}$ seeded by the holographic horizon exponent ($10^{123.56}$) and $\alpha_{\mathrm{Kepler}} = \frac{\pi}{3\sqrt{2}}$, we construct length-$168$ binary templates $b_{k,j} = \mathbb{I}[\sin(\gamma_k \frac{j}{168}\pi\alpha_{\mathrm{Kepler}}) > \mathrm{median}_j]$ and tile them across blocks $m$ via Klein cyclic shifts $\Delta_{k,m} = (k \cdot m) \bmod 168$, yielding a full-rank generator matrix $\mathrm{rank}_{\mathbb{F}_2}(H_X) = 256$.
