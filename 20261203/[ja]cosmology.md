@@ -293,9 +293,6 @@ P_{\mathrm{DE}} &= \frac{N_{\max}}{r_M}\exp\bigl(-a_{\mathrm{DE}}\mathrm{ZPE}\bi
    リーチ格子ピークモード（\(\ell = 24\)、角度スケール \(7.5^\circ\)）のバルク偏光回転角 \(\beta_{\text{bulk}} \approx 0.0249^\circ\) に11次元M理論の次元因子（\(11\)）が作用することで、CMB偏光面の回転角（宇宙複屈折角）**\(\beta_{\text{obs}} = 11\,\beta_{\text{bulk}} = \mathbf{0.2734^\circ}\)** が導出され、PlanckおよびACTの偏光解析報告値（\(\beta \approx 0.30^\circ \pm 0.11^\circ\)；Minami & Komatsu 2020）と \(1\sigma\) 以内で一致する。
 4. **超軽量アクシオン（ファジー暗黒物質）による銀河回転曲線と衛星銀河の共鳴殻**：
    暗黒物質セクター（\(p \equiv 3 \pmod 4\) 位相欠陥定在波）の有効質量は超軽量アクシオン領域 **\(m_{\text{Axion}} \approx 6.38 \text{--} 8.00 \times 10^{-25}\text{ eV}\)**（ド・ブロイ波長 \(\lambda_{\text{dB}} \approx 169.7\text{ kpc}\)；Hu, Barkana & Gruzinov 2000）に位置する。ソリトンコア（\(\rho_{\text{core}} \approx 9.05 \times 10^8\,M_\odot/\text{kpc}^3\)）と定在波ハロー（\(M_{\text{halo}} \approx 9.98 \times 10^{11}\,M_\odot\)）により、太陽系半径（\(r = 8\text{ kpc}\)）での銀河回転速度 **`185.5 km/s`**〜最大 **`238.9 km/s`** が平坦に再現され、さらに定在波の節（\(r \approx 54\text{--}60\text{ kpc}, \, 253\text{ kpc}, \, 780\text{ kpc}\)）に大小マゼラン雲（LMC/SMC）、しし座I矮小銀河（Leo I）、およびアンドロメダ銀河（M31）の軌道半径が共鳴一致する。
-
-![Milky](../img/fig.11.svg)
-
 5. **CMB黒体温度（\(T_{\text{CMB,obs}} = 2.7259\text{ K}\)）と原始スペクトル指数（\(n_s = 0.96586\)）**：
    ホログラフィック情報上限 \(M_{\max} \approx 123.5644\)（およびマクロ自由度 \(M_{\text{macro}} = M_{\max} - 72 \approx 51.5644\)、比率 \(r_M = M_{\text{macro}}/M_{\max} \approx 0.4173\)）を用いると、プランク温度 \(T_{\text{Pl}}\) から導かれるホログラフィック極限温度 \(T_{\text{CMB,bulk}} = T_{\text{Pl}}(\Omega_{r,0} \cdot \frac{32}{7})^{1/4} 10^{-M_{\max}/4} = \mathbf{2.61239\text{ K}}\) が、コーシー特異点留数ルート（\(\mathbf{2.61232\text{ K}}\)）と5桁一致する。これにリーチ格子24次元から23空間自由度への射影因子（\(24/23\)）を適用することで、現在観測されるCMB黒体温度 **\(T_{\text{CMB,obs}} = \frac{24}{23} T_{\text{CMB,bulk}} = \mathbf{2.7259\text{ K}}\)**（Planck実測値：`2.7255 K`、誤差 `0.015%`）が導出される。同時に、ゼロ点エネルギーとオイラー定数の微小残差 \(\delta_g = \text{ZPE} - \gamma_E \approx 0.002722\) から原始密度ゆらぎのスペクトル指数：
    \[n_s = 1 - \alpha_{\text{Kepler}} M_{\text{macro}} \left(\frac{\delta_g}{\text{ZPE}}\right) \left(\frac{N_{\text{spinor}}}{\text{sharpness}_{\text{GUT}}}\right) = \mathbf{0.96586} \quad (\text{Planck実測値: } 0.9649 \pm 0.0042)\]
@@ -337,6 +334,33 @@ P_{\mathrm{DE}} &= \frac{N_{\max}}{r_M}\exp\bigl(-a_{\mathrm{DE}}\mathrm{ZPE}\bi
 
 ![Figure III-8](img/navier_stokes_3d_phase_slip_regularization.png)
 > *図III-8：3次元ナビエ・ストークス方程式（3D Taylor–Green 渦）における位相スリップ正則化とブローアップ回避の数値ベンチマーク。（左）標数 $0$ 無正則極限（赤破線）のエンストロフィー急発散に対し、KSS粘性下限 $\nu_{\mathrm{KSS}} = 1/(4\pi)$ と $2\pi$ 位相スリップを組み合わせた流体（緑実線）は $\Omega_{\mathrm{peak}} = 7.1293$ で飽和ロックされ全時間で正則性を保つ。（右）最大渦度 $\lVert\omega(t)\rVert_{L^\infty}$（青実線）が臨界閾値 $\omega_{\mathrm{crit}} = 6.5$（赤点線）を超える区間と完全に同期して、4Dエキゾチック微分構造への累積トポロジカル電荷 $Q_{\mathrm{exotic}}(t)$（オレンジ鎖線）が転写・保存される様子。*
+
+### 4.4 銀河回転曲線と超軽量アクシオンBEC定在波の2成分質量プロファイル
+
+第4.2節および第4.3節で確立した自己相似的量子超流動の銀河スケール表現を定量的に検証するため、天の川銀河の回転曲線 $v_{\mathrm{rot}}(r) = \sqrt{G M_{\mathrm{tot}}(r) / r}$ を、バリオン成分（中心バルジ $M_{\mathrm{bulge}}$・恒星円盤 $M_{\mathrm{disk}}$）と超軽量アクシオン暗黒物質成分（中心ソリトンコア $M_{\mathrm{soliton}}$・球ベッセル定在波ハロー $M_{\mathrm{Axion}}$）からなる以下の**4成分連立質量プロファイル**によって定式化する（図III-9）：
+
+$$\begin{aligned}
+M_{\mathrm{tot}}(r) &= M_{\mathrm{bulge}}(r) + M_{\mathrm{disk}}(r) + M_{\mathrm{soliton}}(r) + M_{\mathrm{Axion}}(r), \\
+M_{\mathrm{bulge}}(r) &= M_{b,0}\left(\frac{r}{r + 0.2}\right)^2, \qquad M_{\mathrm{disk}}(r) = M_{d,0}\frac{r^3}{\bigl(r^2 + 3.8^2\bigr)^{3/2}}, \\
+M_{\mathrm{soliton}}(r) &= 4\pi \rho_{\mathrm{core}}\int_0^r \frac{t^2}{\bigl(1 + 0.1 t^2\bigr)^8}\,dt, \qquad M_{\mathrm{Axion}}(r) = 4\pi \rho_{\mathrm{DM}}\int_0^r t^2 \left[\frac{\sin(\pi t/\lambda_{\mathrm{dB}})}{\pi t/\lambda_{\mathrm{dB}}}\right]^2 e^{-(t/\lambda_{\mathrm{dB}})^2}\,dt
+\end{aligned}$$
+
+ここでバリオン基準質量は $M_{d,0} = 5.5 \times 10^{10}\,M_\odot, \; M_{b,0} = 0.26\,M_{d,0} = 1.43 \times 10^{10}\,M_\odot$ であり、暗黒物質セクターは中心ソリトン密度 $\rho_{\mathrm{core}} = 2500\,\rho_{\mathrm{DM}} = 9.05 \times 10^8\,M_\odot/\text{kpc}^3$（$\rho_{\mathrm{DM}} = 3.62 \times 10^5\,M_\odot/\text{kpc}^3$）およびド・ブロイ波長 $\lambda_{\mathrm{dB}} = 169.71\text{ kpc}$ によって規定される。この定式化から、現代銀河観測における4つの重要な知見が導かれる：
+
+1. **全ハロー質量の厳密解析解（$M_{\mathrm{Axion}}(\infty) = \mathbf{9.982 \times 10^{11}\,M_\odot} \approx 1\text{ 兆太陽質量}$）**：
+   球ベッセル定在波とガウス空間遮蔽の積を無限遠まで積分した全ハロー質量は、初等関数による厳密解析解として閉じる：
+   $$M_{\mathrm{Axion}}(\infty) \;=\; \rho_{\mathrm{DM}}\,\lambda_{\mathrm{dB}}^3\,\frac{1 - e^{-\pi^2}}{\sqrt{\pi}} \;=\; \mathbf{9.982 \times 10^{11}\,M_\odot} \quad (\text{ソリトン全質量 } M_{\mathrm{soliton}}(\infty) \approx 2.44 \times 10^9\,M_\odot)$$
+   これは遠方球状星団や衛星銀河の軌道力学から推定される天の川銀河のビリアル総質量（約 $0.8 \text{--} 1.2 \times 10^{12}\,M_\odot$）と精密に一致する。
+2. **ソリトンコアと定在波ハローの2成分分離の第一原理的根拠**：
+   第I部 付録A.2の「対消滅による結晶励起状態 $w_{\mathrm{cryst}}(p) = 1 + \frac{1}{p-1}$」と第4.1節の「10次元バルク情報指数 $P_{\mathrm{DM}} = 10\,\alpha_{\mathrm{SVP}}$」の双対構造に対応し、グロス・ピタエフスキー＝ポアソン方程式の解は自然に2成分へ分岐する。すなわち、バリオン重力ポテンシャルが深い銀河中心部（$r \lesssim 3\text{ kpc}$）では非線形自己重力によって**ソリトンコア（対消滅結晶核 $w_{\mathrm{cryst}}$）**が凝縮して太陽系半径（$r = 8\text{ kpc}$）での回転速度を $185.5\text{ km/s}$ へと引き上げつつ中心カスプ発散を回避し、外縁部（$r \gg 10\text{ kpc}$）では**球ベッセル定在波ハロー（10次元情報充填指数 $10\,\alpha_{\mathrm{SVP}}$ の巨視的BEC場）**が広い空間にわたる質量分布を担う。
+3. **暗黒物質の球対称分布（$SO(3)$ 対称性）の物理的妥当性**：
+   バリオンが電磁放射によるエネルギー散逸（冷却）を通じて角運動量を保ったまま薄い回転円盤（$M_{\mathrm{disk}}$）へ収縮するのに対し、超軽量アクシオン暗黒物質は電磁相互作用による冷却を持たず、不確定性原理に由来する等方的な量子勾配圧力によって3次元空間の最小エネルギー状態である**球対称分布（$SO(3)$ 基底状態）**へ安定化する。
+4. **外縁部（$16 \text{--} 32\text{ kpc}$）の減速の谷と最新 Gaia DR3 観測との一致**：
+   図III-9（左）が示す通り、合成回転速度 $v_{\mathrm{rot}}(r)$ は $r = 4\text{ kpc}$ で $215.2\text{ km/s}$、$r = 8\text{ kpc}$ で $185.5\text{ km/s}$ を示したあと、**$r \approx 16 \text{--} 32\text{ kpc}$ の中間領域で $146.4\text{ km/s} \to 128.3\text{ km/s}$ へと一時的に減衰（ケプラー的減速の谷）し、この半径内（$r \le 25\text{ kpc}$）の累積質量は約 $1.2 \times 10^{11}\,M_\odot$（数千億太陽質量スケール）**に留まる（図III-9右）。その後、$r \approx 60 \text{--} 170\text{ kpc}$ にかけて定在波ハローの質量が立ち上がることで回転速度が $150 \text{--} 176\text{ km/s}$ へと再上昇し、全積分質量約 $1\text{ 兆太陽質量}$ に到達する。この「中間領域での減速（数千億太陽質量）と外縁部での再上昇（約 $1\text{ 兆太陽質量}$）」という波打ちプロファイルは、近年の Gaia DR3 による天の川銀河外縁部（$15 \text{--} 25\text{ kpc}$）の回転速度減衰の発見と遠方衛星銀河が示すビリアル総質量の乖離を同時に説明する、ファジー暗黒物質BEC定在波特有の観測的シグネチャである。
+
+![Milky](../img/fig.11.svg)
+![Figure III-9](img/milky_way_fuzzy_dm_rotation_curve.png)
+> *図III-9：天の川銀河の4成分回転曲線 $v_{\mathrm{rot}}(r)$ と累積質量プロファイル $M(<r)$ の検証。（左）バルジ（赤）・恒星円盤（黄破線）・中心ソリトンコア（黄緑鎖線）・アクシオンBEC定在波ハロー（緑点線）の合成回転速度（水色実線）。$r \approx 20 \text{--} 32\text{ kpc}$ における Gaia DR3 型の減衰の谷と外縁部での定在波再上昇を示す。（右）累積質量 $M(<r)$ の進化。$r \approx 25\text{ kpc}$ での数千億太陽質量スケールから、ド・ブロイ波長 $\lambda_{\mathrm{dB}} = 169.7\text{ kpc}$ を経て厳密解析極限 $M_{\mathrm{Axion}}(\infty) = 9.982 \times 10^{11}\,M_\odot$（赤点線、約 $1\text{ 兆太陽質量}$）へ収束する。*
 
 ---
 
