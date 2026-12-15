@@ -274,7 +274,7 @@ This uniquely determines the cosmic density parameters from the cyclic bounce (\
 | **End of Positive Half-Cycle** (\(z = -0.999\)) | `19.478` | `~0` | `~0` | **`1.0000`** | `~0` | End of positive half-cycle (\(z \to -1\), regularized at \(a_{\max}\)). |
 
 ### 4.2 Falsifiable Predictions: Primordial Gravitational Waves (\(r\)), Black Hole Polarization, Cosmic Birefringence, and Galaxy Rotation Curves
-Our framework yields four quantitative predictions directly testable by next-generation CMB polarization experiments, Event Horizon Telescope (EHT) polarimetry, and galactic rotation curve surveys:
+Extending the CECC analytic-continuation framework formulated in Section 4.1—which serves as the effective fluid counterpart to the detailed Leech-lattice rebounce dynamics of Section 2.2.1—our theory yields thirteen quantitative, falsifiable predictions directly testable by next-generation CMB polarization experiments, Event Horizon Telescope (EHT) polarimetry, particle/neutrino facilities, and galactic rotation curve surveys:
 
 1. **Primordial Gravitational Wave Tensor-to-Scalar Ratio (\(r \approx 0.00080\))**:
    Applying sink-screening suppression (\(r_{\text{sink}} \approx 0.000989\)) to the bare inflationary tensor amplitude \(r_{\text{bare}} \approx 0.001789\) (from \(N_{\max} = M_{\max}/2 \approx 61.78\)) predicts an observable CMB B-mode tensor-to-scalar ratio of **\(r_{\text{obs}} \approx \mathbf{0.000799}\)** (simple estimate `0.000782`). This lies well below current BICEP/Keck limits (\(r < 0.036\)) while providing a prime target for **LiteBIRD** and **CMB-S4** (\(\sigma(r) \sim 0.001\)).
