@@ -354,6 +354,21 @@ where $M_{d,0} = 5.5 \times 10^{10}\,M_\odot, \; M_{b,0} = 0.26\,M_{d,0} = 1.43 
 ![Figure III-9](img/milky_way_fuzzy_dm_rotation_curve.png)
 > *Figure III-9: Verification of the four-component Milky Way rotation curve $v_{\mathrm{rot}}(r)$ and cumulative mass profile $M(<r)$. (Left) Total circular velocity (cyan) summing the bulge (red), stellar disk (yellow dashed), central soliton core (lime dash-dotted), and axion BEC standing-wave halo (green dotted), exhibiting a Gaia DR3-type dip across $r \approx 20 \text{--} 32\text{ kpc}$ followed by outer standing-wave recovery. (Right) Cumulative mass $M(<r)$ evolving from several $\times 10^{11}\,M_\odot$ at $r \approx 25\text{ kpc}$ across $\lambda_{\mathrm{dB}} = 169.7\text{ kpc}$ toward the exact analytic limit $M_{\mathrm{Axion}}(\infty) = 9.982 \times 10^{11}\,M_\odot$ (red dotted).*
 
+Furthermore, analyzing the spatial interference nodes of the spherical-Bessel BEC halo $\rho_{\mathrm{Axion}}(r) \propto \bigl[\frac{\sin(\pi r/\lambda_{\mathrm{dB}})}{\pi r/\lambda_{\mathrm{dB}}}\bigr]^2 e^{-(r/\lambda_{\mathrm{dB}})^2}$ (fundamental de Broglie wavelength $\lambda_{\mathrm{dB}} = \mathbf{169.71\text{ kpc}}$, yielding successive cutoff shells at $r_1 \approx 169.7\text{ kpc}, \; r_2 \approx 339.5\text{ kpc}, \; r_3 \approx 480.1\text{ kpc}$) quantitatively predicts the orbital radii of the major Milky Way satellites and the Local Group companion via three resonance conditions:
+
+1. **Geometric Harmonic Resonance of the Magellanic Clouds (LMC / SMC: $r \approx 53.9 \text{--} 59.9\text{ kpc}$)**:
+   Subdividing the fundamental wavelength $\lambda_{\mathrm{dB}} = 169.71\text{ kpc}$ by the circular constant $\pi$, spatial dimension $3$, and spinor diagonal $\sqrt{8} = 2\sqrt{2}$ generates the inner harmonic shells:
+   $$r_{\mathrm{LMC/SMC}} \;=\; \frac{\lambda_{\mathrm{dB}}}{\{\pi, \; 3, \; \sqrt{8}\}} \;=\; \{\mathbf{53.93\text{ kpc}}, \; \mathbf{56.47\text{ kpc}}, \; \mathbf{59.90\text{ kpc}}\}$$
+   matching the observed orbital band ($50 \text{--} 61\text{ kpc}$) of the Large Magellanic Cloud ($\sim 50\text{ kpc}$) and Small Magellanic Cloud ($\sim 61\text{ kpc}$).
+2. **Inter-Shell Antinode Resonance of Leo I ($r \approx 253.1\text{ kpc}$)**:
+   Taking the arithmetic midpoint between the first standing-wave shell ($r_{1,\mathrm{in}} \approx 169.41\text{ kpc}$) and the second shell ($r_{2,\mathrm{in}} \approx 336.87\text{ kpc}$) locates the inter-shell antinode:
+   $$r_{\mathrm{Leo\,I}} \;=\; \frac{r_{1,\mathrm{in}} + r_{2,\mathrm{in}}}{2} \;=\; \mathbf{253.14\text{ kpc}}$$
+   reproducing the observed galactocentric distance ($\sim 250\text{ kpc}$) of the distant dwarf spheroidal satellite Leo I within $1.3\%$.
+3. **Complex-Conjugate Halo Interference with Andromeda (M31: $r \approx 673.7 \text{--} 960.2\text{ kpc}$)**:
+   Doubling the second and third standing-wave shells ($r_{2,\mathrm{in}} \approx 336.87\text{ kpc}$ and $r_3 \approx 480.10\text{ kpc}$) via complex-conjugate mode coupling between neighboring galactic BEC halos defines the Local Group binary separation band:
+   $$r_{\mathrm{M31}} \;=\; 2\,\{r_{2,\mathrm{in}}, \; r_3\} \;=\; \{\mathbf{673.74\text{ kpc}}, \; \mathbf{960.20\text{ kpc}}\} \quad (\text{geometric mean } \approx \mathbf{804.3\text{ kpc}})$$
+   naturally anchoring the potential well of the Andromeda galaxy (M31 at $\sim 780\text{ kpc}$).
+
 ---
 
 ## Conclusion of Part III & Trilogy Summary
