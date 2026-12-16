@@ -133,6 +133,21 @@ To suppress correlated hook errors (ancilla faults propagating across multiple d
 | **`p = 0.30%`** | `99.20%` (`496/500`) | **`99.80%`** (`499/500`) | **PASS** (Logical failure rate reduced 4.0x: $0.80\% \to 0.20\%$) |
 | **`p = 0.50%`** | `98.00%` (`490/500`) | **`99.20%`** (`496/500`) | **PASS** (Logical failure rate reduced 2.5x: $2.00\% \to 0.80\%$) |
 
+### 6.4 Asymmetric Readout-Bottleneck Operation & Conditional Gate Threshold Verification
+On physical superconducting, neutral-atom, and trapped-ion processors, **measurement readout error ($p_{\mathrm{meas}} = 1.0\% \sim 2.0\%$) typically exceeds two-qubit gate error ($p_{\mathrm{gate}} \approx 0.1\%$) by an order of magnitude**. `AsymmetricQuantumCircuitDEM` (`cecc_quantum_asymmetric_dem.py` / `cecc_quantum_asymmetric_L168.py`) tracks separate multiplicity ratios $(r_{\mathrm{gate}, j}, r_{\mathrm{meas}, j})$ for gate/idle versus ancilla/flag/final-data readout faults, evaluating exact asymmetric prior LLRs from $p_j = \mathrm{clip}(p_{\mathrm{gate}} r_{\mathrm{gate}, j} + p_{\mathrm{meas}} r_{\mathrm{meas}, j})$.
+
+#### Conditional Gate Threshold Sweep at Fixed Severe Readout Error ($p_{\mathrm{meas}} = 2.00\%$ Fixed, `3` Rounds, `300` Trials per Point)
+
+| Gate Error Rate ($p_{\mathrm{gate}}$) | Fixed Readout Error ($p_{\mathrm{meas}}$) | `L = 48` (`[[96, 4, 22]]`) Retention | `L = 168` (`[[336, 4, 80]]`) Retention | Sub-Threshold Scaling Verdict ($p_{\mathrm{gate, th}} > 0.50\%$) |
+| :---: | :---: | :---: | :---: | :--- |
+| **`0.10%`** | `2.00%` | `99.00%` (`297/300`) | **`100.00%`** (`300/300`) 🔒 | **PASS** (Logical error $1.00\% \to \mathbf{0.00\%}$) |
+| **`0.20%`** | `2.00%` | `97.67%` (`293/300`) | **`100.00%`** (`300/300`) 🔒 | **PASS** (Logical error $2.33\% \to \mathbf{0.00\%}$) |
+| **`0.30%`** | `2.00%` | `97.33%` (`292/300`) | **`99.67%`** (`299/300`) | **PASS** (Logical error reduced **8.0x**: $2.67\% \to 0.33\%$) |
+| **`0.40%`** | `2.00%` | `96.00%` (`288/300`) | **`100.00%`** (`300/300`) 🔒 | **PASS** (Logical error $4.00\% \to \mathbf{0.00\%}$) |
+| **`0.50%`** | `2.00%` | `94.67%` (`284/300`) | **`98.67%`** (`296/300`) | **PASS** (Logical error reduced **4.0x**: $5.33\% \to 1.33\%$) |
+
+These measurements confirm that even under a $2.00\%$ readout bottleneck, the Klein-period `[[336, 4, 80]]` (`1,008`-qubit) architecture achieves $99.92\%$ combined retention (`1,199 / 1,200` shots) across $0.10\% \le p_{\mathrm{gate}} \le 0.40\%$ and maintains a conditional gate threshold **$p_{\mathrm{gate, th}} > 0.50\%$**.
+
 ---
 
 ## 7. Unified Conclusion (Classical & Quantum Realizations)
