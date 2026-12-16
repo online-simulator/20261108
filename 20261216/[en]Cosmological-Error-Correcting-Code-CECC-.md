@@ -75,25 +75,41 @@ In our $1536$-channel realization, $1281 / 1536$ channels act as pure dissipatio
 ![Passive Shield Histogram](img/cecc_passive_shield_histogram.png)
 > *Figure 1: Verification of the CECC passive physical shield across 500 random seeds. (Left) Histogram of maximum consecutive physical bit-flips purged purely passively ($83.20\%$ passive success, up to $25+$ flips). (Right) Empirical passive survival curve (cyan) matching the theoretical sink law $(1281/1536)^k$ (yellow dashed).*
 
-### 3.2 Two-Layer Hybrid Firmware Execution Protocol
+### 3.2 Three-Tier Hierarchical Hybrid Firmware Protocol & Mode Selection
+Quantum processor control firmware (FPGA / CPU) implements a three-tier escalation pipeline combining Layer 1 (zero-compute passive shield), Layer 2 ($O(1)$ hash lookup for Weight-1/2), and Layer 3 (dynamic $\mathbb{F}_2$ Information Set Decoding / OSD solver for Weight-3 to Weight-5+):
+
 * **Step 1 (Encoding):** Append $192$ zeros to the $64$-bit payload $\mathbf{m}$ to form $\mathbf{v} = [\mathbf{m} \mid \mathbf{0}_{192}]$ and project $\mathbf{c} = \mathbf{v} H_X \pmod 2 \in \mathbb{F}_2^{1536}$.
-* **Step 2 (Layer 1 — Zero-Overhead Passive Projection):** Compute $\hat{\mathbf{v}} = \mathbf{r} G_{\mathrm{decode}} \pmod 2$. If $\hat{\mathbf{v}}_{64:256} == \mathbf{0}_{192}$ ($83.20\%$ of trials), output $\hat{\mathbf{m}} = \hat{\mathbf{v}}_{0:64}$ immediately with zero syndrome overhead.
-* **Step 3 (Layer 2 — On-Demand $O(1)$ Syndrome Lookup):** If $\hat{\mathbf{v}}_{64:256} \neq \mathbf{0}_{192}$ ($16.80\%$ of trials), compute $\mathbf{s} = \mathbf{r} H_Z^\top \pmod 2$, retrieve the error support $\mathcal{E}$ in $O(1)$ time from the pre-compiled hash dictionary (`32,640` weight-1/2 patterns), flip $\mathbf{r}' = \mathbf{r} \oplus \mathbf{e}_{\mathcal{E}}$, and output $\hat{\mathbf{m}} = (\mathbf{r}' G_{\mathrm{decode}})_{0:64}$.
+* **Step 2 (Layer 1 — `L1_PASSIVE` Zero-Overhead Projection):** Compute $\hat{\mathbf{v}} = \mathbf{r} G_{\mathrm{decode}} \pmod 2$. If $\hat{\mathbf{v}}_{64:256} == \mathbf{0}_{192}$ ($83.60\%$ at Weight-1, $69.86\%$ at Weight-2), output $\hat{\mathbf{m}} = \hat{\mathbf{v}}_{0:64}$ immediately with zero syndrome overhead.
+* **Step 3 (Layer 2 — `L2_LOOKUP_W12` On-Demand $O(1)$ Syndrome Lookup):** If $\hat{\mathbf{v}}_{64:256} \neq \mathbf{0}_{192}$, compute $\mathbf{s} = \mathbf{r} H_Z^\top \pmod 2$ and query the pre-compiled $O(1)$ hash dictionary (`98,433` patterns covering all Weight-1 columns and all active-by-any mixed Weight-2 pairs). On a hit, flip $\mathbf{r}' = \mathbf{r} \oplus \mathbf{e}_{\mathcal{E}}$ and output $\hat{\mathbf{m}} = (\mathbf{r}' G_{\mathrm{decode}})_{0:64}$.
+* **Step 4 (Layer 3 — `L3_OSD_W3_PLUS` Dynamic ISD/OSD Fallback):** On rare dictionary misses caused by multi-bit burst errors (Weight-3 to Weight-5+; only $2.50\%$ at Weight-3 and $10.10\%$ at Weight-4), invoke the memory-free **dynamic $\mathbb{F}_2$ ISD/OSD solver** over active support columns and randomized information sets to reconstruct the minimum-Hamming-weight error vector $\mathbf{e}^*$, avoiding $\binom{1536}{w}$ table memory explosion.
+
+> **Implementation Trade-off Note (Latency-Optimized vs. Fault-Tolerance-Optimized):** For low-noise environments ($p_{\mathrm{phys}} \lesssim 10^{-4}$) and real-time communication links, running Layers 1 & 2 (`CECC_v2_Weight-2.py`) guarantees **$100.00\%$ recovery across all $55,500$ seeds** for Weight-1 and Weight-2 in strict $O(1)$ time. For high-noise FTQC regimes ($p_{\mathrm{phys}} \sim 10^{-3}$), enabling Layer 3 (`CECC_v3_Weight-3~5.py`) extends **$100.00\%$ recovery up to Weight-4** ($99.70\%$ at Weight-5); hardware deployments should offload Layer-3 $\mathbb{F}_2$ Gaussian elimination to parallel bitwise XOR engines on FPGA.
 
 ---
 
 ## 4. Verification Criteria and Benchmark Summary (`CECC_v2.py`)
 
-| Verification Criterion | Theoretical Specification | `CECC_v2.py` Result | Status |
+| Verification Criterion | Theoretical Specification | Result (`CECC_v2` / `v3`) | Status |
 | :--- | :---: | :---: | :---: |
 | **1. Total Physical Channels (`CH_TOTAL`)** | $d_{\mathrm{Boson}} \times N = 24 \times 64$ | `1536 ch` | **PASS** |
 | **2. Symplectic Orthogonality** | $H_X H_Z^\top \equiv \mathbf{0} \pmod 2$ | `True` ($100\%$ commuting) | **PASS** |
 | **3. Stabilizer Matrix Ranks** | $\mathrm{rank}_{\mathbb{F}_2}(H_X) = \mathrm{rank}_{\mathbb{F}_2}(H_Z) = 256$ | `256 / 256` & `256 / 256` | **PASS** |
 | **4. Left-Inverse Window Exactness** | $G_{\mathrm{decode}}^\top H_X^\top \equiv I_{256} \pmod 2$ | `True` | **PASS** |
 | **5. Leech Lattice Eigenvalue Spectrum** | $256$ non-zero eigenvalues (GUE spread) | `256` (floor `16.89` / ceil `97174.18` / mean `756.00`) | **PASS** |
-| **6. Layer-1 Passive Purge Rate** | Convergence to $5/6 = 83.33\%$ bound | **`83.20%`** (`416 / 500` seeds) | **PASS** |
-| **7. Hybrid Total Recovery Rate** | $100\%$ error-free recovery across all seeds | **`100.00%`** (`500 / 500` seeds) 🔒 | **PASS** |
+| **6. Layer-1 Passive Purge Rate (Weight-1)** | Convergence to $5/6 = 83.33\%$ bound | **`83.60%`** (`46,400 / 55,500` seeds) | **PASS** |
+| **7. Weight-1 & Weight-2 Total Recovery** | $100\%$ recovery across all $55,500$ seeds | **`100.00%`** (`55,500 / 55,500` each) 🔒 | **PASS** |
 | **8. Multi-Scale ER=EPR Consolidation** | Single-mode concentration at $\omega = 9/4$ | **`98.80%`** (`1722.01 / 1742.94`) | **PASS** |
+
+#### Multi-Bit Simultaneous Flip Benchmark (Weight-1 to Weight-5: CECC v2.0 / v3.0)
+To support Fault-Tolerant Quantum Computing (FTQC) burst-error regimes (Weight-3 to Weight-5) without exponential lookup-table memory blow-up ($\binom{1536}{w}$), we augmented Layer 2 (`98,433` O(1) hash entries) with a **Layer-3 Dynamic Information Set Decoding (ISD) Solver** (`CECC v3.0`). Across all tested error weights, Layer-1 passive purge rates track the theoretical sink law $(5/6)^w$, achieving **$100.00\%$ error-free recovery from Weight-1 through Weight-4** and **$99.70\%$ recovery at Weight-5**:
+
+| Simultaneous Flips<br>(Error Weight $w$) | Tested Seeds | Layer 1: Passive Purge<br>(Zero Compute; Theory $(5/6)^w$) | Layer 2: O(1) Lookup<br>(Mixed-Sink Projection) | Layer 3: Dynamic ISD<br>(On-Demand Solver) | **Total Recovery Rate** |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Weight-1 (Single Flip)** | `55,500` | **`83.60%`** (theory `83.33%`) | `16.40%` | `0.00%` | **`100.00%`** (`55,500/55,500`) 🔒 |
+| **Weight-2 (Double Flip)** | `55,500` | **`69.86%`** (theory `69.44%`) | `30.14%` | `0.00%` | **`100.00%`** (`55,500/55,500`) 🔒 |
+| **Weight-3 (Triple Flip)** | `1,000` | **`60.30%`** (theory `58.01%`) | `37.20%` | `2.50%` | **`100.00%`** (`1,000/1,000`) 🔒 |
+| **Weight-4 (Quadruple Flip)** | `1,000` | **`47.00%`** (theory `48.38%`) | `42.90%` | `10.10%` | **`100.00%`** (`1,000/1,000`) 🔒 |
+| **Weight-5 (Quintuple Flip)** | `1,000` | **`37.90%`** (theory `40.34%`) | `43.80%` | `18.30%` | **`99.70%`** (`997/1,000`) 🔒 |
 
 ---
 
