@@ -32,6 +32,9 @@
 | **3. ホログラフィック分配則（$1 : 5$）と輪番上界 $5/6$**<br>（第III部 第0章・第4.1節・`review2_ja.md` 第4.2節） | 10次元超弦時空の6次元折り畳み空間（観測多様体 $1$ ：バルク排熱空間 $5$）を模倣し、全 $1536\text{ ch}$ を $256\text{ bits}$（有効ランク）と $1280\text{ bits}$（直交シンドローム排熱空間）へ配分。組合せ論の輪番割り当て理論上界 $P_{\mathrm{passive}} \le 1 - 256/1536 = \mathbf{5/6}$（$83.33\%$）に到達する受動遮断率を実現する。 |
 | **4. 最小配線指数 $\omega = 9/4$ と $336 \cdot 2\pi$ 位相ブレーキ**<br>（第I部 付録E・`P_NP.md`・`review2_ja.md` 第4.2節） | ブロック間結合に最小2次元立体交差コスト $\omega = 2 + 1/4 = \mathbf{9/4 = 2.25}$ を適用し、特異値エネルギーの **$98.80\%$** を単一の ER=EPR 主幹チャネルへ集約する。さらに累積ノイズ負荷がインフレーション容量天井 $\mathcal{C}_{\mathrm{overflow}} = 336 \cdot 2\pi \approx 2111.15\text{ nats}$ を超えると、パリティ反転（$2\pi$ 位相スリップ）によってノイズ波動関数を排熱空間へ強制パージする。 |
 
+![Passive Shield Histogram](img/cecc_passive_shield_histogram.png)
+> *Figure 1: **Holographic `1 : 5` Passive Physical Shield (`1536 ch`, `CECC v3.3/v3.4`)** — (Left) Distribution of maximum consecutive physical bit-flips purged purely passively with zero active decoding across 500 random seeds (`83.20%` passive 1-bit purge rate, extending up to `25+` consecutive flips on optimal seeds). (Right) Empirical passive survival curve matching the theoretical holographic sink law \((N_{\mathrm{sink}}/N_{\mathrm{tot}})^k = (1281/1536)^k \approx (0.834)^k\).*
+
 ---
 
 ## 2. 数学的アーキテクチャとスタビライザー行列の構築手順
@@ -221,6 +224,9 @@ CNOT ゲートエラーによるフックエラー（補助量子ビットから
    \[r_{Z}(p, L) \;\approx\; r_{X}(p, L) \;=\; 1 - \exp\!\left( -\, C \cdot L \cdot \left(\frac{p}{p_{\mathrm{th}}}\right)^{\!\frac{d_{\mathrm{eff}}(L) + 1}{2}} \right)\]
 
    また、結合上界（Union Bound）により、任意の量子重ね合わせ状態 \(\vert\psi\rangle = \alpha\vert{}0\rangle_L + \beta\vert{}1\rangle_L\) に対する回路レベル忠実度の理論下界は \(F(\vert\psi\rangle) \ge 1 - \big(r_Z(p, L) + r_X(p, L)\big)\) で厳密に抑えられる。
+
+![Stim Scaling Analysis](img/cecc_stim_scaling_analysis.png)
+> *Figure 2: **Dual-Basis (`Z` & `X`) Sub-Threshold Scaling on Google Stim (`L = 3 .. 168`, `3` Rounds)** — (Left) Proof of dual-basis symmetry at \(p = 0.10\%\) and \(p = 0.30\%\): with target-stabilizer-prioritized scheduling, both `Basis Z` (`●`/`◆`) and `Basis X` (`▲`) follow the identical analytical scaling bound \(r_{Z,X}(p, L)\) and converge to `0.00%` LER (`0.030%` at `10,000` shots for `L=48`, `0.000%` for `L=72..168`). (Right) Universal sub-threshold error suppression across physical gate/measurement noise rates \(p \in \{0.10\%, 0.20\%, 0.30\%\}\).*
 
 ---
 
