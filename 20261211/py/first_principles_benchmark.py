@@ -307,11 +307,11 @@ for g, col in zip(genera_zoom, colors_zoom):
     ax2.plot(k_range, [pillai_height_opt_first_principles(k, g) for k in k_range], color=col, linewidth=lw, label=rf'$g = {g}$')
 
 floor_min = [pillai_height_min_floor(k) for k in k_range]
-ax2.plot(k_range, floor_min, color='blue', linewidth=2.2, label=r'Minimal Floor $\ln(4^3 k)$ ($g_{\mathrm{crit}} = 3 \parallel 4$)')
+ax2.plot(k_range, floor_min, color='blue', linewidth=2.2, label=r'Minimal Floor $\ln(4^3 k)$ ($3 < g_{\mathrm{crit}} \leq 4$)')
 ax2.fill_between(k_range, 0, floor_min, color='blue', alpha=0.07, label=r'Forbidden Region ($N_{\mathrm{sol}} = 0$)')
 ax2.set_xlabel(r'Target Difference $k = A^x - B^y$ ($x, y \geq 3$)')
 ax2.set_ylabel(r'$\ln h_{\mathrm{opt}}(g,k)$ [nats] (Zoomed: $0\text{--}20$)')
-ax2.set_title(r'(b) Zoomed Crossing with $\ln(4^3 k)$ at $g_{\mathrm{crit}} = 3 \parallel 4$')
+ax2.set_title(r'(b) Zoomed Crossing with $\ln(4^3 k)$ across $3 < g_{\mathrm{crit}} \leq 4$')
 ax2.set_ylim(0, 20)
 ax2.grid(True, linestyle=':', alpha=0.6)
 ax2.legend(loc='upper right', ncol=2)
