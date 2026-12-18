@@ -326,6 +326,19 @@ From the extinction duality above, the critical boundaries at which the discrete
 ![Figure B-2: ABC-Mode Critical Conductor Scale via Lambert W0 Function and Phase Transition Across the ABC@home Horizon](img/abc_lambertw_verification.png)
 > *Figure B-2: (Left) Critical conductor exponent $\log_{10} X_{\mathrm{eff}}^{\mathrm{ABC}}(\varepsilon)$ derived via the Lambert $W_0$ function crossing the ABC@home search horizon ($\log_{10} X = 18$). (Right) First-principles cumulative envelope matching the ABC@home tail distribution at $X = 10^{18}$ and dropping below the discrete extinction threshold $1$ for $q > 1.60$.*
 
+4. **Summary of Unified Master Equations**
+   Synthesizing the derivations above, the first-principles **Unified Master Equations** governing all target Diophantine conjectures, algebraic curve families, and the Standard Model particle spectrum reduce to the following five core equations (serving as the exact basis for the numerical predictions in Section 5, Table 7, and the sequel `Collatz.md`, Table 6):
+   * **[Master Equation M-1: Adelic Cell State Density]**
+     $$N_{\mathrm{sol}}(s, d, g) \;=\; \exp\bigl(-\Delta S(s, d, g)\bigr)$$
+   * **[Master Equation M-2: Unified Particle Mass Spectrum Law (Internal Spectral Sector)]**
+     $$m_i \;=\; m_0 \cdot \mathcal{G}_i(C_2) \cdot \bigl(N_{\mathrm{sol}, i}\bigr)^{\alpha_{\mathrm{proj}, i}} \quad \left(m_0 = \frac{v_{\mathrm{EW}}}{\sqrt{2}} \approx 174.1038\text{ GeV}\right)$$
+   * **[Master Equation M-3: Exceptional Curve Count Bound (External Conductor Sector)]**
+     $$\mathcal{N}_{\mathrm{exc}}(X, \varepsilon; d, g) \;\le\; \left\lfloor V_{\mathrm{base}}(X; d, g) \cdot \Bigl[N_{\mathrm{sol}}(\log_2 e, d, g)\Bigr]^{\alpha_{\mathrm{dioph}}(X, \varepsilon)} \right\rfloor$$
+   * **[Master Equation M-4: Height–Count Extinction Identity]**
+     $$\ln \left(\frac{\mathcal{N}_{\mathrm{exc}}^{\mathrm{raw}}(X, \varepsilon; d, g)}{V_{\mathrm{base}}(X)}\right) \;=\; -\frac{8\pi \ln 10}{\Delta \widehat{h}(d, g)} \cdot (2 - s(X)) \cdot \Phi(\varepsilon), \qquad \Delta \widehat{h}(d, g) = \ln h(d, g) - \ln(168 + 2\pi) = \frac{8\pi}{K(d, g)}$$
+   * **[Master Equation M-5: Closed-Form Critical Sealing Boundaries (Genus & Conductor Scales)]**
+     $$g_{\mathrm{crit}}(d) = \frac{1}{2}\left(\frac{8\pi}{K(d,0)\ln\bigl(573/(168+2\pi)\bigr)} - 1\right), \qquad u_{\mathrm{eff}}(\varepsilon) = \frac{-1 + \sqrt{1 + 4A/\nu}}{2} \;\text{(Szpiro)}, \qquad u_{\mathrm{eff}}^{\mathrm{ABC}}(\varepsilon) \approx W_0\!\left(\frac{3e A_{\mathrm{ABC}}}{\ln N_{\mathrm{crit}}}\right) - 1 \;\text{(ABC)}$$
+
 ---
 
 ## References

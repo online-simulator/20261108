@@ -326,6 +326,19 @@ $$\limsup_{X \to \infty} \frac{1}{(2 - s(X)) \ln 10} \ln \left( \frac{\mathcal{N
 ![図B-2: ABC・モードにおけるランベルト W0 臨界導手曲線と ABC@home 統計の相転移検証](img/abc_lambertw_verification.png)
 > *図B-2：（左）ランベルト $W_0$ 関数から導出される ABC・モード臨界導手 $\log_{10} X_{\mathrm{eff}}^{\mathrm{ABC}}(\varepsilon)$ と ABC@home 探索地平面（$\log_{10} X = 18$）の交差。（右）$X = 10^{18}$ における第一原理包絡線と ABC@home 累積分布の一致（$q > 1.60$ で離散消滅閾値 $1$ を下回る）。*
 
+4. **統一マスター方程式の一覧（Unified Master Equations）**
+   以上の導出により、本理論体系における全ディオファントス予想群・代数曲線族・および素粒子質量スペクトルを貫く第一原理の**統一マスター方程式（Unified Master Equations）**は以下の5つの支配式に集約される（第5章 表7および続編『Collatz.md』表6における数値評価の基礎方程式）：
+   * **【マスター式 M-1：アデール基本セル状態密度】**
+     $$N_{\mathrm{sol}}(s, d, g) \;=\; \exp\bigl(-\Delta S(s, d, g)\bigr)$$
+   * **【マスター式 M-2：統一質量スペクトル方程式（素粒子セクター）】**
+     $$m_i \;=\; m_0 \cdot \mathcal{G}_i(C_2) \cdot \bigl(N_{\mathrm{sol}, i}\bigr)^{\alpha_{\mathrm{proj}, i}} \quad \left(m_0 = \frac{v_{\mathrm{EW}}}{\sqrt{2}} \approx 174.1038\text{ GeV}\right)$$
+   * **【マスター式 M-3：例外解個数上界方程式（ディオファントス計数セクター）】**
+     $$\mathcal{N}_{\mathrm{exc}}(X, \varepsilon; d, g) \;\le\; \left\lfloor V_{\mathrm{base}}(X; d, g) \cdot \Bigl[N_{\mathrm{sol}}(\log_2 e, d, g)\Bigr]^{\alpha_{\mathrm{dioph}}(X, \varepsilon)} \right\rfloor$$
+   * **【マスター式 M-4：高さ・個数 消滅双対恒等式（Height–Count Extinction Identity）】**
+     $$\ln \left(\frac{\mathcal{N}_{\mathrm{exc}}^{\mathrm{raw}}(X, \varepsilon; d, g)}{V_{\mathrm{base}}(X)}\right) \;=\; -\frac{8\pi \ln 10}{\Delta \widehat{h}(d, g)} \cdot (2 - s(X)) \cdot \Phi(\varepsilon), \qquad \Delta \widehat{h}(d, g) = \ln h(d, g) - \ln(168 + 2\pi) = \frac{8\pi}{K(d, g)}$$
+   * **【マスター式 M-5：臨界封印境界の解析的閉形式（種数・導手スケール）】**
+     $$g_{\mathrm{crit}}(d) = \frac{1}{2}\left(\frac{8\pi}{K(d,0)\ln\bigl(573/(168+2\pi)\bigr)} - 1\right), \qquad u_{\mathrm{eff}}(\varepsilon) = \frac{-1 + \sqrt{1 + 4A/\nu}}{2} \;\text{（シュピロ）}, \qquad u_{\mathrm{eff}}^{\mathrm{ABC}}(\varepsilon) \approx W_0\!\left(\frac{3e A_{\mathrm{ABC}}}{\ln N_{\mathrm{crit}}}\right) - 1 \;\text{（ABC）}$$
+
 ---
 
 ## 参考文献（References）
