@@ -225,13 +225,15 @@ $$\ln h_{\mathrm{opt}}(g, k) = \ln(168 + 2\pi) + \frac{8\pi}{K_{\mathrm{noise}}(
 
 #### 表7：第一原理定式化による主要予想および曲線族の支配式と臨界予測総括
 
-| 対象予想 / 曲線族 | 第一原理の支配方程式 | 臨界閾値 / 理論予測値 |
+| 対象予想 / 曲線族 | 第一原理の支配方程式 | マスター方程式の数値結果・臨界予測値 |
 | :--- | :--- | :--- |
-| **ABC予想** | $q_{\mathrm{Shannon}}(1) = 1 + \frac{1}{\log_2 3}$ | カタラン境界（$\|3^2 - 2^3\| = 1$）で上限 **1.63093** にロック |
-| **シュピロ予想** | $\sigma_{\mathrm{global}}(d,g) = 1 + \frac{1}{d\log_2 3} - \frac{1}{2\sqrt{2}(2g+1)d}$ | **1.5131**（$d=1,g=1$）、**1.2565**（$d=2$）、**1.1710**（$d=3$） |
-| **ビール予想** | $\ln h(d,g) = \ln(168 + 2\pi) + \frac{8\pi}{K(d,g)}$ | 臨界種数 $g_{\mathrm{crit}} = 5 \sim 6$ でモジュラー境界 $\ln(573)$ を下回り収束 |
-| **ピライ予想** | $\ln h_{\mathrm{opt}}(g,k) = \ln(168 + 2\pi) + \frac{8\pi}{K_{\mathrm{noise}}(1,g,k)} - \ln 2$ | 動的臨界種数 **$g_{\mathrm{crit}} = 3 \parallel 4$** で最小下限 $\ln(4^3 k)$ を下回り封印（$N_{\mathrm{sol}} = 0$） |
-| **フェルマー曲線** | $g_n = \frac{(n-1)(n-2)}{2}, \quad n \ge 5 \implies g_n \ge 6$ | クライン漸近下限 $\ln(168 + 2\pi) \approx 5.1607$ へ急速収束 |
+| **ABC予想** | $q_{\mathrm{Shannon}}(1) = 1 + \frac{1}{\log_2 3}$<br>$\ln X_{\mathrm{eff}}^{\mathrm{ABC}}(\varepsilon) \approx \frac{3 A_{\mathrm{ABC}}}{W_0(3e A_{\mathrm{ABC}} / \ln N_{\mathrm{crit}})}$ | カタラン境界（$\|3^2 - 2^3\| = 1$）で上限 **$1.63093$** にロック；$q > 1.60$ で $\log_{10} X_{\mathrm{eff}}^{\mathrm{ABC}} = \mathbf{25.22} > 18$（ABC@home 上界 $\mathbf{1.22 \times 10^{-3}} < 1$ で封印） |
+| **シュピロ予想** | $\sigma_{\mathrm{global}}(d,g) = 1 + \frac{1}{d\log_2 3} - \frac{1}{2\sqrt{2}(2g+1)d}$<br>$u_{\mathrm{eff}}(\varepsilon) = \frac{-1 + \sqrt{1 + 4A/\nu}}{2}$ | **$1.5131$**（$d=1,g=1$）、**$1.2565$**（$d=2$）、**$1.1710$**（$d=3$）；$\varepsilon=0.45$ で $u_{\mathrm{eff}} = \mathbf{10.40}$、絶対カットオフ $u_{\mathrm{cutoff}} = \mathbf{845.91}$ で新規発生ゼロ |
+| **実効モーデル予想** | $\ln D(d,g,N,0) = \bigl(\mathrm{sharpness}(d,g)q_{\mathrm{Shannon}}(d) - C_{0,\mathrm{digital}}\bigr)\ln N$ | 臨界導手 $N_{\mathrm{crit}}(1,1) = \mathbf{1.4410} < \log_2 e$（誤差 $0.118\%$）；$(1,1)$ 高度上界が篩記録 $h_{\mathrm{Weil}} = \mathbf{12.2503}$ と $N \approx \mathbf{3.80}$ で交差 |
+| **超楕円・志村曲線** | $\sigma_{\mathrm{global}}(1, g) = 1 + \frac{1}{\log_2 3} - \frac{1}{2\sqrt{2}(2g+1)}$ | 種数 $g=2$ 超楕円上限 **$1.5602$**（実測最大 `G2-C` = $1.5550$）；志村曲線 $g=0$（$D_B=6,10$）上限 **$1.2774$**（実測 $1.2150, 1.2480$） |
+| **ビール予想** | $\ln h(d,g) = \ln(168 + 2\pi) + \frac{8\pi}{K(d,g)}$<br>$g_{\mathrm{crit}}(d) = \frac{1}{2}\left(\frac{8\pi}{K(d,0)\ln(573/h_{\min})} - 1\right)$ | 臨界種数 **$g_{\mathrm{crit}}(1) = 6.1290$**（$g_{\mathrm{seal}} = \mathbf{7}$ で $\ln h = 6.2127 < \ln 573 = 6.3509$）、$d=2$ で $g_{\mathrm{crit}} = \mathbf{3.095}$、$d=3$ で $g_{\mathrm{crit}} = \mathbf{1.980}$ |
+| **ピライ・カタラン予想** | $\ln h_{\mathrm{opt}}(g,k) = \ln(168 + 2\pi) + \frac{8\pi}{K_{\mathrm{noise}}(1,g,k)} - \ln 2$ | ハーフ・チャーン $-1/2$ ロックにより **$g_{\mathrm{crit}} = 3 \parallel 4$** で最小下限 $\ln(4^3 k)$ を下回り封印（$k=19$ 以上は $g \ge 4$、$k=1$ カタラン解は $g \ge 5$ で $N_{\mathrm{sol}} = 0$） |
+| **フェルマー曲線** | $g_n = \frac{(n-1)(n-2)}{2}, \quad \Delta\widehat{h}(1,g_n) = \frac{8\pi}{K(1,g_n)}$ | $n=5$（$g_5=6$）で $\ln h = \mathbf{6.3745}$、$n=7$（$g_7=15$）で $\mathbf{5.6697}$、$n=11$（$g_{11}=45$）で $\mathbf{5.3341} \to \ln(168+2\pi) = \mathbf{5.1607}$ |
 
 さらに、ABC@home（約2,383万件）、高次拡大体（$d=2,3$）、種数 $g=2$ 超楕円曲線、カスプを持たない志村曲線（$D_B=6,10,14,15$）、およびフェルマー曲線（$n=3 \dots 11$）に対する統合ベンチマークを通じて、本定式化が単なる事後説明にとどまらない普遍的予測力を有することを確認した。
 
@@ -262,12 +264,12 @@ $$N_{\mathrm{sol}}(s, d, g) \;=\; \exp\bigl(-\Delta S(s, d, g)\bigr)$$
 
 ### B.2 `particle.md`（表2の $N_{\mathrm{sol}, i}$）と `Beal_Pillai.md`（定理1の $\mathcal{N}_{\mathrm{exc}}$）の双対対照表
 
-| 比較軸 | `particle.md` 表2の $N_{\mathrm{sol}, i}$<br>（素粒子質量スペクトル） | `Beal_Pillai.md` 定理1の $\mathcal{N}_{\mathrm{exc}}$<br>（例外曲線個数上界） |
+| 比較軸 | `particle.md` 第5.1.1節・表2の $N_{\mathrm{sol}, i}$<br>（統一質量スペクトル：全17素粒子＋重力子） | `Beal_Pillai.md` 定理1・付録 B.4の $\mathcal{N}_{\mathrm{exc}}$<br>（ディオファントス例外曲線個数上界） |
 | :--- | :--- | :--- |
-| **物理的・数論的役割** | **状態生存確率（トンネル抑制因子）**：基準スケール $m_0 \approx 174.1\text{ GeV}$ から各素粒子 $i$ の質量 $m_i$ へ減衰させる無次元抑制比。 | **例外解の許容個数上界**：超過閾値 $\varepsilon > 0$ および導手 $N \le X$ の範囲内で生存を許されるディオファントス例外曲線（または $abc$ 三つ組）の最大整数個数。 |
-| **指数の駆動変数** | モジュラースペクトル作用積分 $\Delta S_i$（リーマン零点 $\gamma_k$ とディリクレ零点 $\gamma_{k,\chi_4}$ の共鳴エネルギー）。 | 超過品質 $\varepsilon$ のシャノン限界への接近度 $\Phi(\varepsilon) = \frac{\varepsilon}{\varepsilon_{\mathrm{global}}(d,g) - \varepsilon}$ および対数導手スケール $s(X; d, g)$。 |
-| **具体的な定義式** | $N_{\mathrm{sol}, i} = \exp\left(-\frac{\Delta S_i}{\Lambda_{\mathrm{tun}}}\right) \quad (\Lambda_{\mathrm{tun}} \approx 2.135263)$<br>質量公式：$m_i = m_0 \cdot \mathcal{G}_i(C_2) \cdot N_{\mathrm{sol}, i}$ | $\mathcal{N}_{\mathrm{exc}}(X, \varepsilon; d, g) \le \left\lfloor V_{\mathrm{base}}(X; d, g) \cdot 10^{-K(d,g)(2 - s(X))\Phi(\varepsilon)} \right\rfloor$<br>（※指数減衰因子は基底 $e$ 表記で $N_{\mathrm{sol}}$ の一般化） |
-| **臨界極限での振る舞い** | 作用積分 $\Delta S_i$ が増大するほど（第3世代 $\to$ 第1世代 $\to$ ニュートリノ）指数的に減少し、$N_{\mathrm{sol}, \nu_1} \sim 10^{-38}$ の超軽量質量を生成。 | 閾値 $\varepsilon \to \varepsilon_{\mathrm{global}}$ または高導手 $X \ge X_{\mathrm{cutoff}}(\varepsilon)$ に近づくと $1$ 未満となり、床関数 $\lfloor \cdot \rfloor$ によって **$\mathcal{N}_{\mathrm{exc}} = 0$（完全封印）** にロック。 |
+| **物理的・数論的役割** | **状態生存確率（トンネル抑制因子）**：電弱基準スケール $m_0 \approx 174.1038\text{ GeV}$ に幾何・色荷因子 $\mathcal{G}_i(C_2)$ を乗じた裸の基準質量から、全17素粒子＋重力子の物理質量 $m_i$ を生成する無次元抑制比。 | **例外解の許容個数上界**：超過閾値 $\varepsilon > 0$ および導手 $N \le X$ のモジュライ空間（探索体積 $V_{\mathrm{base}}$）内で生存を許されるディオファントス例外曲線（または $abc$ 三つ組）の最大整数個数。 |
+| **指数の駆動変数** | モジュラースペクトル作用積分 $\Delta S_i$（リーマン零点 $\gamma_k$・ディリクレ零点 $\gamma_{k,\chi_4}$）と、巻き付き数 $w$ に応じた4次元トンネル射影指数 $\alpha_{\mathrm{proj}, i}$（$w=1$ で $\Lambda_{\mathrm{tun}}^{-1} \approx 0.4683$、$w=1/2$ シーソー $\nu$ で $1$）。 | 超過品質 $\varepsilon$ のシャノン天井接近度 $\Phi(\varepsilon) = \frac{\varepsilon}{\varepsilon_{\mathrm{global}}(d,g) - \varepsilon}$ と導手スケール $2 - s(X)$ から定まるディオファントス射影指数 $\alpha_{\mathrm{dioph}}(X, \varepsilon) = (2 - s(X))\,\Phi(\varepsilon)\,C_K \log_{10} e$。 |
+| **具体的な定義式**<br>（統一マスター公式） | $N_{\mathrm{sol}, i} = \exp(-\Delta S_i)$<br>統一質量公式：$m_i = m_0 \cdot \mathcal{G}_i(C_2) \cdot \bigl(N_{\mathrm{sol}, i}\bigr)^{\alpha_{\mathrm{proj}, i}}$ | $\mathcal{N}_{\mathrm{exc}}(X, \varepsilon; d, g) \le \left\lfloor V_{\mathrm{base}}(X; d, g) \cdot \Bigl[N_{\mathrm{sol}}(\log_2 e, d, g)\Bigr]^{\alpha_{\mathrm{dioph}}(X, \varepsilon)} \right\rfloor$<br>（※高さ上界 $\ln h(d,g)$ とも消滅双対恒等式で直結） |
+| **臨界極限での振る舞い** | ・$w=0$（$\mathcal{G}_i=0$）：光子・グルーオン・重力子の厳密無質量性<br>・$\Delta S_i$ の増大（$0 \to \gamma_{k,\chi_4} \to \gamma_k$）により、トップ（$167.4\text{ GeV}$）から電子（$0.585\text{ MeV}$）、シーソー $\nu_1$（$N_{\mathrm{sol}, \nu_1} \sim 10^{-38}$）まで**約13桁の統一質量スペクトル**を生成。 | ・$\varepsilon \to \varepsilon_{\mathrm{global}}$、実用臨界境界 $u < u_{\mathrm{eff}}(\varepsilon)$、または絶対カットオフ $X \ge X_{\mathrm{cutoff}}(\varepsilon)$ で連続期待値が $1$ 未満となり、床関数 $\lfloor \cdot \rfloor$ によって **$\mathcal{N}_{\mathrm{exc}} = 0$（完全封印）** にロック。 |
 
 ### B.3 厳密な数学的対応関係（ブリッジ方程式）
 デジタル量子化損失 $\mathrm{loss}_{\mathrm{digital}}(s,d,g) = \frac{\log_{10} N_{\mathrm{sol}}(s,d,g)}{\ln 10}$ と、1デケード（10進1桁）あたりの減衰係数 $K(d,g)$ を仲介すると、両者の間には以下の厳密な変換関係が成立する：
