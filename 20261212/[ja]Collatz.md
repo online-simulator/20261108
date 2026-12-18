@@ -334,17 +334,17 @@ $$x_{\mathrm{QPR}}(m_0) = \frac{m_0}{-\log_2(1 + dS_0)} \approx \mathbf{0.38253 
 
 #### 表6：`Beal_Pillai.md` および本稿による主要予想群の第一原理支配式と臨界予測総括
 
-| 対象予想 / 力学系 | 第一原理の支配方程式・評価式 | 臨界閾値 / 理論予測・実証結果 | 出典・根拠 |
+| 対象予想 / 力学系 | 第一原理の支配方程式・評価式 | マスター方程式の数値結果・臨界予測・実証値 | 出典・根拠 |
 | :--- | :--- | :--- | :--- |
-| **ABC予想** | $q_{\mathrm{Shannon}}(1) = 1 + \frac{1}{\log_2 3}$ | カタラン境界（$\|3^2 - 2^3\| = 1$）で上限 **1.63093** にロック | `Beal_Pillai.md` 補題1 |
-| **シュピロ予想** | $\sigma_{\mathrm{global}}(d,g) = 1 + \frac{1}{d\log_2 3} - \frac{1}{2\sqrt{2}(2g+1)d}$ | **1.5131**（$d=1,g=1$）、高導手 $X_{\mathrm{cutoff}}$ で新規発生ゼロ | `Beal_Pillai.md` 定理1・2 |
-| **ビール予想** | $\ln h(d,g) = \ln(168 + 2\pi) + \frac{8\pi}{K(d,g)}$ | 臨界種数 $g_{\mathrm{crit}} = 5 \sim 6$ でモジュラー境界 $\ln(573)$ を下回り収束 | `Beal_Pillai.md` 定理3 |
-| **ピライ予想** | $\ln h_{\mathrm{opt}}(g,k) = \ln(168 + 2\pi) + \frac{8\pi}{K_{\mathrm{noise}}(1,g,k)} - \ln 2$ | ハーフ・チャーン $-1/2$ ロックにより $g_{\mathrm{crit}} = 3 \parallel 4$ で封印（$N_{\mathrm{sol}}=0$） | `Beal_Pillai.md` 定理4 |
-| **コラッツ予想（秩序相）** | $C_{\mathrm{orth}}(k_{\mathrm{eff}}) = \mathcal{O}(\ln x (\ln \ln x)^2) \ll x \ln 3$ | $x = 53,715,833$ まで $k_{\mathrm{eff}} = 0$ 実証、不規則素数ロックでループ封印 | 本稿 補題A〜E・定理1 |
-| **コラッツ予想（無秩序相）** | $I(\log_2 3) = \ln\left(\frac{2}{\log_2 3}\right) + (\log_2 3 - 1)\ln\left(2\left(1 - \frac{1}{\log_2 3}\right)\right)$ | 厳密KLレート **$0.0549795$** により $x \approx 12.61 \log_2 n_0$ ステップ以内で必ず降下 | 本稿 定理2・付録B |
-| **過渡スパイク・$\mathbb{Z}$ 拡張** | $q_{3n+1}(2^{m_0}-1) = \log_2 3 + \frac{1}{m_0}$ | $m_0 \ge 22$ でシャノン限界内へ収束、$3n-1$ は3基底サイクルへ帰着 | 本稿 第5.3・5.4節・系1 |
-| **一般化 $Mn+1$ 相転移** | $\Delta H_2(M) = \log_2 M - 2$ | $M=3$（収束相）と $M \ge 5$（発散相：$\log_2 5 > 2$）の臨界分離 | 本稿 第5.5節・表5 |
-| **コラッツ予想（QPR別証明）** | $\mathrm{capa}_0 = \frac{-dS_0}{1 + dS_0} \approx 5.1227 < \ln(168)$ | 減衰基数 $(1+dS_0)^x \approx 2^{-2.614 x}$ により $x > 0.383 m_0$ で相関消滅 | 本稿 第5.6節・定理QPR-2 |
+| **ABC予想** | $q_{\mathrm{Shannon}}(1) = 1 + \frac{1}{\log_2 3}$<br>$\ln X_{\mathrm{eff}}^{\mathrm{ABC}}(\varepsilon) \approx \frac{3 A_{\mathrm{ABC}}}{W_0(3e A_{\mathrm{ABC}} / \ln N_{\mathrm{crit}})}$ | カタラン境界（$\|3^2 - 2^3\| = 1$）で上限 **$1.63093$** にロック；$q > 1.60$ で $\log_{10} X_{\mathrm{eff}}^{\mathrm{ABC}} = \mathbf{25.22} > 18$（上界 $\mathbf{1.22 \times 10^{-3}}$ で封印） | `Beal_Pillai.md` 補題1・付録B.4 |
+| **シュピロ・実効モーデル予想** | $\sigma_{\mathrm{global}}(d,g) = 1 + \frac{1}{d\log_2 3} - \frac{1}{2\sqrt{2}(2g+1)d}$<br>$u_{\mathrm{eff}}(\varepsilon) = \frac{-1 + \sqrt{1 + 4A/\nu}}{2}$ | **$1.5131$**（$d=1,g=1$）、$N_{\mathrm{crit}}(1,1) = \mathbf{1.4410} < \log_2 e$；$u_{\mathrm{eff}}(0.45) = \mathbf{10.40}$、絶対カットオフ $u_{\mathrm{cutoff}} = \mathbf{845.91}$ で新規発生ゼロ | `Beal_Pillai.md` 定理1・2・付録B.4 |
+| **超楕円・志村・フェルマー曲線** | $\ln h(d,g) = \ln(168 + 2\pi) + \frac{8\pi}{K(d,g)}$ | $g=2$ 超楕円上限 **$1.5602$**（実測 $1.5550$）；志村 $g=0$ 上限 **$1.2774$**；フェルマー $n=11$（$g=45$）で $\ln h = \mathbf{5.3341} \to \mathbf{5.1607}$ | `Beal_Pillai.md` 第3.3節・表6 |
+| **ビール・ピライ予想** | $g_{\mathrm{crit}}(d) = \frac{1}{2}\left(\frac{8\pi}{K(d,0)\ln(573/h_{\min})} - 1\right)$<br>$\ln h_{\mathrm{opt}}(g,k) = \ln h(1,g,k) - \ln 2$ | ビール予想 **$g_{\mathrm{crit}}(1) = 6.1290$**（$g_{\mathrm{seal}} = \mathbf{7}$ で $\ln h = 6.2127 < \ln 573$）；ピライ予想はハーフ・チャーン $-1/2$ ロックにより **$g_{\mathrm{crit}} = 3 \parallel 4$** で封印（$N_{\mathrm{sol}}=0$） | `Beal_Pillai.md` 定理3・4・付録B.4 |
+| **コラッツ予想（秩序相）** | $C_{\mathrm{orth}}(k_{\mathrm{eff}}) = \mathcal{O}(\ln x (\ln \ln x)^2) \ll x \ln 3$ | 第17近似 $x = \mathbf{53,715,833}$（周期 $L = 138,853,414$）まで $v_p(S_x) \le 1$ かつ $k_{\mathrm{eff}} = \mathbf{0}$ 実証、不規則素数ロックでループ封印 | 本稿 補題A〜E・定理1 |
+| **コラッツ予想（無秩序相）** | $I(\log_2 3) = \ln\left(\frac{2}{\log_2 3}\right) + (\log_2 3 - 1)\ln\left(2\left(1 - \frac{1}{\log_2 3}\right)\right)$ | 厳密KLレート **$0.0549795$**（減衰率 $2^{-0.07932 x}$）により $x_{\mathrm{crit}} \approx \mathbf{12.6074 \, m_0}$ ステップ以内で必ず降下（記録 $n_0=670,617,279$ は $x/m_0 = 12.333$） | 本稿 定理2・付録B |
+| **過渡スパイク・$\mathbb{Z}$ 拡張** | $q_{3n+1}(2^{m_0}-1) = \log_2 3 + \frac{1}{m_0}$ | $m_0 = 1000$ で $\Delta q = \mathbf{0.0010000}$ に一致、**$m_{\mathrm{crit}} = 22$** でシャノン限界（$1.63093$）内へ収束；$3n-1$ は3基底サイクル（$L=2, 5, 18$）へ帰着 | 本稿 第5.3・5.4節・系1 |
+| **一般化 $Mn+1$・$N$ 進法相転移** | $\Delta H_2(M) = \log_2 M - 2$<br>$M_{\mathrm{crit}}(N) = N^{N/(N-1)}$ | $N=2$ で $M=3$（$\Delta H_2 = \mathbf{-0.4150}$, 収束）と $M=5$（$\Delta H_2 = \mathbf{+0.3219}$, 発散）を分離；$N=3$ で $M_{\mathrm{crit}} = \mathbf{5.1962}$、$N=5$ で $M_{\mathrm{crit}} = \mathbf{7.4767}$ | 本稿 第5.5節・表5・図6 |
+| **コラッツ予想（QPR別証明）** | $\mathrm{capa}_0 = \frac{-dS_0}{1 + dS_0} \approx 5.1227 < \ln(168)$ | ボンド次元上限 $\chi_{\max} = \mathbf{167} < 168$、減衰基数 $(1+dS_0)^x \approx \mathbf{2^{-2.61416 x}}$ により $x_{\mathrm{QPR}} \approx \mathbf{0.38253 \, m_0}$ で相関消滅 | 本稿 第5.6節・定理QPR-2 |
 
 ### 6.1 数論的相転移および幾何学的局在理論との統一的展望
 さらに、本稿で確立したコラッツ予想の「秩序相（低エントロピー凝縮）と無秩序相（エルゴード拡散）の二分法」は、リーマンゼータ関数の零点間隔ノルム $L_{\mathrm{inf}} \approx 0.23916324$ を基礎定数とする一般線形群 $GL_n$ の数論的相転移フレームワーク（`universe.md`）と完全な構造的同型性を有している。
