@@ -426,6 +426,9 @@ Synthesizing this inverse deduction with the equivalence between information-geo
 
 $$\underbrace{\sup_{\rho \,:\, L(\rho, \pi) = 0} \left\lvert \operatorname{Re}(\rho) - \frac{1}{2} \right\rvert \;=\; \mathbf{0}}_{\text{Analytic Condition (Generalized Riemann Hypothesis: GRH)}} \quad \Longleftrightarrow \quad \underbrace{\limsup_{H \to \infty} \frac{h_{K_X + D}(P) - d_K(P) - N^{(1)}_D(P)}{h_A(P)} \;\le\; \mathbf{0}}_{\text{Geometric Condition (Vojta Main Inequality & Height Sealing M-4)}}$$
 
+![Figure B-4: Inverse Deduction of GRH from Geometric Height Sealing (M-4) and Hasse-Weil L-Function Critical-Line Verification](img/grh_height_inverse_duality.png)
+> *Figure B-4: (Left) Logarithmic height excess $\varepsilon_{\mathrm{anom}}(\pi)$ transferred from the real part $\beta = \operatorname{Re}(\rho)$ of non-trivial zeros compared against M-4 sealing ceilings, showing that the unique consistent solution is locked at $\beta = 1/2, \, \varepsilon_{\mathrm{anom}} = 0$ (green star), while the Landau–Siegel limit ($\beta \to 1$) breaches the $d=1, 2$ ceilings. (Right) Explicit-formula height fluctuation ratio for LMFDB elliptic curves `11a1` and `37a1` ($\operatorname{Re}(\rho) = 1/2$ remains strictly confined beneath $q_{\mathrm{Shannon}}(1) \approx 1.63093$, whereas $\beta > 1/2$ triggers exponential breach).*
+
 ---
 
 ## References

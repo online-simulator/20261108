@@ -426,6 +426,9 @@ $$\varepsilon_{\mathrm{anom}}(\pi) \;=\; \frac{2\,\delta_{\mathrm{zero}}(\pi)}{d
 
 $$\underbrace{\sup_{\rho \,:\, L(\rho, \pi) = 0} \left\lvert \operatorname{Re}(\rho) - \frac{1}{2} \right\rvert \;=\; \mathbf{0}}_{\text{解析的指標（拡張リーマン予想：GRH）}} \quad \Longleftrightarrow \quad \underbrace{\limsup_{H \to \infty} \frac{h_{K_X + D}(P) - d_K(P) - N^{(1)}_D(P)}{h_A(P)} \;\le\; \mathbf{0}}_{\text{幾何学的指標（ヴォイタ主不等式・高さ封印 M-4）}}$$
 
+![図B-4: 幾何学的高さ封印（M-4）からの拡張リーマン予想（GRH）逆導出とハッセ＝ヴェイユ L 関数の臨界線拘束検証](img/grh_height_inverse_duality.png)
+> *図B-4：（左）非自明零点の実部 $\beta = \operatorname{Re}(\rho)$ から転写される高さ超過指数 $\varepsilon_{\mathrm{anom}}(\pi)$ と M-4 封印上限の比較（唯一の無矛盾解は $\beta = 1/2, \, \varepsilon_{\mathrm{anom}} = 0$ の緑星印にロックされ、ランダウ＝ジーゲル極限 $\beta \to 1$ は $d=1, 2$ の上限を突破して排除される）。（右）LMFDB 楕円曲線 `11a1`・`37a1` の非自明零点を用いたヴェイユ明示公式の振幅推移（$\operatorname{Re}(\rho) = 1/2$ では全スケールで $q_{\mathrm{Shannon}}(1) \approx 1.63093$ の内側に収まり、$\beta > 1/2$ では指数暴走により天井を突破する）。*
+
 ---
 
 ## 参考文献（References）
