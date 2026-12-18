@@ -152,6 +152,11 @@ To further verify the universality of our scaling laws, we applied the exact sam
 
 ![Figure 5: Unified Cross-Family Benchmark Across Elliptic, Hyperelliptic, Shimura, and Fermat Curves](img/fig5_all_curves_benchmark.png)
 
+Furthermore, Figure 5b presents an individual verification of high-discriminant extremal spikes on genus-$2$ hyperelliptic curves (normalized exponent $2g(2g+1) = 20$, $\mathrm{sharpness}(1, 2) = 10$, including LMFDB records and extremal families `G2-A`, `G2-B`, and `G2-C Max`) alongside the universal genus scaling law across $g = 1 \dots 5$. All genus-$2$ extremal spikes (reaching a maximum of $1.5550$) lie strictly beneath the first-principles digital ceiling $\sigma_{\mathrm{global}}(1, 2) \approx 1.56022$, confirming that the single sensitivity formula $\mathrm{sharpness}(1, g) = 2(2g+1)$ captures variations in curve genus without free parameters.
+
+![Figure 5b: First-Principles Ceiling Benchmark for Genus-2 Hyperelliptic Curves and Universal Genus Scaling Law](img/fig5_genus2_hyperelliptic.png)
+> *Figure 5b: (Left) Distribution of normalized Szpiro ratios $\sigma_{g=2} = \ln|\Delta_{\min}|/(20\ln N)$ for genus-$2$ hyperelliptic curves compared against the Eisenstein lower bound $\sigma_{\mathrm{low}}(1,2) \approx 1.54367$ and digital ceiling $\sigma_{\mathrm{global}}(1,2) \approx 1.56022$. (Right) Universal genus scaling law across $g = 1 \dots 5$ matching empirical maximal spikes at $g = 1$ and $g = 2$.*
+
 ---
 
 ## 4. Klein Quartic Minimal Cell Packing and Half-Chern Topological Locking for the Beal and Pillai Conjectures
@@ -275,6 +280,49 @@ Through the digital quantization loss $\mathrm{loss}_{\mathrm{digital}}(s,d,g) =
    $$10^{-K(d,g) \cdot (2 - s(X)) \cdot \Phi(\varepsilon)} \;=\; \Bigl[N_{\mathrm{sol}}(\log_2 e, d, g)\Bigr]^{(2 - s(X)) \cdot \Phi(\varepsilon) \cdot C_K \log_{10} e}$$
 
 Thus, in particle physics (`particle.md`), diluting a single baseline state $m_0$ by $N_{\mathrm{sol}, i} = e^{-\Delta S_i / \Lambda_{\mathrm{tun}}}$ generates the hierarchical spectrum of light fermions, whereas in Diophantine geometry (`Beal_Pillai.md`), multiplying the conductor volume $(\ln X / \ln N_{\mathrm{crit}})^{(2g+1)d(1 - \varepsilon/\varepsilon_{\mathrm{global}})}$ by powers of the identical cell density $N_{\mathrm{sol}}(\log_2 e, d, g)$ compresses the expected exception count $\mathcal{N}_{\mathrm{exc}}$ strictly below unity (zero integer solutions).
+
+### B.4 Arithmetic Moduli Large-Deviation Principle and Closed-Form Critical Boundaries (Absolute-Shtuka Extinction Duality)
+
+Whereas contemporary pure-number-theoretic frameworks based on absolute shtukas and height zeta functions (such as the Manin and Vojta conjectures) deduce the finiteness of rational points and Diophantine exceptions from intersections between cohomological dimensions, moduli volumes, and heights, our framework establishes a direct variational principle—the **Extinction Duality**—linking the admissible logarithmic height ceiling $\ln h(d, g)$ of a curve family to the exceptional curve count upper bound $\mathcal{N}_{\mathrm{exc}}$ via the shared adelic state density $N_{\mathrm{sol}} = \exp(-\Delta S)$ derived in Appendices B.1–B.3.
+
+#### B.4.1 Normalized Arakelov Excess Height and the Height–Count Extinction Bound
+By Belyi's theorem, every algebraic curve defined over $\overline{\mathbb{Q}}$ arises as a branched cover of $\mathbb{P}^1 \setminus \{0, 1, \infty\}$, whose minimal closed hyperbolic uniformization quotient—realizing the $(2,3,7)$ triangle group—is uniquely given by the Klein quartic $X(7)$ via Hurwitz's theorem. Relative to this universal minimal hyperbolic cell of base volume $\ln h_{\min} = V_{\mathrm{analog,Klein}} = \ln(168 + 2\pi) \approx 5.16068148$ and total topological curvature $\mathcal{S}_{\mathrm{top}} = 2\pi |\chi(X(7))| = 8\pi$, we define the **Normalized Arakelov Excess Height** for a curve family of extension degree $d$ and genus $g$ by:
+
+$$\Delta \widehat{h}(d, g) \;\equiv\; \ln h(d, g) - \ln(168 + 2\pi) \;=\; \frac{8\pi}{K(d, g)} \;>\; 0$$
+
+Eliminating the decay rate $K(d, g)$ between $\Delta \widehat{h}(d, g)$ and the continuous expected exception bound $\mathcal{N}_{\mathrm{exc}}^{\mathrm{raw}}(X, \varepsilon; d, g)$ (where $\mathcal{N}_{\mathrm{exc}} = \lfloor \mathcal{N}_{\mathrm{exc}}^{\mathrm{raw}} \rfloor$) over the moduli space of conductors $N \le X$ with baseline search volume $V_{\mathrm{base}}(X)$ yields the exact **Height–Count Extinction Identity** in terms of the double-logarithmic scale variable $u(X) \equiv \ln\bigl(\ln X / \ln N_{\mathrm{crit}}(d,g)\bigr)$:
+
+$$\ln \left(\frac{\mathcal{N}_{\mathrm{exc}}^{\mathrm{raw}}(X, \varepsilon; d, g)}{V_{\mathrm{base}}(X)}\right) \;=\; -\frac{8\pi \ln 10}{\Delta \widehat{h}(d, g)} \cdot (2 - s(X)) \cdot \Phi(\varepsilon), \qquad 2 - s(X) = \frac{2 - \log_2 e}{1 + u(X)}$$
+
+Formulated as a Chernoff-type large-deviation upper bound over the moduli measure, this establishes the rigorous **Height–Count Extinction Bound** for the integer exception count $\mathcal{N}_{\mathrm{exc}}$:
+
+$$\limsup_{X \to \infty} \frac{1}{(2 - s(X)) \ln 10} \ln \left( \frac{\mathcal{N}_{\mathrm{exc}}(X, \varepsilon; d, g)}{V_{\mathrm{base}}(X)} \right) \;\le\; -\frac{8\pi}{\Delta \widehat{h}(d, g)} \cdot \Phi(\varepsilon)$$
+
+Geometrically, as increasing genus $g$ or extension degree $d$ compresses the admissible height bound $\ln h(d, g)$ toward the Klein minimal cell volume $\ln(168 + 2\pi)$ ($\Delta \widehat{h}(d, g) \to +0$), the large-deviation suppression rate diverges to $-\infty$, driving the abscissa of convergence of the associated height zeta function to infinity and locking $\mathcal{N}_{\mathrm{exc}}$ identically to zero.
+
+#### B.4.2 Analytic Closed Forms for the Critical Genus $g_{\mathrm{crit}}(d)$ and Critical Conductors $X_{\mathrm{eff}}(\varepsilon)$
+From the extinction duality above, the critical boundaries at which the discrete count $\mathcal{N}_{\mathrm{exc}} = \lfloor \mathcal{N}_{\mathrm{exc}}^{\mathrm{raw}} \rfloor$ is completely sealed to zero ($\ln \mathcal{N}_{\mathrm{exc}}^{\mathrm{raw}} < 0$) admit exact analytic closed forms:
+
+1. **Geometric Boundary — Critical Genus $g_{\mathrm{crit}}(d)$ (Beal Conjecture and Fermat Curves):**
+   Using the linear genus scaling $K(d, g) = K(d, 0)(2g + 1)$ and solving the modular crossing condition $\Delta \widehat{h}(d, g) < \ln(573 / h_{\min})$ for $g$ gives the exact critical genus as a function of degree $d$:
+   $$g_{\mathrm{crit}}(d) \;=\; \frac{1}{2} \left( \frac{8\pi}{K(d, 0) \cdot \ln\left(\dfrac{573}{168 + 2\pi}\right)} - 1 \right)$$
+   Over $\mathbb{Q}$ ($d = 1$), this yields $g_{\mathrm{crit}}(1) \approx \mathbf{6.12898}$ (integer sealing threshold $g_{\mathrm{seal}} = \lceil g_{\mathrm{crit}}(1) \rceil = \mathbf{7}$, matching Table 2), descending rapidly to $g_{\mathrm{crit}}(2) \approx \mathbf{3.09464}$ ($g_{\mathrm{seal}} = 4$) for quadratic fields and $g_{\mathrm{crit}}(3) \approx \mathbf{1.97997}$ ($g_{\mathrm{seal}} = 2$) for cubic fields (Figure B-1, left).
+
+2. **Arithmetic Scale Boundary (Szpiro Mode) — Double-Logarithmic Quadratic Roots and Two-Stage Sandwich Sealing:**
+   In the Szpiro mode ($\ln V_{\mathrm{base}}(X) = \nu u$ with $\nu = (2g+1)d(1 - \varepsilon/\varepsilon_{\mathrm{global}})$), setting $\ln \mathcal{N}_{\mathrm{exc}}^{\mathrm{raw}}(u) = 0$ with effective damping constant $A(\varepsilon; d, g) \equiv \frac{8\pi \ln 10}{\Delta \widehat{h}(d, g)}(2 - \log_2 e)\Phi(\varepsilon)$ reduces to the quadratic equation $u(u + 1) = A/\nu$, yielding the positive analytic root:
+   $$u_{\mathrm{eff}}(\varepsilon) \;=\; \frac{-1 + \sqrt{1 + \dfrac{4 A(\varepsilon; d, g)}{\nu(d, g, \varepsilon)}}}{2} \quad \Longrightarrow \quad X_{\mathrm{eff}}(\varepsilon) \;=\; \exp\Bigl( \ln N_{\mathrm{crit}}(d, g) \cdot e^{u_{\mathrm{eff}}(\varepsilon)} \Bigr)$$
+   For $(d, g) = (1, 1)$, we obtain $u_{\mathrm{eff}}(0.45) \approx \mathbf{10.4018}$ ($X_{\mathrm{eff}} \approx 10^{5224}$) and $u_{\mathrm{eff}}(0.50) \approx \mathbf{54.8679}$ ($X_{\mathrm{eff}} \approx 10^{1.07 \times 10^{23}}$), sealing the entire low-to-intermediate conductor regime $u < u_{\mathrm{eff}}(\varepsilon)$ below unity (Figure B-1, right). At ultra-high scales ($u > u_{\mathrm{eff}}$), any asymptotic re-emergence of the logarithmic volume term is capped from above by the absolute cutoff $u_{\mathrm{cutoff}} = \frac{\ln 10}{\delta_{\mathrm{ZPE}}} \approx \mathbf{845.9080}$ enforced by the zero-point energy residual gap $\delta_{\mathrm{ZPE}} \approx 0.002722 > 0$ (Theorem 2), creating a complete two-stage sandwich seal across all conductors.
+
+![Figure B-1: Analytic Critical Genus Curve g_crit(d) and Sub-Threshold Extinction Zone via Double-Logarithmic Quadratic Roots u_eff(ε)](img/extinction_duality_verification.png)
+> *Figure B-1: (Left) Analytic critical genus curve $g_{\mathrm{crit}}(d)$ and integer sealing steps $g_{\mathrm{seal}} = \lceil g_{\mathrm{crit}}(d) \rceil$. (Right) Log expected exception count $\ln \mathcal{N}_{\mathrm{exc}}^{\mathrm{raw}}(u)$ in the Szpiro mode and quadratic roots $u_{\mathrm{eff}}(\varepsilon)$, showing the sub-threshold extinction zone ($u < u_{\mathrm{eff}}(\varepsilon)$).*
+
+3. **Arithmetic Scale Boundary (ABC Mode) — Analytic Solution via the Lambert $W_0$ Function:**
+   In the ABC mode ($V_{\mathrm{base}}^{\mathrm{ABC}}(X) = X^{1/3}(\ln X / \ln N_{\mathrm{crit}})^{\nu_{\mathrm{ABC}}}$ at $g = 1$ with ceiling $\varepsilon_{\mathrm{ABC}}(d) = \frac{1}{d\log_2 3}$), the polynomial volume term contributes $\alpha e^u$ ($\alpha = \frac{\ln N_{\mathrm{crit}}(d,1)}{3}$), transforming the criticality condition $\bigl(\alpha e^u + \nu_{\mathrm{ABC}} u\bigr)(1 + u) = A_{\mathrm{ABC}}$ into a transcendental equation solved asymptotically in closed form by the principal branch of the **Lambert $W$ function**, $W_0(\cdot)$:
+   $$u_{\mathrm{eff}}^{\mathrm{ABC}}(\varepsilon) \;\approx\; W_0\!\left( \frac{3 e \cdot A_{\mathrm{ABC}}(\varepsilon; d)}{\ln N_{\mathrm{crit}}(d, 1)} \right) - 1 \quad \Longrightarrow \quad \ln X_{\mathrm{eff}}^{\mathrm{ABC}}(\varepsilon) \;\approx\; \frac{3 A_{\mathrm{ABC}}(\varepsilon; d)}{W_0\!\left( \dfrac{3 e \cdot A_{\mathrm{ABC}}(\varepsilon; d)}{\ln N_{\mathrm{crit}}(d, 1)} \right)}$$
+   Incorporating a first-order Newton–Raphson correction for $\nu_{\mathrm{ABC}} u$ over $\mathbb{Q}$ ($d=1$) reveals that at $\varepsilon = 0.55$ ($q_{\min} = 1.55$), the critical scale is $\log_{10} X_{\mathrm{eff}}^{\mathrm{ABC}} \approx \mathbf{9.91} < 18$, permitting exceptions within the ABC@home search horizon $X = 10^{18}$ (bound $1.28 \times 10^3$, empirical count $19$). Crossing $\varepsilon \approx 0.588$, the critical scale surpasses $10^{18}$ and reaches $\log_{10} X_{\mathrm{eff}}^{\mathrm{ABC}} \approx \mathbf{25.22} > 18$ at $\varepsilon = 0.60$ ($q_{\min} = 1.60$), placing the entire $X = 10^{18}$ domain inside the continuous extinction regime (expected bound $1.22 \times 10^{-3} < 1$; Table 4 and Figure B-2).
+
+![Figure B-2: ABC-Mode Critical Conductor Scale via Lambert W0 Function and Phase Transition Across the ABC@home Horizon](img/abc_lambertw_verification.png)
+> *Figure B-2: (Left) Critical conductor exponent $\log_{10} X_{\mathrm{eff}}^{\mathrm{ABC}}(\varepsilon)$ derived via the Lambert $W_0$ function crossing the ABC@home search horizon ($\log_{10} X = 18$). (Right) First-principles cumulative envelope matching the ABC@home tail distribution at $X = 10^{18}$ and dropping below the discrete extinction threshold $1$ for $q > 1.60$.*
 
 ---
 
