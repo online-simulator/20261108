@@ -1,11 +1,11 @@
-# アデール・チャネル直交化とクライン四次曲線最小セル充填による有効ABC・シュピロ・ビール・ピライ予想の第一原理的定式化
+# アデール・チャネル直交化とクライン四次曲線最小セル充填による有効ABC・シュピロ・モーデル・ビール・ピライ・ヴォイタ予想の第一原理的定式化および拡張リーマン予想（GRH）の双方向逆導出
 
 **要旨（Abstract）**
-本稿では、現代数論における未解決のディオファントス幾何学的予想群——すなわち、**有効ABC予想（オステルレ＝マッサー予想）**、**修正シュピロ予想**、**有効モーデル予想**、**ビール予想**、**ピライ予想**、および高次元多様体上の**ヴォイタ予想**——に対し、経験的フィッティング定数を一切排除し、純粋な第一原理定数（$\pi, e, \ln 2, \ln 3$ およびクライン四次曲線自己同型群位数 $168$）のみから構成される定量的証明体系を提示する。
+本稿では、現代数論における未解決のディオファントス幾何学的予想群——すなわち、**有効ABC予想（オステルレ＝マッサー予想）**、**修正シュピロ予想**、**有効モーデル予想**、**ビール予想**、**ピライ予想**、および一般次元多様体上の**ヴォイタ予想**——に対し、経験的フィッティング定数を一切排除し、純粋な第一原理定数（$\pi, e, \ln 2, \ln 3$ およびクライン四次曲線自己同型群位数 $168$）のみから構成される定量的証明体系を提示するとともに、幾何学的高さの封印から**拡張リーマン予想（GRH）**を逆向きに導出する解析と幾何の双方向閉包を確立する。
 第一に、古典的なベイカー＝マットヴェーエフ多項対数一次形式評価における定数の指数的爆発（$30^k \prod_{i=1}^k \ln p_i$）が、局所体 $\mathbb{Q}_{p_i}$ 間の算術的独立性をアデール・チャネル直交化（直交フィッシャー情報行列およびランク1加法摂動評価）として定式化することで、準線形オーダー $C_{\mathrm{orth}}(k) = \mathcal{O}(k \ln^2 k)$ へと縮退することを証明する（補題1・補題2）。
 第二に、完備リーマンゼータ関数 $\xi_{\mathrm{adelic}}(s) = \pi^{-s/2}\Gamma(s/2)\zeta(s)$ の区間 $[\log_2 e, 2]$ におけるハール測度比から導かれる零点エネルギー残留ギャップ $\delta_{\mathrm{ZPE}} = \mathrm{ZPE} - \gamma \approx 0.00272 > 0$ に基づく高導手カットオフ条件を導入することで、任意の超過閾値 $\varepsilon > 0$ に対する例外曲線個数 $\mathcal{N}_{\mathrm{exc}}(X, \varepsilon; d, g)$ の明示的かつ有限な上界公式を導出する（定理1・定理2）。さらに、ABC@home（約2,383万件）の累積品質分布、二次体・三次体（$d=2, 3$）のLMFDB記録曲線、種数 $g=2$ 超楕円曲線、カスプを持たない志村曲線（$D_B = 6, 10, 14, 15$）、およびフェルマー曲線（$n = 3 \dots 11$）に対するブラインド外挿・統合ベンチマークにより、本モデルの普遍的予測精度を実証する。
-第三に、最小充填セルであるクライン四次曲線 $X(7)$ の第一原理基底体積 $V_{\mathrm{analog,Klein}} = \ln(168 + 2\pi) \approx 5.16068$ と全双曲曲率 $S_{\mathrm{total}} = 8\pi$、およびラマヌジャン＝セール微分作用素 $E_{4d}$ のハーフ・チャーン数 $-1/2$ 位相ロック（メタプレクティック二重被覆由来の $-\ln 2$ シフト）により、ビール予想が臨界種数 $g_{\mathrm{crit}}(1) = 6.1290$（$g \ge 7$）でモジュラー境界 $\ln(573)$ を下回り（定理3）、ピライ予想が動的臨界境界 $3 < g_{\mathrm{crit}} \le 4$（$g \ge 4$）で最小下限 $\ln(4^3 k)$ を下回って完全に封印されることを示す（定理4）。
-最後に、アデール基本セル状態密度 $N_{\mathrm{sol}} = \exp(-\Delta S)$ に基づく**統一マスター方程式（M-1〜M-5）と高さ・個数 消滅双対則**を定式化し、臨界種数 $g_{\mathrm{crit}}(d)$・シュピロ二次方程式解 $u_{\mathrm{eff}}(\varepsilon)$・ABC ランベルト $W_0$ 解析解の閉形式導出を達成するとともに、対数標準束と分岐欠陥 $\mathcal{R}_D(P)$ を介して一般次元 $n$ の**ヴォイタ予想主不等式**を演繹し、$2$ 次元射影平面 $\mathbb{P}^2 \setminus \{4\text{直線}\}$（全 $777,147$ 非退化点の $100\%$ 封じ込め）および $3$ 次元フェルマー超曲面 $X_m \subset \mathbb{P}^4$（一般型臨界次数 $m_{\mathrm{crit}} = 6$ での封印転移）においてその有効性を数値的に実証する（付録 B.4・B.5）。
+第三に、ベルイの定理とフルヴィッツの定理により普遍最小セルとして確定するクライン四次曲線 $X(7)$ の第一原理基底体積 $V_{\mathrm{analog,Klein}} = \ln(168 + 2\pi) \approx 5.16068$ と全双曲曲率 $S_{\mathrm{total}} = 8\pi$、およびラマヌジャン＝セール微分作用素 $E_{4d}$ のハーフ・チャーン数 $-1/2$ 位相ロック（メタプレクティック二重被覆由来の $-\ln 2$ シフト）により、ビール予想が臨界種数 $g_{\mathrm{crit}}(1) = 6.1290$（$g \ge 7$）でモジュラー境界 $\ln(573)$ を下回り（定理3）、ピライ予想が動的臨界境界 $3 < g_{\mathrm{crit}} \le 4$（$g \ge 4$）で最小下限 $\ln(4^3 k)$ を下回って完全に封印されることを示す（定理4）。
+最後に、アデール基本セル状態密度 $N_{\mathrm{sol}} = \exp(-\Delta S)$ に基づく**統一マスター方程式（M-1〜M-5）と高さ・個数 消滅双対則**を定式化し、臨界種数 $g_{\mathrm{crit}}(d)$・シュピロ二次方程式解 $u_{\mathrm{eff}}(\varepsilon)$・ABC ランベルト $W_0$ 解析解の閉形式導出を達成するとともに、対数標準束と分岐欠陥 $\mathcal{R}_D(P)$ を介して一般次元 $n$ の**ヴォイタ予想主不等式**を演繹し、$\mathbb{P}^2 \setminus \{4\text{直線}\}$（全 $777,147$ 非退化点の $100\%$ 封入）および $3$ 次元フェルマー超曲面 $X_m \subset \mathbb{P}^4$（$m_{\mathrm{crit}} = 6$ 封印）でその有効性を実証する（付録 B.4・B.5）。さらに、この幾何学的高さの封印（M-4）とヴェイユの明示公式を背理法によって結合することで、すべての保型 $L$ 関数の非自明零点が臨界線 $\operatorname{Re}(\rho) = 1/2$ 上に拘束されること（**GRHの逆導出・零点と高さの双方向同値定理**）を証明し、LMFDB 楕円曲線 `11a1`・`37a1` およびランダウ＝ジーゲル極限において数値的に検証する（付録 B.6）。
 
 ---
 
@@ -443,3 +443,8 @@ $$\underbrace{\sup_{\rho \,:\, L(\rho, \pi) = 0} \left\lvert \operatorname{Re}(\
 9. A. Connes and H. Moscovici, *The UV prolate spectrum matches the zeros of zeta*, Proc. Natl. Acad. Sci. USA **119** (2022), e2123174119.
 10. G. Faltings, *Endlichkeitssätze für abelsche Varietäten über Zahlkörpern*, Invent. Math. **73** (1983), 349–366.
 11. P. Mihăilescu, *Primary cyclotomic units and a proof of Catalan's conjecture*, J. Reine Angew. Math. **572** (2004), 167–195.
+12. P. Vojta, *Diophantine Approximations and Value Distribution Theory*, Lecture Notes in Mathematics **1239**, Springer-Verlag, Berlin, 1987.
+13. G. V. Belyi, *On Galois extensions of a maximal cyclotomic field*, Izv. Akad. Nauk SSSR Ser. Mat. **43** (1979), 267–276.
+14. A. Hurwitz, *Über algebraische Gebilde mit eindeutigen Transformationen in sich*, Math. Ann. **41** (1893), 403–442.
+15. A. Weil, *Sur les « formules explicites » de la théorie des nombres premiers*, Comm. Sém. Math. Univ. Lund (1952), 252–265.
+16. H. Iwaniec and E. Kowalski, *Analytic Number Theory*, American Mathematical Society Colloquium Publications **53**, Providence, RI, 2004.
