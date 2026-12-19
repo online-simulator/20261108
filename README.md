@@ -60,6 +60,6 @@
 [[en]review2.md](20261213/[en]review2.md)
 [[ja]review2.md](20261213/[ja]review2.md)
 
-## 2026/12/16\~17
+## 2026/12/16\~17\~19
 [[en]Cosmological-Error-Correcting-Code-CECC-.md](20261216/[en]Cosmological-Error-Correcting-Code-CECC-.md)
 [[ja]Cosmological-Error-Correcting-Code-CECC-.md](20261216/[ja]Cosmological-Error-Correcting-Code-CECC-.md)
