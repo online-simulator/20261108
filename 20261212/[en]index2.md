@@ -72,6 +72,7 @@ This document provides a comprehensive index of the sequel treatise extending th
   * B.1–B.3: Common Information-Geometric Generating Function $N_{\mathrm{sol}} = \exp(-\Delta S)$, Structural Comparison with `particle.md` (All 17 Particles + Graviton), and Exact Bridge Equations
   * **B.4: Arithmetic Moduli Large-Deviation Principle and Closed-Form Critical Boundaries** (Normalized Arakelov Excess Height $\Delta\widehat{h}(d,g)$, Height–Count Extinction Bound, Closed-Form Critical Genus $g_{\mathrm{crit}}(d)$, Szpiro Double-Logarithmic Quadratic Roots $u_{\mathrm{eff}}(\varepsilon)$, ABC Lambert $W_0$ Scales, and **Unified Master Equations M-1–M-5**, Figures B-1 & B-2)
   * **B.5: Generalization to Higher-Dimensional Vojta's Conjecture** (Deduction of Vojta's Main Inequality from Logarithmic Canonical Bundles & Ramification Defects $\mathcal{R}_D(P)$, Explicit Numerical Benchmarks on $\mathbb{P}^2 \setminus \{4\text{ lines}\}$ and $3$D Fermat Hypersurfaces $X_m \subset \mathbb{P}^4$, Figure B-3)
+  * **B.6: Inverse Deduction of the Generalized Riemann Hypothesis (GRH) from Geometric Height Sealing** (Transference of zero deviations $\delta_{\mathrm{zero}}$ into height excess $\varepsilon_{\mathrm{anom}}$ via Weil's explicit formula, exclusion of off-line zeros via M-4 contradiction, Zero–Height Equivalence Theorem, and numerical verification on elliptic curves `11a1`, `37a1`, and the Landau–Siegel limit, Figure B-4)
 * **References (1–11)**
 
 ---
