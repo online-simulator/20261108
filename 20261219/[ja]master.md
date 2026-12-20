@@ -40,6 +40,12 @@ $$N_{\mathrm{sol}}(s, d, g) \;\equiv\; \exp\bigl(-\Delta S(s, d, g)\bigr)$$
 
 $$K(d, g) \;\equiv\; C_K \ln N_{\mathrm{sol}}(\log_2 e, d, g) \;=\; -\mathrm{sharpness}(d, g) \cdot C_K \cdot \log_2\!\left(\frac{1 + q_{\mathrm{Shannon}}(d)/\xi_{\mathrm{digital}}}{1 + q_{\mathrm{Shannon}}(d)/\xi_{\mathrm{analog}}}\right) > 0$$
 
+さらに、リーマンゼータ関数 $\zeta(s)$ の第1非自明零点 $\gamma_1 \approx 14.1347251417$（スペクトルギャップの下限固有値）から無限大までの全臨界スペクトル $[\gamma_1, \infty)$ にわたる、密度重み付き正規化零点間隔の $L^2$ ノルムとして、背景計量結合定数 $L_\infty$ を次で定義する：
+
+$$L_\infty \;\equiv\; \sqrt{2\pi \int_{\gamma_1}^{\infty} \frac{\ln(t / 2\pi)}{(t \ln t)^2}\,dt} \;\approx\; \mathbf{0.2391632423}$$
+
+区間 $(2\pi, \gamma_1)$ には非自明零点が一切存在しないため、架空の連続密度を排除して基底固有値 $\gamma_1 = \inf\{\gamma > 0 : \zeta(1/2 + i\gamma) = 0\}$ を積分下限とすることがスペクトル理論上の厳密な定義であり、この定数から下部臨界局在次元 $d_{\mathrm{crit}} = L_\infty^{-1/2} \approx \mathbf{2.04481}$ が一意に確定する。
+
 ### 1.2 統一マスター方程式（M-1〜M-5）の体系
 上記の第一原理定義から、ミクロの素粒子質量からマクロのディオファントス幾何学までを貫く5つの**統一マスター方程式**が演繹される：
 
