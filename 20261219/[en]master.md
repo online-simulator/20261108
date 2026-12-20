@@ -72,12 +72,14 @@ Evaluating the partial derivatives of the decay rate $K(d, g)$ with respect to g
 
 1. **Exact Linearity and Invariance Across Curve Genus $g$:**
    Because $K(d, g) = K(d, 0)(2g + 1)$, the first derivative $\frac{\partial K}{\partial g} = 2 K(d, 0)$ is independent of $g$, rendering the second mixed partial derivative $\frac{\partial^2 K}{\partial d \partial g}$ strictly constant across all genera $g \ge 0$.
-2. **Continuum Limit ($d \to \infty$) Constant $\kappa_{\mathrm{adelic}}$ and Connection to $10/4 = 2.5$:**
+2. **Continuum Limit ($d \to \infty$) Constant $\kappa_{\mathrm{adelic}}$ and Origin Limit ($d \to 0$) Ceiling $\kappa_{\max} < 5$:**
    Taking the geometric continuum limit $d \to \infty$ ($q_{\mathrm{Shannon}}(d) \to 1$) yields the **Adelic Informational Stiffness Constant $\kappa_{\mathrm{adelic}}$**, governed solely by the zero-point energy $\mathrm{ZPE} = -\Delta S_0 \ln 2 \approx 0.57993769$:
    $$\kappa_{\mathrm{adelic}} \;\equiv\; \lim_{d \to \infty} \frac{\partial^2 K(d, g)}{\partial d \, \partial g} \;=\; \frac{4 \log_{10} e}{2 - \log_2 e} \cdot \frac{\mathrm{ZPE}}{\ln 2} \;\approx\; \mathbf{2.60799810}$$
    Comparing $\kappa_{\mathrm{adelic}} \approx 2.608$ with the $10\text{D} \to 4\text{D}$ superstring dimensional reduction ratio **$D_{10\text{D}} / D_{4\text{D}} = 10/4 = \mathbf{2.50000000}$**, their difference
    $$\Delta\kappa \;\equiv\; \kappa_{\mathrm{adelic}} - \frac{10}{4} \;\approx\; \mathbf{0.10799810} \quad \left(\text{relative shift } \delta_\kappa = \frac{\Delta\kappa}{2.5} \approx 4.32\%\right)$$
-   measures the exact **minimal digital quantization stiffness (zero-point entropic cost)** incurred when projecting continuous $10\text{D}/4\text{D}$ analog geometry onto the discrete adelic boundary $[\log_2 e, 2]$.
+   measures the exact **minimal digital quantization stiffness (zero-point entropic cost)** incurred when projecting continuous $10\text{D}/4\text{D}$ analog geometry onto the discrete adelic boundary $[\log_2 e, 2]$. Conversely, in the dimensional-collapse limit $d \to 0$ ($q_{\mathrm{Shannon}}(d) \to \infty$), the stiffness closes strictly below $5$ at
+   $$\kappa_{\max} \;\equiv\; \lim_{d \to 0} \frac{\partial^2 K(d, g)}{\partial d \, \partial g} \;=\; \frac{4 \log_{10} e}{2 - \log_2 e} \cdot \log_2\!\left(\frac{\xi_{\mathrm{digital}}}{\xi_{\mathrm{analog}}}\right) \;=\; \mathbf{4.99230707} \;<\; \mathbf{5}$$
+   locking directly beneath the bulk degree-of-freedom ceiling $5$ of the holographic $1 : 5$ partition law in Item 3 below (Figure 1-1).
 3. **Holographic $1 : 5$ Partition Law and Projection onto the Dark-to-Baryon Mass Ratio:**
    The doubled chiral stiffness $2\kappa_{\mathrm{adelic}} \approx \mathbf{5.2160}$ (whose analog limit is $2 \times (10/4) = 5.0$), together with the $10\text{D}$ superstring lattice product $10\,\alpha_{\mathrm{SVP}} \approx \mathbf{5.4647}$ and the QPR entanglement capacity ceiling $\mathrm{capa}_0 \approx \mathbf{5.1227}$, governs the universal holographic partition law of spacetime ($1 : 5$, hidden-sector fraction $5/6 \approx 83.3\%\text{--}84.5\%$), unifying the cosmic dark matter fraction ($\approx 84\%$ of total matter) and the passive error-suppression ceiling ($83.4\%$) of the Cosmological Error-Correcting Code (`CECC`) under a single stiffness invariant.
 
@@ -187,6 +189,8 @@ $$m_i \;\approx\; m_0 \cdot \exp\!\left(-\nu_i^{\mathrm{th}} \cdot \frac{\ln 2}{
 
 ![Figure 5-1](img/adelic_stiffness_mass_spectrum.png)
 > *Figure 5-1: Alignment of all $17$ Standard Model particles ($3$ massless + $14$ massive across $14$ orders of magnitude) along the rational and half-integer grid $\nu_i^{\mathrm{th}}$ defined by the fundamental tunneling action quantum $\mathcal{S}_0 = \ln 2 / \Delta\kappa$ ($\Delta\kappa = \kappa_{\mathrm{adelic}} - 10/4$).*
+> **Correspondence Between the $d \to 0$ Stiffness Ceiling ($\kappa_{\max} \approx 4.9923 < 5$ in Figure 1-1) and the Mass Hierarchy Interval $[0, 5]$:**
+> In Section 1.3 (Figure 1-1), the topological limit $d \to 0$ ($q_{\mathrm{Shannon}}(d) \to \infty$) of the second mixed partial derivative closes strictly below $5$ at $\kappa_{\max} = \frac{4\log_{10} e}{2 - \log_2 e}\log_2(\xi_{\mathrm{digital}}/\xi_{\mathrm{analog}}) = \mathbf{4.99230707} < \mathbf{5}$. Reflecting the bulk degrees of freedom of the holographic $1 : 5$ partition law, this ceiling explains from first principles why the entire $17$-particle Standard Model mass hierarchy (Figure 5-1)—spanning from the electroweak anchor ($\nu_t = 0$) down to the lightest neutrino ($\nu_{\nu_1} \approx 5$)—is strictly confined within the bounded rational/half-integer interval $\nu_i^{\mathrm{th}} \in [0, 5]$.
 
 ### 5.3 Exact Identity Uniting `particle.md` and the Rational Grid
 The microscopic spectral action formula of `particle.md` (Section 5.1.1) and the macroscopic stiffness grid above are linked by the exact identity:
@@ -224,6 +228,35 @@ This concluding treatise (`master_en.md`) synthesizes the Unified Master Equatio
 2. **Higher-Dimensional Vojta's Conjecture and the Geometric Origin of Case Splits:** Generalizing M-3 and M-4 deduces Vojta's Main Inequality and proves that low-degree boundary case splits arise strictly from the vanishing of the curvature brake $\mathcal{S}_{\mathrm{top}} = 2\pi|\chi|$ at the Catalan pair $(2, 3)$ and on $\chi = 0$ flat-torus subvarieties $Z \cong \mathbb{G}_m$ (half-integer ladders $\sigma = k/2$).
 3. **Inverse Proof of GRH and Unification of BSD with the 17-Particle Mass Hierarchy:** Deducing GRH from M-4 height sealing (Zero–Height Equivalence Theorem) grounds both the elliptic curve BSD conjecture (rank equality and $|\text{Ш}(E)|$ cell packing) and the $14$-order-of-magnitude Standard Model mass spectrum along a single rational/half-integer grid.
 4. **Hodge Conjecture and 4D Differential Structure Conservation:** Master-equation suppression proves the algebraic cycle confinement of rational $(p, p)$ classes and establishes $D = 4$ as the unique dimension conserving exotic differential structures alongside topological connectivity.
+
+---
+
+## 8. Comprehensive Synthesis & Positioning Relative to Conventional Paradigms
+
+This section synthesizes the unique scientific advances introduced specifically in this concluding treatise (`master_en.md`)—extending beyond the open-conjectures trilogy reviewed in `review2.md`—and contrasts our first-principles mass-hierarchy derivation with standard paradigms in particle physics (the Standard Model Yukawa sector, Froggatt–Nielsen mechanism, and extra-dimensional localization).
+
+### 8.1 Four Unique Breakthroughs Established in `master_en.md`
+1. **Quantitative Bridge via the Adelic Informational Stiffness Spectrum $[\kappa_{\mathrm{adelic}}, \kappa_{\max}] = [2.6080, 4.9923]$ (Section 1):**
+   Evaluating the second mixed partial derivative of $K(d, g)$ isolates both the continuum stiffness $\kappa_{\mathrm{adelic}} \approx 2.60799810$ (encoding the digital quantization shift $\Delta\kappa = \kappa_{\mathrm{adelic}} - 10/4 \approx 0.10799810$) and the topological $d \to 0$ ceiling $\kappa_{\max} \approx 4.99230707 < 5$, unifying the holographic $1 : 5$ spacetime partition ($\approx 84\%$ cosmic dark matter fraction) and the passive error-suppression ceiling ($5/6$) of `CECC`.
+2. **Geometric Explanation of Boundary Case Splits in Diophantine Problems (Section 2):**
+   Alongside deducing Vojta's Main Inequality in general dimension $n$, we prove that separate case splits in low-degree or degenerate regimes (Fermat's Last Theorem, Beal's conjecture $g < 7$, Pillai's conjecture $g < 4$, and Vojta's exceptional locus $Z$) arise strictly because the topological curvature brake $\mathcal{S}_{\mathrm{top}} = 2\pi|\chi|$ vanishes exclusively at the minimal Catalan pair $(2, 3)$ and on $\chi = 0$ flat-torus subvarieties $Z \cong \mathbb{G}_m$ (half-integer ladders $\sigma = k/2$).
+3. **Unification of the BSD Conjecture and the 17-Particle Mass Hierarchy via Rational Grids (Sections 4 & 5):**
+   Deducing analytic–algebraic rank equality (Weak BSD) and the cell-packing interpretation of $|\text{Ш}(E)|$ (Strong BSD) leads directly, via the fundamental action quantum $\mathcal{S}_0 = \ln 2 / \Delta\kappa \approx 6.418142$, to the linear alignment of all $17$ Standard Model particles across $14$ orders of magnitude along a rational/half-integer grid $\nu_i^{\mathrm{th}} \in [0, 5]$.
+4. **Hodge Conjecture and the 4D Differential Structure Conservation Law (Section 6):**
+   Master-equation suppression proves that non-algebraic $(p, p)$ cohomology classes are sealed below unity (Hodge Conjecture), while dimensional phase analysis across $D = 1 \dots 8$ establishes $D = 4$ as the unique **Differential Structure Conservation Phase** simultaneously preserving topological connectivity (Topological 4D Poincaré Conjecture) and non-vanishing exotic smooth structures ($2$-knot rigidity).
+
+### 8.2 Comparison with the Standard Model and Froggatt–Nielsen Flavor Hierarchy Models
+In the conventional Standard Model (SM), fermion masses $m_f = y_f \frac{v_{\mathrm{EW}}}{\sqrt{2}}$ depend on over thirteen free Yukawa couplings $y_f$ spanning nearly twelve orders of magnitude—from $y_t \approx 0.99$ down to $y_e \approx 2.9 \times 10^{-6}$ and $y_\nu \sim 10^{-12}$—which must be fitted manually to experiment (**the Flavor Puzzle**). To explain the linear logarithmic hierarchy observed in Figure 5-1, Beyond-the-Standard-Model (BSM) frameworks typically invoke the **Froggatt–Nielsen mechanism** (suppression $m_i \sim m_0 \epsilon^{q_i}$ governed by horizontal $U(1)_{\mathrm{FN}}$ charges $q_i$) or **extra-dimensional wavefunction localization** ($m_i \propto e^{-k|y_i - y_H|}$), yet both still require manually fitting the symmetry-breaking parameter $\epsilon$ and assigning charges $q_i$ or coordinates $y_i$ post hoc.
+
+By contrast, the present framework (Section 5) derives the entire logarithmic mass line from first principles without free parameters (Table 8-1):
+
+#### Table 8-1: Comparison of Mass-Hierarchy Paradigms (Log-Linear Spectrum in Figure 5-1)
+
+| Comparison Axis | Conventional Standard Model (SM) | Standard BSM Hierarchy Models<br>(Froggatt–Nielsen & Extra Dimensions) | **Present Concluding Treatise (`master_en.md`, Sec. 5)** |
+| :--- | :--- | :--- | :--- |
+| **Slope of Log-Mass Line (Action Quantum $\mathcal{S}_0$)** | No underlying principle (each Yukawa coupling $y_f$ is an independent input). | Fitted manually from experimental inputs such as the Cabibbo angle ($\epsilon \approx 0.22$) or bulk curvature $k$. | **Derived from first principles with zero free parameters** via $\mathcal{S}_0 = \frac{\ln 2}{\kappa_{\mathrm{adelic}} - 10/4} \approx 6.418142$. |
+| **Horizontal Grid Coordinates (Charges / Positions $\nu_i^{\mathrm{th}}$)** | No discrete quantum numbers associated with mass hierarchy. | Horizontal charges $q_i$ or extra-dimensional positions $y_i$ assigned post hoc to match data. | Automatically quantized onto the **rational/half-integer grid $\nu_i^{\mathrm{th}}$** built from Klein order $7$, Leech dim $24$, bulk $5$, and $4\text{D}$ spacetime. |
+| **Asymptotic Hierarchy Ceiling (Why $\nu \le 5$?)** | No principle bounding how light fermions can become. | No geometric ceiling terminating the hierarchy. | **Strictly bounded within $[0, 5]$** by the $d \to 0$ stiffness ceiling $\kappa_{\max} \approx 4.9923 < 5$ (Figure 1-1), anchoring the lightest neutrino at $\nu_{\nu_1} \approx 5$. |
 
 ---
 
