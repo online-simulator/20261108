@@ -12,6 +12,7 @@ This document provides a comprehensive index of the sequel treatise extending th
 | **Paper S2**<br>`Beal_Pillai.md` | First-Principles Formulation of the Effective ABC, Szpiro, Beal, Pillai, and Higher-Dimensional Vojta Conjectures via Adelic Channel Orthogonalization and Klein Quartic Minimal Cell Packing | Establishes **finite sealing** of Diophantine exceptions and higher-dimensional reduction via Adelic Channel Orthogonalization ($C_{\mathrm{orth}}(k) = \mathcal{O}(k \ln^2 k)$), zero-point stability gap $\delta_{\mathrm{ZPE}} > 0$ cutoff, Klein quartic $X(7)$ minimal cell volume $\ln(168+2\pi)$, half-Chern $-1/2$ topological locking ($g_{\mathrm{crit}}(1) = 6.1290$ for Beal; $3 < g_{\mathrm{crit}} \le 4$ for Pillai), and deduction of Vojta's Main Inequality from Unified Master Equations (M-1–M-5). |
 | **Paper S3**<br>`Collatz.md` | First-Principles Formulation of the Collatz Conjecture via Adelic Channel Orthogonalization, Irregular Prime Locks, and Large-Deviation Dichotomy | Establishes **global orbital convergence** over $\mathbb{Z} \setminus \{0\}$ ($3n \pm 1$) via equal-temperament comma convergents of $\log_2 3$, Kummer–Voronoi irregular prime locks, Kullback–Leibler large-deviation dichotomy ($x_{\mathrm{crit}} \approx 12.6074 m_0$), a **Dual Proof** via Quantum Parallel Repetition ($\mathrm{capa}_0 \approx 5.1227 < \ln 168$), and GUE quantum chaos verification ($\langle r \rangle = 0.5993 \approx 0.5996$). |
 | **Companion S4**<br>`universe.md` & `P_NP.md` | Arithmetic Phase Transitions ($GL_n$, Landau–Siegel Zeros, Kakeya Bounds) & Quantum Parallel Repetition / Physical $P \neq NP$ | Unifies localization–diffusion thresholds ($d_{\mathrm{crit}} = L_{\mathrm{inf}}^{-1/2} \approx 2.0448$) and entanglement capacity saturation ($\mathrm{capa}_0 \approx 5.1227$) with Landauer irreversibility in the Physical $P \neq NP$ universe. |
+| **Concluding Treatise**<br>`master_en.md` (`master.md`) | Construction of the Unified Master Equations & Cross-Domain Synthesis (Adelic Stiffness $\kappa_{\mathrm{adelic}}$, Higher-Dim Vojta, Inverse GRH, BSD Conjecture, 17-Particle Mass Hierarchy, Hodge Conjecture, & 4D Differential Conservation) | Systematically builds the **Unified Master Equations (M-1–M-5)** spanning both trilogies. Extracts the Adelic Informational Stiffness $\kappa_{\mathrm{adelic}} \approx 2.6080$ ($\Delta\kappa = \kappa_{\mathrm{adelic}} - 10/4 \approx 0.1080$) and ceiling $\kappa_{\max} \approx 4.9923 < 5$ from second mixed partial derivatives of $K(d,g)$, establishing the geometric origin of boundary case splits, inverse proof of GRH, alignment of the BSD conjecture with the $17$-particle mass hierarchy along $\nu_i^{\mathrm{th}} \in [0, 5]$, and the Hodge Conjecture & 4D Differential Structure Conservation Law. |
 
 ---
 
@@ -105,6 +106,37 @@ This document provides a comprehensive index of the sequel treatise extending th
 
 ---
 
+### 【Concluding Treatise】 `master_en.md` / `master.md` (Cross-Domain Synthesis: Unified Master Equations, BSD Conjecture, 17-Particle Hierarchy, Hodge Conjecture, & 4D Differential Conservation)
+* **Section 1: First-Principles Derivation of the Unified Master Equations and Adelic Informational Stiffness $\kappa_{\mathrm{adelic}}$**
+  * 1.1 Fundamental Definitions: Entropic Margin $\Delta S$, Cell State Density $N_{\mathrm{sol}} = \exp(-\Delta S)$, Decay Rate $K(d, g)$, and Background Metric Constant $L_\infty \approx 0.23916324$ (anchored at $\gamma_1 \approx 14.134725$)
+  * 1.2 **System of Unified Master Equations (M-1–M-5)**
+  * 1.3 **Second Mixed Partial Derivatives $\frac{\partial^2 K}{\partial d \partial g}$**: Adelic Informational Stiffness $\kappa_{\mathrm{adelic}} \approx 2.60799810$, Digital Shift $\Delta\kappa = \kappa_{\mathrm{adelic}} - 10/4 \approx 0.10799810$, Origin Ceiling $\kappa_{\max} \approx 4.99230707 < 5$, and Projection onto the Holographic $1 : 5$ Partition Law ($\approx 84\%$ Dark Matter Fraction) (Figure 1-1)
+* **Section 2: Deduction of Higher-Dimensional Vojta's Conjecture and the Geometric Origin of Boundary Case Splits**
+  * 2.1 Derivation of Vojta's Main Inequality from the Unified Master Equations
+  * 2.2 **Why Do Major Number-Theoretic Conjectures Require Case Splits in Low-Degree or Degenerate Regimes?** (Vanishing quantization noise at the minimal Catalan pair $(2, 3)$ and vanishing curvature brake $\mathcal{S}_{\mathrm{top}} = 2\pi|\chi| = 0$ on flat-torus subvarieties $Z \cong \mathbb{G}_m$ driving unbounded half-integer ladders $\sigma = k/2$, Figure 2-1)
+* **Section 3: Inverse Deduction of the Generalized Riemann Hypothesis (GRH) from Geometric Height Sealing** (Transference of $\delta_{\mathrm{zero}}$ into height excess via Weil's explicit formula, $\infty = 0$ contradiction via M-4, and Zero–Height Equivalence Theorem, Figure 3-1)
+* **Section 4: Application of the Unified Master Equations to the Birch and Swinnerton-Dyer (BSD) Conjecture**
+  * 4.1 Effective Dimension $d_{\mathrm{eff}}(E)$ at $s = 1$ and Analytic–Algebraic Rank Equality (Weak BSD; verified across LMFDB curves `11a1`, `37a1`, `389a1`, `5077a1`, `234446a1`, and `681b1`, Figure 4-1)
+  * 4.2 Leading-Term BSD Formula (Strong BSD) and Cell-Packing Interpretation of $|\text{Ш}(E)|$
+* **Section 5: Unification of the BSD Conjecture and Adelic Stiffness $\Delta\kappa$ with the 17-Particle Mass Hierarchy via Rational Grids**
+  * 5.1 Duality Between Spectral Actions in `particle.md` and BSD Cell Packing
+  * 5.2 **Log-Linear Alignment of All $17$ Standard Model Particles (Plus Graviton) Across $14$ Orders of Magnitude Along the Rational/Half-Integer Grid $\nu_i^{\mathrm{th}} \in [0, 5]$ via $\mathcal{S}_0 = \ln 2 / \Delta\kappa \approx 6.418142$** (Table 5-1 & Figure 5-1)
+  * 5.3 Exact Bridge Identity Uniting `particle.md` and the Rational Grid
+* **Section 6: Geometric Extension to the Hodge Conjecture and the 4D Differential Structure Conservation Law (Poincaré Conjecture)**
+  * 6.1 Deduction of the Hodge Conjecture via M-4 Exponential Suppression of Transcendental $(p, p)$ Classes (Figure 6-1, left)
+  * 6.2 **Why Does Differential Structure Conservation Hold Exclusively in $D = 4$?** (Dimensional phase diagram across $D = 1 \dots 8$ isolating $D = 4$ between $D \le 3$ unique smoothing and $D \ge 5$ h-cobordism relaxation, Figure 6-1, right)
+* **Section 7: Conclusion**
+* **Section 8: Comprehensive Synthesis & Positioning Relative to Conventional Paradigms**
+  * 8.1 Four Unique Breakthroughs Established in `master_en.md`
+  * 8.2 **Comparison with the Standard Model Yukawa Sector, Froggatt–Nielsen Mechanism, and Extra-Dimensional Localization Models (Table 8-1)**
+* **Appendices A–C (Unified Master-Equation Synthesis of the Sequel Trilogy)**
+  * **Appendix A**: Synthesis of `Polignac_Goldbach.md` (Infinite Generation via M-4 Sign Inversion)
+  * **Appendix B**: Synthesis of `Beal_Pillai.md` (Finite Diophantine Sealing via M-4 Suppression)
+  * **Appendix C**: Synthesis of `Collatz.md` (Global Orbital Convergence, $m_{\mathrm{crit}} = 22$, and Descent Bounds $12.6074 m_0, \, 0.38253 m_0$)
+* **References (1–12)**
+
+---
+
 ## 3. Cross-Reference Index of Shared Invariants Across Trilogy & Sequel Series
 
 | First-Principles Invariant / Mechanism | Origin in Trilogy (Parts 0–III) | Role in Sequel Series (`Polignac_Goldbach`, `Beal_Pillai`, `Collatz`, `universe`, `P_NP`) |
@@ -115,3 +147,4 @@ This document provides a comprehensive index of the sequel treatise extending th
 | **Half-Integer Saddle $s_{\mathrm{saddle}}(7,3) = 2.5 + i\frac{\sqrt{21}}{2}$ & Elliptic $\rho_{\pm}$** | **Part 0**, Secs. 2.2, 5.2, & 6.1; **Part IIa**, Sec. 9.7; **Part III**, Sec. 1.1 | **`Polignac_Goldbach.md`**: Steepest-descent exponents $\sigma_{\mathrm{saddle}} = \frac{36}{46} \approx 0.7826$ (Polignac) & $\sigma_{\mathrm{GB}} \le 0.75$ (Goldbach) proving infinite prime-pair generation |
 | **GUE Random Matrix Chaos & Adjacent Gap Ratio $\langle r \rangle \approx 0.5996$** | **Part I**, Sec. 1 & App. C (Riemann zeros & black hole horizon scrambling) | **`Polignac_Goldbach.md`**: Governs cuspidal error sector $S_2$ oscillations<br>**`Collatz.md`**: Verified directly on quantum Syracuse operator ($\langle r \rangle = 0.5993$, $R_2(u)$ overlay) before Poisson remnant condensation ($\langle r \rangle = 0.3886$) |
 | **Zeta Zero-Spacing Norm $L_{\mathrm{inf}} \approx 0.23916324$** | **Part IIa**, App. G.1.1 ($GL_n$ critical localization dimension $d_{\mathrm{crit}} = L_{\mathrm{inf}}^{-1/2} \approx 2.0448$) | **`universe.md` & `Collatz.md`**: Unifies Landau–Siegel zero prohibition, Kakeya dimension bounds, and Collatz disordered diffusion via $(2L_{\mathrm{inf}})^{-1/2} \approx \log_2 e = x_{\mathrm{digital}}$ |
+| **Adelic Informational Stiffness $\kappa_{\mathrm{adelic}} \approx 2.6080$ & Ceiling $\kappa_{\max} \approx 4.9923 < 5$** | **Part I**, Sec. 2 & **Part II**, Sec. 5 ($\mathrm{ZPE}$ & mass spectrum) | **`master_en.md` / `master.md`**: Derived from second mixed partial derivatives of $K(d,g)$, unifying the holographic $1 : 5$ partition ($\approx 84\%$ dark matter), the $17$-particle mass hierarchy along $\nu_i^{\mathrm{th}} \in [0, 5]$ via $\mathcal{S}_0 = \ln 2 / \Delta\kappa$, and the 4D Differential Structure Conservation Law |
