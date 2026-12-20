@@ -63,3 +63,6 @@
 ## 2026/12/16\~17\~19
 [[en]Cosmological-Error-Correcting-Code-CECC-.md](20261216/[en]Cosmological-Error-Correcting-Code-CECC-.md)
 [[ja]Cosmological-Error-Correcting-Code-CECC-.md](20261216/[ja]Cosmological-Error-Correcting-Code-CECC-.md)
+
+## 2026/12/19~20
+[[ja]master.md](20261219/[ja]master.md)
