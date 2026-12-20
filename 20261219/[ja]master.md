@@ -80,6 +80,8 @@ $$L_\infty \;\equiv\; \sqrt{2\pi \int_{\gamma_1}^{\infty} \frac{\ln(t / 2\pi)}{(
    この値 $\kappa_{\mathrm{adelic}} \approx 2.608$ は、超弦理論における10次元バルクから4次元観測時空へのアナログ次元縮退比 **$D_{10\text{D}} / D_{4\text{D}} = 10/4 = \mathbf{2.50000000}$** に極めて近く、両者の差分
    $$\Delta\kappa \;\equiv\; \kappa_{\mathrm{adelic}} - \frac{10}{4} \;\approx\; \mathbf{0.10799810} \quad \left(\text{相対シフト } \delta_\kappa = \frac{\Delta\kappa}{2.5} \approx 4.32\%\right)$$
    は、連続的なアナログ幾何学（$10/4 = 2.5$）をアデール空間のデジタル量子化境界 $[\log_2 e, 2]$ 上に離散実装する際に不可避的に生じる**最小量子化剛性（ゼロ点エントロピーコスト）**そのものを表している。
+3. **ホログラフィック $1 : 5$ 分配則と暗黒物質・バリオン比への射影**：
+   アナログ次元縮退比 $10/4 = 2.5$ の複素カイラル倍値 $2\kappa_{\mathrm{adelic}} \approx \mathbf{5.2160}$（アナログ極限 $5.0$）は、10次元超弦格子指数積 $10\,\alpha_{\mathrm{SVP}} \approx \mathbf{5.4647}$ および QPR 容量天井 $\mathrm{capa}_0 \approx \mathbf{5.1227}$ とともに、時空のホログラフィック分配則（$1 : 5$、隠れセクター比率 $5/6 \approx 83.3\% \sim 84.5\%$）を規定し、全物質中の暗黒物質比率（約 $84\%$）と量子誤り訂正符号 CECC の受動遮断率（$83.4\%$）を単一の剛性定数から統一的に導出する。
 
 ---
 
