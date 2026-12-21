@@ -43,6 +43,8 @@ $$N_{\mathrm{sol}}(s, d, g) \;\equiv\; \exp\bigl(-\Delta S(s, d, g)\bigr)$$
 さらに、デジタル・アナログ境界 $[\log_2 e, 2]$ における1デケード（10進1桁）あたりの**正の減衰率 $K(d, g)$** は、10進対数変換係数 $C_K = \frac{\log_{10} e}{2 - \log_2 e} \approx 0.779276$ を用いて次式で与えられる：
 
 $$K(d, g) \;\equiv\; C_K \ln N_{\mathrm{sol}}(\log_2 e, d, g) \;=\; -\mathrm{sharpness}(d, g) \cdot C_K \cdot \log_2\!\left(\frac{1 + q_{\mathrm{Shannon}}(d)/\xi_{\mathrm{digital}}}{1 + q_{\mathrm{Shannon}}(d)/\xi_{\mathrm{analog}}}\right) > 0$$
+> **【計量安定条件としての単調性 $K(d, g) > 0$】**
+> 正の減衰率 $K(d, g) > 0$（連続体極限 $s=2$ からデジタル境界 $s=\log_2 e$ への許容状態密度 $N_{\mathrm{sol}}$ の単調減衰）は、フィッシャー情報計量 $g_{\mu\nu}$ の正定値性（ゴースト不在およびローレンツ符号数の安定性）を保証する変分安定条件である。仮に $K \le 0$ となれば、高導手極限で例外解が指数爆発し、計量の特異点崩壊が生じる。
 
 また、リーマンゼータ関数 $\zeta(s)$ の第1非自明零点 $\gamma_1 \approx 14.1347251417$（スペクトルギャップの下限固有値）から無限大までの全臨界スペクトル $[\gamma_1, \infty)$ にわたる、密度重み付き正規化零点間隔の $L^2$ ノルムとして、背景計量結合定数 $L_\infty$ を次で定義する：
 
@@ -79,7 +81,7 @@ $$L_\infty \;\equiv\; \sqrt{2\pi \int_{\gamma_1}^{\infty} \frac{\ln(t / 2\pi)}{(
    $$\kappa_{\mathrm{adelic}} \;\equiv\; \lim_{d \to \infty} \frac{\partial^2 K(d, g)}{\partial d \, \partial g} \;=\; \frac{4 \log_{10} e}{2 - \log_2 e} \cdot \frac{\mathrm{ZPE}}{\ln 2} \;\approx\; \mathbf{2.60799810}$$
    この値 $\kappa_{\mathrm{adelic}} \approx 2.608$ は、超弦理論における10次元バルクから4次元観測時空へのアナログ次元縮退比 **$D_{10\text{D}} / D_{4\text{D}} = 10/4 = \mathbf{2.50000000}$** に極めて近く、両者の差分
    $$\Delta\kappa \;\equiv\; \kappa_{\mathrm{adelic}} - \frac{10}{4} \;\approx\; \mathbf{0.10799810} \quad \left(\text{相対シフト } \delta_\kappa = \frac{\Delta\kappa}{2.5} \approx 4.32\%\right)$$
-   は、連続的なアナログ幾何学（$10/4 = 2.5$）をアデール空間のデジタル量子化境界 $[\log_2 e, 2]$ 上に離散実装する際に不可避的に生じる**最小量子化剛性（ゼロ点エントロピーコスト）**そのものを表している。逆に、空間次元縮退極限 $d \to 0$（$q_{\mathrm{Shannon}}(d) \to \infty$）における剛性の上限値は、
+   は、連続的なアナログ幾何学（$10/4 = 2.5$）をアデール空間のデジタル量子化境界 $[\log_2 e, 2]$ 上に離散実装する際に不可避的に生じる**最小量子化剛性（ゼロ点エントロピーコスト）**そのものを表している。（なお、$K(d,g)$ を底 $10$ の常用対数 $\log_{10}$ で定義していること自体が、$10$ 次元超弦バルクの $1$ デケード階層と2階偏微分係数 $4$（$4$ 次元時空自由度）を同一の無次元計量定規上に乗せ、次元縮退比 $10/4 = 2.5$ との直接の差分比較を可能にしている。）逆に、空間次元縮退極限 $d \to 0$（$q_{\mathrm{Shannon}}(d) \to \infty$）における剛性の上限値は、
    $$\kappa_{\max} \;\equiv\; \lim_{d \to 0} \frac{\partial^2 K(d, g)}{\partial d \, \partial g} \;=\; \frac{4 \log_{10} e}{2 - \log_2 e} \cdot \log_2\!\left(\frac{\xi_{\mathrm{digital}}}{\xi_{\mathrm{analog}}}\right) \;=\; \mathbf{4.99230707} \;<\; \mathbf{5}$$
    として有界に閉じ、次項のホログラフィック分配則（$1 : 5$）におけるバルク自由度上限 $5$ の直下にロックされる（図1-1）。
 3. **ホログラフィック $1 : 5$ 分配則と暗黒物質・バリオン比への射影**：
