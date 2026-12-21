@@ -239,6 +239,8 @@ The selection of the specific rational set $\{0, \frac{1}{20}, \frac{1}{10}, \fr
 
 ![Figure 5-3](img/p137_uniqueness_benchmark.png)
 > *Figure 5-3: Uniqueness scan of the $p = 137$ double lock across all Pythagorean primes $p \le 1000$. (Left) Dimensional bracketing chain $p = 113 < 4^2 + 10^2 = 116 < p_{\mathrm{crit}} = 120.22 < 4^2 + 11^2 = 137$ driving spontaneous parity breaking ($z_0/\sqrt{p} > e$) and locking $x_0 = 11$. (Right) Scan of $4 \times \Delta\ln\mu_{3d}(p)$ across all $80$ Pythagorean primes ($p \le 1000$), isolating $p = 137$ ($27$ states) immediately beyond $p_{\mathrm{crit}} = 120.22$ at the intersection of $5\,\mathcal{S}_0$ and the empirical $14$-order Standard Model span.*
+> **Connection Between $p_{\mathrm{crit}} \approx 120.22$, the Classical Symmetry Order $120 = 5!$, and the $10^{120}$ Cosmological Constant Hierarchy:**
+> The exact aspect-ratio phase-transition threshold $p_{\mathrm{crit}} = 1 + 8e^2 + 4e\sqrt{1 + 4e^2} \approx \mathbf{120.2166}$ represents the transcendental $e$-completion of the discrete classical symmetry ceiling **$120 = 5!$**—the order of the binary icosahedral group $2I$ ($E_8$ half-spinor / classical $4\text{D}$ volume excitation numerator in the black hole one-loop anomaly $\frac{106}{45} = \frac{120 - 14}{45}$ of Part I, `gravity.md`, Appendix B.2). Crossing this $120$-fold symmetry bound at the first subsequent prime $p = 137$ triggers spontaneous parity breaking ($E_8 \to E_6$ $27$-dimensional representation) while simultaneously setting the critical decade threshold ($\sim 10^{120}$) governing the cosmological constant hierarchy.
 
 ---
 
