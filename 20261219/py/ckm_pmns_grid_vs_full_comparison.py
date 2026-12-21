@@ -9,7 +9,7 @@ plt.rcParams["font.sans-serif"] = ["DejaVu Sans"]
 plt.rcParams["axes.unicode_minus"] = False
 
 # ==============================================================================
-# 1. 第一原理定数（master.md & particle.md 統合）
+# 1. 第一原理定数（master.md & particle.md 完全統合・経験的調整定数ゼロ）
 # ==============================================================================
 PI = math.pi
 E = math.e
@@ -49,22 +49,23 @@ V_EW = 246.22
 M_0 = V_EW / math.sqrt(2.0)
 
 # ==============================================================================
-# 2. CKM & PMNS 対角化ソルバー（純粋グリッド版 vs 微細分裂込み完全版）
+# 2. CKM（モデルH：純粋 C2 / 1-C2 結合 ＋ 共通位相）& PMNS 対角化ソルバー
 # ==============================================================================
-def solve_ckm(m_u, m_c, m_t, m_d, m_s, m_b):
-    phi_d = PI * OMC2
-    phi_u = -PI * (OMC2 ** 2)
+def solve_ckm_model_H(m_u, m_c, m_t, m_d, m_s, m_b):
+    phi_d = PI * OMC2                               # 共通トポロジカル励起位相 (~ 61.17 deg)
+    phi_u = -PI * (OMC2 ** 2)                       # 2ループ位相補正 (~ -20.79 deg)
 
+    # 経験定数(0.90)完全撤廃：1-2結合は C2^(1/3), 2-3結合は (1-C2) の純粋べき乗則
     A_ds = math.sqrt(m_d * m_s) * (C2 ** (1.0 / 3.0))
-    A_sb = math.sqrt(m_s * m_b) * (OMC2 * 0.90)
+    A_sb = math.sqrt(m_s * m_b) * OMC2
     M_d = np.array([
         [0.0, A_ds * np.exp(-1j * phi_d), 0.0],
-        [A_ds * np.exp(+1j * phi_d), m_s, A_sb],
-        [0.0, A_sb, m_b],
+        [A_ds * np.exp(+1j * phi_d), m_s, A_sb * np.exp(-1j * phi_d)],
+        [0.0, A_sb * np.exp(+1j * phi_d), m_b],
     ], dtype=complex)
 
     A_uc = math.sqrt(m_u * m_c) * (C2 ** (1.0 / 3.0))
-    A_ct = math.sqrt(m_c * m_t) * (OMC2 * 0.90)
+    A_ct = math.sqrt(m_c * m_t) * OMC2
     M_u = np.array([
         [0.0, A_uc * np.exp(-1j * phi_u), 0.0],
         [A_uc * np.exp(+1j * phi_u), m_c, A_ct],
@@ -90,6 +91,7 @@ def solve_ckm(m_u, m_c, m_t, m_d, m_s, m_b):
         "theta_23": math.degrees(math.asin(s23)),
         "theta_13": math.degrees(math.asin(s13)),
         "delta": delta_deg,
+        "J_ckm": J_ckm,
     }
 
 def solve_pmns(m1, m2, m3, eps_val):
@@ -131,7 +133,7 @@ def solve_pmns(m1, m2, m3, eps_val):
 
 # --- Model A: 純粋有理数グリッド版 (master.md 表5-1 のみ) ---
 m_grid = lambda nu: M_0 * math.exp(-nu * S0_QUANTUM)
-V_ckm_grid, ckm_p_grid = solve_ckm(
+V_ckm_grid, ckm_p_grid = solve_ckm_model_H(
     m_grid(7/4), m_grid(3/4), m_grid(0.0),
     m_grid(5/3), m_grid(7/6), m_grid(7/12)
 )
@@ -140,7 +142,7 @@ U_pmns_grid, pmns_p_grid = solve_pmns(
     m_grid(5.0), m_grid(19/4), m_grid(9/2), eps_grid
 )
 
-# --- Model B: 微細分裂込み完全版 (G_i(C2) + 零点作用 ΔS_i 統合) ---
+# --- Model B: 微細分裂込み完全版 (G_i(C2) + 零点作用 ΔS_i + モデルH) ---
 G_top = 1.0 - 1.0 / (2.0 * PI * ALPHA_VAC)
 G_bot = 1.2 * OMC2
 G_str = G_bot * OMC2
@@ -152,7 +154,7 @@ m_b_full = M_0 * G_bot * math.exp(-G1_D / LAMBDA_TUN)
 m_s_full = M_0 * G_str * math.exp(-2.0 * G1_D / LAMBDA_TUN)
 m_d_full = M_0 * G_bot * math.exp(-(G1_D + G1_Z) / LAMBDA_TUN)
 
-V_ckm_full, ckm_p_full = solve_ckm(m_u_full, m_c_full, m_t_full, m_d_full, m_s_full, m_b_full)
+V_ckm_full, ckm_p_full = solve_ckm_model_H(m_u_full, m_c_full, m_t_full, m_d_full, m_s_full, m_b_full)
 
 eps_full = math.exp(-G1_D / LAMBDA_TUN)
 m3_full = 0.0500
@@ -188,7 +190,7 @@ for ax in (ax1, ax2, ax3, ax4):
     for spine in ax.spines.values():
         spine.set_color("#3b4252")
 
-# --- Panel 1 (左上): CKM行列ヒートマップ（微細分裂完全版 & 各セル内3値比較） ---
+# --- Panel 1 (左上): CKM行列ヒートマップ（モデルH完全版 & 各セル内3値比較） ---
 im1 = ax1.imshow(V_ckm_full, cmap="Blues", vmin=0.0, vmax=1.0, aspect="auto")
 ax1.set_xticks([0, 1, 2])
 ax1.set_xticklabels(["d", "s", "b"], fontsize=11, fontweight="bold")
@@ -210,7 +212,7 @@ for r in range(3):
 
 cbar1 = fig.colorbar(im1, ax=ax1, fraction=0.046, pad=0.03)
 cbar1.ax.tick_params(colors="#d8dee9", labelsize=8.5)
-ax1.set_title(r"1. Quark Mixing $|V_{\mathrm{CKM}}|$: Pure Grid vs. Full ($G_i$ included) vs. PDG", fontsize=10.6, fontweight="bold", pad=10)
+ax1.set_title(r"1. Quark Mixing $|V_{\mathrm{CKM}}|$ (Model H): Pure Grid vs. Full vs. PDG", fontsize=10.6, fontweight="bold", pad=10)
 ax1.set_xlabel("Down-Type Quark Flavor", fontsize=9.8)
 ax1.set_ylabel("Up-Type Quark Flavor", fontsize=9.8)
 
@@ -240,7 +242,7 @@ ax2.set_title(r"2. Lepton Mixing $|U_{\mathrm{PMNS}}|$: Pure Grid vs. Full vs. N
 ax2.set_xlabel("Neutrino Mass Eigenstate", fontsize=9.8)
 ax2.set_ylabel("Charged Lepton Flavor", fontsize=9.8)
 
-# --- Panel 3 (左下): CKMパラメータの比較棒グラフ（G_i(C2) 色荷補正の効果） ---
+# --- Panel 3 (左下): CKMパラメータ比較（モデルHによる θ_C ＆ θ_23 同時精密一致） ---
 ax3.grid(True, linestyle="--", alpha=0.25, color="#81a1c1", zorder=0)
 ckm_labels = [
     r"Cabibbo $\theta_C$ [deg]",
@@ -254,9 +256,9 @@ vals_exp_3  = [13.02, 2.38 * 5.0, 0.201 * 50.0, 65.5 / 5.0]
 
 x3 = np.arange(len(ckm_labels))
 w3 = 0.26
-b3_g = ax3.bar(x3 - w3, vals_grid_3, width=w3, color="#4cc9f0", alpha=0.85, edgecolor="#ffffff", label=r"Pure Rational Grid ($\nu_i^{\mathrm{th}}$ only)")
-b3_f = ax3.bar(x3,      vals_full_3, width=w3, color="#ff9f1c", alpha=0.90, edgecolor="#ffffff", label=r"Full Model ($\nu_{\mathrm{tun}} + \delta\nu_{\mathrm{geom}}$ with $G_i$)")
-b3_e = ax3.bar(x3 + w3, vals_exp_3,  width=w3, color="#06d6a0", alpha=0.85, edgecolor="#ffffff", label="PDG Experimental Value")
+ax3.bar(x3 - w3, vals_grid_3, width=w3, color="#4cc9f0", alpha=0.85, edgecolor="#ffffff", label=r"Pure Rational Grid ($\nu_i^{\mathrm{th}}$ only)")
+ax3.bar(x3,      vals_full_3, width=w3, color="#ff9f1c", alpha=0.90, edgecolor="#ffffff", label=r"Full Model H (Pure $C_2, 1-C_2$ & $\phi_{sb}=\pi(1-C_2)$)")
+ax3.bar(x3 + w3, vals_exp_3,  width=w3, color="#06d6a0", alpha=0.85, edgecolor="#ffffff", label="PDG Experimental Value")
 
 raw_texts_3 = [
     (f"{ckm_p_grid['theta_C']:.2f}°",  f"{ckm_p_full['theta_C']:.2f}°",  "13.02°"),
@@ -270,21 +272,21 @@ for i in range(len(x3)):
     ax3.text(x3[i] + w3, vals_exp_3[i]  + 0.3, raw_texts_3[i][2], ha="center", va="bottom", color="#06d6a0", fontsize=7.6, fontweight="bold")
 
 ax3.annotate(
-    "QCD Color Factor (1 - C₂) lifts\nCabibbo angle: 10.48° → 12.99°\n(matches PDG 13.02° within 0.03°)",
-    xy=(0.0, 12.99), xytext=(0.65, 14.3),
+    f"Zero-Empirical-Parameter Model H:\n• θ_C = {ckm_p_full['theta_C']:.2f}° (Exp: 13.02°)\n• θ_23 = {ckm_p_full['theta_23']:.2f}° (Exp: 2.38°)\n• J_CKM = {ckm_p_full['J_ckm']:.2e} (Exp: 3.08e-5)",
+    xy=(1.0, vals_full_3[1]), xytext=(1.55, 13.2),
     arrowprops=dict(arrowstyle="->", color="#ff9f1c", lw=1.5),
-    color="#e5e9f0", fontsize=8.0, fontweight="bold",
+    color="#e5e9f0", fontsize=7.9, fontweight="bold",
     bbox=dict(boxstyle="round,pad=0.32", facecolor="#0b0f17", edgecolor="#ff9f1c", alpha=0.92),
 )
 
 ax3.set_xticks(x3)
 ax3.set_xticklabels(ckm_labels, fontsize=9.0, fontweight="bold")
-ax3.set_title("3. CKM Parameters: Role of QCD Color Factor G_i(C₂)", fontsize=10.6, fontweight="bold", pad=10)
+ax3.set_title("3. CKM Parameters (Model H): Simultaneous θ_C & θ_23 Alignment", fontsize=10.6, fontweight="bold", pad=10)
 ax3.set_ylabel("Scaled Parameter Value", fontsize=9.8)
-ax3.set_ylim(0, 17.8)
-ax3.legend(loc="upper right", facecolor="#0b0f17", edgecolor="#3b4252", labelcolor="#e5e9f0", fontsize=7.6)
+ax3.set_ylim(0, 19.8)
+ax3.legend(loc="upper right", facecolor="#0b0f17", edgecolor="#3b4252", labelcolor="#e5e9f0", fontsize=7.4)
 
-# --- Panel 4 (右下): PMNSパラメータの比較棒グラフ（純粋グリッドの驚異的保存性） ---
+# --- Panel 4 (右下): PMNSパラメータ比較（純粋グリッドの不変性） ---
 ax4.grid(True, linestyle="--", alpha=0.25, color="#81a1c1", zorder=0)
 pmns_labels = [
     r"$\sin^2\theta_{12}$ (Solar)",
@@ -316,7 +318,7 @@ for i in range(len(x4)):
     ax4.text(x4[i] + w4, vals_exp_4[i]  + 0.012, raw_texts_4[i][2], ha="center", va="bottom", color="#06d6a0", fontsize=7.2, fontweight="bold")
 
 ax4.annotate(
-    "Colorless Leptons preserve Pure Grid:\n• sin²θ₂₃ = 0.5471 (Exp: 0.546)\n• J_CP = -0.0259 (Exp: -0.026)\n• δ_CP = -120.4° (Exp: -128°)",
+    f"Colorless Leptons preserve Pure Grid:\n• sin²θ₂₃ = {pmns_p_grid['sin2_23']:.4f} (Exp: 0.546)\n• J_CP = {pmns_p_grid['J_cp']:.4f} (Exp: -0.026)\n• δ_CP = {pmns_p_grid['delta']:.1f}° (Exp: -128°)",
     xy=(4.0 - w4, vals_grid_4[4]), xytext=(2.15, 0.53),
     arrowprops=dict(arrowstyle="->", color="#d2a8ff", lw=1.5),
     color="#e5e9f0", fontsize=8.0, fontweight="bold",
