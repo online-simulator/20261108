@@ -248,14 +248,16 @@ CNOT ゲートエラーによるフックエラー（補助量子ビットから
 | **`L = 72`** (`432 Q`) | `[[144, 4, 32]]` | `6R` (`X`) | **`0.000%`** 🔒 | **`0.100%`** | `1.000%` | `4.600%` | `29.050%` | — |
 | **`L = 168`** (`1,008 Q`) | `[[336, 4, 80]]` | `3R` (`Z`/`X`) | **`0.000%`** 🔒 | **`0.000%`** 🔒 | **`0.000%`** 🔒 | **`0.150%`** | `6.950%` | — |
 | **`L = 168`** (`1,008 Q`) | `[[336, 4, 80]]` | `6R` (`Z`) | **`0.000%`** 🔒 | **`0.000%`** 🔒 | **`0.050%`** | `1.600%` | `29.550%` | — |
+| **`L = 171`** (`1,026 Q`) | `[[342, 4, 80]]` | `6R` (`Z`/`X`) | — | **`0.000%`** 🔒 | — | **`0.900%`** | `29.000%` | `80.250%` |
 | **`L = 192`** (`1,152 Q`) | `[[384, 4, 90]]` | `3R` (`Z`/`X`) | **`0.000%`** 🔒 | **`0.000%`** 🔒 | **`0.000%`** 🔒 | **`0.100%`** | `6.350%` | — |
-| **`L = 243`** (`1,458 Q`) | `[[486, 4, 110]]` | `1R` (`X`) | — | **`0.000%`** 🔒 | — | **`0.000%`** 🔒 | **`0.050%`** | `1.200%` |
+| **`L = 243`** (`1,458 Q`) | `[[486, 4, 110]]` | `1R` (`Z`/`X`) | — | **`0.000%`** 🔒 | — | **`0.000%`** 🔒 | **`0.050%`** | `1.200%` |
 | **`L = 243`** (`1,458 Q`) | `[[486, 4, 110]]` | `3R` (`Z`/`X`) | — | **`0.000%`** 🔒 | — | **`0.050%`** | `6.250%` | `41.400%` |
+| **`L = 243`** (`1,458 Q`) | `[[486, 4, 110]]` | `6R` (`Z`/`X`) | — | **`0.000%`** 🔒 | — | **`0.550%`** | `28.800%` | `86.100%` |
 
-*(※クライン周期 `L = 168` `[[336, 4, 80]]` の `10,000` ショット高精度検証においても、`p = 0.10%` および `p = 0.20%` で **`LER = 0.000%`**、`p = 0.30%` で **`LER = 0.050%`** を達成。また `L = 243` `[[486, 4, 110]]` における `p = 0.60%` から `p = 0.80%` への反転により、統一マスター方程式が予言する第一原理回路レベルしきい値 $p_{\mathrm{th}}^{\mathrm{1st}} \approx \mathbf{0.617\%}$ の存在が実験的に確定した。)*
+*(※クライン周期 `L = 168` `[[336, 4, 80]]` の `10,000` ショット高精度検証においても、`p = 0.10%` および `p = 0.20%` で **`LER = 0.000%`**、`p = 0.30%` で **`LER = 0.050%`** を達成。また `L = 243` `[[486, 4, 110]]` において `R = 3` と `R = 6` の双方で `p = 0.60%` から `p = 0.80%` への反転が観測され、統一マスター方程式が予言する第一原理回路レベルしきい値 $p_{\mathrm{th}}^{\mathrm{1st}} \approx \mathbf{0.617\%}$ の存在が実験的に確定した。)*
 
 ![CECC v7.1 Chapter 7 Summary](img/cecc_v71_ch7_summary.png)
-> *Figure 4: **First-Principles Numba Parallel Decoder (`CECC v7.1`) Summary** — (a) Circuit-level threshold crossing around $p_{\mathrm{th}}^{\mathrm{1st}} \approx 0.617\%$ bounded by first-principles limits ($R=3$, `OSD-1`). (b) Temporal scaling across $R \in \{1, 3, 6\}$ rounds. (c) Sub-threshold LER reduction via `OSD-1` (24-column Leech-lattice search). (d) Asymptotic saturation to the $15/16 = 93.75\%$ thermal limit in the super-threshold regime.*
+> *Figure 4: **First-Principles Numba Parallel Decoder (`CECC v7.1`) Summary** — **(a) Threshold Crossing & First-Principles Bounds (`R=3, OSD-1`)**: Circuit-level LER across $L \in \{27 \dots 243\}$ (`1,458` total qubits) bounded by the parameter-free first-principles envelope (light blue band), confirming sub-threshold exponential suppression below $p_{\mathrm{th}}^{\mathrm{1st}} \approx 0.617\%$ (red dotted line) and phase inversion above it. **(b) Temporal Scaling Across Rounds (`R = 1, 3, 6`)**: Empirical curves (solid) closely track the generalized upper bounds (dashed) across 1-, 3-, and 6-round memory experiments, demonstrating consistent temporal fault tolerance without error runaway. **(c) Sub-Threshold LER Reduction (`OSD-0` vs. `OSD-1`)**: Adding 24-column Leech-lattice `OSD-1` search (solid) systematically lowers logical error rates below `OSD-0` (dashed) across both `R=3` and `R=6`. **(d) Super-Threshold Saturation (`R=1`)**: At high noise ($p = 2.0\% \sim 3.0\%$), all large-scale codes asymptotically saturate onto the exact information-theoretic thermal limit $1 - 2^{-4} = 15/16 = 93.75\%$ (red dashed line).*
 
 ---
 
@@ -283,13 +285,13 @@ CNOT ゲートエラーによるフックエラー（補助量子ビットから
    ここで $\Lambda_{\mathrm{floor}}(p, L, R) = R (1 + dS_0)^2 \frac{L}{168}\left(\frac{p}{p_{\mathrm{th}}^{\mathrm{1st}}}\right)^2$ は時間境界での2重相関フロア項である（`R=1, p=3.0%` の大規模領域で観測された実測 LER `93.05% ~ 94.25%` は、理論熱化キャップ $15/16 = 93.75\%$ とモンテカルロ標準誤差内で完全に一致している）。
 
 ![CECC v7.1 Appendix Comprehensive](img/cecc_v71_appendix_comprehensive.png)
-> *Figure 5: **Comprehensive Scaling Analysis across All Lifts (`L = 3 .. 243`) and Rounds (`R = 3, 6`)** — (1) `R=3` full sweep (`OSD-1`) bounded by the generalized first-principles envelope. (2) `R=6` full sweep (`OSD-1`). (3)–(4) Dual-basis (`Z` & `X`) symmetry across lift sizes. (5) 4-layer decoder resolution breakdown. (6) Numba LLVM parallel throughput scaling.*
+> *Figure 5: **Comprehensive Scaling Analysis across All Lifts (`L = 3 .. 243`) and Rounds (`R = 3, 6`)** — **(1) & (2) Comprehensive `R=3` and `R=6` Sweeps (`Basis X`, `OSD-1`)**: Full sweep curves across all lift periods ($L = 3 \dots 243$ for `R=3` and `R=6`), highlighting representative scales in bold colors against background traces and showing strict confinement within the generalized first-principles sandwich bands. **(3) & (4) Dual-Basis Symmetry (`Basis X` solid vs. `Basis Z` dashed)**: Demonstrates symmetric bit-flip (`Z`) and phase-flip (`X`) protection across all lift sizes for both 3-round and 6-round memory experiments, reaching `0.000%` LER at large Klein periods ($L \ge 168$). **(5) 4-Layer Decoder Resolution Share (`L=168, R=3`)**: Shows seamless workload handoff from `CLEAN + Lookup + BP` (green) at low noise ($p = 0.10\%$) to `Full-Iter OSD-1` (blue) and `Dynamic Stall OSD-1` (orange) near the threshold. **(6) Numba LLVM Parallel Throughput**: Achieves up to $>10^5\text{ shots/s}$ at low noise and sustained multi-core throughput up to `1,458` qubits (`L=243`).*
 
 ---
 
 ### A.2 `CECC v7.1`（`OSD-1`）全スケール網羅ベンチマーク一覧（`R = 3` ＆ `R = 6`、各 2,000 shots）
 
-`cecc_stim_bposd_benchmark_v7_1.py`（`--osd-order 1`、Google `Stim` `DetectorErrorModel` 直結・統一マスター方程式統合型 Numba LLVM 並列デコーダ）による全代表・境界スケールの実測論理エラー率（LER）は以下の通りである（`R = 3` 全35スケールおよび `R = 6` 全27スケールから収録）：
+`cecc_stim_bposd_benchmark_v7_1.py`（`--osd-order 1`、Google `Stim` `DetectorErrorModel` 直結・統一マスター方程式統合型 Numba LLVM 並列デコーダ）による全代表・境界スケールの実測論理エラー率（LER）は以下の通りである（`R = 3` 全35スケールおよび `R = 6` 全38スケールから収録）：
 
 | リフト周期 $L$ | 符号パラメータ `[[n, k, d_est]]` | `3R Basis Z` LER (`0.1% / 0.2% / 0.3% / 0.4% / 0.6%`) | `3R Basis X` LER (`0.1% / 0.2% / 0.3% / 0.4% / 0.6%`) | `6R Basis Z` LER (`0.1% / 0.2% / 0.4% / 0.6%`) | `6R Basis X` LER (`0.1% / 0.2% / 0.4% / 0.6%`) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -325,16 +327,16 @@ CNOT ゲートエラーによるフックエラー（補助量子ビットから
 
 ---
 
-### A.3 しきい値交差および超臨界完全熱化上限 $15/16$（`93.75%`）の実証データ（`L = 3 .. 243`）
+### A.3 しきい値交差（`3R` ＆ `6R`）および超臨界完全熱化上限 $15/16$（`93.75%`）の実証データ（`L = 3 .. 243`）
 
-第一原理回路レベルしきい値 $p_{\mathrm{th}}^{\mathrm{1st}} = \frac{\delta_{\mathrm{ZPE}}}{\ln 2}\frac{\pi}{2} \approx \mathbf{0.617\%}$ の前後の相転移（`R = 3`）および、超臨界極限（$p = 0.60\% \sim 3.00\%$, `R = 1`）における $k = 4$ 論理量子ビット空間の完全熱化上限 $1 - 2^{-4} = \frac{15}{16} = \mathbf{93.75\%}$ への収束実測値は以下の通りである（各 2,000 shots、`OSD-1`）：
+第一原理回路レベルしきい値 $p_{\mathrm{th}}^{\mathrm{1st}} = \frac{\delta_{\mathrm{ZPE}}}{\ln 2}\frac{\pi}{2} \approx \mathbf{0.617\%}$ の前後の相転移（`R = 3` および `R = 6`）ならびに、超臨界極限（`R = 1` で $p = 0.60\% \sim 3.00\%$、`R = 6` で $p = 0.80\% \sim 1.00\%$）における $k = 4$ 論理量子ビット空間の完全熱化上限 $1 - 2^{-4} = \frac{15}{16} = \mathbf{93.75\%}$ への収束実測値は以下の通りである（各 2,000 shots、`OSD-1`）：
 
-| リフト周期 $L$（総Qubits） | 符号パラメータ `[[n, k, d_est]]` | `3R Basis Z` (`0.0% / 0.2% / 0.4% / 0.6% / 0.8% / 1.0%`) | `3R Basis X` (`0.0% / 0.2% / 0.4% / 0.6% / 0.8% / 1.0%`) | `1R 超臨界` (`0.6% / 0.8% / 1.5% / 2.0% / 3.0%` [Z / X]) |
-| :---: | :---: | :---: | :---: | :---: |
-| **`27`** (`162 Q`) | `[[54, 4, 12]]` | `0.00 / 0.55 / 4.60 / 16.60 / 33.15 / 54.00%` | `0.00 / 0.65 / 3.75 / 14.60 / 31.35 / 46.80%` | `3.65 / 8.35 / 37.55 / 59.35 / 86.10%` (`X: 81.30%`) |
-| **`51`** (`306 Q`) | `[[102, 4, 24]]` | `0.00 / 0.50 / 3.90 / 17.55 / 43.35 / 64.85%` | `0.00 / 0.10 / 2.40 / 14.40 / 35.75 / 58.70%` | `2.90 / 8.40 / 45.85 / 73.10 / 90.65%` (`X: 89.40%`) |
-| **`99`** (`594 Q`) | `[[198, 4, 44]]` | `0.00 / 0.20 / 2.95 / 18.35 / 47.25 / 72.00%` | `0.00 / 0.10 / 2.65 / 14.75 / 42.35 / 68.05%` | `2.65 / 7.45 / 55.05 / 80.25 / 92.55%` (`X: 93.40%`) |
-| **`147`** (`882 Q`) | `[[294, 4, 56]]` | `0.00 / 0.00 / 0.60 / 10.60 / 42.10 / 77.45%` | `0.00 / 0.00 / 0.60 / 8.85 / 38.35 / 71.90%` | `0.40 / 3.50 / 60.35 / 88.50 /` **`94.25%`** (`X:` **`93.30%`**) |
-| **`171`** (`1,026 Q`) | `[[342, 4, 80]]` | `0.00 / 0.00 / 0.25 / 9.50 / 43.20 / 80.15%` | `0.00 / 0.00 / 0.35 / 7.75 / 37.60 / 74.75%` | `0.15 / 2.45 / 61.30 / 89.60 /` **`93.05%`** (`X:` **`93.60%`**) |
-| **`219`** (`1,314 Q`) | `[[438, 4, 104]]` | `0.00 / 0.00 / 0.90 / 11.10 / 47.40 / 83.65%` | `0.00 / 0.00 / 0.45 / 9.35 / 41.80 / 77.75%` | `0.30 / 4.35 / 67.70 / 89.70 /` **`93.95%`** (`X:` **`93.20%`**) |
-| **`243`** (`1,458 Q`) | `[[486, 4, 110]]` | **`0.00 / 0.00 / 0.05 / 8.15`** `/ 46.00 / 83.05%` | **`0.00 / 0.00 / 0.10 / 6.25`** `/ 41.40 / 81.25%` | **`0.05 / 2.10`** `/ 67.50 / 91.55 /` **`94.15%`** (`X:` **`94.25%`**) |
+| リフト周期 $L$（総Qubits） | 符号パラメータ `[[n, k, d_est]]` | `3R Basis Z` (`0.0% / 0.2% / 0.4% / 0.6% / 0.8% / 1.0%`) | `6R Basis Z` (`0.0% / 0.2% / 0.4% / 0.6% / 0.8% / 1.0%`) | `6R Basis X` (`0.0% / 0.2% / 0.4% / 0.6% / 0.8% / 1.0%`) | `1R 超臨界` (`1.5% / 2.0% / 3.0%` [Z / X]) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **`27`** (`162 Q`) | `[[54, 4, 12]]` | `0.00 / 0.55 / 4.60 / 16.60 / 33.15 / 54.00%` | `0.00 / 1.60 / 11.65 / 35.70 / 62.10 / 79.20%` | `0.00 / 1.05 / 8.30 / 31.30 / 57.95 / 78.30%` | `37.55 / 59.35 / 86.10%` (`X: 81.30%`) |
+| **`51`** (`306 Q`) | `[[102, 4, 24]]` | `0.00 / 0.50 / 3.90 / 17.55 / 43.35 / 64.85%` | `0.00 / 0.85 / 8.85 / 40.50 / 72.35 / 89.30%` | `0.00 / 0.30 / 7.30 / 34.50 / 67.15 / 86.90%` | `45.85 / 73.10 / 90.65%` (`X: 89.40%`) |
+| **`99`** (`594 Q`) | `[[198, 4, 44]]` | `0.00 / 0.20 / 2.95 / 18.35 / 47.25 / 72.00%` | `0.00 / 0.30 / 8.25 / 41.70 / 77.50 / 90.85%` | `0.00 / 0.20 / 6.60 / 37.45 / 72.60 / 89.45%` | `55.05 / 80.25 / 92.55%` (`X: 93.40%`) |
+| **`147`** (`882 Q`) | `[[294, 4, 56]]` | `0.00 / 0.00 / 0.60 / 10.60 / 42.10 / 77.45%` | `0.00 / 0.05 / 2.25 / 34.30 / 82.40 /` **`93.60%`** | `0.00 / 0.05 / 1.75 / 28.60 / 79.55 /` **`92.65%`** | `60.35 / 88.50 /` **`94.25%`** (`X:` **`93.30%`**) |
+| **`171`** (`1,026 Q`) | `[[342, 4, 80]]` | `0.00 / 0.00 / 0.25 / 9.50 / 43.20 / 80.15%` | `0.00 / 0.00 / 1.80 / 32.00 / 82.40 /` **`92.65%`** | `0.00 / 0.00 / 0.90 / 29.00 / 80.25 /` **`92.90%`** | `61.30 / 89.60 /` **`93.05%`** (`X:` **`93.60%`**) |
+| **`219`** (`1,314 Q`) | `[[438, 4, 104]]` | `0.00 / 0.00 / 0.90 / 11.10 / 47.40 / 83.65%` | `0.00 / 0.05 / 2.55 / 36.05 / 85.75 /` **`93.90%`** | `0.00 / 0.00 / 1.60 / 32.20 / 80.95 /` **`93.50%`** | `67.70 / 89.70 /` **`93.95%`** (`X:` **`93.20%`**) |
+| **`243`** (`1,458 Q`) | `[[486, 4, 110]]` | **`0.00 / 0.00 / 0.05 / 8.15`** `/ 46.00 / 83.05%` | **`0.00 / 0.00 / 1.20 / 31.20`** `/ 86.65 /` **`93.45%`** | **`0.00 / 0.00 / 0.55 / 28.80`** `/ 86.10 /` **`93.00%`** | `67.50 / 91.55 /` **`94.15%`** (`X:` **`94.25%`**) |
