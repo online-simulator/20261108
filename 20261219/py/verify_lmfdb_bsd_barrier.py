@@ -340,9 +340,9 @@ def audit_and_plot_lmfdb(records: list[dict], out_png: str = "img/bsd_master_equ
     ax1.set_ylabel(r"Effective Dimension $d_{\mathrm{eff}}(E)$", fontsize=10)
     ax1.legend(loc="upper left", facecolor="#0b0f17", edgecolor="#3b4252", labelcolor="#e5e9f0", fontsize=7.4, ncol=2)
 
-    ax2.scatter([], [], color="#d8dee9", alpha=0.45, s=45, edgecolor="#ffffff", label=r"Ideal Base ($I(E) = 1.0$)")
-    ax2.scatter([], [], color="#ffd166", marker="*", s=140, edgecolor="#ffffff", label=r"Actual BSD Curve ($I(E) = \mathrm{Reg}\cdot|\mathrm{Sha}|$)")
-    ax2.set_title(r"2. Self-Consistent Cell Density $\log_{10} N_{\mathrm{sol}}(E) = -4(1+r)^2 \log_{10}(N_E I(E))$", fontsize=10.6, fontweight="bold", pad=10)
+    ax2.scatter([], [], color="#d8dee9", alpha=0.45, s=45, edgecolor="#ffffff", label=r"Ideal Base ($I_{full}(E) = 1.0$)")
+    ax2.scatter([], [], color="#ffd166", marker="*", s=140, edgecolor="#ffffff", label=r"Actual BSD Curve ($I_{cell}(E) = \mathrm{Reg}\cdot|\mathrm{Sha}|$)")
+    ax2.set_title(r"2. Self-Consistent Cell Density $\log_{10} N_{\mathrm{sol}}(E) = -4(1+r)^2 \log_{10}(N_E I_{cell}(E))$", fontsize=10.6, fontweight="bold", pad=10)
     ax2.set_xlabel(r"Effective Dimension $d_{\mathrm{eff}}(E)$", fontsize=10)
     ax2.set_ylabel(r"Log Adelic Cell State Density $\log_{10} N_{\mathrm{sol}}(E)$", fontsize=10)
     ax2.set_xlim(1.30, 6.75)
