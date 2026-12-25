@@ -67,3 +67,5 @@
 ## 2026/12/19\~20\~21\~22\~24\~25
 [[en]master.md](20261219/[en]master.md)
 [[ja]master.md](20261219/[ja]master.md)
+[[en]BSD](20261219/[en]BSD.md)
+[[ja]BSD](20261219/[ja]BSD.md)
