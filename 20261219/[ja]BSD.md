@@ -168,7 +168,7 @@ Cremona / LMFDB 公式実測データベース（導手 $N_E \le 500,000$、ラ�
 | **全ランク統合監査（$r = 0 \dots 4$）** | **$66,818$ 本** | — | — | **平方量子化 $100\%$（違反 $0$ 件）** | **$I_{\mathrm{full}}(E) = 1.0000000000$**（標準偏差 $1.941 \times 10^{-15}$、最大相対誤差 $4.852 \times 10^{-14}$） |
 
 ### 5.2 結論および素粒子質量階層（`master.md` 第5章）への接続
-本稿（BSD.md）により、アデール・チャネル直交化補題（補題 BSD-1）、明示的カットオフ高さ $H_{\mathrm{cutoff}}(E)$ による $\text{Ш}(E/\mathbb{Q})$ の有限性（定理 BSD-1）、ハーフ・チャーン数 $-1/2$ ロックによる計量剛性（補題 BSD-2）、およびセルマー・ハウスドルフ次元同値性（補題 BSD-3）と掛谷 $3\text{D}$ 障壁による高ランク・レギュレータ非退化性（定理 BSD-2）が単一の変分原理として統合され、Weak BSD および Strong BSD の双方が確立された（定理 BSD-3）。さらに、この楕円曲線アデールセル充填の有理数・平方数量子化構造は、完結編 master.md（第5章）において基本トンネル作用量子 $\mathcal{S}0 = \ln 2 / (\kappa{\mathrm{adelic}} - 10/4)$ を介して標準模型全17素粒子の14桁質量階層（有理数・半整数グリッド $\nu_i^{\mathrm{th}}$）と完全に直結する。
+本稿（BSD.md）により、アデール・チャネル直交化補題（補題 BSD-1）、明示的カットオフ高さ $H_{\mathrm{cutoff}}(E)$ による $\text{Ш}(E/\mathbb{Q})$ の有限性（定理 BSD-1）、ハーフ・チャーン数 $-1/2$ ロックによる計量剛性（補題 BSD-2）、およびセルマー・ハウスドルフ次元同値性（補題 BSD-3）と掛谷 $3\text{D}$ 障壁による高ランク・レギュレータ非退化性（定理 BSD-2）が単一の変分原理として統合され、Weak BSD および Strong BSD の双方が確立された（定理 BSD-3）。さらに、この楕円曲線アデールセル充填の有理数・平方数量子化構造は、完結編 master.md（第5章）において基本トンネル作用量子 $\mathcal{S}_0 = \ln 2 / (\kappa_{\mathrm{adelic}} - 10/4)$ を介して標準模型全17素粒子の14桁質量階層（有理数・半整数グリッド $\nu_i^{\mathrm{th}}$）と完全に直結する。
 
 ---
 
@@ -183,5 +183,5 @@ Cremona / LMFDB 公式実測データベース（導手 $N_E \le 500,000$、ラ�
 8. A. Wiles, *Modular elliptic curves and Fermat's Last Theorem*, Ann. of Math. **141** (1995), 443–551.
 9. C. Breuil, B. Conrad, F. Diamond, and R. Taylor, *On the modularity of elliptic curves over $\mathbb{Q}$: wild $3$-adic exercises*, J. Amer. Math. Soc. **14** (2001), 843–939.
 10. G. V. Belyi, *On Galois extensions of a maximal cyclotomic field*, Izv. Akad. Nauk SSSR Ser. Mat. **43** (1979), 267–276.
-11. H. Wang and J. Zahl, Volume estimates for unions of convex sets, and the Kakeya set conjecture in three dimensions, preprint (2025), arXiv:2502.17655.
+11. H. Wang and J. Zahl, *Volume estimates for unions of convex sets, and the Kakeya set conjecture in three dimensions*, preprint (2025), arXiv:2502.17655.
 12. J. E. Cremona, *Algorithms for Modular Elliptic Curves*, 2nd ed., Cambridge University Press, 1997 (and the LMFDB Collaboration, *The $L$-functions and Modular Forms Database*, lmfdb.org).
