@@ -181,9 +181,9 @@ $$X^m + Y^m \;=\; Z^m + W^m \;\subset\; \mathbb{P}^3 \qquad (m \in \{4, 5\})$$
 
 2. **ボンビエリ＝ラング予想（一般型多様体の有理点退縮）の定量的実現と実測検証：**
    任意の次元 $n \ge 1$ の一般型射影多様体 $X$（$K_X > 0$）において、統一マスター方程式 M-4 の指数抑制則は、曲率ブレーキが消失する真部分多様体 $Z \subsetneq X$（$K_Z \le 0$ の有理直線族や正ランク楕円曲線等）の外側 $(X \setminus Z)(\mathbb{Q})$ における非退化有理点の期待個数を半整数境界 $\ln \mathcal{N}_{\mathrm{exc}}^{\mathrm{raw}} = -8.50 < 0$（$\lfloor \mathcal{N} \rfloor = 0$）へ押し潰す。
-   これを複素次元 $n = 2$ の一般型5次曲面（$m_{\mathrm{crit}}(2) = 5, \, K_X = +1H$）上で実測検証した結果（検証スクリプト：`bombieri_lang_degeneration_benchmark.py`、表6・図6）、フェルマー5次曲面 $X_5 \subset \mathbb{P}^3$ の退化有理直線族 $Z_{\mathrm{lin}}$ 上では $B \le 1,500$ で **$4,105,089$ 点**（マニン漸近則 $\frac{18}{\pi^2}B^2 = 4,103,507$ 点と $0.038\%$ 以内で一致）が無限増殖し、一般型5次曲面 $S_5$ 内のランク $1$ 楕円曲線 $Z_{\mathrm{ell}} : X_0^3 + X_1^3 = 9X_2^3, \, X_3 = 0$（LMFDB `243b1`, $\widehat{h}(P) = 0.668205$）上では倍点列 $k \cdot P$ により $N_{Z_{\mathrm{ell}}}(B) \sim \sqrt{\ln B / \widehat{h}(P)}$ で無限増殖する一方、それぞれの補集合 $(X_5 \setminus Z_{\mathrm{lin}})(\mathbb{Q})$ および $(S_5 \setminus Z_{\mathrm{ell}})(\mathbb{Q})$ は厳密に **$0$ 件** に封印されることが確認された。
+   これを複素次元 $n = 2$ の一般型5次曲面（$m_{\mathrm{crit}}(2) = 5, \, K_X = +1H$）上で実測検証した結果（検証スクリプト：`bombieri_lang_degeneration_benchmark.py`、表4・図4）、フェルマー5次曲面 $X_5 \subset \mathbb{P}^3$ の退化有理直線族 $Z_{\mathrm{lin}}$ 上では $B \le 1,500$ で **$4,105,089$ 点**（マニン漸近則 $\frac{18}{\pi^2}B^2 = 4,103,507$ 点と $0.038\%$ 以内で一致）が無限増殖し、一般型5次曲面 $S_5$ 内のランク $1$ 楕円曲線 $Z_{\mathrm{ell}} : X_0^3 + X_1^3 = 9X_2^3, \, X_3 = 0$（LMFDB `243b1`, $\widehat{h}(P) = 0.668205$）上では倍点列 $k \cdot P$ により $N_{Z_{\mathrm{ell}}}(B) \sim \sqrt{\ln B / \widehat{h}(P)}$ で無限増殖する一方、それぞれの補集合 $(X_5 \setminus Z_{\mathrm{lin}})(\mathbb{Q})$ および $(S_5 \setminus Z_{\mathrm{ell}})(\mathbb{Q})$ は厳密に **$0$ 件** に封印されることが確認された。
 
-#### 表6：一般型5次曲面（$m_{\mathrm{crit}}(2) = 5, \, K_X = +1H$）におけるボンビエリ＝ラング2相分離の実測監査
+#### 表4：一般型5次曲面（$m_{\mathrm{crit}}(2) = 5, \, K_X = +1H$）におけるボンビエリ＝ラング2相分離の実測監査
 
 | 検証モデル（一般型曲面 $X \subset \mathbb{P}^3$） | 部分空間の区分 | 標準束・曲率状態 | 実測有理点密度・漸近則 | 統一マスター方程式 M-4 判定 |
 | :--- | :--- | :---: | :--- | :--- |
@@ -192,8 +192,8 @@ $$X^m + Y^m \;=\; Z^m + W^m \;\subset\; \mathbb{P}^3 \qquad (m \in \{4, 5\})$$
 | **一般型5次曲面 $S_5$**<br>$(X_0^3+X_1^3-9X_2^3)\sum X_i^2 + X_3^5 = 0$ | 退化楕円曲線 $Z_{\mathrm{ell}}$（$X_3 = 0$, ランク $1$） | $K_Z = 0$（CY境界）<br>（$\widehat{h}(P) = 0.668205$） | 倍点 $k \cdot P$（$P=[2:1:1:0]$）により<br>$N_{Z_{\mathrm{ell}}}(B) \sim \sqrt{\ln B / \widehat{h}(P)}$ で無限増殖 | $Z_{\mathrm{ell}}$ 上のモーデル＝ヴェイユ無限タワー許容 |
 | **一般型5次曲面 $S_5$** | **補集合 $(S_5 \setminus Z_{\mathrm{ell}})(\mathbb{Q})$** | **$K_X = +1H > 0$**<br>（豊富標準束） | 非退化領域の増殖は完全に遮断 | **$\ln \mathcal{N}_{\mathrm{exc}}^{\mathrm{raw}} = -8.50 \implies \lfloor\mathcal{N}\rfloor = \mathbf{0}$** |
 
-![Figure 6](img/bombieri_lang_degeneration_benchmark.png)
-> *図6：一般型5次曲面（$m_{\mathrm{crit}}(2) = 5, \, K_X = +1H$）におけるボンビエリ＝ラング2相分離の実測監査（検証スクリプト：`bombieri_lang_degeneration_benchmark.py`）。（左）フェルマー5次曲面 $X_5 \subset \mathbb{P}^3$ の退化有理直線族 $Z_{\mathrm{lin}}$ 上の累積原始有理点数（$4,105,089$ 点、$\frac{18}{\pi^2}B^2$ 漸近則一致）と補集合 $(X_5 \setminus Z_{\mathrm{lin}})(\mathbb{Q})$ の完全ゼロ封印。（右）一般型5次曲面 $S_5$ 内のランク1楕円曲線 $Z_{\mathrm{ell}}$（LMFDB `243b1`）上の無限倍点タワー $k \cdot P$ とバルク領域 $(S_5 \setminus Z_{\mathrm{ell}})(\mathbb{Q})$ の封印。*
+![Figure 4](img/bombieri_lang_degeneration_benchmark.png)
+> *図4：一般型5次曲面（$m_{\mathrm{crit}}(2) = 5, \, K_X = +1H$）におけるボンビエリ＝ラング2相分離の実測監査（検証スクリプト：`bombieri_lang_degeneration_benchmark.py`）。（左）フェルマー5次曲面 $X_5 \subset \mathbb{P}^3$ の退化有理直線族 $Z_{\mathrm{lin}}$ 上の累積原始有理点数（$4,105,089$ 点、$\frac{18}{\pi^2}B^2$ 漸近則一致）と補集合 $(X_5 \setminus Z_{\mathrm{lin}})(\mathbb{Q})$ の完全ゼロ封印。（右）一般型5次曲面 $S_5$ 内のランク1楕円曲線 $Z_{\mathrm{ell}}$（LMFDB `243b1`）上の無限倍点タワー $k \cdot P$ とバルク領域 $(S_5 \setminus Z_{\mathrm{ell}})(\mathbb{Q})$ の封印。*
 
 3. **オイラーのべき乗和予想の反例（$m = 4, 5$）とランダー＝パーキン＝セルフリッジ予想の臨界項数則：**
    一般の対角超曲面 $\sum_{i=1}^{k} X_i^m = Y^m$（非自明項数 $k$、射影空間 $\mathbb{P}^k$ 内の超曲面なので複素次元は $n = k - 1$）に対して標準束の随伴公式 $K_X = \bigl(m - (k + 1)\bigr)H$ を適用すると、カラビ・ヤウ境界は $k_{\mathrm{CY}}(m) = m - 1$、一般型封印境界は **$k_{\mathrm{seal}}(m) = m - 2$** となる：
@@ -201,7 +201,7 @@ $$X^m + Y^m \;=\; Z^m + W^m \;\subset\; \mathbb{P}^3 \qquad (m \in \{4, 5\})$$
    * **$k = m - 1$（カラビ・ヤウ境界 $K_X = 0$）**：曲率ブレーキがゼロとなる臨界境界であり、**オイラーの予想の反例**——すなわち $m = 4, k = 3$（エルキース解 $2682440^4 + 15365639^4 + 18796760^4 = 20615673^4$、K3曲面族）および $m = 5, k = 4$（ランダー＝パーキン解 $27^5 + 84^5 + 110^5 + 133^5 = 144^5$、CY 3-fold 境界）——が幾何学的必然として許容される。
    * **$k \le m - 2$（一般型封印領域 $K_X > 0$）**：マスター方程式 M-4 の大偏差抑制が発火し、非退化解が完全に封印される。これは**ランダー＝パーキン＝セルフリッジ予想（Lander–Parkin–Selfridge Conjecture）**が主張する最小項数下界 $k_{\min}(m) = m - 1$（$k \le m - 2$ での解の非存在）と厳密に一致する。
 
-#### 表4：オイラー＝ランダー＝パーキン＝セルフリッジ予想（$\sum_{i=1}^k X_i^m = Y^m$）の臨界項数相転移監査
+#### 表5：オイラー＝ランダー＝パーキン＝セルフリッジ予想（$\sum_{i=1}^k X_i^m = Y^m$）の臨界項数相転移監査
 
 | 次数 $m$ | 臨界項数 $k_{\mathrm{CY}} = m-1$（$K_X = 0$） | $k_{\mathrm{CY}}$ 時の期待個数 $\ln \mathcal{N}_{\mathrm{exc}}^{\mathrm{raw}}$ | 封印開始項数 $k_{\mathrm{seal}} = m-2$（$K_X = +1H$） | 厳密スケール $u_{\mathrm{ref}}^*(m)$ | $k_{\mathrm{seal}}$ 時の期待個数 $\ln \mathcal{N}_{\mathrm{exc}}^{\mathrm{raw}}$ | 幾何学的対応と代表実測解 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -211,22 +211,22 @@ $$X^m + Y^m \;=\; Z^m + W^m \;\subset\; \mathbb{P}^3 \qquad (m \in \{4, 5\})$$
 | **$m = 6$** | **$k = 5$** | **$+14.500000$** | **$k = 4$** | $4.334976$ | **$-8.500000$**（$\lfloor\mathcal{N}\rfloor = \mathbf{0}$） | **CY 4-fold 境界**（$k=5$ は解許容・未発見領域、$k \le 4$ は封印） |
 | **$m = 7$** | **$k = 6$** | **$+15.000000$** | **$k = 5$** | $5.901528$ | **$-8.500000$**（$\lfloor\mathcal{N}\rfloor = \mathbf{0}$） | **CY 5-fold 境界**（$k=6$ は解許容・未発見領域、$k \le 5$ は封印） |
 
-![Figure 4](img/euler_lander_parkin_selfridge_benchmark.png)
-> *図4：オイラー＝ランダー＝パーキン＝セルフリッジ予想（$\sum_{i=1}^k X_i^m = Y^m$）の臨界項数相転移（検証スクリプト：`euler_lander_parkin_selfridge_benchmark.py`）。（左）各次数 $m = 3 \dots 7$ における項数 $k$ の減少に伴う期待個数対数 $\ln \mathcal{N}_{\mathrm{exc}}^{\mathrm{raw}}(k; m)$ の推移と、$k_{\mathrm{seal}}(m) = m - 2$ での半整数境界 $-17/2 = -8.50$（星印）への一斉封印。（右）$(m, k)$ 2次元相図におけるファノ許容相（$k \ge m$）、カラビ・ヤウ臨界境界線（$k_{\mathrm{CY}} = m - 1$：オイラー反例の出現線）、および一般型封印領域（$k \le m - 2$）の相分離。*
+![Figure 5](img/euler_lander_parkin_selfridge_benchmark.png)
+> *図5：オイラー＝ランダー＝パーキン＝セルフリッジ予想（$\sum_{i=1}^k X_i^m = Y^m$）の臨界項数相転移（検証スクリプト：`euler_lander_parkin_selfridge_benchmark.py`）。（左）各次数 $m = 3 \dots 7$ における項数 $k$ の減少に伴う期待個数対数 $\ln \mathcal{N}_{\mathrm{exc}}^{\mathrm{raw}}(k; m)$ の推移と、$k_{\mathrm{seal}}(m) = m - 2$ での半整数境界 $-17/2 = -8.50$（星印）への一斉封印。（右）$(m, k)$ 2次元相図におけるファノ許容相（$k \ge m$）、カラビ・ヤウ臨界境界線（$k_{\mathrm{CY}} = m - 1$：オイラー反例の出現線）、および一般型封印領域（$k \le m - 2$）の相分離。*
 
 ### 5.2 完全交差カラビ・ヤウ（CICY）および3世代標準模型商多様体 $X_6 / \Gamma$ の一意絞り込み（定理 Fermat-4）
 
 複数の超曲面 $X_{m_1, \dots, m_r} \subset \mathbb{P}^{n_1} \times \dots \times \mathbb{P}^{n_k}$ の完全交差においては、随伴公式が各射影因子ごとの条件 $\sum_{j=1}^r q_{ij} = n_i + 1$（総複素次元 $\sum_{i=1}^k n_i - r = 3$）へ拡張され、標準束ゼロ（$K_X = 0$）のカラビ・ヤウ境界でのみ豊かなモジュライが保存される。
 
 **定理 Fermat-4（3世代標準模型に対応するカラビ・ヤウ商多様体 $X_6 / \Gamma$ の共鳴選択則）**
-*$3$ 次元カラビ・ヤウ多様体 $X_6$ を離散対称群 $\Gamma$ で割った商多様体 $X_6 / \Gamma$ が現実の $3$ 世代カイラルフェルミオン（$N_{\mathrm{gen}} = \frac{1}{2}\lvert\chi(X_6/\Gamma)\rvert = 3 \iff \chi(X_6/\Gamma) = -6$）および全有理数グリッド分母の最小公倍数 $\mathrm{LCM} = 5 \times \lvert PSL(2,7)\rvert = \mathbf{840}$ と整合するためには、商群位数 $\lvert\Gamma\rvert \mid 840$（または $5$ 次対称性）を満たし、さらに以下の第一原理共鳴ターゲットへ一意に絞り込まれる（検証スクリプト：`filter_calabi_yau_landscape.py`、表5・図5）：*
+*$3$ 次元カラビ・ヤウ多様体 $X_6$ を離散対称群 $\Gamma$ で割った商多様体 $X_6 / \Gamma$ が現実の $3$ 世代カイラルフェルミオン（$N_{\mathrm{gen}} = \frac{1}{2}\lvert\chi(X_6/\Gamma)\rvert = 3 \iff \chi(X_6/\Gamma) = -6$）および全有理数グリッド分母の最小公倍数 $\mathrm{LCM} = 5 \times \lvert PSL(2,7)\rvert = \mathbf{840}$ と整合するためには、商群位数 $\lvert\Gamma\rvert \mid 840$（または $5$ 次対称性）を満たし、さらに以下の第一原理共鳴ターゲットへ一意に絞り込まれる（検証スクリプト：`filter_calabi_yau_landscape.py`、表6・図6）：*
 
 1. **最有力・完全共鳴トーリック CY 商 $(h^{1,1}, h^{2,1}) = \mathbf{(24, 27)}$（スコア $100.0\text{ pt}$）：**
    ケーラーモジュライ数 $h^{1,1} = \mathbf{24}$ が K3 曲面のオイラー標数 $\chi_2(4) = 24$（トッド類ファイバー積分・リーチ格子次元）に一致し、複素構造モジュライ数 $h^{2,1} = \mathbf{27}$ が $E_6$ 基本表現次元および素数 $p = 137$ のザギエ風車分割状態数 $27$ と完全共鳴する最優先探索ターゲットである。
 2. **CICY 商多様体コア候補群（`CY-MTheory`, `CICY-7447`, `CICY-7862`, `CICY-7890`）：**
    構成行列のチャーン類計算（$\chi_{\mathrm{cover}} = -168, -144, -126, -150$）から商群 $\Gamma \in \{\mathbb{Z}_7 \times \mathbb{Z}_4, S_4, F_{21}, \mathbb{Z}_5 \times \mathbb{Z}_5\}$ で割ることで $\chi(X_6/\Gamma) = -6$ を実現し、それぞれクライン四次曲線 $X(7)$ 由来の $7$ 次・$S_4$ 対称性および双子素数曲線 $X(10)$ 由来の $5$ 次対称性を内部空間へ供給する。
 
-#### 表5：3世代標準模型（$\chi = -6$）カラビ・ヤウ商多様体 $X_6 / \Gamma$ ランドスケープ第一原理スクリーニング結果
+#### 表6：3世代標準模型（$\chi = -6$）カラビ・ヤウ商多様体 $X_6 / \Gamma$ ランドスケープ第一原理スクリーニング結果
 
 | 順位 | 探索ターゲット ID | ホッジ数 $(h^{1,1}, h^{2,1})$ | 離散商群 $\Gamma$（位数 $\lvert\Gamma\rvert$） | 被覆 $\chi_{\mathrm{cover}}$ | 商 $\chi(X_6/\Gamma)$ | $\lvert\Gamma\rvert \mid 840$ | 共鳴スコア | 幾何学的・数論的根拠 |
 | :---: | :--- | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -236,8 +236,8 @@ $$X^m + Y^m \;=\; Z^m + W^m \;\subset\; \mathbb{P}^3 \qquad (m \in \{4, 5\})$$
 | **4** | **`CICY-7862 (2, 5)`** | **$(2, 5)$** | $F_{21} = \mathbb{Z}_7 \rtimes \mathbb{Z}_3$（$21$） | $-126$ | **$-6$** | **YES** | **$45.4\text{ pt}$** | $21 \mid 840$；$X(7)$ の位数 $7$・種数 $3$ 対称性供給；$h^{1,1}+h^{2,1}=7$ |
 | **5** | **`CICY-7890 (1, 4)`** | **$(1, 4)$** | $\mathbb{Z}_5 \times \mathbb{Z}_5$（$25$） | $-150$ | **$-6$** | NO（$5$のみ） | **$24.6\text{ pt}$** | クインティック自由商；$X(10)$ 位数 $5$ 供給；総モジュライ $5$ |
 
-![Figure 5](img/calabi_yau_3gen_landscape_filter.png)
-> *図5：3世代標準模型（$\chi(X_6/\Gamma) = -6$）に対応するカラビ・ヤウ商多様体 $X_6 / \Gamma$ の第一原理スクリーニング（検証スクリプト：`filter_calabi_yau_landscape.py`）。（左）ホッジ数平面 $(h^{1,1}, h^{2,1})$ 上の $3$ 世代ライン $h^{2,1} = h^{1,1} + 3$ と、トッド不変量 $24$・$E_6$ 次元 $27$ の交点に位置する最有力ターゲット `KS-Resonant (24, 27)`。（右）$\mathrm{LCM} = 840$ 可除性とモジュライ共鳴に基づく第一原理スコアランキング。*
+![Figure 6](img/calabi_yau_3gen_landscape_filter.png)
+> *図6：3世代標準模型（$\chi(X_6/\Gamma) = -6$）に対応するカラビ・ヤウ商多様体 $X_6 / \Gamma$ の第一原理スクリーニング（検証スクリプト：`filter_calabi_yau_landscape.py`）。（左）ホッジ数平面 $(h^{1,1}, h^{2,1})$ 上の $3$ 世代ライン $h^{2,1} = h^{1,1} + 3$ と、トッド不変量 $24$・$E_6$ 次元 $27$ の交点に位置する最有力ターゲット `KS-Resonant (24, 27)`。（右）$\mathrm{LCM} = 840$ 可除性とモジュライ共鳴に基づく第一原理スコアランキング。*
 
 ---
 
