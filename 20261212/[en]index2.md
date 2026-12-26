@@ -151,6 +151,7 @@ This document provides a comprehensive index of the sequel treatise extending th
 * **Section 7: Conclusion**
 * **Section 8: Comprehensive Synthesis**
   * 8.1 **Grand Synthesis of Universal Half-Integer Invariants ($\pm 1/2$) and the Ten Dualities (Closure via the Metaplectic Double Cover $\mathrm{Mp}_2$)** (Table 8-1: Systematic correlation across all $8$ physical/mathematical layers)
+  * 8.2 **Analytic Proof of Half-Chern Sign Inversion at the Imaginary-Time T-Duality Turning Point ($\operatorname{Im}(s) = 1/2$), Phase Locking of the Primitive Cube Root Vacuum $\omega$, and Unidirectionality of the Arrow of Time** ($+1/2 \to -1/2$ topological phase slip across $E_2^* = 0$ preventing $y_0 \to 0$ regression and unifying Table 8-1 layers)
 * **Appendices A–C (Unified Master-Equation Synthesis of the Sequel Trilogy)**
   * **Appendix A**: Synthesis of `Polignac_Goldbach.md` (Infinite Generation via M-4 Sign Inversion)
   * **Appendix B**: Synthesis of `Beal_Pillai.md` (Finite Diophantine Sealing via M-4 Suppression)
