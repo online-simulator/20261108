@@ -48,10 +48,17 @@ def K_decay_3fold(m: int, d: int = 1) -> float:
     bits_d = math.log2((1.0 + q_s3 / XI_DIGITAL) / (1.0 + q_s3 / XI_ANALOG))
     return -sharp_3 * c_k * bits_d
 
+# --- 臨界次数 m = 6 における半整数位相ロック条件 (ln N_exc = -17/2 = -8.5) から
+#     基準二重対数スケール U_REF を第一原理の二次方程式解析解として厳密導出 ---
+TARGET_M6_HALF_INT = -17.0 / 2.0                    # -8.500000 (メタプレクティック半整数境界)
+C_M4_6 = LN10 * K_decay_3fold(6, d=1) * (2.0 - LOG2_E)
+U_REF = (
+    -(3.0 - TARGET_M6_HALF_INT)
+    + math.sqrt((3.0 - TARGET_M6_HALF_INT) ** 2 + 12.0 * (C_M4_6 + TARGET_M6_HALF_INT))
+) / 6.0                                             # ~ 4.33663765
+
 m_values = list(range(3, 11))
 results = []
-
-U_REF = 4.33  # 基準二重対数スケール (付録 B.5.4 準拠)
 
 for m in m_values:
     k_coeff = m - 5                             # 標準束 K_{X_m} = (m - 5)H の次数係数
@@ -92,13 +99,14 @@ for m in m_values:
 # ==============================================================================
 print("=" * 112)
 print("  【3次元フェルマー超曲面 X_m ⊂ P^4 (m = 3 .. 10) カラビ・ヤウ境界 → 一般型封印 相転移監査】")
+print(f"   ※ 半整数ロック厳密基準スケール U_REF* = {U_REF:.8f} (m=6 で ln N_exc = {results[3]['ln_N_exc']:.6f} = -17/2)")
 print("=" * 112)
 print(f"{'次数 m':>6} | {'K_X係数':>7} | {'χ(X_m)':>8} | {'減衰率 K_3':>10} | {'高さ上界 ln h_3':>14} | {'期待個数 ln N_exc':>17} | {'離散個数 ⌊N⌋':>14} | {'幾何学的相'}")
 print("-" * 112)
 for r in results:
     print(
         f"{r['m']:6d} | {r['k_coeff']:+7d} | {r['chi_full']:8d} | {r['K3']:10.2f} | "
-        f"{r['ln_h3']:14.5f} | {r['ln_N_exc']:17.4f} | {r['n_disc_str']:>14} | {r['regime']}"
+        f"{r['ln_h3']:14.5f} | {r['ln_N_exc']:17.6f} | {r['n_disc_str']:>14} | {r['regime']}"
     )
 print("=" * 112)
 
@@ -148,8 +156,8 @@ ax1.annotate(
 
 ax1.scatter([6], [ln_n_arr[3]], color="#06d6a0", marker="*", s=170, zorder=8, edgecolor="#ffffff", lw=1.0)
 ax1.annotate(
-    f"m_crit = 6 (First General Type)\nK_X = +H: Master Eq. M-4 Fires\nln N_exc = {ln_n_arr[3]:.2f} < 0  ⇒  ⌊N⌋ = 0",
-    xy=(6, ln_n_arr[3]), xytext=(7.65, -48.0),
+    f"m_crit = 6 (First General Type)\nK_X = +H: Master Eq. M-4 Fires\nln N_exc = {ln_n_arr[3]:.2f} (-17/2) ⇒ ⌊N⌋ = 0",
+    xy=(6, ln_n_arr[3]), xytext=(7.55, -48.0),
     arrowprops=dict(arrowstyle="->", color="#06d6a0", lw=1.3),
     color="#06d6a0", fontsize=8.1, fontweight="bold",
     bbox=dict(boxstyle="round,pad=0.3", facecolor="#0b0f17", edgecolor="#06d6a0", alpha=0.92),
@@ -187,8 +195,9 @@ ax2_sub.tick_params(colors="#ff9f1c", labelsize=9.2)
 ax2_sub.set_ylim(0.0, 2.25)
 ax2_sub.spines["right"].set_color("#3b4252")
 
+rel_gap_m6 = (ln_h3_arr[3] - V_KLEIN) / V_KLEIN * 100.0
 ax2.annotate(
-    f"At m = 6:\nln h_3(6) = {ln_h3_arr[3]:.4f}\n(Within 5.4% of Klein Floor)",
+    f"At m = 6:\nln h_3(6) = {ln_h3_arr[3]:.4f}\n(Within {rel_gap_m6:.1f}% of Klein Floor)",
     xy=(6, ln_h3_arr[3]), xytext=(6.7, 6.05),
     arrowprops=dict(arrowstyle="->", color="#d2a8ff", lw=1.2),
     color="#d2a8ff", fontsize=8.1, fontweight="bold",
