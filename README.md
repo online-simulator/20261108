@@ -64,7 +64,7 @@
 [[en]Cosmological-Error-Correcting-Code-CECC-.md](20261216/[en]Cosmological-Error-Correcting-Code-CECC-.md)
 [[ja]Cosmological-Error-Correcting-Code-CECC-.md](20261216/[ja]Cosmological-Error-Correcting-Code-CECC-.md)
 
-## 2026/12/19\~20\~21\~22\~24\~25
+## 2026/12/19\~20\~21\~22\~24\~25\~26
 [[en]master.md](20261219/[en]master.md)
 [[ja]master.md](20261219/[ja]master.md)
 [[en]BSD](20261219/[en]BSD.md)
