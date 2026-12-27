@@ -3,6 +3,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib.colors import LightSource
 from mpl_toolkits.mplot3d import Axes3D
 
 plt.rcParams["font.sans-serif"] = ["DejaVu Sans"]
@@ -36,50 +37,61 @@ fig = plt.figure(figsize=(17.2, 6.2), dpi=300)
 fig.patch.set_facecolor("#0b0f17")
 
 # ------------------------------------------------------------------------------
-# パネル 1 (3D): K3ファイバー × Z_7 クライン対称性を持つ 3D カラビ・ヤウ断面
+# パネル 1 (3D): 厳密タイリング (v ∈ [0, π/2]) による滑らかな穴開き CY 曲面
 # ------------------------------------------------------------------------------
 ax1 = fig.add_subplot(1, 3, 1, projection="3d")
 ax1.set_facecolor("#0b0f17")
 
-# クインティック型複素断面 z1^5 + z2^5 = 1 に、商群 Γ (|Γ|=28 = 7x4) の Z_7 対称性と
-# K3 ファイバー (24) の位相変調を重畳した 3次元実射影パッチを構築
+# Hanson (1994) の厳密パラメータ化: z1^n + z2^n = 1 (n=5 クインティック断面)
+# 定義域 u ∈ [-0.82, 0.82], v ∈ [0, π/2] により n×n = 25 枚のパッチが隙間・重複なく接合し、
+# 滑らかな穴（ハンドル）を持つ多様体表面を形成する。
 n_deg = 5
-u_grid = np.linspace(-1.05, 1.05, 45)
-v_grid = np.linspace(0.0, 2.0 * np.pi, 45)
+u_grid = np.linspace(-0.82, 0.82, 28)
+v_grid = np.linspace(0.0, 0.5 * np.pi, 28)
 U, V = np.meshgrid(u_grid, v_grid)
+W_complex = U + 1j * V
 
-# 複数ブランチ (k1, k2) の重ね合わせでカラビ・ヤウの多葉ハンドル構造を表現
-alpha_mix = 0.42  # 3D射影混合角
+cosh_part = np.cosh(W_complex) ** (2.0 / n_deg)
+sinh_part = (-1j * np.sinh(W_complex)) ** (2.0 / n_deg)
+
+alpha_mix = 0.48  # 3D空間への射影角 (4次元目の直交座標 W_4 は表面の色として可視化)
+ls = LightSource(azdeg=315, altdeg=42)
+cmap_cy = plt.cm.turbo
+
 for k1 in range(n_deg):
+    exp1 = np.exp(2j * np.pi * k1 / n_deg)
+    z1 = exp1 * cosh_part
     for k2 in range(n_deg):
-        z1 = np.cosh(U + 1j * V) ** (2.0 / n_deg) * np.exp(2j * np.pi * k1 / n_deg)
-        z2 = (1j * np.sinh(U + 1j * V)) ** (2.0 / n_deg) * np.exp(2j * np.pi * k2 / n_deg)
+        exp2 = np.exp(2j * np.pi * k2 / n_deg)
+        z2 = exp2 * sinh_part
 
-        # Z_7 (クライン位数7) と K3 (24/7) の幾何学的位相変調
-        phase_7 = 0.14 * np.cos(7.0 * V + 2.0 * np.pi * (k1 - k2) / n_deg)
-        X = np.real(z1) * (1.0 + phase_7)
-        Y = np.real(z2) * (1.0 + phase_7)
-        Z = (np.imag(z1) * math.cos(alpha_mix) + np.imag(z2) * math.sin(alpha_mix)) * (1.0 - phase_7)
+        X = np.real(z1)
+        Y = np.real(z2)
+        Z = np.imag(z1) * math.cos(alpha_mix) + np.imag(z2) * math.sin(alpha_mix)
 
-        # 位相角に応じたカラーマッピング (シアン〜マゼンタ〜ゴールド)
-        c_idx = (k1 * n_deg + k2) / (n_deg * n_deg)
-        col = plt.cm.plasma(0.15 + 0.78 * c_idx)
+        # 隠れた4次元目座標 W_4 と Z_7 クライン位相を色相としてマッピング
+        W4 = -np.imag(z1) * math.sin(alpha_mix) + np.imag(z2) * math.cos(alpha_mix)
+        phase_color = 0.5 + 0.35 * np.tanh(W4) + 0.15 * np.cos(7.0 * V + 2.0 * np.pi * (k1 - k2) / n_deg)
+        phase_color = np.clip(phase_color, 0.05, 0.95)
+
+        rgb = ls.shade_rgb(cmap_cy(phase_color), Z, vert_exag=0.4, blend_mode="soft")
         ax1.plot_surface(
-            X, Y, Z, color=col, alpha=0.36, edgecolor="#e5e9f0", linewidth=0.12, antialiased=True
+            X, Y, Z, facecolors=rgb, shade=False,
+            rstride=1, cstride=1, linewidth=0, antialiased=True, alpha=0.96
         )
 
-ax1.set_title("1. 3D Cross-Section of CY Quotient X_6/Γ\n(K3-Fibered h¹¹=24 × Z₇ Klein Symmetry)", color="#ffffff", fontsize=10.2, fontweight="bold", pad=8)
-ax1.set_xlim(-1.65, 1.65)
-ax1.set_ylim(-1.65, 1.65)
-ax1.set_zlim(-1.65, 1.65)
-ax1.view_init(elev=24, azim=38)
+ax1.set_title("1. Smooth Calabi–Yau Cross-Section (z₁⁵ + z₂⁵ = 1)\n(Seamless Patch Gluing & 4D Phase Coloring)", color="#ffffff", fontsize=10.2, fontweight="bold", pad=8)
+ax1.set_xlim(-1.25, 1.25)
+ax1.set_ylim(-1.25, 1.25)
+ax1.set_zlim(-1.25, 1.25)
+ax1.view_init(elev=26, azim=35)
 ax1.set_axis_off()
 
 ax1.text2D(
     0.03, 0.03,
-    "• 25 Quintic Branches + Z₇ Klein Twist\n• χ_cover = -168 = -|PSL(2,7)|\n• Quotient χ = -168 / 28 = -6 (3 Gen.)",
-    transform=ax1.transAxes, color="#ffd166", fontsize=7.9, fontweight="bold",
-    bbox=dict(boxstyle="round,pad=0.3", facecolor="#131824", edgecolor="#ffd166", alpha=0.90),
+    "• Seamless 25-Patch Riemann Surface (v ∈ [0, π/2])\n• Color = 4th Dim W₄ + Z₇ Klein Twist (χ_cover = -168)\n• Quotient X_6 / Γ (|Γ|=28) ⇒ χ = -6 (3 Generations)",
+    transform=ax1.transAxes, color="#ffd166", fontsize=7.7, fontweight="bold",
+    bbox=dict(boxstyle="round,pad=0.3", facecolor="#131824", edgecolor="#ffd166", alpha=0.92),
 )
 
 # ------------------------------------------------------------------------------
@@ -92,8 +104,6 @@ for spine in ax2.spines.values():
     spine.set_color("#3b4252")
 ax2.grid(True, linestyle="--", alpha=0.22, color="#81a1c1")
 
-# 24胞体 (24-cell: h^{1,1} = 24 Kähler 頂点) と 27状態 (E_6 / p=137: h^{2,1} = 27 複素構造頂点) の
-# Coxeter 平面射影ネットワークを構築
 theta_24 = np.linspace(0, 2 * np.pi, 24, endpoint=False)
 r_24_outer = 1.00
 r_24_inner = 0.62
@@ -103,12 +113,10 @@ for idx, th in enumerate(theta_24):
     pts_24.append((rad * math.cos(th), rad * math.sin(th)))
 pts_24 = np.array(pts_24)
 
-# 27状態 (3世代 × 9状態) の E_6 / Zagier 風車リング
 theta_27 = np.linspace(0, 2 * np.pi, 27, endpoint=False) + (np.pi / 27.0)
 r_27 = 1.34
 pts_27 = np.column_stack([r_27 * np.cos(theta_27), r_27 * np.sin(theta_27)])
 
-# 24胞体内部の正八面体・立方体リンク描画
 for i in range(24):
     for j in range(i + 1, 24):
         dist = np.linalg.norm(pts_24[i] - pts_24[j])
@@ -116,7 +124,6 @@ for i in range(24):
             ax2.plot([pts_24[i, 0], pts_24[j, 0]], [pts_24[i, 1], pts_24[j, 1]],
                      color="#4cc9f0", alpha=0.28, lw=0.9, zorder=2)
 
-# 24 Kähler 頂点と 27 Complex Structure 頂点の双対ミラー結合
 for i in range(24):
     for j in range(27):
         dist = np.linalg.norm(pts_24[i] - pts_27[j])
@@ -124,7 +131,6 @@ for i in range(24):
             ax2.plot([pts_24[i, 0], pts_27[j, 0]], [pts_24[i, 1], pts_27[j, 1]],
                      color="#06d6a0", alpha=0.22, lw=0.8, zorder=1)
 
-# 27頂点の外周リング結合 (3世代サイクル)
 for j in range(27):
     jn = (j + 1) % 27
     ax2.plot([pts_27[j, 0], pts_27[jn, 0]], [pts_27[j, 1], pts_27[jn, 1]],
@@ -154,7 +160,6 @@ ax3.set_xlim(-4.2, 4.2)
 ax3.set_ylim(-0.6, 6.8)
 ax3.axis("off")
 
-# ホッジダイヤモンドの各ノード座標 (x, y, 値, 色, ハイライトフラグ)
 hodge_nodes = [
     (0.0, 6.0, "1",  "#81a1c1", False),
     (-0.8, 5.0, "0", "#4c566a", False), (0.8, 5.0, "0", "#4c566a", False),
@@ -165,7 +170,6 @@ hodge_nodes = [
     (0.0, 0.0, "1",  "#81a1c1", False),
 ]
 
-# ダイヤモンドの格子線描画
 diamond_poly = np.array([[0.0, 6.0], [-2.4, 3.0], [0.0, 0.0], [2.4, 3.0], [0.0, 6.0]])
 ax3.plot(diamond_poly[:, 0], diamond_poly[:, 1], color="#3b4252", lw=1.4, linestyle="--", zorder=1)
 
@@ -176,7 +180,6 @@ for x, y, val, col, is_hi in hodge_nodes:
     else:
         ax3.text(x, y, val, color=col, fontsize=9.5, fontweight="bold", ha="center", va="center", zorder=3)
 
-# 注釈ボックス: 24 と 27 が生む 3つの数論的・物理的奇蹟
 ax3.annotate(
     "h¹¹ = 24 (Kähler)\nTodd / Leech Λ₂₄",
     xy=(0.0, 4.0), xytext=(-3.9, 4.9),
