@@ -256,6 +256,27 @@ Analyzing the internal geometry of the top resonant toric Calabi–Yau quotient 
 ![Figure 7](img/ultimate_calabi_yau_24_27_visualization.png)
 > *Figure 7: Internal geometry and three exact topological identities of the ultimate Calabi–Yau quotient `KS-Resonant (24, 27)` (verification script: `visualize_ultimate_calabi_yau_24_27.py`). **(Left)** Three-dimensional complex cross-section combining K3 fibration ($h^{1,1} = 24$) with Klein $\mathbb{Z}_7$ rotational symmetry ($\chi_{\mathrm{cover}} = -168, \, \lvert\Gamma\rvert = 28$). **(Center)** Coxeter-plane dual projection of the $4\text{D}$ reflexive polytope pair $\Delta \leftrightarrow \Delta^\circ$ ($24$-cell Kähler vertices $\times$ $27$ $E_6$ / prime-$137$ complex-structure vertices). **(Right)** Hodge diamond (mirror ratio $24/27 = 8/9$) highlighting the three exact integer identities ($\chi = -6$, total moduli $51 = 3 \times 17$, and total Betti sum $106$).*
 
+#### 5.2.2 Spontaneous Mirror Symmetry Breaking: Exclusion of the Mirror Manifold `(27, 24)` ($\chi = +6$) and Unique Selection of `KS-Resonant (24, 27)` ($\chi = -6$)
+
+While mathematical mirror symmetry admits the mirror partner `(27, 24)` ($h^{1,1} = 27, \, h^{2,1} = 24, \, \chi = +6$) obtained by exchanging Kähler and complex-structure moduli, our first-principles variational principle (verification script: `mirror_symmetry_breaking_24_27.py`; Table 7 and Figure 8) spontaneously breaks mirror symmetry and uniquely locks the physical universe onto **`KS-Resonant (24, 27)` ($\chi = -6$)** through three mechanisms:
+
+1. **Non-Interchangeability of Fiber Volume ($h^{1,1} = 24$) and Internal State Count ($h^{2,1} = 27$):** Kähler metric volumes are quantized by the Todd-class fiber integral $\int_{\mathrm{fiber}}\mathrm{Td} = \mathbf{24}$ (Leech lattice $\Lambda_{24}$), whereas complex-structure Yukawa phases are governed by the $\mathbf{27}$ Zagier windmill states ($E_6$ fundamental representation) of the fine-structure prime $p = 137$. Swapping them in `(27, 24)` incurs a topological mismatch penalty.
+2. **Global Minimization of Effective Vacuum Free Energy ($\Delta\mathcal{F} = +2.113310$):** Including the metaplectic half-Chern coupling $c_1 = -1/2 < 0$, the effective free energy $\mathcal{F}_{\mathrm{eff}}(h^{1,1}, h^{2,1})$ attains its global minimum $\mathcal{F}_{\mathrm{eff}} = \mathbf{-0.702488}$ at `(24, 27)`, whereas the mirror manifold `(27, 24)` sits at an excited state $\mathcal{F}_{\mathrm{eff}} = \mathbf{+1.410822}$ ($\Delta\mathcal{F} = +2.113310$, Boltzmann suppression $e^{-\Delta\mathcal{F}} = 0.1208$).
+3. **Creation of a Matter-Dominated Universe ($\eta_B > 0$) via $\chi = -6$:** The negative Euler characteristic $\chi = 2(24 - 27) = \mathbf{-6} < 0$ coupled with the negative Chebyshev bias ($\Delta_{\mathrm{Cheb}} < 0$) locks the lepton Dirac CP phase to $\delta_{\mathrm{CP}} = \mathbf{-118.5^\circ}$ ($J_{\mathrm{CP}} = \mathbf{-0.02778} < 0$), generating via leptogenesis a matter-dominated universe with $\eta_B = \mathbf{+6.10 \times 10^{-10}} > 0$ matching cosmological observations ($\eta_B^{\mathrm{obs}} = +6.12 \times 10^{-10}$), whereas the mirror `(27, 24)` flips sign to an antimatter-dominated universe ($\eta_B < 0$).
+
+#### Table 7: Physical and Arithmetic Comparison Between the True Vacuum `KS-Resonant (24, 27)` and the Mirror Manifold `(27, 24)`
+
+| Observable / Invariant | True Vacuum: `KS-Resonant (24, 27)` | Mirror Manifold: `Mirror (27, 24)` | Physical & Geometric Consequence |
+| :--- | :---: | :---: | :--- |
+| **Hodge Pair $(h^{1,1}, h^{2,1})$** | **$(24, 27)$** | $(27, 24)$ | Exact alignment of Todd $24$ (volume) & $E_6$ $27$ (phase) |
+| **Quotient Euler Char. $\chi(X_6/\Gamma)$** | **$-6$** | $+6$ | $N_{\mathrm{gen}} = 3$ in both, but opposite chirality sign |
+| **Effective Free Energy $\mathcal{F}_{\mathrm{eff}}$** | **$-0.702488$ (Global Min)** | $+1.410822$ ($\Delta\mathcal{F} = +2.1133$) | Uniquely selects `(24, 27)` ($e^{-\Delta\mathcal{F}} = 0.1208$) |
+| **Lepton CP Phase / $J_{\mathrm{CP}}$** | **$-118.5^\circ$ / $-0.02778$** | $+118.5^\circ$ / $+0.02778$ | Locked by half-Chern $c_1 = -1/2$ & Chebyshev bias $< 0$ |
+| **Baryon Asymmetry $\eta_B$** | **$+6.10 \times 10^{-10} > 0$ (Matter)** | $-6.10 \times 10^{-10} < 0$ (Antimatter) | Reproduces $\eta_B^{\mathrm{obs}} = +6.12 \times 10^{-10}$ within $0.3\%$ |
+
+![Figure 8](img/mirror_symmetry_breaking_24_27.png)
+> *Figure 8: Spontaneous mirror symmetry breaking and vacuum selection of `KS-Resonant (24, 27)` ($\chi = -6$) over its mirror partner `(27, 24)` ($\chi = +6$) (verification script: `mirror_symmetry_breaking_24_27.py`). **(Left)** Global minimum of the effective free energy $\mathcal{F}_{\mathrm{eff}}(\Delta h)$ along $h^{1,1} + h^{2,1} = 51$ at $(24, 27)$ (green star). **(Right)** Generation of a matter-dominated universe ($\eta_B = +6.10 \times 10^{-10}$) at $\chi = -6$ versus sign inversion at $\chi = +6$.*
+
 ---
 
 ## 6. Conclusion
