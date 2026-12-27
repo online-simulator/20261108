@@ -69,4 +69,5 @@
 [[ja]master.md](20261219/[ja]master.md)
 [[en]BSD](20261219/[en]BSD.md)
 [[ja]BSD](20261219/[ja]BSD.md)
+[[en]Fermat](20261219/[en]Fermat.md)
 [[ja]Fermat](20261219/[ja]Fermat.md)
