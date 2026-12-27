@@ -242,6 +242,20 @@ For complete intersections $X_{m_1, \dots, m_r} \subset \mathbb{P}^{n_1} \times 
 ![Figure 6](img/calabi_yau_3gen_landscape_filter.png)
 > *Figure 6: First-principles screening of Calabi–Yau quotient manifolds $X_6 / \Gamma$ corresponding to the $3$-generation Standard Model ($\chi(X_6/\Gamma) = -6$) (verification script: `filter_calabi_yau_landscape.py`). **(Left)** Hodge-number plane $(h^{1,1}, h^{2,1})$ showing the $3$-generation line $h^{2,1} = h^{1,1} + 3$ and the top resonant target `KS-Resonant (24, 27)` at the intersection of the Todd invariant $24$ and the $E_6$ dimension $27$. **(Right)** First-principles resonance score ranking under $\mathrm{LCM} = 840$ divisibility.*
 
+#### 5.2.1 Three-Dimensional Geometry and Three Exact Topological Identities of the Ultimate Calabi–Yau Quotient `KS-Resonant (24, 27)`
+
+Analyzing the internal geometry of the top resonant toric Calabi–Yau quotient manifold **`KS-Resonant (24, 27)`** ($h^{1,1} = 24, \, h^{2,1} = 27, \, \chi_{\mathrm{cover}} = -168 = -\lvert PSL(2,7)\rvert, \, \lvert\Gamma\rvert = 28 \mid 840$) across its K3-fibered $3\text{D}$ cross-section, $4\text{D}$ reflexive polytope dual projection ($\Delta \leftrightarrow \Delta^\circ$), and Hodge diamond (verification script: `visualize_ultimate_calabi_yau_24_27.py`; Figure 7) reveals **three exact topological identities** satisfied simultaneously:
+
+1. **Euler Characteristic and Three Chiral Generations ($\chi(X_6/\Gamma) = 2(24 - 27) = \mathbf{-6}$):**
+   The minimal asymmetry $24 - 27 = -3$ in the nearly self-mirror Hodge diamond ($h^{1,1}/h^{2,1} = 24/27 = 8/9$) generates precisely $\lvert\chi\rvert/2 = \mathbf{3}$ generations of chiral fermions.
+2. **Total Moduli Dimension Matching All Standard Model Degrees of Freedom ($h^{1,1} + h^{2,1} = 24 + 27 = \mathbf{51} = \mathbf{3 \times 17}$):**
+   The total moduli count $51$ equals **$3\text{ generations} \times 17\text{ Standard Model particles}$ ($3 \times 17 = 51$)**, providing the exact minimal geometric container allocating $17$ internal degrees of freedom per generation.
+3. **Total Betti-Number Sum Matching the Black Hole One-Loop Anomaly Numerator ($\sum_{k=0}^6 b_k(X_6/\Gamma) = 2(24 + 27) + 4 = \mathbf{106}$):**
+   Summing all Betti numbers of the quotient manifold $X_6 / \Gamma$, $b_0 + b_2 + b_3 + b_4 + b_6 = 1 + 24 + (1 + 27 + 27 + 1) + 24 + 1 = \mathbf{106}$, reproduces identically the numerator of the **black hole one-loop quantum correction $\frac{\mathbf{106}}{45}$ ($= \frac{120 - 14}{45}$)** derived in Part I (`gravity.md`, Appendix B.2), linking microscopic quantum-gravitational entropy corrections directly to the cohomology of the $3$-generation internal Calabi–Yau manifold.
+
+![Figure 7](img/ultimate_calabi_yau_24_27_visualization.png)
+> *Figure 7: Internal geometry and three exact topological identities of the ultimate Calabi–Yau quotient `KS-Resonant (24, 27)` (verification script: `visualize_ultimate_calabi_yau_24_27.py`). **(Left)** Three-dimensional complex cross-section combining K3 fibration ($h^{1,1} = 24$) with Klein $\mathbb{Z}_7$ rotational symmetry ($\chi_{\mathrm{cover}} = -168, \, \lvert\Gamma\rvert = 28$). **(Center)** Coxeter-plane dual projection of the $4\text{D}$ reflexive polytope pair $\Delta \leftrightarrow \Delta^\circ$ ($24$-cell Kähler vertices $\times$ $27$ $E_6$ / prime-$137$ complex-structure vertices). **(Right)** Hodge diamond (mirror ratio $24/27 = 8/9$) highlighting the three exact integer identities ($\chi = -6$, total moduli $51 = 3 \times 17$, and total Betti sum $106$).*
+
 ---
 
 ## 6. Conclusion
