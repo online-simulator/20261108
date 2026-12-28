@@ -176,6 +176,9 @@ At the Standard Model Higgs mass \(m_H \approx 125\text{ GeV}\) (derived as \(12
 
 Without introducing a single empirical fitting parameter, both the direct interference pathway (\(K_{\text{base}}, K_{\text{exact}}\)) and the neutrino seesaw/sphaleron pathway (Route 2) converge onto the observed cosmic baryon asymmetry \(\eta_B^{\text{obs}} \approx 6.12 \times 10^{-10}\), bracketing it from above and below within \(4\% \text{--} 8\%\).
 
+![Fig.5](img/baryogenesis_leptogenesis_dual_consistency.png)
+> **Figure 5: Three-scale dual consistency of the cosmic baryon asymmetry $\eta_B$ across Direct Baryogenesis (Route 1) and CY Leptogenesis (Route 2), and spontaneous mirror symmetry breaking (verification script: `mirror_symmetry_breaking_washout.py`).** *(Left)* Parameter-free convergence of the three first-principles scales—Route 1 ($K_{\text{base}} = 400$: $+7.93 \times 10^{-10}$; $K_{\text{exact}} = 546.47$: $+5.63 \times 10^{-10}$) and Route 2 CY Leptogenesis ($+6.38 \times 10^{-10}$)—tightly bracketing the CMB observation $\eta_B^{\text{obs}} = +6.12 \times 10^{-10}$ (yellow dashed line). *(Right)* Selection of the global-minimum true vacuum `KS-Resonant (24, 27)` ($\chi = -6, \, \mathcal{F}_{\text{eff}} = -0.702$), locking $J_{\text{CP}} < 0$ so that electroweak sphaleron conversion ($c_{\text{sph}} = -28/79$) generates a matter-dominated universe ($\eta_B > 0$).
+
 ---
 
 ## 6. Extension to 4D Spacetime: Schwarzschild and Kerr Black Hole QNMs
