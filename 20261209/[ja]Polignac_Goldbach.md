@@ -161,7 +161,7 @@
 
 第3.0節で導出した局所重みスイッチ \(w_{\text{switch}}(p_{\text{loc}}; d)\) と統一ポリニャック定数 \(C_d\)（透過比 \(\mathcal{R}(d) = C_d / C_2 \ge 1\)）を偶数ギャップ \(d = p - q\) の関数としてプロットすると、奇素数因子を持たない \(2^k\) 型ギャップ（\(d = 2, 4, 8, 16, \dots\)）が形成する平坦な基底真空（\(\mathcal{R}(2^k) = 1\)）の上に、奇素数約数 \(p_{\text{loc}} \mid d\) が重なるごとに結晶相への相転移による鋭い密度スパイクが階段状に励起する（図0-5）。
 
-![Hardy-Littlewood⇒Polignac](../img/fig.10.svg)
+![Hardy-Littlewood⇒Polignac](../20261108/img/fig.10.svg)
 ![Figure 0-5](img/modular_crystal_weights.svg)
 > *図0-5：モジュラー結晶空間における局所重みスイッチ `Cn_unified(d)` と透過比 `ratio_transmission(d) = C_d / C_2` のスパイク階層。\(p_{\text{loc}} \mid d\) となる奇素数因子が増えるごとに（\(d = 6, 12, 30, 60, 210\)）、結晶相への相転移によって局所密度が階段状に増幅される。*
 

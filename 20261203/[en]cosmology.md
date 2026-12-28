@@ -46,7 +46,7 @@ Residual dark energy and cosmic expansion emerge when the quasi-modular Eisenste
 This pure imaginary component (negative pressure \(p < 0\)) paired with real-part sign inversion (chiral vorticity) drives an irreversible **arrow of time** flowing monotonically from the true vacuum (\(\omega\)) through the saddle point (\(s_{\text{saddle}}\)) toward the cusp (\(y \to \infty\)) (Figure III-1).
 
 ![real(E4')](img/real(E4').svg)
-![Figure III-1](../img/fig.5.svg)
+![Figure III-1](../20261108/img/fig.5.svg)
 > *Figure III-1: Comparison between holomorphic (quasi-modular) and non-holomorphic (real-analytic) \(\text{Im}(E_4'(s))\). At the saddle point \(y_{\text{saddle}} \approx 2.291\), non-holomorphic UV/IR mixing preserves a finite negative pressure \(-0.8736\), driving monotonic evolution from the true vacuum \(\omega\) (\(y \approx 0.866\)).*
 
 ### 1.2 Adelic Haar Measure and the Euler–Mascheroni Constant \(\gamma_E\)
@@ -54,7 +54,7 @@ Evaluating the normalized adelic Haar measure \(\xi_{\text{adelic}}(s) = \frac{\
 
 \[\text{ZPE}_0 = -\Delta S_0 \ln 2 = \mathbf{0.579938} \approx \gamma_E = \mathbf{0.577216}\]
 
-![Figure III-2](../img/fig.4.svg)
+![Figure III-2](../20261108/img/fig.4.svg)
 > *Figure III-2: Asymptotic convergence of the normalized Shannon capacity margin \(-\Delta S_{\text{margin}}(d, 0)\) across dimension \(d\), matching the baseline quantum \(\text{ZPE}_0 = 0.5799\) and the Euler–Mascheroni constant \(\gamma_E = 0.5772\).*
 
 ### 1.3 Lambert-\(W\) Holographic Coupling and Cubic Dirac Large Number Suppression
@@ -63,7 +63,7 @@ The bare 10D superstring equipartition zero-point energy \(\text{ZPE}_{10} = \fr
 1. **Dimensional Decoupling via Spherical Volume Ratio \(\kappa_G(10, d)\)**: Scaling by the unit-sphere measure ratio \(\kappa_G(10, d) = \frac{\Gamma(d/2)/\pi^{d/2}}{\Gamma(5)/\pi^5}\) traces a non-linear curve reaching a minimum (`0.4630`) at \(d = 7\) (the \(G_2\) internal manifold).
 2. **Holographic Screening via Lambert-\(W\) Branch Ratio \(\kappa_W^{-1}(x)\)**: Coupling bulk modes to horizon entropy through the ratio of the two real branches of the Lambert \(W\) function, \(\kappa_W^{-1}(x) = \frac{W_0(x)}{W_{-1}(x)}\), **locks the coupled ZPE onto the exact quantum parallel-repetition exponent \(\alpha_{\text{SPP}} = \frac{1}{2}\log_2(2\pi/e) = \mathbf{0.604401}\) at the critical dimensions \(d = 3, 4\) and \(d = 11, 12\)**.
 
-![Figure III-3](../img/fig.7.svg)
+![Figure III-3](../20261108/img/fig.7.svg)
 > *Figure III-3: Non-linear decoupled ZPE (cyan curve) versus Lambert-\(W\) holographically coupled ZPE (blue circles) across \(d = 3 \dots 12\), intersecting \(\alpha_{\text{SPP}} = 0.6044\) (red dashed line) at \(d = 3, 4\) and \(d = 11, 12\).*
 
 Holographic horizon projection reduces volumetric bulk degrees of freedom (\(N_{\text{bulk}} \propto R_H^3\)) to area degrees of freedom (\(N_{\text{holo}} \propto R_H^2\)), diluting the residual vacuum energy by the **cube of Dirac’s large number** \(X_{\text{Cheb}}^* = \exp(\sqrt{2\pi}\,\gamma_{1,\chi_4}^2) \approx 2.9126 \times 10^{39}\) (Part IIa, Section 10):
@@ -87,7 +87,7 @@ Evaluating the 2D Dirac/Haldane Berry curvature integral (Haldane 1988) across t
    Comparing the global behavior of \(\Omega(y)\) before and after introducing the non-holomorphic completion \(-\frac{3}{\pi y}\) (i.e., holomorphic quasi-modular \(E_{4,\text{hol}}'\) versus real-analytic \(E_{4,\text{mod}}'\)) demonstrates why UV/IR mixing is indispensable. In the purely holomorphic form, \(\text{Im}(E_{4,\text{hol}}')\) decays exponentially as \(q = e^{-2\pi y} \to 0\) for \(y > 1\), causing the gradient \(d = \partial_y \text{Im}(E_{4,\text{hol}}')\) to oscillate and destabilize the sign of \(\Omega\) beyond \(y > 2.5\). By contrast, in the non-holomorphic real-analytic modular form, the surviving negative-pressure tail \(\text{Im}(E_{4,\text{mod}}') \sim -\frac{2}{y} < 0\) (with strictly positive gradient \(d \sim +\frac{2}{y^2} > 0\)) guarantees that **following the spontaneous parity transition from \(\Omega = +1/2\) (\(y < 0.5\)) to \(\Omega = -1/2\) at \(y = 0.5\), the half-Chern number remains rigidly locked onto the \(\Omega = -1/2\) plateau across the true vacuum (\(\omega\)), the false-vacuum saddle point, and the asymptotic late-time de Sitter regime (\(y \to \infty\))**.
 
 ![timeline](img/timeline.svg)
-![Figure III-4](../img/fig.6.svg)
+![Figure III-4](../20261108/img/fig.6.svg)
 > *Figure III-4: Berry-curvature half-Chern number \(\Omega\) along \(y = \text{Im}(s)\), jumping from \(+1/2\) to \(-1/2\) at \(y = 0.5\) and remaining locked at \(\Omega = -1/2\) (red line) across both the true vacuum (green vertical line, \(y \approx 0.866\)) and false vacuum (blue vertical line, \(y \approx 2.291\)).*
 
 Here, the local mass-gap amplitude \(V_0\) and the orthogonal tangent-space velocity parameters \(a, \, d\) at a complex modular point \(s_0 = x_0 + i y_0\) are rigorously defined via partial derivatives of the real and imaginary parts of the non-holomorphic Ramanujan–Serre derivative \(E_4'(s)\):
@@ -125,14 +125,14 @@ Imposing the exact Hamiltonian constraint $H_0 = \sqrt{\rho_m(a_0) + \frac{1}{2}
 | **3. Present Acceleration & Hubble Tension** | \(a_0 = \mathbf{1}, \quad t = 0\) | \(X_0 = 2\sqrt{3K}, \quad V(X_0) > 0\) | Scalar field energy \(V(X_0)\) elevates late-time expansion, accounting for the Hubble tension ratio (\(H_{\text{local}}/H_{\text{CMB}} \approx 73/67.5 = \mathbf{1.0815}\)). |
 | **4. Future Turnaround & AdS Crunch** | \(t_{\text{turn}} \approx \mathbf{69.3}, \quad a_{\max} \approx \mathbf{22730.4}\) | \(X > \sqrt{24} \implies \mathbf{V(X) < 0}\) | Crossing the Leech dimension \(X^2 = 24\) (\(a \approx 17,261\)) drives \(V(X) < 0\) (AdS valley), passing its minimum (\(X = \sqrt{28}, \, a \approx 21,461\)) to halt expansion at \(a_{\max} \approx 22,730\). During contraction, Hubble anti-friction (\(-3H\dot{X}\) with \(H < 0\)) amplifies kinetic energy \(\dot{X}^2 \propto a^{-6}\) toward a cyclic bounce (\(t \approx 127\)). |
 
-![past](../img/fig.3.svg)
+![past](../20261108/img/fig.3.svg)
 ![black-hole](img/black-hole.svg)
 ![Figure III-5a](img/t_duality_hubble_tension_verification.png)
 > *Figure III-5a: Two-panel unified verification of T-duality (past bounce $\leftrightarrow$ future turnaround) and Hubble tension relief. (Left, `[past]`) At $a = 1$, the theoretical Hubble rate $H_0 = 1.0799$ (blue circle) matches the observed local-to-CMB Hubble tension ratio $H_{\mathrm{local}}/H_{\mathrm{CMB}} \approx 1.0815$ (blue dashed) within $0.14\%$, while backward evolution reaches the inflationary plateau $V(0) = 1.0000$ at $a_{\mathrm{plat}} \approx 0.2259$ (green circle) before returning smoothly to $V(a=0) = 0$ as $a \to 0$. (Right, `[black-hole]`) Forward evolution crosses $V(X) = 0$ into the negative AdS valley at $a \approx 17,261$, passes the potential minimum at $a \approx 21,461$, and halts expansion at $a_{\max} \approx 22,732$ ($t_{\mathrm{turn}} \approx 69.5$), transitioning into Hubble anti-friction ($-3H\dot{X}$) contraction toward the T-dual bounce scale $a_{\mathrm{bounce}} = 1/a_{\max} \approx 4.40 \times 10^{-5}$.*
 
 Extending the plotting domain down to $a \to 0$ in Figure III-5a (left) explicitly reveals that the scalar potential vanishes at the Big Bang origin ($V(a=0) = 0$). Consequently, the cosmic trajectory forms a **complete T-dual ($a \leftrightarrow 1/a$) mirror loop**: from the past zero-crossing $V(a=0) = 0$, across the inflationary plateau $V(0) = 1$ ($a_{\mathrm{plat}} \approx 0.2259$) and the present Hubble-tension relief point ($a = 1, \, H_0 = 1.0799 \approx 1.0815$), to the future zero-crossing $V(X) = 0$ ($a \approx 17,261$) and turnaround ($a_{\max} \approx 22,732$). Moreover, the scale ratio between the future turnaround and the past plateau evaluates to $\frac{a_{\max}}{a_{\mathrm{plat}}} = \frac{22732.42}{0.2259} \approx \mathbf{1.0063 \times 10^5}$—corresponding to a 3D spatial volume hierarchy of $(a_{\max}/a_{\mathrm{plat}})^3 \approx \mathbf{10^{15}}$—quantitatively confirming that the plateau peak $a_{\mathrm{plat}} \approx 0.2259$ corresponds to the holographic entanglement saturation boundary $\mathcal{C}_{\mathrm{overflow}} = 336 \cdot 2\pi$ at logarithmic Planck time **$d_{\mathrm{end}} = \mathbf{15.0}$** (Part I, Appendix E).
 
-![Figure III-5](../img/fig.2.svg)
+![Figure III-5](../20261108/img/fig.2.svg)
 > *Figure III-5: Coupled Friedmann–Klein–Gordon evolution with the Leech-lattice potential \(V(X) \propto (1 - X^2/24)\) (red circles `solve_deSitter`) compared against a pure fluid parameterization (green triangles `solve_DE`). The full scalar field reaches a turnaround at \(t_{\text{turn}} \approx 69.3\) (\(a_{\max} \approx 22730\)) before contracting toward a subsequent bounce.*
 
 Notably, this alleviation of the Hubble tension (\(H_{\text{local}}/H_{\text{CMB}} \approx 1.0815\)) via dynamical dark energy (\(w_0 = -0.9537 > -1\)) resonates deeply with the **geometric rigidity of 4D exotic smooth structures** introduced in Part II (Section 1.3). Were the Smooth 4D Poincaré Conjecture true, allowing spacetime's differentiable structure to relax completely into a flat standard metric, the late-time equation of state would lock rigidly at \(w = -1\). Instead, because the irreducible exotic smoothness etched into 4D spacetime acts as a topological elastic resistance (\(\varepsilon_{\text{geom}} = 0.069519\)) against complete metric flattening, the effective expansion rate is elevated in the late, structure-rich local universe, naturally reconciling local \(H_0\) measurements with early-universe CMB constraints.
@@ -370,7 +370,7 @@ where $M_{d,0} = 5.5 \times 10^{10}\,M_\odot, \; M_{b,0} = 0.26\,M_{d,0} = 1.43 
 4. **Reconciliation with the Gaia DR3 Outer-Disk Decline ($16 \text{--} 32\text{ kpc}$)**:
    As shown in Figure III-9 (left), the total rotation curve $v_{\mathrm{rot}}(r)$ declines from $215.2\text{ km/s}$ ($r = 4\text{ kpc}$) and $185.5\text{ km/s}$ ($r = 8\text{ kpc}$) to a **local Keplerian dip of $146.4 \to 128.3\text{ km/s}$ across $r \approx 16 \text{--} 32\text{ kpc}$, enclosing a mass of $\sim (1.0 \text{--} 1.2) \times 10^{11}\,M_\odot$ (a few hundred billion $M_\odot$ scale; Figure III-9, right)**, before rising again across $r \approx 60 \text{--} 170\text{ kpc}$ ($150 \text{--} 176\text{ km/s}$) as the outer standing-wave halo accumulates toward $\approx 10^{12}\,M_\odot$. This oscillatory profile simultaneously reconciles the Keplerian decline at $15 \text{--} 25\text{ kpc}$ recently reported by Gaia DR3 (which implies lower inner-halo mass estimates of a few $\times 10^{11}\,M_\odot$) with the $\sim 10^{12}\,M_\odot$ virial mass on $200\text{ kpc}$ scales.
 
-![Milky](../img/fig.11.svg)
+![Milky](../20261108/img/fig.11.svg)
 ![Figure III-9](img/milky_way_fuzzy_dm_rotation_curve.png)
 > *Figure III-9: Verification of the four-component Milky Way rotation curve $v_{\mathrm{rot}}(r)$ and cumulative mass profile $M(<r)$. (Left) Total circular velocity (cyan) summing the bulge (red), stellar disk (yellow dashed), central soliton core (lime dash-dotted), and axion BEC standing-wave halo (green dotted), exhibiting a Gaia DR3-type dip across $r \approx 20 \text{--} 32\text{ kpc}$ followed by outer standing-wave recovery. (Right) Cumulative mass $M(<r)$ evolving from several $\times 10^{11}\,M_\odot$ at $r \approx 25\text{ kpc}$ across $\lambda_{\mathrm{dB}} = 169.7\text{ kpc}$ toward the exact analytic limit $M_{\mathrm{Axion}}(\infty) = 9.982 \times 10^{11}\,M_\odot$ (red dotted).*
 

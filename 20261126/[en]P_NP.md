@@ -98,7 +98,7 @@ The finite-field symmetries of Hurwitz curves directly construct optimal high-di
 
 Derived from Szpiro's conjecture (\(N_{\text{sol}} = \exp(-dS)\)) and digital quantization loss, the lattice density exponent \(\alpha(s, d, g)\) cancels the topological factor \((2g+1)\) between numerator and denominator, remaining invariant across all arithmetic curves and converging as \(d \to \infty\) to the universal constant **\(\alpha_{\text{SVP}} \approx 0.546470\)**.
 
-![alpha](../img/fig.8.svg)
+![alpha](../20261108/img/fig.8.svg)
 
 * **Adelic Space Compression Gain (\(\approx +0.0525\text{ bits/dim}\))**:
   In flat Euclidean space, the sum of the Kabatiansky‚ÄìLevenshtein kissing number upper bound (\(\kappa_{\text{KL}} \approx 0.401007\)) and the packing loss exponent equals the \(1.0000\text{ bit/dim}\) Shannon budget (at \(\text{SNR} = 3\), \(C = \frac{1}{2}\log_2(1+3) = 1\)). In our model, \(\kappa_{\text{KL}} + \alpha_{\text{SVP}} \approx 0.947477\), yielding a positive **adelic coding gain of \(+0.052523\text{ bits/dim}\)**. Via the adelic product formula (\(|x|_\infty \prod_p |x|_p = 1\)), imposing discrete congruence constraints at finite primes compresses Euclidean volume at the infinite place‚Äîmirroring how NTRU and ML-KEM embed exceptionally short secret vectors modulo \(q\).
@@ -157,7 +157,7 @@ Extending the effective information capacity \(\text{capa}_{\text{eff}}(s, d, g)
 
 Connecting the asymptotic behavior of the per-dimension entropy margin \(-dS_{\text{margin}}(d, g)\) to **Landauer's principle** in thermodynamics and **critical-dimension equipartition in superstring theory** uncovers fundamental physical bounds on high-dimensional computation.
 
-![ZPE10](../img/fig.7.svg)
+![ZPE10](../20261108/img/fig.7.svg)
 
 1. **Proximity of Zero-Point Energy (ZPE) to the Euler‚ÄìMascheroni Constant \(\gamma\)**:
    Converting the asymptotic bit-entropy difference \(-dS_0 \approx 0.8366732335\text{ bits}\) into natural logarithmic units via Landauer's erasure factor \(\ln 2 \approx 0.6931471806\) (corresponding to the minimum thermodynamic dissipation \(k_B T \ln 2\) per bit erased) defines the **Zero-Point Energy index (ZPE)**:
@@ -174,7 +174,7 @@ Connecting the asymptotic behavior of the per-dimension entropy margin \(-dS_{\t
 
 **Figure 7: Dimensional decay of the entropy margin \(-dS_{\text{margin}}(d,0)\) converging to \(-dS_0 \approx 0.8367\), compared against the Zero-Point Energy \(\text{ZPE} = -dS_0 \ln 2 \approx 0.5799\) and the Euler‚ÄìMascheroni constant \(\gamma \approx 0.5772\) under Landauer's principle.**
 
-![Fig.7](../img/fig.4.svg)
+![Fig.7](../20261108/img/fig.4.svg)
 
 ---
 
@@ -182,7 +182,7 @@ Connecting the asymptotic behavior of the per-dimension entropy margin \(-dS_{\t
 
 Our numerical and analytical findings demonstrate that the spectral structure of the Riemann zeta function‚Äîthrough its critical-line zeros and adelic Haar measure‚Äîserves as a universal metric governing **(i) entanglement capacity bounds in quantum parallel repetition**, **(ii) maximal discrete symmetries of Hurwitz curves and the 24-dimensional Leech lattice**, **(iii) Core-SVP security margins in post-quantum cryptography (ML-KEM)**, and **(iv) thermodynamic search barriers via Landauer's principle and 10-dimensional superstring equipartition (\(\text{ZPE}/10 \approx \gamma/10\))**. By bridging arithmetic geometry, quantum information, thermodynamics, and string theory, this unified framework offers a rigorous foundation for evaluating next-generation cryptographic security and physical limits of computation.
 
-![PÅÇNP](../img/fig.1.svg)
+![PÅÇNP](../20261108/img/fig.1.svg)
 
 ---
 

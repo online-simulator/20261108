@@ -196,7 +196,7 @@ undergoes a parity transition across the T-duality tipping point ($\operatorname
 
 ![Figure 6: Topological Locking of Half-Chern Number -1/2 via Integrated Berry Curvature of the Ramanujan-Serre Operator](img/fig_half_chern_lock.png)
 
-![Chern](../img/fig.6.svg)
+![Chern](../20261108/img/fig.6.svg)
 
 ### 4.2 First-Principles Height Decay for the Beal Conjecture (Theorem 3, Figure 2(b), and Table 2)
 **Theorem 3 (First-Principles Height Bound for the Beal Conjecture)**

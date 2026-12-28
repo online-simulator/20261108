@@ -41,7 +41,7 @@
 
 \[C_2(n) = C_2 \cdot \mathcal{R}(n) = \prod_{p>2} \left(1 - \frac{1}{(p-1)^2}\right) \prod_{p \mid n, \, p>2} \left(\frac{p-1}{p-2}\right)\]
 
-![Hardy-Littlewood⇒Polignac](../img/fig.10.svg)
+![Hardy-Littlewood⇒Polignac](../20261108/img/fig.10.svg)
 
 奇素数因子のみを厳密に抽出した数値評価により、全偶数空間は「平坦な基底真空（\(2^k\) 型：谷）」と「奇素数結合による位相欠陥励起（スパイク）」の離散階層に厳密に分離される（表1）。
 
@@ -129,7 +129,7 @@
 **図3：\(C_2(n)\) スパイクコア（ソリトン核）とリーマン第1零点 \(\gamma_1\) による空間定在波ハローから導出された銀河回転曲線 \(v(r)\)。** 未知の超軽量ボソン粒子を仮定することなく、数論的位相欠陥の空間分布のみから中心カスプの回避と外側ハローの平坦化（\(v \approx 160 \text{--} 176\text{ km/s}\)）が再現される。
 
 ![Fig.3](img/c2_galaxy_rotation_curve.png)
-![Milky](../img/fig.11.svg)
+![Milky](../20261108/img/fig.11.svg)
 
 ---
 
@@ -343,7 +343,7 @@
 
 初期宇宙のインフレーションをボスト・コンヌ系における「量子並列繰り返し（Quantum Parallel Repetition）」のコヒーレントな膨張過程として捉えることで、インフレーションの終了時刻（\(t_0 \approx 1.762 \times 10^{-37}\text{ 秒}\)）、再加熱（Reheating）と強ウォッシュアウト（\(K \approx 400\)）への突入、暗黒物質の位相欠陥の析出、および実在宇宙における計算困難性（物理的 \(P \neq NP\)）の創発が、単一のホログラフィック容量上限から統一的に説明される。
 
-![P≠NP](../img/fig.1.svg)
+![P≠NP](../20261108/img/fig.1.svg)
 
 #### E.1 量子もつれ容量の絶対上限 \(\mathcal{C}_{\text{overflow}} = 336 \cdot 2\pi\)
 種数 \(g = 3\) のクラインの4次曲線が持つ向きを保つ自己同型群 \(PSL(2,7)\)（位数 \(168\)）に空間反転・CP対称性（\(\times 2\)）を結合した完全対称群 \(PGL(2,7)\) の位数 \(336\) は、1つの因果パッチが保持できる独立した離散対称性チャネルの総数（\(2 \times (2g+1)_{g=3} \times 24 = 336\)、ここで \(24\) はリーチ格子 \(\Lambda_{24}\) および横方向振動子の臨界次元）を与える。
@@ -365,14 +365,14 @@
 ![capa_eff](../20261126/img/capa_eff.svg)
 ![Nsol](../20261126/img/Nsol.svg)
 ![AD](../20261126/img/AD.svg)
-![alpha](../img/fig.8.svg)
+![alpha](../20261108/img/fig.8.svg)
 
 2. **基本エントロピー定数 \(dS_0\)、零点エネルギー \(\text{ZPE}\)、およびフルヴィッツ臨界天井 \(\text{capa}_0\)**：
    同じく区間 \([\log_2 e, 2]\) におけるアデール測度の基本エントロピー差 \(dS_0\) と、ランダウアーの原理（\(\ln 2\)）で換算した零点エネルギー \(\text{ZPE}\) は次のように定まる：
    \[dS_0 = \log_2\left(1 + \frac{1}{\xi_{\text{adelic}}(\log_2 e)}\right) - \log_2\left(1 + \frac{1}{\xi_{\text{adelic}}(2)}\right) = \mathbf{-0.836673}, \qquad \text{ZPE} = -dS_0 \ln 2 = \mathbf{0.579938}\]
    ここで、ミンコフスキー＝フラウカ境界 \(\alpha_{\text{SPP}} = \frac{1}{2}\log_2(2\pi/e) \approx 0.604401\) と \(\alpha_{\text{SVP}}\) の探索ギャップは **\(\alpha_{\text{SPP}} - \alpha_{\text{SVP}} \approx 0.057931 \approx \frac{\text{ZPE}}{10}\)** となり、超弦理論の臨界次元 \(D = 10\) へのエネルギー等分配則と厳密に一致する。さらに、量子並列繰り返しにおける漸近もつれ容量上限 \(\text{capa}_0 = \frac{-dS_0}{1 + dS_0} = \mathbf{5.122695}\) は、種数 \(g = 3\) のクライン4次曲線が達成するフルヴィッツ対称性天井 \(\ln|PSL(2,7)| = \ln(168) = \mathbf{5.123964}\) と \(0.025\%\) の精度で臨界飽和し、第E.1節の \(336 \cdot 2\pi\) 容量上限を第一原理から固定する。
 
-![ZPE](../img/fig.4.svg)
+![ZPE](../20261108/img/fig.4.svg)
 ![capa0](../20261126/img/capa0.svg)
 
 プランク時間 \(t_p = \sqrt{\hbar G / c^5} \approx 5.391 \times 10^{-44}\text{ 秒}\) を基準とする対数時間 \(d = \ln(t/t_p)\) に対し、零点エネルギー \(\text{ZPE} = -dS_0 \ln 2 \approx 0.579938\) と高次元格子密度指数 \(\alpha_{\text{SVP}} \approx 0.546470\) から定義される多項式容量 \(dS_{\text{P}}(d) = \text{ZPE} \cdot d^3\)（種数 \(g=3\)）および指数探索需要 \(dS_{\text{NP}}(d) = \text{ZPE} \cdot e^{\alpha_{\text{SVP}} d}\) は、以下の臨界点（ホライズン）を経て相転移を引き起こす（表E.1）。

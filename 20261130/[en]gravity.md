@@ -41,7 +41,7 @@ For an even prime gap \(n = p - q\), the Hardy–Littlewood singular series (the
 
 \[C_2(n) = C_2 \cdot \mathcal{R}(n) = \prod_{p>2} \left(1 - \frac{1}{(p-1)^2}\right) \prod_{p \mid n, \, p>2} \left(\frac{p-1}{p-2}\right)\]
 
-![Hardy-Littlewood⇒Polignac](../img/fig.10.svg)
+![Hardy-Littlewood⇒Polignac](../20261108/img/fig.10.svg)
 
 Evaluating strictly the odd-prime divisors separates the entire space of even gaps into a discrete hierarchy consisting of a flat baseline vacuum (\(2^k\)-type troughs) and topological defect excitations (odd-prime spikes), as summarized in Table 1.
 
@@ -129,7 +129,7 @@ Integrating the total enclosed mass \(M(<r)\) alongside standard baryonic compon
 **Figure 3: Galactic rotation curve \(v(r)\) derived from the \(C_2(n)\) spike core (soliton) and the \(\gamma_1\)-driven spatial standing-wave halo.** The arithmetic distribution of topological phase defects reproduces both central cusp avoidance and outer-halo flatness (\(v \approx 160 \text{--} 176\text{ km/s}\)) without requiring new elementary particles.
 
 ![Figure 3](img/c2_galaxy_rotation_curve.png)
-![Milky](../img/fig.11.svg)
+![Milky](../20261108/img/fig.11.svg)
 
 ---
 
@@ -343,7 +343,7 @@ Thus, the very same Dirichlet zero \(\gamma_{1, \chi_4}\) that generates microsc
 
 Formulating early-universe cosmic inflation as a coherent expansion process of Quantum Parallel Repetition within the Bost–Connes system unifies the graceful exit of inflation (\(t_0 \approx 1.762 \times 10^{-37}\text{ s}\)), the onset of reheating and strong washout (\(K \approx 400\)), the precipitation of topological dark matter defects, and the emergence of computational hardness (Physical \(P \neq NP\)) from a single holographic capacity bound.
 
-![P≠NP](../img/fig.1.svg)
+![P≠NP](../20261108/img/fig.1.svg)
 
 ### E.1 Absolute Entanglement Capacity Ceiling \(\mathcal{C}_{\text{overflow}} = 336 \cdot 2\pi\)
 Combining the orientation-preserving automorphism group \(PSL(2,7)\) (order \(168\)) of the genus-\(3\) Klein quartic with spatial/CP inversion (\(\times 2\)) yields the full projective general linear group \(PGL(2,7)\) of order \(336\). This integer specifies the total number of independent discrete symmetry channels sustained within a single causal patch (\(2 \times (2g+1)_{g=3} \times 24 = 336\), where \(24\) denotes the critical transverse dimension of the Leech lattice \(\Lambda_{24}\) and bosonic string oscillations).
@@ -365,14 +365,14 @@ The entanglement ceiling \(\mathcal{C}_{\text{overflow}} = 336 \cdot 2\pi\), the
 ![capa_eff](../20261126/img/capa_eff.svg)
 ![Nsol](../20261126/img/Nsol.svg)
 ![AD](../20261126/img/AD.svg)
-![alpha](../img/fig.8.svg)
+![alpha](../20261108/img/fig.8.svg)
 
 2. **Fundamental Entropy Constant \(dS_0\), Zero-Point Energy \(\text{ZPE}\), and Hurwitz Ceiling \(\text{capa}_0\)**:
    Across the same interval \([\log_2 e, 2]\), the fundamental bit-entropy constant \(dS_0\) and its Landauer-converted zero-point energy \(\text{ZPE}\) are fixed at:
    \[dS_0 = \log_2\left(1 + \frac{1}{\xi_{\text{adelic}}(\log_2 e)}\right) - \log_2\left(1 + \frac{1}{\xi_{\text{adelic}}(2)}\right) = \mathbf{-0.836673}, \qquad \text{ZPE} = -dS_0 \ln 2 = \mathbf{0.579938}\]
    Remarkably, the gap between the Minkowski–Hlawka bound \(\alpha_{\text{SPP}} = \frac{1}{2}\log_2(2\pi/e) \approx 0.604401\) and \(\alpha_{\text{SVP}}\) satisfies **\(\alpha_{\text{SPP}} - \alpha_{\text{SVP}} \approx 0.057931 \approx \frac{\text{ZPE}}{10}\)**, matching dimensional equipartition across the \(D = 10\) critical spacetime dimensions of superstring theory. Furthermore, the asymptotic entanglement capacity ceiling in quantum parallel repetition, \(\text{capa}_0 = \frac{-dS_0}{1 + dS_0} = \mathbf{5.122695}\), saturates within \(0.025\%\) of the Hurwitz symmetry ceiling \(\ln|PSL(2,7)| = \ln(168) = \mathbf{5.123964}\) of the genus-\(3\) Klein quartic, anchoring the \(\mathcal{C}_{\text{overflow}} = 336 \cdot 2\pi\) bound in Section E.1.
 
-![ZPE](../img/fig.4.svg)
+![ZPE](../20261108/img/fig.4.svg)
 ![capa0](../20261126/img/capa0.svg)
 
 Parameterizing cosmic evolution by logarithmic time \(d = \ln(t/t_p)\) relative to the Planck time \(t_p = \sqrt{\hbar G / c^5} \approx 5.391 \times 10^{-44}\text{ s}\), the polynomial capacity supply \(dS_{\text{P}}(d) = \text{ZPE} \cdot d^3\) (for \(g=3\), with zero-point energy \(\text{ZPE} = -dS_0 \ln 2 \approx 0.579938\)) and the exponential search demand \(dS_{\text{NP}}(d) = \text{ZPE} \cdot e^{\alpha_{\text{SVP}} d}\) (with high-dimensional lattice exponent \(\alpha_{\text{SVP}} \approx 0.546470\)) undergo a sequence of horizon crossings culminating in capacity overflow (Table E.1).

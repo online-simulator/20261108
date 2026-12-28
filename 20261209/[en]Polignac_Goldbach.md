@@ -160,7 +160,7 @@ For the minimal odd prime pair \((p_{\min}, q_{\min})\) realizing each even diff
 
 Plotting the local weight switch \(w_{\text{switch}}(p_{\text{loc}}; d)\) and unified Polignac constant \(C_d\) (transmission ratio \(\mathcal{R}(d) = C_d / C_2 \ge 1\)) derived in Section 3.0 as a function of the even gap \(d = p - q\) reveals a discrete excitation hierarchy: above the flat baseline vacuum formed by \(2^k\)-type gaps devoid of odd prime factors (\(\mathcal{R}(2^k) = 1\)), each additional odd prime divisor \(p_{\text{loc}} \mid d\) triggers a crystalline phase-lock transition that steps up the local density into sharp spikes (Figure 0-5).
 
-![Hardy-Littlewood⇒Polignac](../img/fig.10.svg)
+![Hardy-Littlewood⇒Polignac](../20261108/img/fig.10.svg)
 ![Figure 0-5](img/modular_crystal_weights.svg)
 > *Figure 0-5: Spike hierarchy of the local weight switch `Cn_unified(d)` and transmission ratio `ratio_transmission(d) = C_d / C_2` in modular crystal space. Each additional odd prime factor \(p_{\text{loc}} \mid d\) (\(d = 6, 12, 30, 60, 210\)) induces a crystalline phase transition that steps up the local density.*
 

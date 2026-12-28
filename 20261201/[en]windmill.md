@@ -34,7 +34,7 @@ As cosmic expansion stretches the blade aspect ratio \(\text{ratio}(p) = \frac{z
 
 \[\frac{(p-1)/4}{\sqrt{p}} = e \implies p_{\text{crit}} = 1 + 8e^2 + 4e\sqrt{1 + 4e^2} = \mathbf{120.216579}\]
 
-![breaking](../img/fig.9.svg)
+![breaking](../20261108/img/fig.9.svg)
 
 The **smallest Pythagorean prime** exceeding this phase-transition bound \(120.22\) (the geometric lower bound of the 120-order cosmological constant problem) is strictly **\(p = 137\)**, matching the invariant combination of the Klein quartic (\(|PSL(2,7)| = 168\)), Leech lattice (\(\dim \Lambda_{24} = 24\)), and genus channels (\(2g+1 = 7\)) established in Part I (Appendix E):
 
@@ -118,7 +118,7 @@ By Fermat’s theorem on sums of two squares, every windmill-forming Pythagorean
 
 In direct harmony with the \(11 \leftrightarrow 7\) dimensional reduction in Section 9.4, **the squared-dimension norm of 4D observable spacetime (\(a = 4\)) and 11D M-theory (\(b = 11\)) directly fixes \(\alpha^{-1}(0) \approx 137\)** (whereas the 10D superstring pair \((4, 10)\) yields a composite norm \(4^2 + 10^2 = 116\), selecting 11D M-theory as the unique prime realization).
 
-![vacuum](../img/fig.5a.svg)
+![vacuum](../20261108/img/fig.5a.svg)
 
 Moreover, evaluating the weight-\(4\) modular effective potential \(V_4(s) = |E_4(s)|^2 / \text{Im}(s)^4\) constructed from the Lambert-series Eisenstein series \(E_4(s)\) along the line \(\text{Re}(s) = \frac{7+3}{4} = \frac{5}{2} \equiv \frac{1}{2} \pmod 1\) reveals the explicit potential landscape separating true and false vacua:
 
