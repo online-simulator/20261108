@@ -52,19 +52,37 @@ $$L_\infty \;\equiv\; \sqrt{2\pi \int_{\gamma_1}^{\infty} \frac{\ln(t / 2\pi)}{(
 
 区間 $(2\pi, \gamma_1)$ には非自明零点が一切存在しないため、架空の連続密度を排除して基底固有値 $\gamma_1 = \inf\{\gamma > 0 : \zeta(1/2 + i\gamma) = 0\}$ を積分下限とすることがスペクトル理論上の厳密な定義であり、この定数から下部臨界局在次元 $d_{\mathrm{crit}} = L_\infty^{-1/2} \approx \mathbf{2.04481}$ が一意に確定する。
 
-### 1.2 統一マスター方程式（M-1〜M-5）の体系
-上記の第一原理定義から、ミクロの素粒子質量からマクロのディオファントス幾何学、さらには保型 $L$ 関数スペクトルまでを貫く5つの**統一マスター方程式**が演繹される：
+
+### 1.2 統一マスター方程式（M-1〜M-5）と構成変数の完全定義体系
+上記の第一原理定義から、ミクロの素粒子質量からマクロのディオファントス幾何学、さらには保型 $L$ 関数スペクトルまでを貫く5つの**統一マスター方程式**が演繹される（各項の構成変数は `Beal_Pillai.md` 第2〜3章・付録Bおよび `particle.md` 第5章に準拠）：
 
 * **【M-1：アデール基本セル状態密度（母関数）】**
   $$N_{\mathrm{sol}}(s, d, g) \;=\; \exp\bigl(-\Delta S(s, d, g)\bigr)$$
 * **【M-2：統一質量スペクトル方程式（内部スペクトルセクター）】**
   $$m_i \;=\; m_0 \cdot \mathcal{G}_i(C_2) \cdot \bigl(N_{\mathrm{sol}, i}\bigr)^{\alpha_{\mathrm{proj}, i}} \quad \left(m_0 = \frac{v_{\mathrm{EW}}}{\sqrt{2}} \approx 174.1038\text{ GeV}\right)$$
+  * $N_{\mathrm{sol}, i} = \exp(-\Delta S_i)$：リーマン零点 $\gamma_k$・ディリクレ零点 $\gamma_{k,\chi_4}$ によるモジュラースペクトル作用 $\Delta S_i$ の状態生存因子。
+  * $\mathcal{G}_i(C_2)$：双子素数定数 $C_2 \approx 0.660162$ から定まる幾何・色荷結合因子（無質量モード $w=0$ では $\mathcal{G}_i = 0$）。
+  * $\alpha_{\mathrm{proj}, i}$：巻き付き数 $w$ に応じた4次元トンネル射影指数（荷電粒子 $w=1$ で $\Lambda_{\mathrm{tun}}^{-1} = [2\pi(1-C_2)]^{-1} \approx 0.4683$、シーソーニュートリノ $w=1/2$ で $1$）。
 * **【M-3：ディオファントス例外個数上界方程式（外部導手セクター）】**
   $$\mathcal{N}_{\mathrm{exc}}(X, \varepsilon; d, g) \;\le\; \left\lfloor V_{\mathrm{base}}(X; d, g) \cdot \Bigl[N_{\mathrm{sol}}(\log_2 e, d, g)\Bigr]^{\alpha_{\mathrm{dioph}}(X, \varepsilon)} \right\rfloor$$
+  * **基準探索体積 $V_{\mathrm{base}}(X; d, g)$**：導手・高さスケール $X$（二重対数変数 $u(X) \equiv \ln\bigl(\ln X / \ln N_{\mathrm{crit}}(d,g)\bigr)$）におけるモジュライ探索体積。
+    * シュピロ／モーデル・モード：$V_{\mathrm{base}}(X; d, g) = \left(\frac{\ln X}{\ln N_{\mathrm{crit}}(d, g)}\right)^{\nu(d, g, \varepsilon)} = e^{\nu u}$、ただし自由度指数は $\nu(d, g, \varepsilon) \equiv (2g+1)d\left(1 - \frac{\varepsilon}{\varepsilon_{\mathrm{global}}(d, g)}\right)$。
+    * ABC・モード（基準種数 $g=1$）：$V_{\mathrm{base}}^{\mathrm{ABC}}(X; d) = X^{1/3}\left(\frac{\ln X}{\ln N_{\mathrm{crit}}(d, 1)}\right)^{\nu_{\mathrm{ABC}}}$（対数表示 $\ln V_{\mathrm{base}}^{\mathrm{ABC}} = \frac{\ln N_{\mathrm{crit}}(d,1)}{3} e^u + \nu_{\mathrm{ABC}} u$）。
+  * **ディオファントス射影指数 $\alpha_{\mathrm{dioph}}(X, \varepsilon)$**：
+    $$\alpha_{\mathrm{dioph}}(X, \varepsilon) \;=\; \bigl(2 - s(X; d, g)\bigr) \cdot \Phi(\varepsilon) \cdot C_K \log_{10} e$$
 * **【M-4：高さ・個数 消滅双対恒等式（Height–Count Extinction Identity）】**
-  $$\ln \left(\frac{\mathcal{N}_{\mathrm{exc}}^{\mathrm{raw}}(X, \varepsilon; d, g)}{V_{\mathrm{base}}(X)}\right) \;=\; -\frac{8\pi \ln 10}{\Delta \widehat{h}(d, g)} \cdot (2 - s(X)) \cdot \Phi(\varepsilon), \qquad \Delta \widehat{h}(d, g) = \ln h(d, g) - \ln(168 + 2\pi) = \frac{8\pi}{K(d, g)}$$
+  $$\ln \left(\frac{\mathcal{N}_{\mathrm{exc}}^{\mathrm{raw}}(X, \varepsilon; d, g)}{V_{\mathrm{base}}(X)}\right) \;=\; -\frac{8\pi \ln 10}{\Delta \widehat{h}(d, g)} \cdot \bigl(2 - s(X)\bigr) \cdot \Phi(\varepsilon), \qquad \Delta \widehat{h}(d, g) = \ln h(d, g) - \ln(168 + 2\pi) = \frac{8\pi}{K(d, g)}$$
+  * **対数スケール残差写像 $2 - s(X; d, g)$**：アナログ極限 $s = 2$ とデジタル境界 $s = \log_2 e$ を補間するスケール関数 $s(X; d, g) = 2 - \frac{2 - \log_2 e}{1 + \ln(\ln X / \ln N_{\mathrm{crit}})}$ より、
+    $$2 - s(X; d, g) \;=\; \frac{2 - \log_2 e}{1 + u(X)} \qquad \left(u(X) \equiv \ln\frac{\ln X}{\ln N_{\mathrm{crit}}(d, g)}\right)$$
+  * **シャノン天井超過近接関数（ペナルティ係数）$\Phi(\varepsilon)$**：デジタル量子化下限 $C_{0,\mathrm{digital}} = 1/\sqrt{2}$ を含む大域品質上限 $\varepsilon_{\mathrm{global}}(d, g) \equiv \bigl(q_{\mathrm{Shannon}}(d) - 1\bigr) - \frac{C_{0,\mathrm{digital}}}{\mathrm{sharpness}(d, g)}$（ABCモードでは $\varepsilon_{\mathrm{ABC}}(d) = \frac{1}{d\log_2 3}$）に対し、超過閾値 $\varepsilon \in (0, \varepsilon_{\mathrm{global}})$ が天井に迫る特異発散因子を次で定義する：
+    $$\Phi(\varepsilon) \;\equiv\; \frac{\varepsilon}{\varepsilon_{\mathrm{global}}(d, g) - \varepsilon} \;>\; 0$$
+  * **正規化アラケロフ余剰高さ $\Delta\widehat{h}(d, g)$**：クライン四次曲線 $X(7)$ の最小セル基底体積 $\ln h_{\min} = \ln(168 + 2\pi) \approx 5.16068148$ と全双曲曲率 $8\pi$ に対する超過高さ。
 * **【M-5：臨界封印境界の解析的閉形式（種数・導手スケール）】**
   $$g_{\mathrm{crit}}(d) = \frac{1}{2}\left(\frac{8\pi}{K(d,0)\ln\bigl(573/(168+2\pi)\bigr)} - 1\right), \qquad u_{\mathrm{eff}}(\varepsilon) = \frac{-1 + \sqrt{1 + 4A/\nu}}{2} \;\text{（シュピロ）}, \qquad u_{\mathrm{eff}}^{\mathrm{ABC}}(\varepsilon) \approx W_0\!\left(\frac{3e A_{\mathrm{ABC}}}{\ln N_{\mathrm{crit}}}\right) - 1 \;\text{（ABC）}$$
+  * $h_{\min} = 168 + 2\pi$：クライン最小セル体積定数（$573$ はモジュラー境界高さ）。
+  * **有効減衰定数 $A(\varepsilon; d, g)$ および $A_{\mathrm{ABC}}(\varepsilon; d)$**：M-4 の係数からスケール因子 $(1 + u)^{-1}$ を分離した無次元抑制定数：
+    $$A(\varepsilon; d, g) \;\equiv\; \frac{8\pi \ln 10}{\Delta\widehat{h}(d, g)}(2 - \log_2 e)\Phi(\varepsilon) \;=\; K(d, g)\ln 10 \cdot (2 - \log_2 e)\Phi(\varepsilon)$$
+    （$A_{\mathrm{ABC}}(\varepsilon; d)$ は $g = 1$、$\Phi_{\mathrm{ABC}}(\varepsilon) = \frac{\varepsilon}{\varepsilon_{\mathrm{ABC}}(d) - \varepsilon}$ を代入した値、$W_0$ はランベルト $W$ 関数の主枝を表す。）
 
 ### 1.3 2階偏微分が明かす「アデール情報剛性定数 $\kappa_{\mathrm{adelic}} \approx 2.608$」と次元比 $10/4 = 2.5$ の意義
 減衰率 $K(d, g)$ の構造的性質を明らかにするため、種数 $g$ と拡大次数 $d$ に関する偏微分を評価する（図1-1）。
