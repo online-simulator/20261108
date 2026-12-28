@@ -39,8 +39,8 @@ delta_f = f_mirror - f_real
 j_cp_real = -0.02778
 j_cp_mirror = +0.02778
 eta_b_obs = 6.12e-10
-eta_b_real = +6.10e-10   # Matter-dominated universe (χ = -6)
-eta_b_mirror = -6.10e-10 # Antimatter-dominated universe (χ = +6)
+eta_b_real = +6.3849e-10   # Matter-dominated universe (χ = -6, CY Leptogenesis)
+eta_b_mirror = -6.3849e-10 # Antimatter-dominated universe (χ = +6)
 
 print("=" * 104)
 print("  【ミラー多様体対比監査：KS-Resonant (24, 27) [χ = -6] vs. Mirror (27, 24) [χ = +6]】")
