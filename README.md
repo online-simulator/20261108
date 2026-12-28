@@ -10,6 +10,14 @@
 
 <br><br>
 
+# Lean Formalization
+
+## 2026/12/29
+[[en]Lean.md]([en]Lean.md)
+[[ja]Lean.md]([ja]Lean.md)
+
+<br><br>
+
 # AI-generated summary
 
 ## 2026/11/08
