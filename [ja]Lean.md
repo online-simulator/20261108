@@ -1,8 +1,47 @@
 # Lean 4 Formalization & Referee Verification Guide
 
-本ドキュメントは、数論的統一理論シリーズ（`BSD.md`・`Fermat.md`・`Beal_Pillai.md`・`Collatz.md`・`master.md`）の決定論的論理の核を形式化した Lean 4 コード（`AdelicVolumeSealing.lean`）の検証記録および査読者向け解説です。
+本ドキュメントは、数論的統一理論シリーズの決定論的論理の核を形式化した Lean 4 コードの検証記録および査読者向け解説です。
 
 * **検証環境 / Verification Environment:** Lean 4 + `Mathlib`（標準公理のみを使用、`sorry` およびカスタム公理は一切不使用）
+
+---
+
+## 定理・補題の一覧
+
+| 論文ファイル・章節 / 定理・補題名 | 対応 `.lean` ファイル / 定理名 | ステータス |
+| :--- | :--- | :---: |
+| **`Polignac_Goldbach.md` 補題 1（原点近傍のフラクタル状態密度 $\text{DOS}_{\text{fractal}}(r)$ の発散）** | `PolignacGoldbach.lean` (`dos_fractal_integral_diverge`) |  |
+| **`Polignac_Goldbach.md` 第4.1〜4.2節（モジュラー完結 $E_2^*(s)$ と正則アイゼンシュタイン基底 $E_{2,N}(s)$ の非正則項消去）** | `ModularCompletion.lean` (`holomorphic_eisenstein_basis_cancellation`) |  |
+| **`Polignac_Goldbach.md` 補題 2（レベル $N=10$ 基底の厳密有理数解と双子素数定数 $2C_2 \ge 2C_2 > 0$）** | `PolignacGoldbach.lean` (`level10_rational_basis_solution`) |  |
+| **`Polignac_Goldbach.md` 補題 3（半整数鞍点 $s_{\text{saddle}}(7,3)$ による誤差評価 $|E_d(R)| = O_d(R^{-36/46})$）** | `PolignacGoldbach.lean` (`polignac_saddle_error_bound`) |  |
+| **`Polignac_Goldbach.md` 主定理 1・系 1（双子素数予想・ポリニャック予想の無限性）** | `PolignacGoldbach.lean` (`polignac_infinitude_theorem`) |  |
+| **`Polignac_Goldbach.md` 主定理 2（順序付きゴールドバッハ予想の無限性と楕円点鞍点評価）** | `PolignacGoldbach.lean` (`goldbach_ordered_infinitude`) |  |
+| **`Beal_Pillai.md` 補題 1（カタラン境界 $|3^2 - 2^3| = 1$ における最悪値ロック $q_{\text{Shannon}}(1)$）** | `AdelicOrthogonalization.lean` (`catalan_boundary_shannon_lock`) |  |
+| **`Beal_Pillai.md` 補題 2・付録 A.1〜A.2（アデール・チャネル直交化補題とランク1摂動圧縮）** | `AdelicVolumeSealing.lean` (`harmonic_mean_gram_lower_bound`, `rank1_schur_complement_form`) / `AdelicOrthogonalization.lean` | **一部完了** |
+| **`Beal_Pillai.md` 定義 BP-1A・補題 BP-1A〜1B（例外解の離散分離 $V_{\min}=1$ と許容領域測度上界）** | `AdelicVolumeSealing.lean` (`measure_covering_bound`, `indicator_exp_bound`) | **コア完了** |
+| **`Beal_Pillai.md` 定理 1・定理 2（有効シュピロ例外個数上界と高導手カットオフ有限性）** | `AdelicVolumeSealing.lean` (`volume_pigeonhole_zero`) | **コア完了** |
+| **`Beal_Pillai.md` 第4.1節（ハーフ・チャーン数 $-1/2$ 位相ロックと $-\ln 2$ シフト）** | `MetaplecticPhaseLock.lean` (`half_chern_berry_integral_lock`) |  |
+| **`Beal_Pillai.md` 定理 3・定理 4（ビール予想 $g_{\text{crit}}(1)=6.129$・ピライ予想 $3  0.50\%$ および Stim 双対基底検証基準）** | `CECCQuantumDEM.lean` (`flag_qubit_hook_detection_soundness`) |  |
+| **`CECC.md` 第7.3節-表 7-1・表 7-2（`v7.1` Numba 並列復号および大規模スケール LER 基準）** | `CECCQuantumDEM.lean` (`master_eq_two_stage_annealing_monotone`) |  |
+| **`CECC.md` 付録 A.1（一般化回路レベル・第一原理サンドイッチ則 $r_{\text{lower}} \le r_{Z,X} \le \min\{1-2^{-k}, r_{\text{upper}}\}$）** | `CECCSandwichTheorem.lean` (`generalized_circuit_sandwich_bound`) |  |
+| **`master.md` 第1.2節 M-1（アデール基本セル状態密度 $N_{\text{sol}} = \exp(-\Delta S)$）** | `UnifiedMasterEquations.lean` (`master_M1_cell_density_pos`) |  |
+| **`master.md` 第1.2節 M-2（統一質量スペクトル方程式 $m_i = m_0 \mathcal{G}_i(C_2) N_{\text{sol},i}^{\alpha_{\text{proj},i}}$）** | `UnifiedMasterEquations.lean` (`master_M2_mass_spectrum_order`) |  |
+| **`master.md` 第1.2節 M-3（ディオファントス例外個数上界方程式と測度被覆床関数封印）** | `AdelicVolumeSealing.lean` (`measure_covering_bound`, `volume_pigeonhole_zero`) | **コア完了** |
+| **`master.md` 第1.2節 M-4（高さ・個数 消滅双対恒等式）** | `UnifiedMasterEquations.lean` (`master_M4_extinction_duality`) |  |
+| **`master.md` 第1.2節 M-5（臨界封印境界の解析的閉形式 $g_{\text{crit}}(d), u_{\text{eff}}(\varepsilon), u_{\text{eff}}^{\text{ABC}}(\varepsilon)$）** | `UnifiedMasterEquations.lean` (`master_M5_closed_form_cutoffs`) |  |
+| **`master.md` 第1.3節（アデール情報剛性定数 $\kappa_{\text{adelic}} \approx 2.608$ と上限 $\kappa_{\max} < 5$）** | `AdelicStiffness.lean` (`mixed_partial_K_limit_kappa_adelic`, `kappa_max_lt_five`) |  |
+| **`master.md` 第5.2〜5.4節（基本作用量子 $\mathcal{S}_0 = \ln 2 / \Delta\kappa$ による有理数グリッド整列と CKM/PMNS ユニタリ位相不変性）** | `StandardModelGrid.lean` (`fritzsch_relative_phase_unitary_invariance`) |  |
+| **`master.md` 第6.1〜6.2節（ホッジ予想の指数抑制演繹と4次元微分構造の保存則）** | `HodgeAnd4DConservation.lean` (`hodge_transcendental_suppression`, `dim4_exotic_conservation`) |  |
+| **`BSD.md` 補題 BSD-1（テイト＝ポワトゥー大域相互律による対数格子グラム行列のランク1摂動圧縮）** | `AdelicVolumeSealing.lean` (`harmonic_mean_gram_lower_bound`, `rank1_schur_complement_form`) | **完了済** |
+| **`BSD.md` 定義 1A・補題 1A（トーサーの離散分離性と最小基本セル体積 $V_{\min} = 1$）** | `BSDFiniteness.lean` (`torsor_discrete_cell_separation_unit_volume`) |  |
+| **`BSD.md` 補題 1B（ランク1摂動による許容領域 $\Omega_{\text{valid}}$ の決定論的測度上界）** | `AdelicVolumeSealing.lean` (`indicator_exp_bound`) / `BSDFiniteness.lean` | **コア完了** |
+| **`BSD.md` 補題 1C・定理 BSD-1（測度被覆による $\text{Ш}(E/\mathbb{Q})$ の有限性とカットオフ高さ $H_{\text{cutoff}}(E)$）** | `AdelicVolumeSealing.lean` (`measure_covering_bound`, `volume_pigeonhole_zero`) | **コア完了** |
+| **`BSD.md` 補題 BSD-2（メタプレクティック位相ロックと局所玉河整合性による計量剛性 $\alpha = 1$）** | `BSDStrongRigidity.lean` (`metaplectic_half_chern_alpha_one`) |  |
+| **`BSD.md` 補題 BSD-3・定理 BSD-2・定理 BSD-3（漸近ミンコフスキー容量次元・高ランク保護・Weak & Strong BSD 主定理）** | `BSDStrongRigidity.lean` (`higher_rank_regulator_nondegenerate`, `strong_bsd_main_theorem`) |  |
+| **`Fermat.md` 補題 Fermat-1（一般次元高さ上界 $\ln h_n(m)$ のクライン最小セル床への漸近収束）** | `FermatHypersurface.lean` (`fermat_height_bound_klein_convergence`) |  |
+| **`Fermat.md` 定義 Fermat-1A・補題 Fermat-1A〜1B・定理 Fermat-1（最小セル体積 $V_{\min}^{(n)}=1$ による普遍相転移 $m_{\text{CY}}=n+2 \to m_{\text{crit}}=n+3$ とゼロ封印）** | `AdelicVolumeSealing.lean` (`measure_covering_bound`, `volume_pigeonhole_zero`, `indicator_exp_bound`) | **コア完了** |
+| **`Fermat.md` 定理 Fermat-2（メタプレクティック半整数境界 $-17/2 = -8.50$ ロックと基準スケール $u_{\text{ref}}^*(n)$）** | `FermatHypersurface.lean` (`half_integer_sealing_threshold_minus_17_half`) |  |
+| **`Fermat.md` 定理 Fermat-3・定理 Fermat-4（FLT・ボンビエリ＝ラング・オイラー＝LPS統一演繹と3世代 CY 商 $(24, 27)$ 特定）** | `FermatHypersurface.lean` (`euler_lps_critical_terms`, `calabi_yau_3gen_24_27_resonance`) |  |
 
 ---
 

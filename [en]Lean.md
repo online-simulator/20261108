@@ -1,8 +1,58 @@
 # Lean 4 Formalization & Referee Verification Guide
 
-This document provides the formal verification record and referee guide for the Lean 4 code (`AdelicVolumeSealing.lean`), which formalizes the deterministic core of the Number-Theoretic Unified Theory series (`BSD_en.md`, `Fermat_en.md`, `Beal_Pillai_en.md`, `Collatz_en.md`, and `master_en.md`).
+This document provides the formal verification record and referee guide for the Lean 4 code, which formalizes the deterministic core of the Number-Theoretic Unified Theory series.
 
 * **Verification Environment:** Lean 4 + `Mathlib` (using standard axioms only; zero `sorry` placeholders and zero custom axioms)
+
+---
+
+## List of Theorems and Lemmas
+
+| Paper File & Section / Theorem or Lemma | Corresponding `.lean` File / Theorem Name | Status |
+| :--- | :--- | :---: |
+| **`Polignac_Goldbach_en.md`, Lemma 1 (Divergence of Near-Origin Fractal Density of States $\text{DOS}_{\text{fractal}}(r)$)** | `PolignacGoldbach.lean` (`dos_fractal_integral_diverge`) |  |
+| **`Polignac_Goldbach_en.md`, Sections 4.1–4.2 (Modular Completion $E_2^*(s)$ and Cancellation of Non-Holomorphic Anomaly in $E_{2,N}(s)$)** | `ModularCompletion.lean` (`holomorphic_eisenstein_basis_cancellation`) |  |
+| **`Polignac_Goldbach_en.md`, Lemma 2 (Exact Rational Solution at Level $N=10$ and Twin Prime Constant $2C_2 > 0$)** | `PolignacGoldbach.lean` (`level10_rational_basis_solution`) |  |
+| **`Polignac_Goldbach_en.md`, Lemma 3 (Steepest-Descent Error Bound $|E_d(R)| = O_d(R^{-36/46})$ via Half-Integer Saddle $s_{\text{saddle}}(7,3)$)** | `PolignacGoldbach.lean` (`polignac_saddle_error_bound`) |  |
+| **`Polignac_Goldbach_en.md`, Main Theorem 1 & Corollary 1 (Infinitude of Twin and Polignac Prime Pairs)** | `PolignacGoldbach.lean` (`polignac_infinitude_theorem`) |  |
+| **`Polignac_Goldbach_en.md`, Main Theorem 2 (Infinitude of Ordered Goldbach Partitions via Elliptic Saddles $\rho_{\pm}$)** | `PolignacGoldbach.lean` (`goldbach_ordered_infinitude`) |  |
+| **`Beal_Pillai_en.md`, Lemma 1 (Worst-Case Lock $q_{\text{Shannon}}(1)$ at the Catalan Boundary $|3^2 - 2^3| = 1$)** | `AdelicOrthogonalization.lean` (`catalan_boundary_shannon_lock`) |  |
+| **`Beal_Pillai_en.md`, Lemma 2 & Appendices A.1–A.2 (Adelic Channel Orthogonalization Lemma and Rank-1 Perturbation Compression)** | `AdelicVolumeSealing.lean` (`harmonic_mean_gram_lower_bound`, `rank1_schur_complement_form`) / `AdelicOrthogonalization.lean` | **Partially Verified** |
+| **`Beal_Pillai_en.md`, Definition BP-1A & Lemmas BP-1A–1B (Discrete Separation $V_{\min}=1$ and Admissible Measure Upper Bound)** | `AdelicVolumeSealing.lean` (`measure_covering_bound`, `indicator_exp_bound`) | **Core Verified** |
+| **`Beal_Pillai_en.md`, Theorems 1 & 2 (Effective Szpiro Exception Count Upper Bound and High-Conductor Cutoff Finiteness)** | `AdelicVolumeSealing.lean` (`volume_pigeonhole_zero`) | **Core Verified** |
+| **`Beal_Pillai_en.md`, Section 4.1 (Half-Chern Number $-1/2$ Phase Locking and $-\ln 2$ Shift)** | `MetaplecticPhaseLock.lean` (`half_chern_berry_integral_lock`) |  |
+| **`Beal_Pillai_en.md`, Theorems 3 & 4 (Beal Conjecture $g_{\text{crit}}(1)=6.129$ and Pillai Conjecture $3 < g_{\text{crit}} \le 4$ Sealing)** | `BealPillaiSealing.lean` (`beal_genus_seven_sealing`, `pillai_dynamic_inversion_sealing`) |  |
+| **`Beal_Pillai_en.md`, Appendices B.4–B.6 (Height–Count Extinction Duality, Higher-Dimensional Vojta Inequality, and Inverse GRH Derivation)** | `VojtaAndInverseGRH.lean` (`vojta_main_inequality`, `grh_height_equivalence_theorem`) |  |
+| **`Collatz_en.md`, Lemmas A–E (Christoffel Word $p$-Adic Factorization, Kummer–Voronoi Irregular Prime Lock, and Mahler Expansion Bound)** | `CollatzIrregularLock.lean` (`kummer_voronoi_irregular_lock`, `mahler_padic_valuation_bound`) |  |
+| **`Collatz_en.md`, Theorem 1 (Logarithmic Channel Compression $k_{\text{eff}}(x) = \mathcal{O}(\ln x)$ in the Ordered Phase)** | `CollatzIrregularLock.lean` (`collatz_ordered_channel_compression`) |  |
+| **`Collatz_en.md`, Definition C-1, Lemma C-1, & Theorem 2 (Normalized $2$-Adic Cylinder Covering $V_{\min}=1$ and KL Dichotomy Sealing)** | `AdelicVolumeSealing.lean` (`measure_covering_bound`, `volume_pigeonhole_zero`) / `CollatzKLDichotomy.lean` | **Core Verified** |
+| **`Collatz_en.md`, Section 5.3 & Corollary 1 ($1/m_0$ Transient Spike Decay $m_{\text{crit}} = 22$ and Reduction of All $\mathbb{Z} \setminus \{0\}$)** | `CollatzKLDichotomy.lean` (`transient_spike_crit_bitlen_22`, `collatz_all_integers_reduction`) |  |
+| **`Collatz_en.md`, Lemma QPR-1 & Theorem QPR-2 (Dual Proof via Quantum Parallel Repetition Entanglement Capacity Ceiling)** | `AdelicVolumeSealing.lean` (`volume_pigeonhole_zero`) / `CollatzQPRDual.lean` | **Core Verified** |
+| **`CECC_en.md`, Section 1–Table 1 (Four First-Principles Error-Correction Mechanisms and Round-Robin Bound $5/6$)** | `CECCClassicalCore.lean` (`round_robin_passive_shield_bound`) |  |
+| **`CECC_en.md`, Section 2.1–Table 2 (Scalable $1 : 5$ Holographic Channel Allocation $N_{\text{tot}} = 24N$)** | `CECCClassicalCore.lean` (`holographic_channel_partition_exact`) |  |
+| **`CECC_en.md`, Section 2.3 (Zero-Undetected-Error Self-Audit and $\mathbb{F}_2$ Row-Operation Orthogonality Preservation)** | `CECCClassicalCore.lean` (`row_op_preserves_hz_orthogonality`, `zero_blind_weight12_audit`) |  |
+| **`CECC_en.md`, Section 5.1–Table 3 & Section 5.2 (Bitwise Meet-in-the-Middle Performance and Streaming Frame Specification)** | `CECCClassicalCore.lean` (`meet_in_the_middle_weight4_soundness`) |  |
+| **`CECC_en.md`, Section 6.1–6.5 & Table 4 (Klein Quasi-Cyclic CSS Commutativity $AB = BA$ and Flag-Qubit Hook Detection)** | `CECCQuantumDEM.lean` (`klein_qc_css_commutativity`, `flag_qubit_hook_detection_soundness`) |  |
+| **`CECC_en.md`, Section 7.3–Tables 7-1 & 7-2 (`v7.1` First-Principles Two-Stage Annealing and Large-Scale LER Benchmarks)** | `CECCQuantumDEM.lean` (`master_eq_two_stage_annealing_monotone`) |  |
+| **`CECC_en.md`, Appendix A.1 (Generalized Circuit-Level First-Principles Sandwich Law $r_{\text{lower}} \le r_{Z,X} \le \min\{1-2^{-k}, r_{\text{upper}}\}$)** | `CECCSandwichTheorem.lean` (`generalized_circuit_sandwich_bound`) |  |
+| **`master_en.md`, Section 1.2 M-1 (Adelic Basic Cell State Density $N_{\text{sol}} = \exp(-\Delta S)$)** | `UnifiedMasterEquations.lean` (`master_M1_cell_density_pos`) |  |
+| **`master_en.md`, Section 1.2 M-2 (Unified Mass Spectrum Equation $m_i = m_0 \mathcal{G}_i(C_2) N_{\text{sol},i}^{\alpha_{\text{proj},i}}$)** | `UnifiedMasterEquations.lean` (`master_M2_mass_spectrum_order`) |  |
+| **`master_en.md`, Section 1.2 M-3 (Diophantine Exception Count Bound and Measure-Covering Floor Sealing)** | `AdelicVolumeSealing.lean` (`measure_covering_bound`, `volume_pigeonhole_zero`) | **Core Verified** |
+| **`master_en.md`, Section 1.2 M-4 (Height–Count Extinction Duality Identity)** | `UnifiedMasterEquations.lean` (`master_M4_extinction_duality`) |  |
+| **`master_en.md`, Section 1.2 M-5 (Closed-Form Critical Sealing Boundaries $g_{\text{crit}}(d), u_{\text{eff}}(\varepsilon), u_{\text{eff}}^{\text{ABC}}(\varepsilon)$)** | `UnifiedMasterEquations.lean` (`master_M5_closed_form_cutoffs`) |  |
+| **`master_en.md`, Section 1.3 (Adelic Information Stiffness Constant $\kappa_{\text{adelic}} \approx 2.608$ and Upper Ceiling $\kappa_{\max} < 5$)** | `AdelicStiffness.lean` (`mixed_partial_K_limit_kappa_adelic`, `kappa_max_lt_five`) |  |
+| **`master_en.md`, Sections 5.2–5.4 (Rational Grid Alignment via $\mathcal{S}_0 = \ln 2 / \Delta\kappa$ and CKM/PMNS Unitary Phase Invariance)** | `StandardModelGrid.lean` (`fritzsch_relative_phase_unitary_invariance`) |  |
+| **`master_en.md`, Sections 6.1–6.2 (Exponential Suppression Deduction of Hodge Conjecture and $4\text{D}$ Smooth Structure Conservation)** | `HodgeAnd4DConservation.lean` (`hodge_transcendental_suppression`, `dim4_exotic_conservation`) |  |
+| **`BSD_en.md`, Lemma BSD-1 (Rank-1 Perturbation Compression of Local Néron Height Logarithmic Lattice Gram Matrix)** | `AdelicVolumeSealing.lean` (`harmonic_mean_gram_lower_bound`, `rank1_schur_complement_form`) | **Verified** |
+| **`BSD_en.md`, Definition 1A & Lemma 1A (Discrete Separation of Torsors and Minimum Basic Cell Volume $V_{\min} = 1$)** | `BSDFiniteness.lean` (`torsor_discrete_cell_separation_unit_volume`) |  |
+| **`BSD_en.md`, Lemma 1B (Deterministic Measure Upper Bound on Admissible Locus $\Omega_{\text{valid}}$ via Rank-1 Compression)** | `AdelicVolumeSealing.lean` (`indicator_exp_bound`) / `BSDFiniteness.lean` | **Core Verified** |
+| **`BSD_en.md`, Lemma 1C & Theorem BSD-1 (Measure-Covering Finiteness of $\text{Ш}(E/\mathbb{Q})$ and Explicit Cutoff Height $H_{\text{cutoff}}(E)$)** | `AdelicVolumeSealing.lean` (`measure_covering_bound`, `volume_pigeonhole_zero`) | **Core Verified** |
+| **`BSD_en.md`, Lemma BSD-2 (Metric Rigidity $\alpha = 1$ via Metaplectic Phase Locking and Local Tamagawa Compatibility)** | `BSDStrongRigidity.lean` (`metaplectic_half_chern_alpha_one`) |  |
+| **`BSD_en.md`, Lemma BSD-3, Theorem BSD-2, & Theorem BSD-3 (Asymptotic Minkowski Dimension, Higher-Rank Protection, & Weak/Strong BSD)** | `BSDStrongRigidity.lean` (`higher_rank_regulator_nondegenerate`, `strong_bsd_main_theorem`) |  |
+| **`Fermat_en.md`, Lemma Fermat-1 (Asymptotic Convergence of $n$-Fold Height Bounds $\ln h_n(m)$ to Klein Minimal Cell Floor)** | `FermatHypersurface.lean` (`fermat_height_bound_klein_convergence`) |  |
+| **`Fermat_en.md`, Definition Fermat-1A, Lemmas Fermat-1A–1B, & Theorem Fermat-1 (Phase Transition $m_{\text{CY}}=n+2 \to m_{\text{crit}}=n+3$ & Zero-Sealing)** | `AdelicVolumeSealing.lean` (`measure_covering_bound`, `volume_pigeonhole_zero`, `indicator_exp_bound`) | **Core Verified** |
+| **`Fermat_en.md`, Theorem Fermat-2 (Metaplectic Half-Integer Boundary $-17/2 = -8.50$ Lock and Baseline Scale $u_{\text{ref}}^*(n)$)** | `FermatHypersurface.lean` (`half_integer_sealing_threshold_minus_17_half`) |  |
+| **`Fermat_en.md`, Theorems Fermat-3 & Fermat-4 (Unified Deduction of FLT, Bombieri–Lang, Euler–LPS, & $3$-Gen CY Quotient $(24, 27)$)** | `FermatHypersurface.lean` (`euler_lps_critical_terms`, `calabi_yau_3gen_24_27_resonance`) |  |
 
 ---
 
