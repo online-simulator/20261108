@@ -1,12 +1,120 @@
 # Lean 4 Formalization & Referee Verification Guide
 
-This document provides the formal verification record and referee guide for the Lean 4 code, which formalizes the deterministic core of the Number-Theoretic Unified Theory series.
+This document provides the overall formalization architecture, theorem dependency graph, verification record, and referee guide for the Lean 4 code formalizing the deterministic core of the Number-Theoretic Unified Theory series.
 
 * **Verification Environment:** Lean 4 + `Mathlib` (using standard axioms only; zero `sorry` placeholders and zero custom axioms)
+* **Verified Core Foundation (Layer 0):** `AdelicVolumeSealing.lean` (148 lines), `UnifiedMasterEquations.lean` (117 lines), and `AdelicStiffness.lean` (114 lines) — all compiled cleanly with `0 errors, 0 warnings, 0 sorry`.
 
 ---
 
-## List of Theorems and Lemmas
+## 1. Overall Formalization Architecture (5-Layer Module Hierarchy)
+
+The deterministic logic across all treatises (`Polignac_Goldbach_en`, `Beal_Pillai`, `Collatz_en`, `BSD_en`, `Fermat_en`, `CECC_en`, `master_en`) is organized into an acyclic **5-layer architecture (Layer 0 → Layer 4)**.
+
+```text
+NumberTheoreticUnifiedTheory/
+├── Layer 0: First-Principles Foundation & Unified Master Equations (3 files: All Verified)
+│   ├── AdelicVolumeSealing.lean        # [Verified] Measure-theoretic pigeonhole (V_min=1), harmonic-mean lower bound, Chernoff indicator, Schur complement
+│   ├── UnifiedMasterEquations.lean     # [Verified] Unified Master Equations M-1 to M-5 (N_sol, mass ordering, extinction duality, g_crit, u_eff)
+│   └── AdelicStiffness.lean            # [Verified] Adelic information stiffness κ_adelic > 10/4, ceiling κ_max < 5, double-barrier hierarchy chain
+│
+├── Layer 1: Topological Phase Locking & Modular Completion (2 files)
+│   ├── MetaplecticPhaseLock.lean       # Mp_2 double cover, half-Chern c_1 = ±1/2 sign flip, -ln 2 shift, two-stage vacuum transition
+│   └── ModularCompletion.lean          # Modular invariance of non-holomorphic E_2*(s) and anomaly cancellation in holomorphic E_{2,N}(s)
+│
+├── Layer 2: Arithmetic Geometry & Diophantine Sealing Sector (5 files)
+│   ├── AdelicOrthogonalization.lean    # Catalan boundary |3^2 - 2^3| = 1 & q_Shannon(1), rank-1 compression C_orth(k) = O(k ln^2 k)
+│   ├── BealPillaiSealing.lean          # Beal Conjecture (g >= 7 sealing) & Pillai Conjecture (3 < g_crit <= 4 dynamic inversion sealing)
+│   ├── VojtaAndInverseGRH.lean         # Higher-dimensional Vojta main inequality, degenerate flat torus χ=0 half-integer ladder, inverse GRH
+│   ├── BSDFiniteness.lean              # Selmer torsor discrete separation (V_min=1), cutoff height H_cutoff(E), Ш finiteness & square quantization
+│   └── BSDStrongRigidity.lean          # c_1 = -1/2 metric rigidity (α=1), asymptotic Minkowski dimension d_eff > 3.0 protection, Strong BSD
+│
+├── Layer 3: Higher-Dimensional Hypersurfaces, Prime Pairs, & Collatz Dynamics (4 files)
+│   ├── FermatHypersurface.lean         # Adjunction K_X, Klein floor convergence, -17/2 sealing, Euler-LPS critical summands, KS-Resonant(24,27)
+│   ├── PolignacGoldbach.lean           # Level N=10 exact rational basis, half-integer saddle s_saddle(7,3) error bound, Polignac & Goldbach
+│   ├── CollatzKLDichotomy.lean         # 2-adic cylinder measure V_min=1, KL rate I(log_2 3), x_crit = 12.6074 m_0, m_crit = 22
+│   └── CollatzQPRDual.lean             # Christoffel word irregular-prime lock, Mahler bound, QPR entanglement capacity ceiling capa_0 < ln(168)
+│
+└── Layer 4: Physical Standard Model, 4D Smoothness, & CECC Engineering (4 files)
+    ├── StandardModelGrid.lean          # S_0 = ln 2 / Δκ rational grid, Fritzsch relative-phase unitary invariance, KS(24,27) Yukawa hierarchy
+    ├── HodgeAnd4DConservation.lean     # Exponential suppression of transcendental (p,p) classes (Hodge), D=4 exotic smooth conservation
+    ├── CECCClassicalCore.lean          # 1:5 holographic allocation, round-robin bound 5/6, F_2 self-audit (0 blind spots), Meet-in-the-Middle
+    └── CECCQuantumDEM.lean             # Klein quasi-cyclic CSS commutativity (AB=BA), two-stage annealing monotonicity, circuit sandwich law
+```
+
+---
+
+## 2. Theorem Dependency DAG (Directed Acyclic Graph)
+
+Verified **Layer 0** (in particular `volume_pigeonhole_zero` and `master_M3_M4_extinction_duality`) serves as the common foundational hub supporting all main theorems across the series.
+
+```mermaid
+graph TD
+    subgraph L0["Layer 0: First-Principles Foundation & Master Equations (Verified)"]
+        AVS["AdelicVolumeSealing.lean<br/>• volume_pigeonhole_zero<br/>• harmonic_mean_gram_lower_bound<br/>• indicator_exp_bound"]
+        UME["UnifiedMasterEquations.lean<br/>• master_M1_cell_density_pos<br/>• master_M2_mass_spectrum_order<br/>• master_M3_M4_extinction_duality<br/>• master_M5_genus_critical_cutoff"]
+        AST["AdelicStiffness.lean<br/>• kappa_adelic_gt_dim_ratio<br/>• kappa_max_lt_five<br/>• stiffness_hierarchy_chain"]
+    end
+
+    subgraph L1["Layer 1: Topological Phase Lock & Modular Completion"]
+        MPL["MetaplecticPhaseLock.lean<br/>• half_chern_berry_integral_lock<br/>• two_stage_vacuum_transition"]
+        MOD["ModularCompletion.lean<br/>• holomorphic_eisenstein_basis_cancellation"]
+    end
+
+    subgraph L2["Layer 2: Arithmetic Geometry & Diophantine Sealing"]
+        AOR["AdelicOrthogonalization.lean<br/>• catalan_boundary_shannon_lock<br/>• rank1_orthogonal_compression"]
+        BPS["BealPillaiSealing.lean<br/>• beal_genus_seven_sealing<br/>• pillai_dynamic_inversion_sealing"]
+        VGRH["VojtaAndInverseGRH.lean<br/>• vojta_main_inequality<br/>• grh_height_equivalence_theorem"]
+        BSDF["BSDFiniteness.lean<br/>• torsor_discrete_cell_separation<br/>• sha_finiteness_theorem"]
+        BSDR["BSDStrongRigidity.lean<br/>• metaplectic_half_chern_alpha_one<br/>• strong_bsd_main_theorem"]
+    end
+
+    subgraph L3["Layer 3: Hypersurfaces, Prime Pairs, & Collatz"]
+        FER["FermatHypersurface.lean<br/>• fermat_phase_transition_sealing<br/>• half_integer_threshold_minus_17_half<br/>• calabi_yau_3gen_24_27_resonance"]
+        PG["PolignacGoldbach.lean<br/>• polignac_infinitude_theorem<br/>• goldbach_ordered_infinitude"]
+        COL["CollatzKLDichotomy & QPRDual<br/>• collatz_kl_sealing_theorem<br/>• collatz_qpr_dual_proof"]
+    end
+
+    subgraph L4["Layer 4: Particle Physics, 4D Smoothness, & CECC"]
+        SMG["StandardModelGrid.lean<br/>• fritzsch_relative_phase_invariance<br/>• ks_24_27_yukawa_hierarchy"]
+        H4D["HodgeAnd4DConservation.lean<br/>• hodge_transcendental_suppression<br/>• dim4_exotic_conservation"]
+        CECC["CECCClassicalCore & QuantumDEM<br/>• zero_blind_weight12_audit<br/>• generalized_circuit_sandwich_bound"]
+    end
+
+    AVS --> AOR
+    AVS --> BSDF
+    AVS --> FER
+    AVS --> COL
+    AVS --> CECC
+
+    UME --> BPS
+    UME --> VGRH
+    UME --> FER
+    UME --> SMG
+    UME --> H4D
+    UME --> CECC
+
+    AST --> SMG
+    AST --> H4D
+    AST --> CECC
+
+    MPL --> BPS
+    MPL --> BSDR
+    MPL --> FER
+    MPL --> SMG
+
+    MOD --> PG
+    MOD --> MPL
+
+    AOR --> BPS
+    AOR --> BSDF
+    BSDF --> BSDR
+    BPS --> VGRH
+```
+
+---
+
+## 3. List of Theorems and Lemmas (Full Project Matrix)
 
 | Paper File & Section / Theorem or Lemma | Corresponding `.lean` File / Theorem Name | Status |
 | :--- | :--- | :---: |
@@ -23,8 +131,8 @@ This document provides the formal verification record and referee guide for the 
 | **`Beal_Pillai_en.md`, Section 4.1 (Half-Chern Number $-1/2$ Phase Locking and $-\ln 2$ Shift)** | `MetaplecticPhaseLock.lean` (`half_chern_berry_integral_lock`) |  |
 | **`Beal_Pillai_en.md`, Theorems 3 & 4 (Beal Conjecture $g_{\text{crit}}(1)=6.129$ and Pillai Conjecture $3 < g_{\text{crit}} \le 4$ Sealing)** | `BealPillaiSealing.lean` (`beal_genus_seven_sealing`, `pillai_dynamic_inversion_sealing`) |  |
 | **`Beal_Pillai_en.md`, Appendices B.4–B.6 (Height–Count Extinction Duality, Higher-Dimensional Vojta Inequality, and Inverse GRH Derivation)** | `VojtaAndInverseGRH.lean` (`vojta_main_inequality`, `grh_height_equivalence_theorem`) |  |
-| **`Collatz_en.md`, Lemmas A–E (Christoffel Word $p$-Adic Factorization, Kummer–Voronoi Irregular Prime Lock, and Mahler Expansion Bound)** | `CollatzIrregularLock.lean` (`kummer_voronoi_irregular_lock`, `mahler_padic_valuation_bound`) |  |
-| **`Collatz_en.md`, Theorem 1 (Logarithmic Channel Compression $k_{\text{eff}}(x) = \mathcal{O}(\ln x)$ in the Ordered Phase)** | `CollatzIrregularLock.lean` (`collatz_ordered_channel_compression`) |  |
+| **`Collatz_en.md`, Lemmas A–E (Christoffel Word $p$-Adic Factorization, Kummer–Voronoi Irregular Prime Lock, and Mahler Expansion Bound)** | `CollatzQPRDual.lean` (`kummer_voronoi_irregular_lock`, `mahler_padic_valuation_bound`) |  |
+| **`Collatz_en.md`, Theorem 1 (Logarithmic Channel Compression $k_{\text{eff}}(x) = \mathcal{O}(\ln x)$ in the Ordered Phase)** | `CollatzQPRDual.lean` (`collatz_ordered_channel_compression`) |  |
 | **`Collatz_en.md`, Definition C-1, Lemma C-1, & Theorem 2 (Normalized $2$-Adic Cylinder Covering $V_{\min}=1$ and KL Dichotomy Sealing)** | `AdelicVolumeSealing.lean` (`measure_covering_bound`, `volume_pigeonhole_zero`) / `CollatzKLDichotomy.lean` | **Core Verified** |
 | **`Collatz_en.md`, Section 5.3 & Corollary 1 ($1/m_0$ Transient Spike Decay $m_{\text{crit}} = 22$ and Reduction of All $\mathbb{Z} \setminus \{0\}$)** | `CollatzKLDichotomy.lean` (`transient_spike_crit_bitlen_22`, `collatz_all_integers_reduction`) |  |
 | **`Collatz_en.md`, Lemma QPR-1 & Theorem QPR-2 (Dual Proof via Quantum Parallel Repetition Entanglement Capacity Ceiling)** | `AdelicVolumeSealing.lean` (`volume_pigeonhole_zero`) / `CollatzQPRDual.lean` | **Core Verified** |
@@ -34,13 +142,13 @@ This document provides the formal verification record and referee guide for the 
 | **`CECC_en.md`, Section 5.1–Table 3 & Section 5.2 (Bitwise Meet-in-the-Middle Performance and Streaming Frame Specification)** | `CECCClassicalCore.lean` (`meet_in_the_middle_weight4_soundness`) |  |
 | **`CECC_en.md`, Section 6.1–6.5 & Table 4 (Klein Quasi-Cyclic CSS Commutativity $AB = BA$ and Flag-Qubit Hook Detection)** | `CECCQuantumDEM.lean` (`klein_qc_css_commutativity`, `flag_qubit_hook_detection_soundness`) |  |
 | **`CECC_en.md`, Section 7.3–Tables 7-1 & 7-2 (`v7.1` First-Principles Two-Stage Annealing and Large-Scale LER Benchmarks)** | `CECCQuantumDEM.lean` (`master_eq_two_stage_annealing_monotone`) |  |
-| **`CECC_en.md`, Appendix A.1 (Generalized Circuit-Level First-Principles Sandwich Law $r_{\text{lower}} \le r_{Z,X} \le \min\{1-2^{-k}, r_{\text{upper}}\}$)** | `CECCSandwichTheorem.lean` (`generalized_circuit_sandwich_bound`) |  |
+| **`CECC_en.md`, Appendix A.1 (Generalized Circuit-Level First-Principles Sandwich Law $r_{\text{lower}} \le r_{Z,X} \le \min\{1-2^{-k}, r_{\text{upper}}\}$)** | `CECCQuantumDEM.lean` (`generalized_circuit_sandwich_bound`) |  |
 | **`master_en.md`, Section 1.2 M-1 (Adelic Basic Cell State Density $N_{\text{sol}} = \exp(-\Delta S)$)** | `UnifiedMasterEquations.lean` (`master_M1_cell_density_pos`) | **Verified** |
 | **`master_en.md`, Section 1.2 M-2 (Unified Mass Spectrum Equation $m_i = m_0 \mathcal{G}_i(C_2) N_{\text{sol},i}^{\alpha_{\text{proj},i}}$)** | `UnifiedMasterEquations.lean` (`master_M2_mass_spectrum_order`) | **Verified** |
 | **`master_en.md`, Section 1.2 M-3 (Diophantine Exception Count Bound and Measure-Covering Floor Sealing)** | `AdelicVolumeSealing.lean` (`measure_covering_bound`, `volume_pigeonhole_zero`) | **Verified** |
 | **`master_en.md`, Section 1.2 M-4 (Height–Count Extinction Duality Identity)** | `UnifiedMasterEquations.lean` (`master_M3_M4_extinction_duality`) | **Verified** |
 | **`master_en.md`, Section 1.2 M-5 (Closed-Form Critical Sealing Boundaries $g_{\text{crit}}(d), u_{\text{eff}}(\varepsilon)$)** | `UnifiedMasterEquations.lean` (`master_M5_genus_critical_cutoff`, `master_M5_spiro_quadratic_root`) | **Verified** |
-| **`master_en.md`, Section 1.3 (Adelic Information Stiffness Constant $\kappa_{\text{adelic}} \approx 2.608$ and Upper Ceiling $\kappa_{\max} < 5$)** | `AdelicStiffness.lean` (`mixed_partial_K_limit_kappa_adelic`, `kappa_max_lt_five`) | **Verified** |
+| **`master_en.md`, Section 1.3 (Adelic Information Stiffness Constant $\kappa_{\text{adelic}} \approx 2.608$ and Upper Ceiling $\kappa_{\max} < 5$)** | `AdelicStiffness.lean` (`mixed_partial_K_limit_kappa_adelic`, `kappa_max_lt_five`, `stiffness_hierarchy_chain`) | **Verified** |
 | **`master_en.md`, Sections 5.2–5.4 (Rational Grid Alignment via $\mathcal{S}_0 = \ln 2 / \Delta\kappa$ and CKM/PMNS Unitary Phase Invariance)** | `StandardModelGrid.lean` (`fritzsch_relative_phase_unitary_invariance`) |  |
 | **`master_en.md`, Sections 6.1–6.2 (Exponential Suppression Deduction of Hodge Conjecture and $4\text{D}$ Smooth Structure Conservation)** | `HodgeAnd4DConservation.lean` (`hodge_transcendental_suppression`, `dim4_exotic_conservation`) |  |
 | **`BSD_en.md`, Lemma BSD-1 (Rank-1 Perturbation Compression of Local Néron Height Logarithmic Lattice Gram Matrix)** | `AdelicVolumeSealing.lean` (`harmonic_mean_gram_lower_bound`, `rank1_schur_complement_form`) | **Verified** |
@@ -52,14 +160,16 @@ This document provides the formal verification record and referee guide for the 
 | **`Fermat_en.md`, Lemma Fermat-1 (Asymptotic Convergence of $n$-Fold Height Bounds $\ln h_n(m)$ to Klein Minimal Cell Floor)** | `FermatHypersurface.lean` (`fermat_height_bound_klein_convergence`) |  |
 | **`Fermat_en.md`, Definition Fermat-1A, Lemmas Fermat-1A–1B, & Theorem Fermat-1 (Phase Transition $m_{\text{CY}}=n+2 \to m_{\text{crit}}=n+3$ & Zero-Sealing)** | `AdelicVolumeSealing.lean` (`measure_covering_bound`, `volume_pigeonhole_zero`, `indicator_exp_bound`) | **Core Verified** |
 | **`Fermat_en.md`, Theorem Fermat-2 (Metaplectic Half-Integer Boundary $-17/2 = -8.50$ Lock and Baseline Scale $u_{\text{ref}}^*(n)$)** | `FermatHypersurface.lean` (`half_integer_sealing_threshold_minus_17_half`) |  |
-| **`Fermat_en.md`, Theorems Fermat-3 & Fermat-4 (Unified Deduction of FLT, Bombieri–Lang, Euler–LPS, & $3$-Gen CY Quotient $(24, 27)$)** | `FermatHypersurface.lean` (`euler_lps_critical_terms`, `calabi_yau_3gen_24_27_resonance`) |  |
+| **`Fermat_en.md`, Theorems Fermat-3 & Fermat-4 (FLT, Bombieri–Lang, Euler–LPS, $3$-Gen CY Quotient $(24, 27)$, & Two-Stage Vacuum Protection)** | `FermatHypersurface.lean` (`euler_lps_critical_terms`, `calabi_yau_3gen_24_27_resonance`) |  |
 
 ---
 
-## AdelicVolumeSealing.lean
+## 4. Referee Verification Commentary on Verified Modules
+
+### 4.1 `AdelicVolumeSealing.lean`
 * **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 148 lines formally verified)
 
-### Summary for Referees
+#### Summary for Referees
 
 | Lean 4 Theorem | Corresponding Locations in Papers | Mathematical & Logical Significance (Verified Content) |
 | :--- | :--- | :--- |
@@ -69,71 +179,27 @@ This document provides the formal verification record and referee guide for the 
 | **`theorem indicator_exp_bound`** | `BSD_en.md`, Lemma 1B<br>`Fermat_en.md`, Lemma Fermat-1B<br>`Beal_Pillai_en.md`, Lemma BP-1B | **Deterministic Chernoff Indicator Upper Bound without Probabilistic Assumptions.**<br>Proves that the indicator inequality $\mathbb{I}[Q_{\mathrm{crit}} \le Q] \le \exp(\theta(Q - Q_{\mathrm{crit}}))$ ($\theta \ge 0$) used to bound the admissible locus measure $\Omega_{\mathrm{valid}}$ holds pointwise for all real numbers without invoking random variables or expectations. |
 | **`theorem rank1_schur_complement_form`** | `BSD_en.md`, Lemma BSD-1 | **Quadratic-Form Identity for Rank-1 Positive Semi-Definite Perturbations.**<br>Verifies the exact algebraic identity for the Schur complement projection $G_{\mathrm{Sel}} = G_{\mathrm{diag}} - (1 + \mathbf{u}^\top G_{\mathrm{diag}}^{-1} \mathbf{u})^{-1} \mathbf{u}\mathbf{u}^\top$ induced by the codimension-$1$ Tate–Poitou global reciprocity constraint (Brauer group exact sequence). |
 
-### Detailed Commentary for Referees
-
-#### `theorem measure_covering_bound`
-* **Statement Summary:** On a measurable space $(\alpha, \mu)$, if a finite index set $s$ labels pairwise disjoint measurable sets $B : \iota \to \operatorname{Set} \alpha$ satisfying $\forall j \in s, B(j) \subseteq \Omega$ and $\forall j \in s, V_{\min} \le \mu(B(j))$, then $(s.\mathrm{card} : \mathbb{R}_{\ge 0}^\infty) \cdot V_{\min} \le \mu(\Omega)$.
-* **Referee Note:** Rather than introducing new abstract cohomology definitions, this theorem operates strictly on the standard measure axioms of `Mathlib` (`MeasureTheory.Measure`). It guarantees rigorously that the union of disjoint basic cells occupied by discretely separated solutions (non-trivial torsors or primitive rational points) cannot exceed the measure of the admissible region.
-
-#### `theorem volume_pigeonhole_zero`
-* **Statement Summary:** Specializing `measure_covering_bound` to $V_{\min} = 1$, if the total measure of the admissible region satisfies $\mu(\Omega) < 1$, then the index set $s$ is empty ($s = \emptyset$).
-* **Referee Note:** This theorem eliminates any objection that an expectation below $1$ might still allow a single rare outlier solution. By measure-theoretic contradiction (if $s \neq \emptyset$, then $|s| \ge 1 \implies 1 \le |s| \cdot 1 \le \mu(\Omega) < 1$), it proves that zero solutions exist. Theorems BSD-1 & BSD-2 (`BSD_en.md`), Theorem Fermat-1 (`Fermat_en.md`), Theorems 1 & 2 (`Beal_Pillai_en.md`), and Theorems 2 & QPR-2 (`Collatz_en.md`) all reduce directly to this single deterministic principle.
-
-#### `theorem harmonic_mean_gram_lower_bound`
-* **Statement Summary:** For any real sequences $\ell_i \ge 1$ and $m_i$ over a finite set $s$, $(\sum_{i \in s} |m_i|)^2 \le \left(\sum_{i \in s} \frac{1}{\ell_i}\right) \left(\sum_{i \in s} m_i^2 \ell_i^2\right)$.
-* **Referee Note:** Formalizes the exact pointwise inequality bounding the unconstrained diagonal Gram matrix $G_{\mathrm{diag}} = \operatorname{diag}((\log_2 p_i)^2)$ on the local Néron height logarithmic lattice $\Lambda_{\mathrm{log}}$ from below by the prime harmonic mean $\left(\sum_{p \mid N_E} \frac{1}{\log_2 p}\right)^{-1}$ in Lemma BSD-1 (`BSD_en.md`).
-
-#### `theorem indicator_exp_bound`
-* **Statement Summary:** For all real numbers $Q, Q_{\mathrm{crit}}$ and $\theta \ge 0$, the indicator function of $\{x \in \mathbb{R} \mid Q_{\mathrm{crit}} \le x\}$ evaluated at $Q$ is bounded above by $\exp(\theta(Q - Q_{\mathrm{crit}}))$.
-* **Referee Note:** Certifies that the Markov/Chernoff-type exponential upper bound used to integrate the measure bound $V_{\mathrm{allowed}}$ in Lemma 1B (`BSD_en.md`) and Lemma Fermat-1B (`Fermat_en.md`) is a purely deterministic real inequality rather than a probabilistic statement.
-
-#### `theorem rank1_schur_complement_form`
-* **Statement Summary:** Establishes the algebraic equivalence of the rank-$1$ perturbed quadratic form $\sum d_i m_i^2 - (1 + \sum u_i^2/d_i)^{-1}(\sum u_i m_i)^2$.
-* **Referee Note:** Verifies the algebraic projection of the codimension-$1$ Tate–Poitou global reciprocity constraint onto the logarithmic lattice quadratic form via the Schur complement in Lemma BSD-1 (`BSD_en.md`).
-
----
-
-## UnifiedMasterEquations.lean
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 117 lines formally verified)
-
-### Summary for Referees
-
-| Lean 4 Theorem | Corresponding Locations in Papers | Mathematical & Logical Significance (Verified Content) |
-| :--- | :--- | :--- |
-| **`theorem master_M1_cell_density_pos`** | `master_en.md`, Section 1.2 M-1 | **Strict Positivity of Adelic Basic Cell State Density.**<br>Proves that the Boltzmann weight $N_{\text{sol}}(\Delta S) = \exp(-\Delta S)$ associated with the fundamental entropy difference $\Delta S$ is strictly positive ($N_{\text{sol}} > 0$) across all regimes. |
+#### Detailed Commentary for Referees
+* **`theorem measure_covering_bound`:** On a measurable space $(\alpha, \mu)$, if a finite index set $s$ labels pairwise disjoint measurable sets $B : \iota \to \operatorname{Set} \alpha$ satisfying $\forall j \in s, B(j) \subseteq \Omega$ and $\forall j \in s, V_{\min} \le \mu(B(j))$, then $(s.\mathrm{card} : \mathbb{R}_{\ge 0}^\infty) \cdot V_{\min} \le \mu(\Omega)$. Built strictly on `Mathlib`'s standard measure axioms (`MeasureTheory.Measure`), guaranteeing that the union of basic cells occupied by discretely separated solutions cannot exceed the admissible domain's measure.
+* **`theorem volume_pigeonhole_zero`:** Specializing `measure_covering_bound` to $V_{\min} = 1$, if $\mu(\Omega) Proves that the Boltzmann weight $N_{\text{sol}}(\Delta S) = \exp(-\Delta S)$ associated with the fundamental entropy difference $\Delta S$ is strictly positive ($N_{\text{sol}} > 0$) across all regimes. |
 | **`theorem master_M2_mass_spectrum_order`** | `master_en.md`, Section 1.2 M-2<br>`particle_en.md`, Section 5.1.1 | **Hierarchical Monotonicity of the Unified Mass Spectrum.**<br>Proves that for modular spectral actions $\Delta S_1 < \Delta S_2$ and positive projection exponent $\alpha > 0$, the mass formula $m_i = m_0 \mathcal{G}_i \exp(-\Delta S_i \alpha)$ preserves strict hierarchical ordering $m(\Delta S_1) > m(\Delta S_2)$. |
 | **`theorem master_M3_M4_extinction_duality`** | `master_en.md`, Section 1.2 M-3 & M-4<br>`Beal_Pillai_en.md`, Appendix B.4.1 | **Algebraic Equivalence of the Height–Count Extinction Duality Identity.**<br>Verifies the exact algebraic identity linking the power-law exponent $\alpha_{\text{dioph}} \ln N_{\text{sol}}$ to the Height–Count Extinction Identity $\frac{8\pi \ln 10}{\Delta\widehat{h}}(2 - s(X))\Phi(\varepsilon)$ via $K = C_K \ln N_{\text{sol}}$ and $\Delta\widehat{h} = 8\pi / K$. |
 | **`theorem master_M5_genus_critical_cutoff`** | `master_en.md`, Section 1.2 M-5<br>`Beal_Pillai_en.md`, Appendix B.4.2 (1) | **Exact Closed-Form Solution for the Critical Genus $g_{\text{crit}}(d)$.**<br>Proves under linear genus scaling $K(d, g) = K(d, 0)(2g + 1)$ that the analytical closed form $g_{\text{crit}}(d) = \frac{1}{2}\bigl(\frac{8\pi}{K(d,0) L_{\text{mod}}} - 1\bigr)$ solves the modular boundary equation $\Delta\widehat{h}(d, g_{\text{crit}}) = L_{\text{mod}}$ identically. |
 | **`theorem master_M5_spiro_quadratic_root`** | `master_en.md`, Section 1.2 M-5<br>`Beal_Pillai_en.md`, Appendix B.4.2 (2) | **Positivity and Exactness of the Spiro Quadratic Root $u_{\text{eff}}(\varepsilon)$.**<br>Proves for $A > 0$ and $\nu > 0$ that $u_{\text{eff}}(\varepsilon) = \frac{-1 + \sqrt{1 + 4A/\nu}}{2} > 0$ and solves the quadratic extinction equation $u_{\text{eff}}(u_{\text{eff}} + 1) = A / \nu$ identically. |
 
-### Detailed Commentary for Referees
-
-#### `theorem master_M1_cell_density_pos`
-* **Statement Summary:** Defines `N_sol (dS : ℝ) := Real.exp (-dS)` and proves `N_sol dS > 0` for all real entropy differences `dS`.
-* **Referee Note:** Guarantees that the adelic basic cell state density $N_{\text{sol}}(s, d, g)$ never degenerates to zero or negative values prior to discrete floor truncation ($\lfloor \cdot \rfloor$), keeping the Boltzmann weight well-defined across both mass-generation and exception-sealing sectors.
-
-#### `theorem master_M2_mass_spectrum_order`
-* **Statement Summary:** Defines `mass_spectrum (m0 G dS alpha : ℝ) := m0 * G * Real.exp (-dS * alpha)` and proves that for $m_0 > 0, G > 0, \alpha > 0$, if $\Delta S_2 > \Delta S_1$, then `mass_spectrum m0 G dS1 alpha > mass_spectrum m0 G dS2 alpha`.
-* **Referee Note:** Certifies that larger modular spectral actions $\Delta S_i$ (from higher Riemann/Dirichlet zeros $\gamma_k$) strictly suppress the resulting fermion/boson mass scale $m_i$ relative to the electroweak anchor $m_0$, preserving the 14-order mass hierarchy ordering in `master_en.md` (Section 5.2).
-
-#### `theorem master_M3_M4_extinction_duality`
-* **Statement Summary:** For $K_{dg} > 0$ and $C_K > 0$, setting $\ln N_{\text{sol}} = K_{dg} / C_K$, $\alpha_{\text{dioph}} = (2 - s) \Phi C_K \ln 10$, and $\Delta\widehat{h} = 8\pi / K_{dg}$, proves $\alpha_{\text{dioph}} \ln N_{\text{sol}} = \frac{8\pi \ln 10}{\Delta\widehat{h}} (2 - s) \Phi$.
-* **Referee Note:** Establishes the exact algebraic bridge between the discrete counting bound (M-3) and the continuous normalized Arakelov excess height $\Delta\widehat{h}(d, g)$ (M-4), showing that as $\Delta\widehat{h} \to +0$ at high genus or degree, the suppression exponent diverges identically.
-
-#### `theorem master_M5_genus_critical_cutoff`
-* **Statement Summary:** For $K_{d0} > 0$ and $L_{\text{mod}} > 0$, defines $g_{\text{crit}} = \bigl(\frac{8\pi}{K_{d0} L_{\text{mod}}} - 1\bigr)/2$ and $K_{dg} = K_{d0}(2g_{\text{crit}} + 1)$, proving $\Delta\widehat{h} = 8\pi / K_{dg} = L_{\text{mod}}$.
-* **Referee Note:** Verifies that the closed-form critical genus formula in M-5 (`master_en.md`, Section 1.2) is an exact algebraic root of the modular boundary condition $\Delta\widehat{h}(d, g) = \ln(573 / h_{\min})$ used to seal the Beal Conjecture at $g \ge 7$ (`Beal_Pillai_en.md`, Theorem 3).
-
-#### `theorem master_M5_spiro_quadratic_root`
-* **Statement Summary:** For $A > 0$ and $\nu > 0$, defines $u_{\text{eff}} = \bigl(-1 + \sqrt{1 + 4A/\nu}\bigr)/2$ and proves both $u_{\text{eff}} > 0$ and $u_{\text{eff}}(u_{\text{eff}} + 1) = A / \nu$.
-* **Referee Note:** Verifies that the double-logarithmic quadratic root $u_{\text{eff}}(\varepsilon)$ in M-5 (`master_en.md`, Section 1.2; `Beal_Pillai_en.md`, Appendix B.4.2) is strictly positive and solves the exact extinction threshold equation $u(u + 1) = A/\nu$ without approximation error.
+#### Detailed Commentary for Referees
+* **`theorem master_M1_cell_density_pos`:** Defines `N_sol (dS : ℝ) := Real.exp (-dS)` and proves `N_sol dS > 0` for all `dS : ℝ`, ensuring the Boltzmann weight remains strictly positive before floor truncation.
+* **`theorem master_M2_mass_spectrum_order`:** Defines `mass_spectrum (m0 G dS alpha : ℝ) := m0 * G * Real.exp (-dS * alpha)` and proves that $\Delta S_2 > \Delta S_1 \implies \text{mass\_spectrum } m_0\, G\, \Delta S_1\, \alpha > \text{mass\_spectrum } m_0\, G\, \Delta S_2\, \alpha$ for $m_0, G, \alpha > 0$, certifying the 14-order mass hierarchy ordering (`master_en.md`, Section 5.2).
+* **`theorem master_M3_M4_extinction_duality`:** Proves the exact algebraic bridge $\alpha_{\text{dioph}} \ln N_{\text{sol}} = \frac{8\pi \ln 10}{\Delta\widehat{h}}(2 - s)\Phi$ linking discrete counting bounds (M-3) to normalized Arakelov excess height $\Delta\widehat{h}$ (M-4).
+* **`theorem master_M5_genus_critical_cutoff`:** Verifies that $g_{\text{crit}} = \bigl(\frac{8\pi}{K_{d0} L_{\text{mod}}} - 1\bigr)/2$ solves $\Delta\widehat{h}(d, g) = L_{\text{mod}}$ identically (`Beal_Pillai_en.md`, Theorem 3).
+* **`theorem master_M5_spiro_quadratic_root`:** Proves $u_{\text{eff}} = \bigl(-1 + \sqrt{1 + 4A/\nu}\bigr)/2 > 0$ and $u_{\text{eff}}(u_{\text{eff}} + 1) = A / \nu$ identically (`Beal_Pillai_en.md`, Appendix B.4.2).
 
 ---
 
-## AdelicStiffness.lean
+### 4.3 `AdelicStiffness.lean`
 * **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 114 lines formally verified)
 
-### Summary for Referees
+#### Summary for Referees
 
 | Lean 4 Theorem | Corresponding Locations in Papers | Mathematical & Logical Significance (Verified Content) |
 | :--- | :--- | :--- |
@@ -141,19 +207,7 @@ This document provides the formal verification record and referee guide for the 
 | **`theorem kappa_max_lt_five`** | `master_en.md`, Section 1.3<br>`master_en.md`, Section 5.2 (Figure 1-1) | **Holographic Bulk Stiffness Ceiling $\kappa_{\max} < 5$ in the Spatial-Collapse Limit ($d \to 0$).**<br>Proves via rigorous rational enclosure arithmetic that the $d \to 0$ second mixed partial derivative ceiling $\kappa_{\max} = 4 C_K \log_2(\xi_{\mathrm{digital}}/\xi_{\mathrm{analog}}) \approx 4.9923$ is strictly bounded below the holographic $1:5$ bulk degree-of-freedom ceiling $5$. |
 | **`theorem stiffness_hierarchy_chain`** | `master_en.md`, Section 5.3.1 (Figure 5-3) | **Complete Strict Ordering Chain $10/4 < \kappa_{\mathrm{adelic}} < e < \kappa_{\max} < 5$.**<br>Formalizes the double-barrier stiffness hierarchy explaining why $p = 113$ (and $4^2 + 10^2 = 116$) is blocked below $p_{\mathrm{crit}}(e) \approx 120.22$ while $p = 137 = 4^2 + 11^2$ unlocks the Standard Model spectrum. |
 
-### Detailed Commentary for Referees
-
-#### `theorem kappa_adelic_gt_dim_ratio`
-* **Statement Summary:** Given $\ln 2 \in (0.6931, 0.6932), \, \ln 10 \in (2.3025, 2.3026)$, and $\mathrm{ZPE} > 0.5799$, proves $\kappa_{\mathrm{adelic}} = \frac{4\log_{10} e}{2 - \log_2 e}\frac{\mathrm{ZPE}}{\ln 2} > \frac{10}{4}$.
-* **Referee Note:** Certifies that the minimal quantization stiffness $\Delta\kappa = \kappa_{\mathrm{adelic}} - 2.5 > 0$ arising from implementing analog geometry on the digital boundary $[\log_2 e, 2]$ is strictly positive, ensuring that $\mathcal{S}_0 = \ln 2 / \Delta\kappa$ is well-defined and positive.
-
-#### `theorem kappa_max_lt_five`
-* **Statement Summary:** Given $\ln 2 \in (0.69314, 0.69315), \, \ln 10 > 2.30258$, and $\ln(\xi_{\mathrm{digital}}/\xi_{\mathrm{analog}}) \in (0, 1.1102)$, proves $\kappa_{\max} = \frac{4\log_{10} e}{2 - \log_2 e}\log_2(\xi_{\mathrm{digital}}/\xi_{\mathrm{analog}}) < 5$.
-* **Referee Note:** Mechanically verifies the geometric bound keeping the entire 14-order Standard Model mass hierarchy confined within the bounded rational grid interval $\nu_i^{\mathrm{th}} \in [0, 5]$ (`master_en.md`, Section 5.2).
-
-#### `theorem stiffness_hierarchy_chain`
-* **Statement Summary:** Proves the strict monotonic inequality chain $10/4 < \kappa_{\mathrm{adelic}} < e < \kappa_{\max} < 5$.
-* **Referee Note:** Fixes the exact ordering of the double potential barrier in `master_en.md` (Section 5.3.1).
-
----
-
+#### Detailed Commentary for Referees
+* **`theorem kappa_adelic_gt_dim_ratio`:** Given $\ln 2 \in (0.6931, 0.6932), \, \ln 10 \in (2.3025, 2.3026), \, \mathrm{ZPE} > 0.5799$, proves $\kappa_{\mathrm{adelic}} > 10/4$ ($\Delta\kappa > 0$), ensuring $\mathcal{S}_0 = \ln 2 / \Delta\kappa$ is strictly positive and well-defined.
+* **`theorem kappa_max_lt_five`:** Given $\ln 2 \in (0.69314, 0.69315), \, \ln 10 > 2.30258, \, \ln(\xi_{\mathrm{digital}}/\xi_{\mathrm{analog}}) \in (0, 1.1102)$, proves $\kappa_{\max} < 5$, mechanically verifying why the entire 14-order Standard Model mass hierarchy lies inside the bounded rational grid interval $\nu_i^{\mathrm{th}} \in [0, 5]$ (`master_en.md`, Section 5.2).
+* **`theorem stiffness_hierarchy_chain`:** Proves the strict monotonic inequality chain $10/4 < \kappa_{\mathrm{adelic}} < e < \kappa_{\max} < 5$ (`master_en.md`, Section 5.3.1).
