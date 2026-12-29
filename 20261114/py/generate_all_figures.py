@@ -1,22 +1,26 @@
 import numpy as np
+import matplotlib
+matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from scipy.integrate import quad
 from mpl_toolkits.axes_grid1.inset_locator import mark_inset
 
 # ==============================================================================
-# 0. 共通の基本定数・マスター方程式の定義
+# 0. 共通の基本定数・マスター方程式の定義 (master.md / BSD.md / windmill.md 準拠)
 # ==============================================================================
 plt.style.use('seaborn-v0_8-whitegrid')
+plt.rcParams["font.sans-serif"] = ["DejaVu Sans"]
+plt.rcParams["axes.unicode_minus"] = False
 
 gamma_1 = 14.134725141734693790
 def integrand(t):
     return np.log(t / (2 * np.pi)) / (t * np.log(t))**2
 
 integral_val, _ = quad(integrand, gamma_1, np.inf)
-L_inf = np.sqrt(2 * np.pi * integral_val)  # ~0.2391632423
-d_crit = 1.0 / np.sqrt(L_inf)              # ~2.04481
-d_inf_GL1 = np.sqrt(1.5 / L_inf)           # ~2.50437
-d_Gauss = np.sqrt(2 * np.pi)               # ~2.50663
+L_inf = np.sqrt(2 * np.pi * integral_val)  # ~ 0.2391632423
+d_crit = 1.0 / np.sqrt(L_inf)              # ~ 2.04481 (下部臨界次元)
+d_inf_GL1 = np.sqrt(1.5 / L_inf)           # ~ 2.50437 (GL_1 漸近極限)
+d_Gauss = np.sqrt(2 * np.pi)               # ~ 2.50663 (ガウス拡散極限)
 
 def calc_d_eff(C_val, I_val, n=1, r=0):
     """GL_n 拡張有効次元 d_eff の計算"""
@@ -28,44 +32,49 @@ def calc_d_eff(C_val, I_val, n=1, r=0):
 # Figure 1: 超大規模統一数論相図 (siegel_zero_phase_diagram_ultrascale.png)
 # ==============================================================================
 def generate_figure_1():
+    # 虚二次体: I(pi) = h(-D) >= 1。
+    # 9つのヘーグナー数 (h=1, |D| <= 163) は臨界境界 d_eff = d_crit (~2.045) 上にロックされ、
+    # h >= 2 のすべての虚二次体は拡散相 (d_eff > d_crit) へ押し上げられる。
     imag_quad_data = [
-        (3, 1, "D=-3", (-8, 8), None),
-        (11, 1, "D=-11", None, (-15, 10)),
-        (43, 1, "D=-43", None, (-12, 8)),
-        (163, 1, "D=-163 (Max Heegner)", None, (-45, -14)),
-        (427, 2, "D=-427 (h=2)", None, (-30, -14)),
-        (907, 3, "D=-907 (h=3)", None, (6, -6)),
-        (239, 15, "D=-239 (h=15)", None, (6, 4)),
-        (959, 36, "D=-959 (h=36)", None, (-45, 7)),
+        (3, 1, "D=-3 (h=1)", (-10, 8), None),
+        (11, 1, "D=-11 (h=1)", None, (-10, -13)),
+        (43, 1, "D=-43 (h=1)", None, (-18, -13)),
+        (163, 1, "D=-163 (Max Heegner, h=1)", None, (-45, -13)),
+        (427, 2, "D=-427 (h=2)", None, (-35, 8)),
+        (907, 3, "D=-907 (h=3)", None, (6, 6)),
+        (239, 15, "D=-239 (h=15)", None, (-35, -10)),
+        (959, 36, "D=-959 (h=36)", None, (-35, 7)),
         (18483, 8, "", None, None),
         (999983, 552, "D=-999983 (h=552)", (-55, 8), None)
     ]
     real_quad_data = [
         (5, 0.4812, "D=5", (6, -4), None),
         (8, 0.8814, "D=8", (-25, -8), (6, -8)),
-        (12, 1.3170, "D=12", None, (-26, 7)),
-        (73, 7.6667, "D=73 (R=7.67)", None, (-55, 7)),
+        (12, 1.3170, "D=12", None, (6, 7)),
+        (73, 7.6667, "D=73 (R=7.67)", None, (-60, -10)),
         (401, 25.12, "", None, None)
     ]
     cubic_data = [
         (49, 0.5255, "Cubic D=49", None, (6, -5)),
-        (81, 0.8493, "Cubic D=81", None, (-48, -12)),
-        (148, 1.6624, "", None, None),
+        (81, 0.8493, "Cubic D=81", None, (-28, -12)),
+        (148, 1.6624, "Cubic D=148", None, (6, -4)),
         (1957, 9.3125, "Cubic D=1957", (6, 4), None)
     ]
+    # GL_2 楕円曲線: W = 2*(1+r) 基準（ と完全同期）
+    # (N_E, I_cell = Reg*|Sha|, r, label, off_main, off_inset)
     elliptic_data = [
-        (11, 1.0000, 0, "11a1 (r=0)", None, (6, -10)),
-        (681, 9.0000, 0, "681b1 (Sha=9)", None, (6, -6)),
-        (37, 0.05111, 1, "37a1 (r=1)", (7, -4), None),
-        (57, 0.21463, 1, "57a1 (1st Cross)", None, (-55, 8)),
-        (91, 0.09427, 1, "91a1 (r=1)", None, (-18, -14)),
-        (197, 0.24498, 1, "197a1 (r=1)", None, (-58, 4)),
-        (389, 0.1524, 2, "389a1 (r=2)", (-55, 4), (7, 4)),
-        (5077, 0.4171, 3, "5077a1 (r=3, GGZ)", (-85, 4), None),
-        (234446, 1.5043, 4, "234446a1 (r=4)", (-85, 4), None),
+        (11, 1.0000, 0, "11a1 (r=0, d=2.89)", (8, -4), None),
+        (681, 9.0000, 0, "681b1 (Sha=9, d=3.34)", (8, 4), None),
+        (37, 0.05111, 1, "37a1 (r=1, d=1.72)", (7, -6), (6, -4)),
+        (43, 0.06282, 1, "43a1 (r=1, d=2.10)", None, (6, -4)),
+        (53, 0.08857, 1, "53a1 (r=1, d=2.59)", None, (-32, 7)),
+        (197, 0.24498, 1, "197a1 (r=1, d=3.24)", (8, -4), None),
+        (389, 0.15246, 2, "389a1 (r=2, d=4.14)", (-68, 5), None),
+        (5077, 0.41714, 3, "5077a1 (r=3, d=5.48)", (-88, 5), None),
+        (234446, 1.50430, 4, "234446a1 (r=4, d=6.57)", (-95, 5), None),
         (19047851, 30.289, 5, "19047851a1 (r=5)", (-85, 4), None),
         (5187563742, 150.42, 6, "Min r=6 Curve", (-80, 4), None),
-        (1e116, 1e5, 28, "Elkies r=28 Curve (N~10^116, d~11.2)", (-165, -14), None)
+        (1e116, 1e5, 28, "Elkies r=28 Curve (N~10^116, d~11.2)", (-115, 30), None)
     ]
     gln_data = [
         (1e30, 1.0, 10, 0, "GL_10 Cusp Form (n=10, d~6.47)", (-110, 8)),
@@ -83,7 +92,7 @@ def generate_figure_1():
 
     def plot_layers(target_ax, is_inset=False):
         target_ax.axhspan(0, d_crit, color='#ffcccc', alpha=0.35, label='Localized Phase ($d < d_{crit} \\approx 2.045$)' if not is_inset else "")
-        target_ax.axhspan(d_crit, 3.0, color='#d9f2e6', alpha=0.35, label='Diffusive Phase ($d > d_{crit}$)' if not is_inset else "")
+        target_ax.axhspan(d_crit, 3.0, color='#d9f2e6', alpha=0.35, label='Diffusive Phase ($d_{crit} < d < 3.0$)' if not is_inset else "")
         target_ax.axhspan(3.0, 23.0, color='#cce6ff', alpha=0.28, label='Topological / Higher-Rank & $GL_n$ Barrier ($d > 3.0$)' if not is_inset else "")
 
         target_ax.axhline(d_crit, color='#d62728', linestyle='--', linewidth=2.0, zorder=4)
@@ -112,8 +121,9 @@ def generate_figure_1():
                 if lbl and off:
                     target_ax.annotate(lbl, (N, y), xytext=off, textcoords='offset points', fontsize=7.5, color=txt_col, fontweight=fw)
 
+        # GL_2 楕円曲線は W = 2*(1+r) -> n_scale=2.0 で統一 ( と一致)
         x_ec = [N for N, _, _, _, _, _ in elliptic_data]
-        y_ec = [calc_d_eff(N, I_val, n=1, r=r) for N, I_val, r, _, _, _ in elliptic_data]
+        y_ec = [calc_d_eff(N, I_val, n=2, r=r) for N, I_val, r, _, _, _ in elliptic_data]
         target_ax.scatter(x_ec, y_ec, color='#0033cc', marker='D', s=sz+10, zorder=7, edgecolors='white', linewidth=0.9, label='$GL_2$ Elliptic Curves ($r=0..28$)' if not is_inset else "")
         for (N, _, r, lbl, off_m, off_i), y in zip(elliptic_data, y_ec):
             off = off_i if is_inset else off_m
@@ -139,10 +149,11 @@ def generate_figure_1():
     axins = ax.inset_axes([0.38, 0.34, 0.44, 0.40])
     plot_layers(axins, is_inset=True)
     axins.text(7.8, d_Gauss + 0.025, '$d_{\\mathrm{Gauss}} = \\sqrt{2\\pi} \\approx 2.5066$', color='#b83b92', fontweight='bold', fontsize=7.8)
+    axins.text(280, d_crit - 0.035, 'Heegner Lock ($h=1, d = d_{crit} \\approx 2.045$)', color='#b30000', fontweight='bold', fontsize=7.5)
     axins.set_xscale('log')
     axins.set_xlim(7, 1300)
-    axins.set_ylim(1.75, 2.68)
-    axins.set_title('Zoom-in: Critical Transition Zone ($7 \\leq N \\leq 1300,\\ 1.75 \\leq d \\leq 2.68$)', fontsize=8.8, fontweight='bold', pad=5,
+    axins.set_ylim(1.68, 2.68)
+    axins.set_title('Zoom-in: Critical Transition Zone ($7 \\leq N \\leq 1300,\\ 1.68 \\leq d \\leq 2.68$)', fontsize=8.8, fontweight='bold', pad=5,
                     bbox=dict(boxstyle='round,pad=0.2', facecolor='white', alpha=0.95))
     axins.tick_params(labelsize=8.0)
     axins.grid(True, which='both', linestyle=':', alpha=0.6)
@@ -152,17 +163,21 @@ def generate_figure_1():
     plt.close(fig)
     print("Saved: siegel_zero_phase_diagram_ultrascale.png")
 
+
 # ==============================================================================
 # Figure 2: GL_2 楕円曲線シフト検証 (elliptic_curves_real_data_phase_shift.png)
 # ==============================================================================
 def generate_figure_2():
+    # 実測 Cremona/LMFDB 基準曲線群と数値完全一致
     real_curves = [
-        ("37a1 (Min r=1)",      37,     1, 0.05111, "#ff0055", (-45, -36)),
+        ("11a1 (r=0, Sha=1)",   11,     0, 1.00000, "#4cc9f0", (-10, 22)),
+        ("681b1 (r=0, Sha=9)",  681,    0, 9.00000, "#2ca02c", (23, 17)),
+        ("37a1 (Min r=1)",      37,     1, 0.05111, "#ff0055", (-57, -36)),
         ("43a1 (r=1)",          43,     1, 0.06282, "#ff6600", (-22, -48)),
-        ("53a1 (r=1)",          53,     1, 0.08857, "#d98a00", (-25, 16)),
+        ("53a1 (r=1)",          53,     1, 0.08857, "#d98a00", (-35, 18)),
+        ("197a1 (r=1)",         197,    1, 0.24498, "#ffb703", (18, 12)),
         ("389a1 (Min r=2)",     389,    2, 0.15246, "#9467bd", (-18, 16)),
         ("5077a1 (Min r=3)",    5077,   3, 0.41714, "#0088cc", (-95, 14)),
-        ("681b1 (r=0, Sha=9)",  681,    0, 9.00000, "#2ca02c", (16, 12)),
     ]
 
     C_ref = 1000.0
@@ -191,9 +206,9 @@ def generate_figure_2():
     ax1.contour(N_grid, R_grid, d_eff_small, levels=[3.0], colors=['#ffffff'], linestyles=['-'], linewidths=[2.6])
 
     r_annotations = {
-        0: ("681b1 ($\\mathrm{Sha}=9$): $d_{\\mathrm{eff}}=3.35$ (>3D Barrier)", (18, 2), "#2ca02c"),
-        1: ("37a1 ($d=1.74 < d_{crit}$)\n43a1 ($d=2.16$), 53a1 ($d=2.55$)", (18, -6), "#ff3366"),
-        2: ("389a1 (Min $r=2$): $d_{\\mathrm{eff}}=4.13$ (from 5.01)", (18, -4), "#cc99ff"),
+        0: ("681b1 ($\\mathrm{Sha}=9$): $d_{\\mathrm{eff}}=3.34$ (>3D Barrier)", (18, 2), "#2ca02c"),
+        1: ("37a1 ($d=1.72 < d_{crit}$)\n43a1 ($d=2.10$), 53a1 ($d=2.59$)", (18, -6), "#ff3366"),
+        2: ("389a1 (Min $r=2$): $d_{\\mathrm{eff}}=4.14$ (from 5.01)", (18, -4), "#cc99ff"),
         3: ("5077a1 (Min $r=3$): $d_{\\mathrm{eff}}=5.48$ (from 5.78)", (18, -4), "#66ccff"),
     }
     for r_val, (txt, off, col) in r_annotations.items():
@@ -267,7 +282,7 @@ def generate_figure_2():
 # ==============================================================================
 def generate_figure_3():
     higher_dim_data = [
-        ("Cubic D=49 (Min)",      3, 49,    0, 0.5255, "^", "#e6550d", (-10, -34)),
+        ("Cubic D=49 (Min)",      3, 49,    0, 0.5255, "^", "#e6550d", (-92, -4)),
         ("Cubic D=81",            3, 81,    0, 0.8493, "^", "#fd8d3c", (-68, -22)),
         ("Cubic D=148",           3, 148,   0, 1.6624, "^", "#d9781e", (18, -6)),
         ("Cubic D=1957",          3, 1957,  0, 9.3125, "^", "#d94801", (16, -6)),
@@ -303,7 +318,7 @@ def generate_figure_3():
     ax1.contour(N_grid, R_grid, d_eff_small, levels=[3.0], colors=['#ffffff'], linestyles=['-'], linewidths=[2.6])
 
     ax1.scatter([3.0], [0.0], color='#fd8d3c', edgecolor='black', s=130, marker='^', zorder=8)
-    ax1.annotate("Cubic Fields ($n=3, r=0$):\nD=49 ($d=1.87 < d_{crit}$)\nD=81 ($d=2.00$), D=148 ($d=2.15$)",
+    ax1.annotate("Cubic Fields ($n=3, r=0$):\nD=49 ($d=1.87$ < $d_{crit}$)\nD=81 ($d=2.00$), D=148 ($d=2.15$)",
                  (3.0, 0.0), xytext=(16, 16), textcoords='offset points',
                  fontsize=8.0, fontweight='bold', color='white',
                  bbox=dict(boxstyle='round,pad=0.25', facecolor='black', alpha=0.78, edgecolor='#fd8d3c'))
@@ -315,7 +330,7 @@ def generate_figure_3():
                  arrowprops=dict(arrowstyle='->', color='#238b45', lw=1.5))
 
     ax1.scatter([2.0], [1.0], color='#ff0055', edgecolor='black', s=110, marker='*', zorder=8)
-    ax1.annotate("37a1 ($GL_2, r=1$): $d=1.74$", (2.0, 1.0), xytext=(14, -4), textcoords='offset points',
+    ax1.annotate("37a1 ($GL_2, r=1$): $d=1.72$", (2.0, 1.0), xytext=(14, -4), textcoords='offset points',
                  fontsize=8.0, fontweight='bold', color='white',
                  bbox=dict(boxstyle='round,pad=0.2', facecolor='black', alpha=0.75, edgecolor='#ff0055'))
 
@@ -361,7 +376,7 @@ def generate_figure_3():
     ax2.axvline(3.0, color='#3366cc', linestyle='--', linewidth=1.8, alpha=0.85)
     ax2.text(3.05, -75, '3D / Kakeya Barrier ($d=3.0$)', color='#3366cc', fontweight='bold', fontsize=9)
 
-    ax2.axvspan(0.5, d_crit, color='#ffcccc', alpha=0.25, label='Localized Phase ($d < d_{crit}$)')
+    ax2.axvspan(0.5, d_crit, color='#ffcccc', alpha=0.25, label='Localized Phase ($d$ < $d_{crit}$)')
     ax2.axvspan(d_crit, 3.0, color='#d9f2e6', alpha=0.25, label='Diffusive Phase')
     ax2.axvspan(3.0, 6.5, color='#cce6ff', alpha=0.20, label='Higher-Rank / $GL_n$ Barrier')
 

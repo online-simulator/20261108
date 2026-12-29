@@ -24,7 +24,7 @@
 [[en]spacetime.md](20261108/[en]spacetime.md)
 [[ja]spacetime.md](20261108/[ja]spacetime.md)
 
-## 2026/11/14
+## 2026/11/14\~12/29
 [[en]universe.md](20261114/[en]universe.md)
 [[ja]universe.md](20261114/[ja]universe.md)
 

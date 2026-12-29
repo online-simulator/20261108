@@ -62,8 +62,8 @@ P_{\text{tunnel}}^{(GL_n)}\big(\pi, d_{\text{eff}}^{(GL_n)}(\pi), r_{\text{zero}
 4. 超大規模統一相図とランダウ＝ジーゲル零点
 
 図1（siegel_zero_phase_diagram_ultrascale.png）は、解析的導手 \(C(\pi) \in [2.5, 10^{125}]\) にわたる数論的対象の全体像を示している。相空間は以下の3つの領域に明確に区分される。
-1. 局在相（Localized Phase, \(d < d_{\text{crit}} \approx 2.045\)）:
-\(W=1\) において \(I(\pi) < 1\) となる例外領域であり、9つのヘーグナー虚二次体（\(D = -3, \dots, -163, h(-D)=1\)）や最小単数基準の実二次体（\(D=5, 8\)）が含まれる。仮に巨大な判別式 \(\lvert{}D\rvert{}\) に対してランダウ＝ジーゲル零点が存在すれば、ブラウアー＝ジーゲル漸近則に反して \(I(\pi) \ll \lvert{}D\rvert{}^{1/2-\epsilon}\) となり、有効次元が臨界線 \(d_{\text{crit}}\) を下回って局在相へ引きずり下ろされる。
+1. **局在相（Localized Phase, $d < d_{\text{crit}} \approx 2.045$）**:
+   基準平衡境界線 $d_{\text{crit}} = L_{\text{inf}}^{-1/2} \approx 2.04481$（$D \cdot P_{\text{tunnel}}(D, d_{\text{crit}}) = 1$）の下方に位置する領域である。実在するすべての虚二次体（$I(\pi) = h(-D) \ge 1$）のうち、最小類数 $h(-D) = 1$ をとる9つのヘーグナー虚二次体（$D = -3, \dots, -163$）は臨界境界線 $d_{\text{eff}} = d_{\text{crit}} \approx 2.045$ 上に厳密にロックされ、類数 $h(-D) \ge 2$ のすべての虚二次体は拡散相（$d_{\text{eff}} > d_{\text{crit}}$）へと押し上げられる一方、最小単数基準の実二次体（$D=5, 8$）や最小導手ランク1楕円曲線 `37a1`（$d_{\text{eff}} \approx 1.72$）、最小判別式総実3次体 $D=49$（$d_{\text{eff}} \approx 1.87$）のみが $d < d_{\text{crit}}$ の局在相内部に分布する。仮に巨大な判別式 $\lvert{}D\rvert{}$ に対してランダウ＝ジーゲル零点が存在すれば、ブラウアー＝ジーゲル漸近則に反して $I(\pi) \ll \lvert{}D\rvert{}^{1/2-\epsilon} \ll 1$ となり、有効次元が臨界線 $d_{\text{crit}}$ を下回って局在相内部（$D \cdot P_{\text{tunnel}} > 1$ の不安定領域）へ引きずり下ろされるため、自己無撞着べき乗則のトポロジカル保護によってその存在が禁止される。
 2. 拡散相（Diffusive Phase, \(d_{\text{crit}} < d < 3.0\)）:
 一般的な \(GL_{1}\) 代数体や低ランクの \(GL_{2}\) 楕円曲線が分布し、ランダム行列理論（GUE/GOE）のスペクトル・エルゴード性を反映してガウス極限 \(d_{\text{Gauss}} = \sqrt{2\pi} \approx 2.5066\) へと漸近する。
 3. トポロジカル／高ランク障壁（Higher-Rank & \(GL_{n}\) Barrier, \(d > 3.0\)）:
