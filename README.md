@@ -12,9 +12,11 @@
 
 # Lean Formalization
 
-## 2026/12/29\~30
+## 2026/12/29\~30\~31
 [[en]Lean.md]([en]Lean.md)
 [[ja]Lean.md]([ja]Lean.md)
+[[en]Lean+.md]([en]Lean+.md)
+[[ja]Lean+.md]([ja]Lean+.md)
 
 <br><br>
 

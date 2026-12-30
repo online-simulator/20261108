@@ -1,0 +1,176 @@
+# Lean 4 Extended Formalization Specification: Langlands Correspondence, Cosmology, & Crystal/Leech-Lattice Grand Synthesis Guide (`Lean+_en.md`)
+
+This document (`Lean+_en.md`) serves as the extended specification built directly atop the core verification guide (`Lean_en.md`: Layers 0–4, all 18 files, 3,243 lines verified). It defines the architecture, theorem dependency graph, correspondence dictionary with macro-cosmology (`cosmology_en.md`), $GL_n$ automorphic representations (`universe_en.md`), and fundamental physics (`gravity_en.md`, `particle_en.md`, `windmill_en.md`), as well as the comprehensive 24-item inventory extending beyond the Langlands program.
+
+* **Base Verification Environment:** Lean `4.37.1` + `Mathlib` (using standard axioms only; zero `sorry` placeholders and zero custom axioms)
+* **Connected Verified Core (`Lean_en.md`: All 18 files, 3,243 lines, 100% Verified):** Layer 0 (3 files), Layer 1 (2 files), Layer 2 (5 files), Layer 3 (4 files), and Layer 4 (4 files)
+* **Grand Synthesis Extension Modules (Layer 5: 3 modules, formalized sequentially):**
+  1. `LanglandsGLnAndCosmology.lean` ($GL_n$ generalized Langlands correspondence, $L_\infty$ dimension definitions, critical dimension $D = 10$ triple proof, and $120$-order cosmological constant suppression)
+  2. `GeometricLanglandsDualities.lean` (geometric Langlands correspondence from the ten dualities, U-duality $V_U = 4$, rebounce, and $3\text{D}$ Navier–Stokes regularization)
+  3. `CrystalBranchingAndLeechCY.lean` (local weight crystal/cusp branching and Leech-lattice ultimate Calabi–Yau `KS-Resonant (24, 27)` mirror symmetry breaking)
+
+---
+
+## 1. Layer 5 Extension Architecture & Theorem Dependency DAG
+
+The **Layer 5 (3-module)** extension sector imports and builds directly upon the verified theorems of Layers 0–4 in `Lean_en.md`, unifying pure number theory, arithmetic geometry, particle physics, quantum gravity, and macro-cosmology into a single closed formal framework.
+
+```text
+NumberTheoreticUnifiedTheory/
+├── [Verified Core] Layers 0–4 (All 18 files, 3,243 lines: see `Lean_en.md`)
+│
+└── Layer 5: Grand Synthesis — Langlands Correspondence, Cosmology, & Crystal/Leech Sector (3 files)
+    ├── LanglandsGLnAndCosmology.lean    # [Ext-1] L_∞ spectral constant & critical dimensions, GL_n generalized Langlands, D=10 triple proof, 120-order suppression
+    ├── GeometricLanglandsDualities.lean # [Ext-2] Geometric Langlands from 10 dualities, U-duality V_U=4, dynamical DE, rebounce & 3D Navier-Stokes regularization
+    └── CrystalBranchingAndLeechCY.lean   # [Ext-3] Local weight crystal/cusp branching, Leech-lattice ultimate CY (24,27) mirror symmetry breaking & baryon asymmetry
+```
+
+```mermaid
+graph TD
+    subgraph Core["Verified Core Foundation: Layers 0–4 (All 18 Files, Lean_en.md)"]
+        L0["Layer 0: UnifiedMasterEquations & AdelicStiffness<br/>• master_M1..M5, κ_adelic > 10/4, κ_max < 5"]
+        L1["Layer 1: MetaplecticPhaseLock & ModularCompletion<br/>• c_1 = ±1/2 sign flip, E_2*(s) UV/IR negative pressure, D=-84"]
+        L23["Layers 2 & 3: BSD, Fermat, PolignacGoldbach, Collatz<br/>• d_eff > 3.0, KS(24,27), 2C_2 > 1, capa_0 < ln 168"]
+        L4["Layer 4: StandardModelGrid, HodgeAnd4D, CECC<br/>• S_0 = ln 2 / Δκ, D=4 smooth conservation, 1:5 holographic allocation"]
+    end
+
+    subgraph L5["Layer 5: Grand Synthesis Extension Sector (Lean+_en.md)"]
+        EXT1["LanglandsGLnAndCosmology.lean<br/>• L_∞ critical dimensions d_crit < d_Gauss < 3.0<br/>• GL_n self-consistent power law (Siegel-zero exclusion)<br/>• D=10 triple proof & 120-order cosmological suppression"]
+        EXT2["GeometricLanglandsDualities.lean<br/>• 10 Dualities → Geometric Langlands Correspondence<br/>• U-Duality V_U(1,1) = 4 = D_spacetime<br/>• Dynamical DE (w_0, w_a), Rebounce & 3D NS Regularization"]
+        EXT3["CrystalBranchingAndLeechCY.lean<br/>• Local weight crystal/cusp branching & singular series bound<br/>• Leech-lattice CY (24,27) mirror symmetry breaking<br/>• Baryon asymmetry η_B > 0 & galactic BEC scale"]
+    end
+
+    L0 --> EXT1
+    L23 --> EXT1
+    L4 --> EXT1
+
+    L1 --> EXT2
+    L4 --> EXT2
+    EXT1 --> EXT2
+
+    L1 --> EXT3
+    L23 --> EXT3
+    L4 --> EXT3
+```
+
+---
+
+## 2. Direct Connections Between Verified Core Modules and Cosmology (`cosmology_en.md`)
+
+The 18 formally verified modules in `Lean_en.md` connect directly to macro-cosmology (`cosmology_en.md`), the $GL_n$ automorphic phase diagram (`universe_en.md`), and the ten dualities (`master_en.md`, Section 8) through five structural bridges:
+
+1. **Half-Chern Sign Flip at $y_0 = 1/2$ ($+1/2 \to -1/2$) and the Cosmological Arrow of Time (`MetaplecticPhaseLock.lean` $\leftrightarrow$ `cosmology_en.md`, Section 2.1)**
+   * The discontinuous sign flip $c_1 = +1/2 \to -1/2$ across $y_0 = 1/2$ proved in `MetaplecticPhaseLock.lean` (`berry_sign_flip_at_half`, `true_vacuum_and_saddle_in_crystalline_phase`) directly governs the spontaneous parity breaking from the Planck phase ($y < 0.5, \, \Omega = +1/2$) into the crystalline vacuum phase ($y > 0.5, \, \Omega = -1/2$).
+   * Because both the hexagonal true vacuum $\omega = e^{2\pi i/3}$ ($y_\omega = \sqrt{3}/2 > 1/2$) and the false-vacuum saddle point $s_{\mathrm{saddle}}$ ($y_{\mathrm{saddle}} = \sqrt{21}/2 > 1/2$) remain protected inside the $\Omega = -1/2$ plateau, time reversal back toward the Planck singularity ($y \to 0$) is blocked by a topological repulsion barrier, enforcing the **unidirectional arrow of time** and **quantum phase-slip rebounce ($a_{\min} \approx 2216.37 > 0$)**.
+
+2. **Non-Holomorphic UV/IR Mixing Negative Pressure, the $120$-Order Problem, and Dynamical Dark Energy (`ModularCompletion.lean` $\leftrightarrow$ `cosmology_en.md`, Sections 1.1–1.3 & 2.2)**
+   * The non-holomorphic pressure lock $\operatorname{Im}(E_4'(s_{\mathrm{saddle}})) = -0.873598 < 0$ and optimal truncation $N_{\mathrm{opt}} = 13$ at composite discriminant $D = -84$ (`ModularCompletion.lean`), combined with classical cancellation $E_4(\omega) = 0$, drive the **dynamical dark energy equation of state ($w_0 = -0.9537, \, w_a = -0.0463$) and Hubble-tension relaxation ($H_0 = 1.0799 \approx 1.0815$)**.
+   * Combined with the $24$-dimensional Leech-lattice saturation factor $(1 - X^2/24)$, Lambert-$W$ holographic screening, and Dirac large-number cubic scaling $(X_{\mathrm{Cheb}}^*)^3 \sim 10^{120}$, the $120$-order discrepancy between quantum field theory zero-point energy and the observed cosmological constant is resolved without fine-tuning.
+
+3. **Adelic Stiffness $\kappa_{\mathrm{adelic}} \approx 2.608$, $1:5$ Holographic Allocation, and Dark Matter Ratio (`AdelicStiffness.lean`, `CECCClassicalCore.lean` $\leftrightarrow$ `cosmology_en.md`, Sections 0 & 4.1)**
+   * The dimensional reduction ratio $10/4 = 2.5$ and ceiling $\kappa_{\max} \approx 4.9923 < 5$ (`AdelicStiffness.lean`), alongside the $1:5$ holographic partition and $5/6 \approx 83.3\%$ passive shielding bound (`CECCClassicalCore.lean`), arise from the same holographic capacity law underlying the **triple proof of critical dimension $D = 10$** and the **cycle-invariant dark-matter-to-baryon ratio $P_{\mathrm{DM}} = 10\,\alpha_{\mathrm{SVP}} \approx 5.4647$ ($\approx 84.5\%$ dark matter fraction)**.
+
+4. **4D Exotic Smooth Conservation, Spacetime DNA Inheritance, and 3D Navier–Stokes Regularization (`HodgeAnd4DConservation.lean` $\leftrightarrow$ `cosmology_en.md`, Sections 3.3 & 4.3.1)**
+   * Indestructibility of exotic smooth structures uniquely in $D = 4$ (`HodgeAnd4DConservation.lean`) underpins **topological DNA inheritance across cosmic rebounces (early JWST Little Red Dots)** and **3D Navier–Stokes finite-time blowup regularization via superfluid phase slips ($Q_{\mathrm{exotic}}$ conservation)**.
+
+5. **Ultimate Calabi–Yau Quotient `KS-Resonant (24, 27)`, Baryon Asymmetry, and Galactic BEC Halos (`FermatHypersurface.lean`, `StandardModelGrid.lean` $\leftrightarrow$ `cosmology_en.md`, Sections 4.2–4.4)**
+   * `KS-Resonant (24, 27)` ($\chi = -6$, total moduli $51 = 3 \times 17$, total Betti sum $106$, quotient order $28 \mid 840$) breaks mirror symmetry against `(27, 24)` ($\chi = +6$) via free-energy gap $\Delta\mathcal{F} = +2.113310 > 0$, locking negative CP phase ($\delta_{\mathrm{CP}} = -118.5^\circ$) and sphaleron factor $-28/79$ to generate matter dominance ($\eta_B \approx +6.385 \times 10^{-10}$) and ultralight axion BEC galactic halos ($M_{\mathrm{Axion}}(\infty) = 9.982 \times 10^{11}\,M_\odot$).
+
+---
+
+## 3. Layer 5 Extension Module Specifications (Sequential Roadmap)
+
+| Extension Module | Target Theorems & Mathematical Content | Core Dependencies |
+| :--- | :--- | :--- |
+| **`GeometricLanglandsDualities.lean`** | **1. Geometric Langlands Correspondence from the Ten Dualities:** $\mathrm{Mp}_2$ half-Chern $c_1 = -1/2$ and self-dual axis $\operatorname{Re}(s) = 1/2$ Hitchin/spectral-sheaf duality.<br>**2. Complete U-Duality Potential:** $V_U(R, g_s) = (R + R^{-1})(g_s + g_s^{-1}) \ge V_U(1, 1) = 4 = D_{\mathrm{spacetime}}$ global minimum lock.<br>**3. Dynamical Dark Energy & 3D Navier–Stokes Regularization:** $w_0 + w_a = -1$ identity, Leech potential $V(X)$ sign inversion at $X^2 = 24$, and smooth-structure conservation across phase slips. | `MetaplecticPhaseLock.lean`<br>`ModularCompletion.lean`<br>`HodgeAnd4DConservation.lean` |
+| **`CrystalBranchingAndLeechCY.lean`** | **1. Local Weight Crystal & Cusp Branching:** Symmetry decomposition of Polignac/Goldbach singular series into crystal branch ($p \mid d \implies \frac{p-1}{p-2} > 1$) and cusp branch ($p \nmid d$) with lower bound $\mathfrak{S}(d) \ge 2C_2 > 1$.<br>**2. Leech-Lattice Ultimate CY `(24, 27)` Mirror Symmetry Breaking:** Free-energy gap $\Delta\mathcal{F} = +2.113310 > 0$ selecting `KS-Resonant (24, 27)` ($\chi = -6, \, \mathcal{F}_{\mathrm{eff}} = -0.702488$) over mirror `(27, 24)` ($\chi = +6, \, \mathcal{F}_{\mathrm{eff}} = +1.410822$). | `PolignacGoldbach.lean`<br>`FermatHypersurface.lean`<br>`StandardModelGrid.lean` |
+
+---
+
+## 4. Beyond the Langlands Program: Comprehensive 24-Item Inventory Across Physics, Geometry, Complexity, and Number Theory
+
+Starting from the Langlands program (automorphic representations and Galois representations), this unified framework derives **information-geometric causality, quantum gravity, the Standard Model of particle physics, black hole thermodynamics, macro-cosmology, and computational complexity** from a single first-principles foundation. Below is the complete 24-item inventory across 6 domains, indicating formalizability in Lean 4 alongside corresponding treatises.
+
+### Domain I: Generalized $GL_n$ Langlands, Geometric Langlands, & Index Theorems (4 Items)
+1. **$GL_n$ Generalized Langlands & Self-Consistent Power-Law Suppression** (`universe_en.md`, Theorem 3.2; `windmill_en.md`, Appendix G.1.1)
+   * **Content:** Derives $d_{\mathrm{eff}}^{(GL_n)}(\pi)$ and $P_{\mathrm{tunnel}}^{(GL_n)} = \bigl(C(\pi)I(\pi)\bigr)^{-n^2(1+r_{\mathrm{zero}})^2}$ for representation degree $n \ge 1$, central zero multiplicity $r_{\mathrm{zero}}$, analytic conductor $C(\pi)$, and special-value invariant $I(\pi)$, proving exact $L_\infty$ cancellation and Landau–Siegel zero exclusion.
+   * **Formalizability:** **Directly formalizable** (`LanglandsGLnAndCosmology.lean`).
+2. **Geometric Langlands Correspondence from the Ten Dualities (Hitchin Fibration & $D$-Module Duality)** (`master_en.md`, Sections 8.1–8.2; `cosmology_en.md`, Section 3.1)
+   * **Content:** Constructs Hitchin-fibration and automorphic $D$-module/local-system duality via $\mathrm{Mp}_2$ half-Chern locking ($c_1 = -1/2$), self-dual axis $\operatorname{Re}(s) = 1/2$, spatial inversion (T-duality $a \leftrightarrow 1/a$), coupling inversion (S-duality $\alpha \leftrightarrow 1/\alpha$), and U-duality ($V_U(1,1) = 4 = D_{\mathrm{spacetime}}$).
+   * **Formalizability:** **Directly formalizable** (`GeometricLanglandsDualities.lean`).
+3. **Todd-Class Fiber Integral ($\int_{\mathrm{fiber}}\mathrm{Td} = 24$) & Atiyah–Singer Index Locking** (`windmill_en.md`, Section 9.2.1)
+   * **Content:** Locks modular weight $12$ ($\Delta = \eta^{24}$) and irregular-prime Kummer–Voronoi congruence $\tau(n) \equiv \sigma_{11}(n) \pmod{691}$, fixing $\alpha^{-1}$ and GRH simultaneously.
+   * **Formalizability:** **Algebraic/congruence core directly formalizable** (`LanglandsGLnAndCosmology.lean`).
+4. **Index-Theoretic Determination of $3$ Fermion Generations ($N_{\mathrm{gen}} = 3$)** (`particle_en.md`, Section 5.1; `Fermat_en.md`, Section 5.2)
+   * **Content:** Derives $N_{\mathrm{gen}} = (f_L - f_R) \cdot D_{\perp, M} = \frac{1}{3} \times 9 = 3$ from chiral asymmetry $\Delta_{\mathrm{chiral}} = 2/3 - 1/3 = 1/3$ and $11\text{D}$ M-theory transverse dimension $D_{\perp, M} = 9$, matching Klein genus $g = 3$ and quotient Euler characteristic $\chi(X_6/\Gamma) = -6$.
+   * **Formalizability:** **Verified** (`FermatHypersurface.lean`) + index synthesis (`CrystalBranchingAndLeechCY.lean`).
+
+### Domain II: Holographic Allocation, Computational Complexity, & Critical Dimensions (4 Items)
+5. **Holographic $1:5$ Allocation & $1536 = 64 + 192 + 1280$ Three-Manifold Channel Partition** (`CECC_en.md`, Section 2.1; `cosmology_en.md`, Sections 4.1–4.2)
+   * **Content:** Governs the $1536$-channel ($N = 64$) partition (Klein-protected data $64$ : protected parity $192$ : normal bulk $1280$), $1:5$ allocation ($5/6 \approx 83.3\%$ passive burst shielding), dark matter fraction ($\approx 84\%$), and cyclic PMNS unitary mixing $U_{\mathrm{cyclic}}$.
+   * **Formalizability:** **Verified** (`CECCClassicalCore.lean`).
+6. **Quantum Entanglement Capacity Ceiling $\mathcal{C}_{\mathrm{overflow}} = 336 \cdot 2\pi$ & Physical $P \neq NP$ Spacetime** (`gravity_en.md`, Appendix E; `P_NP_en.md`, Sections 2–7)
+   * **Content:** Saturation of $336 = \lvert PGL(2,7)\rvert$ channels at log-time $d_{\mathrm{end}} = 15.0$ ($t_0 \approx 1.762 \times 10^{-37}\text{ s}$) triggers superfluid phase slip and Landauer dissipation ($\mathrm{ZPE} > \gamma$), freezing physical $P \neq NP$ spacetime.
+   * **Formalizability:** **Core verified** (`CollatzQPRDual.lean`) + capacity ceiling extension (`LanglandsGLnAndCosmology.lean`).
+7. **Triple Proof of Critical Dimension $D = 10$ & $11 \leftrightarrow 7$ Dimensional Reduction ($D = 4$ Freezing)** (`cosmology_en.md`, Section 0; `windmill_en.md`, Section 9.4)
+   * **Content:** Established via (A) $V_4$ Haar measure scaling $\mathrm{ZPE}_4 \to \mathrm{ZPE}_{10}$ intersecting $\kappa_G(10, d)$ at $d = 10$, (B) chiral parallel capacity $2\,\mathrm{ZPE}\cdot 2^{10} < 336\cdot 2\pi < 2\,\mathrm{ZPE}\cdot 2^{11}$ locking $D_{\max} = 10$, and (C) $10\text{D}$ equipartition $\alpha_{\mathrm{SPP}}/\alpha_{\mathrm{SVP}} = 1 + \mathrm{ZPE}/(10\,\alpha_{\mathrm{SVP}})$, followed by $11 \leftrightarrow 7$ oscillation freezing $D = 11 - 7 = 4$.
+   * **Formalizability:** **Directly formalizable** (`LanglandsGLnAndCosmology.lean`).
+8. **Adelic Spatial Compression Gain ($+0.0525\text{ bit/dim}$) & Post-Quantum ML-KEM Core-SVP Alignment** (`P_NP_en.md`, Section 5)
+   * **Content:** High-dimensional lattice density exponent $\alpha_{\mathrm{SVP}} \approx 0.546470$ yields square-root sieving exponent $0.5\,\alpha_{\mathrm{SVP}} \approx 0.2732$, centering between NIST ML-KEM classical ($0.292$) and quantum ($0.265$) Core-SVP benchmarks.
+   * **Formalizability:** **Formalizable via rational bounds**.
+
+### Domain III: Spacetime Geometry, Relativity, & Quantum Foundations (4 Items)
+9. **Emergent Fisher Information Metric $g_{\mu\nu}$, Ricci Curvature, Einstein Equations, & $\mathrm{AdS}_2$ Wormholes (ER=EPR)** (`gravity_en.md`, Section 3)
+   * **Content:** Fisher metric $g_{\mu\nu} = \eta_{(\mu)}\sum P (\partial_\mu \ln P)(\partial_\nu \ln P)$ and Levi-Civita/Riemann curvature separate flat $2^k$ vacuum ($R \approx 0$) from odd-prime spikes ($n = 18, 30$: $R \ll 0$ $\mathrm{AdS}_2$ throats and Euclidean periodicity $\kappa_H = 2\pi T_H$).
+   * **Formalizability:** **Metric signature and periodicity formalizable**.
+10. **Exact Masslessness of Photon ($m_\gamma = 0$) & Graviton ($m_g = 0$), Speed of Light Invariance ($v_{\mathrm{GW}} = c$), & No-Communication Theorem** (`particle_en.md`, Sections 2–3)
+    * **Content:** Zero mass coupling for $w = 0$ modes ($m_\gamma = m_g = 0$), Fisher null geodesics $ds^2 = 0$ enforcing Lieb–Robinson maximum speed $c$, and Shannon screening across ER=EPR bridges (matching GW170817).
+    * **Formalizability:** **Dispersion and null-geodesic conditions formalizable**.
+11. **Emergence of 4D Dirac & Schrödinger Equations, Heisenberg Uncertainty Principle, & Pauli Exclusion Principle** (`particle_en.md`, Sections 4.3–4.4)
+    * **Content:** Chiral Zitterbewegung yielding Dirac/Schrödinger equations, minimal spatial width $h_{\mathrm{Dirac}} = \hbar/(mc) \implies \Delta x \cdot \Delta p \ge \hbar/2$, spinor $2\pi$-rotation sign flip ($\Psi \to -\Psi$) enforcing Pauli exclusion, and dynamic localization in scalar spike wells (measurement problem).
+    * **Formalizability:** **Uncertainty bound and spinor antisymmetry directly formalizable**.
+12. **3D Navier–Stokes Singularity Regularization via Phase Slips & Smooth-Structure Conservation** (`cosmology_en.md`, Section 4.3.1)
+    * **Content:** KSS quantum viscosity bound $\nu_{\mathrm{KSS}} = \hbar/(4\pi k_B) = 1/(4\pi)$ and $2\pi$ phase slips (characteristic-$p$ resolution / multi-soliton splitting) transfer local vorticity blowup into conserved 4D exotic topological charge $Q_{\mathrm{exotic}}$.
+    * **Formalizability:** **Energy/charge conservation formalizable** (`GeometricLanglandsDualities.lean`).
+
+### Domain IV: Black Hole Thermodynamics, Information Paradox, & Quasinormal Modes (3 Items)
+13. **Bekenstein–Hawking Area Law ($S_0 = A / 4G$) & Primon-Gas Blackbody Radiation** (`gravity_en.md`, Appendices C & F)
+    * **Content:** Bost–Connes KMS state (primon gas $\zeta(\beta_H)$) and surface gravity $\kappa_H = 2\pi T_H$ yield $S_0 = \int \frac{dM}{T_H} = \frac{A}{4G}$, matching Ramanujan bound $\lvert\tau(p)\rvert \le 2p^{11/2}$ state counting.
+    * **Formalizability:** **Thermodynamic integral and Ramanujan exponent formalizable**.
+14. **Black Hole 1-Loop Quantum Correction ($-\frac{106}{45}\ln(A/G)$), Sato–Tate Invariant ($S_{\mathrm{base}} = -1/2$), & Page Curve** (`gravity_en.md`, Appendices B & F)
+    * **Content:** Odd prime-core volume $V_{\mathrm{odd}} = \operatorname{lcm}(3^2, 3\times 5) = 45$ and $4\text{D}$ excitation $120 - \dim(G_2) = 120 - 14 = 106$ fix the 1-loop coefficient $106/45$, while Sato–Tate integral $S_{\mathrm{base}} = -1/2$ yields $-\ln(A/G)$ and unitary Page curve via phase-defect remnants.
+    * **Formalizability:** **Rational invariants ($106/45$) and Sato–Tate integral formalizable**.
+15. **4D Schwarzschild/Kerr QNMs, Motl–Neitzke $\ln 3$ Asymptotics, & Weak Cosmic Censorship ($a/M \le 1$)** (`gravity_en.md`, Section 6)
+    * **Content:** Regge–Wheeler potential ($p = 2l+1$), $p = 3$ overtone limit $M\omega_R \to \frac{\ln 3}{8\pi}$, Cauchy–Schwarz spin bound $a/M \le 1$ (weak cosmic censorship), and Kerr Zeeman splitting.
+    * **Formalizability:** **Spin bound $a/M \le 1$ and asymptotic constants formalizable**.
+
+### Domain V: Complete Standard Model Parameters (4 Items)
+16. **Fine-Structure Constant $\alpha_{\mathrm{em}}^{-1}(0) = 137.0361$, Electroweak Couplings ($\alpha_{\mathrm{em}}, \alpha_W, \alpha_s$), GUT Unification ($\alpha_{\mathrm{GUT}}^{-1} = 24$), & GUT Monopole Resolution** (`windmill_en.md`, Sections 9.2–9.6)
+    * **Content:** Zagier windmill transition ($p > 120.22 \implies p = 137 = 4^2 + 11^2 = 168 - 24 - 7$), Gaussian integer closed form $z = 11 + 4i \implies 137 + 4/110 = 137.03636\dots$, S-duality self-dual limit $Z_{\max} = 5 + 168 = 173$, QED 1-loop/2-loop threshold running ($137.0361$), and $g = n = 3$ GUT splitting with non-Abelian monopole transmutation into 4D exotic structures.
+    * **Formalizability:** **Algebraic/RG formulas directly formalizable**.
+17. **14-Order Mass Spectrum of All 17 SM Particles (+ Graviton = 18) & Rational Grid $\nu_i^{\mathrm{th}} \in [0, 5]$** (`particle_en.md`, Section 5; `master_en.md`, Section 5)
+    * **Content:** Unified mass formula $m_i = m_0 \mathcal{G}_i(C_2)\exp(-\Delta S_i / \Lambda_{\mathrm{tun}})$ and $\mathcal{S}_0 = \ln 2 / \Delta\kappa$ rational/half-integer grid alignment across all $17 + 1$ particles.
+    * **Formalizability:** **Verified** (`UnifiedMasterEquations.lean`, `StandardModelGrid.lean`).
+18. **Unified Derivation of PMNS Neutrino & CKM Quark Mixing Matrices** (`particle_en.md`, Sections 6–7; `master_en.md`, Section 5.4)
+    * **Content:** Klein $PSL(2,7) \supset S_4 \to \mathbb{Z}_2$ TM1 mixing ($1/\sqrt{3}, 2/3 \approx C_2, \delta_{\mathrm{CP}} = -118.5^\circ$) and parameter-free Fritzsch CKM mixing ($\theta_C = 13.28^\circ, \theta_{23} = 2.50^\circ, A = 0.8282$).
+    * **Formalizability:** **Matrix structure & relative-phase invariance verified** (`StandardModelGrid.lean`).
+19. **Gauge Hierarchy Problem ($30$-Order Mass Span), $9$-Step $72$-Order M-Theory Hierarchy, Fractional Quark Charges ($+2/3, -1/3$), & Yang–Mills Mass Gap ($\Delta_{\mathrm{YM}} \approx 1.56\text{ GeV}$)** (`windmill_en.md`, Sections 10–11)
+    * **Content:** Dirac large number $\sqrt{X_{\mathrm{Cheb}}^*}/\alpha_{\mathrm{vac}} = 1.3011 \times 10^{19} \approx M_{\mathrm{Pl}}/m_p$, $9$-step $72$-order M-theory hierarchy with instant gravitino LSP decay ($\tau_{\mathrm{NLSP}} \approx 2.00 \times 10^{-85}\text{ s}$), $\mathbb{Z}_3$ charge quantization, proton ($uud$) stability, and $p = 3$ spike Yang–Mills mass gap.
+    * **Formalizability:** **Fractional charges, proton stability, and hierarchy exponents directly formalizable**.
+
+### Domain VI: Macro-Cosmology, 120-Order Problem, Rebounce, & Galactic BEC (5 Items)
+20. **Resolution of the 120-Order Cosmological Constant Problem ($\rho_{\mathrm{Pl}}/\rho_\Lambda \sim 10^{121\text{--}122}$)** (`cosmology_en.md`, Section 1)
+    * **Content:** $E_4(\omega) = 0$ classical cancellation, non-holomorphic $E_4'$ UV/IR negative pressure ($-0.8736$), Lambert-$W$ holographic screening, and Dirac large-number cubic scaling $(X_{\mathrm{Cheb}}^*)^3$.
+    * **Formalizability:** **Directly formalizable** (`LanglandsGLnAndCosmology.lean`).
+21. **Dynamical Dark Energy ($w_0 = -0.9537, w_a = -0.0463$), Hubble Tension Relaxation ($H_0 = 1.0799 \approx 1.0815$), & Two-Cycle Quantum Phase-Slip Rebounce ($a_{\min} = 2216.37 > 0$)** (`cosmology_en.md`, Section 2.2)
+    * **Content:** Leech-lattice potential $V(X) = (1 - X^2/24)\rho_0 e^{-X^2/4 + 3K}$ with minimal spatial width $h_{\mathrm{Dirac}}$ and $2\pi$ phase-slip regularization avoiding $a = 0$ singularity across cyclic generations ($N_{\mathrm{cycle,now}} \approx 3.53\text{--}4.06 \times 10^7$).
+    * **Formalizability:** **Equation of state, potential sign flip, and rebounce bounds directly formalizable** (`GeometricLanglandsDualities.lean`).
+22. **Three-Scale Dual Consistency of Baryon Asymmetry ($\eta_B \approx +6.12 \times 10^{-10}$)** (`gravity_en.md`, Section 5; `Fermat_en.md`, Section 5.2.2)
+    * **Content:** Direct baryogenesis ($K_{\mathrm{base}} = 400 \implies +7.93\times 10^{-10}, K_{\mathrm{exact}} = 546.47 \implies +5.63\times 10^{-10}$) and CY leptogenesis on `KS-Resonant (24, 27)` ($c_{\mathrm{sph}} = -28/79 \implies +6.38\times 10^{-10}$) bracketing the observed CMB value.
+    * **Formalizability:** **Sphaleron factor $-28/79$ and sign lock directly formalizable** (`CrystalBranchingAndLeechCY.lean`).
+23. **13 Quantitative Observational Cosmology Predictions (CMB Temperature $2.7259\text{ K}$, $n_s = 0.96586$, BAO Peaks $\ell_{1,2,3}$, Simons Observatory Cross-Spectra, Inverted Neutrino Hierarchy, & Galaxy Spin Asymmetry)** (`cosmology_en.md`, Sections 2.3 & 4.1–4.5)
+    * **Content:** Cycle-invariant DM/baryon ratio $P_{\mathrm{DM}} = 10\,\alpha_{\mathrm{SVP}} = 5.4647$, two-route CMB temperature, BAO acoustic peaks $\ell_{1,2,3} = 220.13, 534.75, 810.44$, Simons Observatory cross-spectrum $C_{\ell=24}^{\beta H_0} \approx 2.784 \times 10^{-4}$, inverted neutrino masses ($3.266, 2.953, 2.670\text{ meV}$), and JWST galaxy spin asymmetry $\mathcal{A}_{\mathrm{spin}} \sim 0.55\%\text{--}1.1\%$.
+    * **Formalizability:** **Closed-form expansions and invariant ratios formalizable**.
+24. **Ultralight Axion BEC ($m_{\mathrm{Axion}} \approx 6.38\text{--}8.00 \times 10^{-25}\text{ eV}$) 4-Component Milky Way Rotation Curve & Satellite Resonance Shells** (`cosmology_en.md`, Section 4.4)
+    * **Content:** Soliton core + spherical Bessel standing-wave halo ($M_{\mathrm{Axion}}(\infty) = 9.982 \times 10^{11}\,M_\odot$) reproducing Gaia DR3 outer decline and LMC/SMC, Leo I, and M31 orbital radii via $\lambda_{\mathrm{dB}} = 169.71\text{ kpc}$.
+    * **Formalizability:** **Exact total halo mass integral and resonance shell ratios formalizable**.
