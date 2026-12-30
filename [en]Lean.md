@@ -3,7 +3,7 @@
 This document provides the overall formalization architecture, theorem dependency graph, verification record, and referee guide for the Lean 4 code formalizing the deterministic core of the Number-Theoretic Unified Theory series.
 
 * **Verification Environment:** Lean `4.37.1` + `Mathlib` (using standard axioms only; zero `sorry` placeholders and zero custom axioms)
-* **Verified Modules (7 files, 1,079 lines total):** `AdelicVolumeSealing.lean` (148 lines), `UnifiedMasterEquations.lean` (117 lines), `AdelicStiffness.lean` (114 lines), `MetaplecticPhaseLock.lean` (165 lines), `FermatHypersurface.lean` (175 lines), `BSDFiniteness.lean` (174 lines), and `BSDStrongRigidity.lean` (186 lines) — all compiled cleanly with `0 errors, 0 warnings, 0 sorry`.
+* **Verified Modules (8 files, 1,311 lines total):** `AdelicVolumeSealing.lean` (148 lines), `UnifiedMasterEquations.lean` (117 lines), `AdelicStiffness.lean` (114 lines), `MetaplecticPhaseLock.lean` (165 lines), `FermatHypersurface.lean` (175 lines), `BSDFiniteness.lean` (174 lines), `BSDStrongRigidity.lean` (186 lines), and `StandardModelGrid.lean` (232 lines) — all compiled cleanly with `0 errors, 0 warnings, 0 sorry`.
 
 ---
 
@@ -36,7 +36,7 @@ NumberTheoreticUnifiedTheory/
 │   └── CollatzQPRDual.lean             # Christoffel word irregular-prime lock, Mahler bound, QPR entanglement capacity ceiling capa_0 < ln(168)
 │
 └── Layer 4: Physical Standard Model, 4D Smoothness, & CECC Engineering (4 files)
-    ├── StandardModelGrid.lean          # S_0 = ln 2 / Δκ rational grid, Fritzsch relative-phase unitary invariance, KS(24,27) Yukawa hierarchy
+    ├── StandardModelGrid.lean          # [Verified] S_0 = ln 2 / Δκ rational grid, Fritzsch relative-phase unitary invariance, KS(24,27) Yukawa hierarchy
     ├── HodgeAnd4DConservation.lean     # Exponential suppression of transcendental (p,p) classes (Hodge), D=4 exotic smooth conservation
     ├── CECCClassicalCore.lean          # 1:5 holographic allocation, round-robin bound 5/6, F_2 self-audit (0 blind spots), Meet-in-the-Middle
     └── CECCQuantumDEM.lean             # Klein quasi-cyclic CSS commutativity (AB=BA), two-stage annealing monotonicity, circuit sandwich law
@@ -149,7 +149,7 @@ graph TD
 | **`master_en.md`, Section 1.2 M-4 (Height–Count Extinction Duality Identity)** | `UnifiedMasterEquations.lean` (`master_M3_M4_extinction_duality`) | **Verified** |
 | **`master_en.md`, Section 1.2 M-5 (Closed-Form Critical Sealing Boundaries $g_{\text{crit}}(d), u_{\text{eff}}(\varepsilon)$)** | `UnifiedMasterEquations.lean` (`master_M5_genus_critical_cutoff`, `master_M5_spiro_quadratic_root`) | **Verified** |
 | **`master_en.md`, Section 1.3 (Adelic Information Stiffness Constant $\kappa_{\text{adelic}} \approx 2.608$ and Upper Ceiling $\kappa_{\max} < 5$)** | `AdelicStiffness.lean` (`mixed_partial_K_limit_kappa_adelic`, `kappa_max_lt_five`, `stiffness_hierarchy_chain`) | **Verified** |
-| **`master_en.md`, Sections 5.2–5.4 (Rational Grid Alignment via $\mathcal{S}_0 = \ln 2 / \Delta\kappa$ and CKM/PMNS Unitary Phase Invariance)** | `StandardModelGrid.lean` (`fritzsch_relative_phase_unitary_invariance`) |  |
+| **`master_en.md`, Sections 5.2–5.4 (Rational Grid Alignment via $\mathcal{S}_0 = \ln 2 / \Delta\kappa$ and CKM/PMNS Unitary Phase Invariance)** | `StandardModelGrid.lean` (`fundamental_action_quantum_pos_and_grid`, `rational_grid_lcm_840_alignment`, `fritzsch_hermitian_and_relative_phase_invariance`, `s4_octant_topological_phase_lock`, `ks_24_27_yukawa_hierarchy_order`) | **Verified** |
 | **`master_en.md`, Sections 6.1–6.2 (Exponential Suppression Deduction of Hodge Conjecture and $4\text{D}$ Smooth Structure Conservation)** | `HodgeAnd4DConservation.lean` (`hodge_transcendental_suppression`, `dim4_exotic_conservation`) |  |
 | **`BSD_en.md`, Lemma BSD-1 (Rank-1 Perturbation Compression of Local Néron Height Logarithmic Lattice Gram Matrix)** | `AdelicVolumeSealing.lean` (`harmonic_mean_gram_lower_bound`, `rank1_schur_complement_form`) | **Verified** |
 | **`BSD_en.md`, Definition 1A & Lemma 1A (Discrete Separation of Torsors and Minimum Basic Cell Volume $V_{\min} = 1$)** | `BSDFiniteness.lean` (`torsor_discrete_cell_separation_unit_volume`) | **Verified** |
@@ -299,3 +299,25 @@ graph TD
 * **`theorem higher_rank_regulator_nondegenerate`:** Certifies $\mathrm{Reg}(E) > 0$ across both $r_{\mathrm{alg}} = 0$ and $r_{\mathrm{alg}} \ge 1$.
 * **`theorem weak_bsd_rank_equality`:** Proves $r_{\mathrm{alg}} = r_{\mathrm{an}}$ via case analysis on $r_{\mathrm{an}} = 0$ and injectivity of `Nat.cast` (`BSD_en.md`, Theorem BSD-2).
 * **`theorem strong_bsd_main_theorem`:** Verifies strict positivity and exact algebraic closure of the Strong BSD leading Taylor coefficient formula (`BSD_en.md`, Theorem BSD-3).
+
+---
+
+### 4.8 `StandardModelGrid.lean`
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 232 lines formally verified)
+
+#### Summary for Referees
+
+| Lean 4 Theorem | Corresponding Locations in Papers | Mathematical & Logical Significance (Verified Content) |
+| :--- | :--- | :--- |
+| **`theorem fundamental_action_quantum_pos_and_grid`** | `master_en.md`, Section 5.2 | **Positivity of $\mathcal{S}_0 = \ln 2 / \Delta\kappa$ & Exact Binary Grid Scaling.**<br>Proves that $\mathcal{S}_0 = \ln 2 / \Delta\kappa > 0$ whenever $\Delta\kappa = \kappa_{\mathrm{adelic}} - 10/4 > 0$, and establishes the exact binary identity $\exp(-\nu\mathcal{S}_0) = 2^{-\nu / \Delta\kappa}$. |
+| **`theorem rational_grid_lcm_840_alignment`** | `master_en.md`, Section 5.2 (Table 5-1) | **Rational Grid Denominator Lock ($\mathrm{LCM} = 840 = 5 \times 168$) & Ceiling $[0, 5]$.**<br>Certifies that $\mathrm{LCM} = 840 = 5 \times \lvert PSL(2,7)\rvert$ is divisible by every rational grid denominator $\{1, 3, 5, 6, 7\}$ across the 17 Standard Model particles and that all canonical grid indices $\nu_i^{\mathrm{th}}$ reside inside $[0, 5]$. |
+| **`theorem fritzsch_hermitian_and_relative_phase_invariance`** | `master_en.md`, Sections 5.3–5.4<br>`particle_en.md`, Sections 6.1–6.2 | **Hermiticity & Relative-Phase Unitary Invariance of Fritzsch Matrices.**<br>Proves on `Matrix (Fin 3) (Fin 3) ℂ` that the nearest-neighbor Fritzsch matrix $M(\phi_{12}, \phi_{23})$ is strictly Hermitian ($M^\dagger = M$) and transforms covariantly under diagonal unitary rephasing $P M P^\dagger$, proving that physical observables depend solely on the relative phase $\Delta\phi_{23} = \phi_{23} - \phi_{12}$. |
+| **`theorem s4_octant_topological_phase_lock`** | `Fermat_en.md`, Section 5.2.3<br>`particle_en.md`, Section 6.2 | **$S_4$ Octant Topological Phase Lock ($\phi_d = \pi(1 - C_2), \, \phi_l = -\pi C_2$).**<br>Proves $0 < \phi_d < \pi$ and $-\pi < \phi_l < 0$ for $\phi_d = \pi(1 - C_2)$ and $\phi_l = -\pi C_2$ whenever $0 < C_2 < 1$. |
+| **`theorem ks_24_27_yukawa_hierarchy_order`** | `Fermat_en.md`, Section 5.2.3 (Table 8) | **Three-Generation Mass Hierarchy Order on `KS-Resonant (24, 27)`.**<br>Proves strict inter-generational mass ordering $m_3 > m_2 > m_1 > 0$ across all charged fermion sectors whenever $0 \le \nu_3 < \nu_2 < \nu_1$ and $\mathcal{S}_0 > 0$. |
+
+#### Detailed Commentary for Referees
+* **`theorem fundamental_action_quantum_pos_and_grid`:** Proves `Real.exp (-nu * (Real.log 2 / dk)) = (2 : ℝ) ^ (-nu / dk)` for `dk > 0`, linking Master Equation M-2 directly to binary rational grid quantization (`master_en.md`, Section 5.2).
+* **`theorem rational_grid_lcm_840_alignment`:** Verifies divisibility of `840 = 5 * 168` by `{1, 3, 5, 6, 7}` and bounds all representative grid indices within `[0, 5]` (`master_en.md`, Table 5-1).
+* **`theorem fritzsch_hermitian_and_relative_phase_invariance`:** Mechanically verifies Hermiticity and diagonal unitary covariance across all $9$ entries of `Matrix (Fin 3) (Fin 3) ℂ` (`particle_en.md`, Section 6.1).
+* **`theorem s4_octant_topological_phase_lock`:** Proves $0 < \pi(1 - C_2) < \pi$ and $-\pi < -\pi C_2 < 0$ for $0 < C_2 < 1$ (`Fermat_en.md`, Section 5.2.3).
+* **`theorem ks_24_27_yukawa_hierarchy_order`:** Establishes $m_3 > m_2 > m_1 > 0$ via exponential monotonicity (`Fermat_en.md`, Table 8).
