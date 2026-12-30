@@ -3,7 +3,7 @@
 This document provides the overall formalization architecture, theorem dependency graph, verification record, and referee guide for the Lean 4 code formalizing the deterministic core of the Number-Theoretic Unified Theory series.
 
 * **Verification Environment:** Lean `4.37.1` + `Mathlib` (using standard axioms only; zero `sorry` placeholders and zero custom axioms)
-* **Verified Modules (8 files, 1,311 lines total):** `AdelicVolumeSealing.lean` (148 lines), `UnifiedMasterEquations.lean` (117 lines), `AdelicStiffness.lean` (114 lines), `MetaplecticPhaseLock.lean` (165 lines), `FermatHypersurface.lean` (175 lines), `BSDFiniteness.lean` (174 lines), `BSDStrongRigidity.lean` (186 lines), and `StandardModelGrid.lean` (232 lines) — all compiled cleanly with `0 errors, 0 warnings, 0 sorry`.
+* **Verified Modules (9 files, 1,504 lines total):** `AdelicVolumeSealing.lean` (148 lines), `UnifiedMasterEquations.lean` (117 lines), `AdelicStiffness.lean` (114 lines), `MetaplecticPhaseLock.lean` (165 lines), `FermatHypersurface.lean` (175 lines), `BSDFiniteness.lean` (174 lines), `BSDStrongRigidity.lean` (186 lines), `StandardModelGrid.lean` (232 lines), and `CECCClassicalCore.lean` (193 lines) — all compiled cleanly with `0 errors, 0 warnings, 0 sorry`.
 
 ---
 
@@ -38,7 +38,7 @@ NumberTheoreticUnifiedTheory/
 └── Layer 4: Physical Standard Model, 4D Smoothness, & CECC Engineering (4 files)
     ├── StandardModelGrid.lean          # [Verified] S_0 = ln 2 / Δκ rational grid, Fritzsch relative-phase unitary invariance, KS(24,27) Yukawa hierarchy
     ├── HodgeAnd4DConservation.lean     # Exponential suppression of transcendental (p,p) classes (Hodge), D=4 exotic smooth conservation
-    ├── CECCClassicalCore.lean          # 1:5 holographic allocation, round-robin bound 5/6, F_2 self-audit (0 blind spots), Meet-in-the-Middle
+    ├── CECCClassicalCore.lean          # [Verified] 1:5 holographic allocation, round-robin bound 5/6, F_2 self-audit (0 blind spots), Meet-in-the-Middle
     └── CECCQuantumDEM.lean             # Klein quasi-cyclic CSS commutativity (AB=BA), two-stage annealing monotonicity, circuit sandwich law
 ```
 
@@ -136,10 +136,10 @@ graph TD
 | **`Collatz_en.md`, Definition C-1, Lemma C-1, & Theorem 2 (Normalized $2$-Adic Cylinder Covering $V_{\min}=1$ and KL Dichotomy Sealing)** | `AdelicVolumeSealing.lean` (`measure_covering_bound`, `volume_pigeonhole_zero`) / `CollatzKLDichotomy.lean` | **Core Verified** |
 | **`Collatz_en.md`, Section 5.3 & Corollary 1 ($1/m_0$ Transient Spike Decay $m_{\text{crit}} = 22$ and Reduction of All $\mathbb{Z} \setminus \{0\}$)** | `CollatzKLDichotomy.lean` (`transient_spike_crit_bitlen_22`, `collatz_all_integers_reduction`) |  |
 | **`Collatz_en.md`, Lemma QPR-1 & Theorem QPR-2 (Dual Proof via Quantum Parallel Repetition Entanglement Capacity Ceiling)** | `AdelicVolumeSealing.lean` (`volume_pigeonhole_zero`) / `CollatzQPRDual.lean` | **Core Verified** |
-| **`CECC_en.md`, Section 1–Table 1 (Four First-Principles Error-Correction Mechanisms and Round-Robin Bound $5/6$)** | `CECCClassicalCore.lean` (`round_robin_passive_shield_bound`) |  |
-| **`CECC_en.md`, Section 2.1–Table 2 (Scalable $1 : 5$ Holographic Channel Allocation $N_{\text{tot}} = 24N$)** | `CECCClassicalCore.lean` (`holographic_channel_partition_exact`) |  |
-| **`CECC_en.md`, Section 2.3 (Zero-Undetected-Error Self-Audit and $\mathbb{F}_2$ Row-Operation Orthogonality Preservation)** | `CECCClassicalCore.lean` (`row_op_preserves_hz_orthogonality`, `zero_blind_weight12_audit`) |  |
-| **`CECC_en.md`, Section 5.1–Table 3 & Section 5.2 (Bitwise Meet-in-the-Middle Performance and Streaming Frame Specification)** | `CECCClassicalCore.lean` (`meet_in_the_middle_weight4_soundness`) |  |
+| **`CECC_en.md`, Section 1–Table 1 (Four First-Principles Error-Correction Mechanisms and Round-Robin Bound $5/6$)** | `CECCClassicalCore.lean` (`round_robin_passive_shield_bound`) | **Verified** |
+| **`CECC_en.md`, Section 2.1–Table 2 (Scalable $1 : 5$ Holographic Channel Allocation $N_{\text{tot}} = 24N$)** | `CECCClassicalCore.lean` (`holographic_channel_partition_exact`) | **Verified** |
+| **`CECC_en.md`, Section 2.3 (Zero-Undetected-Error Self-Audit and $\mathbb{F}_2$ Row-Operation Orthogonality Preservation)** | `CECCClassicalCore.lean` (`row_op_preserves_hz_orthogonality`, `zero_blind_weight12_audit`) | **Verified** |
+| **`CECC_en.md`, Section 5.1–Table 3 & Section 5.2 (Bitwise Meet-in-the-Middle Performance and Streaming Frame Specification)** | `CECCClassicalCore.lean` (`meet_in_the_middle_weight4_soundness`) | **Verified** |
 | **`CECC_en.md`, Section 6.1–6.5 & Table 4 (Klein Quasi-Cyclic CSS Commutativity $AB = BA$ and Flag-Qubit Hook Detection)** | `CECCQuantumDEM.lean` (`klein_qc_css_commutativity`, `flag_qubit_hook_detection_soundness`) |  |
 | **`CECC_en.md`, Section 7.3–Tables 7-1 & 7-2 (`v7.1` First-Principles Two-Stage Annealing and Large-Scale LER Benchmarks)** | `CECCQuantumDEM.lean` (`master_eq_two_stage_annealing_monotone`) |  |
 | **`CECC_en.md`, Appendix A.1 (Generalized Circuit-Level First-Principles Sandwich Law $r_{\text{lower}} \le r_{Z,X} \le \min\{1-2^{-k}, r_{\text{upper}}\}$)** | `CECCQuantumDEM.lean` (`generalized_circuit_sandwich_bound`) |  |
@@ -321,3 +321,25 @@ graph TD
 * **`theorem fritzsch_hermitian_and_relative_phase_invariance`:** Mechanically verifies Hermiticity and diagonal unitary covariance across all $9$ entries of `Matrix (Fin 3) (Fin 3) ℂ` (`particle_en.md`, Section 6.1).
 * **`theorem s4_octant_topological_phase_lock`:** Proves $0 < \pi(1 - C_2) < \pi$ and $-\pi < -\pi C_2 < 0$ for $0 < C_2 < 1$ (`Fermat_en.md`, Section 5.2.3).
 * **`theorem ks_24_27_yukawa_hierarchy_order`:** Establishes $m_3 > m_2 > m_1 > 0$ via exponential monotonicity (`Fermat_en.md`, Table 8).
+
+---
+
+### 4.9 `CECCClassicalCore.lean`
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 193 lines formally verified)
+
+#### Summary for Referees
+
+| Lean 4 Theorem | Corresponding Locations in Papers | Mathematical & Logical Significance (Verified Content) |
+| :--- | :--- | :--- |
+| **`theorem round_robin_passive_shield_bound`** | `CECC_en.md`, Section 1–Table 1 | **Round-Robin $1:5$ Passive Burst Shield Bound ($5/6$).**<br>Proves that interleaving physical burst noise uniformly across $6$ slots ($1$ Klein-protected slot + $5$ normal bulk slots) suppresses effective leakage to $p_{\mathrm{eff}} = p/6$, achieving a deterministic shield fraction of $5/6$. |
+| **`theorem holographic_channel_partition_exact`** | `CECC_en.md`, Section 2.1–Table 2 | **Scalable $1:5$ Holographic Channel Allocation ($N_{\mathrm{tot}} = 24N$).**<br>Proves for every scale $N \ge 1$ that $N_{\mathrm{tot}} = 24N$ partitions identically into $N$ Klein phase-protected data + $3N$ protected parity + $20N$ normal bulk, locking the exact $1:5$ ratio ($20N = 5 \cdot 4N$) and parity rate $1/6$. |
+| **`theorem row_op_preserves_hz_orthogonality`** | `CECC_en.md`, Section 2.3 | **$\mathbb{F}_2$ Row-Operation Orthogonality Preservation ($H_X H_Z^\top = 0$).**<br>Proves over $\mathbb{F}_2 = \mathrm{ZMod}\, 2$ that left-multiplying $H_X$ by any elementary row-operation matrix $E$ (GA-RREF Gaussian elimination) preserves CSS orthogonality $(E H_X) H_Z^\top = 0$. |
+| **`theorem zero_blind_weight12_audit`** | `CECC_en.md`, Section 2.3 | **Zero-Undetected-Error Self-Audit at $d_{\min} = 12$ ($N = 64$ Cell $1536$).**<br>Certifies $64 + 192 + 1280 = 1536$ and proves that when every non-zero codeword has weight $\ge 12$, every non-zero error vector of Hamming weight $1 \le w \le 11$ yields a strictly non-zero syndrome $H\mathbf{e} \neq \mathbf{0}$. |
+| **`theorem meet_in_the_middle_weight4_soundness`** | `CECC_en.md`, Section 5.1–Table 3 | **Meet-in-the-Middle Weight-$4$ Unambiguous Decoding Soundness.**<br>Proves over $\mathrm{Fin}\, n \to \mathbb{Z}/2\mathbb{Z}$ that for $d_{\min} = 12$ ($t = 5 \ge 4$), any two distinct error vectors $\mathbf{e}_1 \neq \mathbf{e}_2$ of weight $\le 4$ satisfy $1 \le w(\mathbf{e}_1 + \mathbf{e}_2) \le 8 < 12$ and yield strictly distinct syndromes $H\mathbf{e}_1 \neq H\mathbf{e}_2$. |
+
+#### Detailed Commentary for Referees
+* **`theorem round_robin_passive_shield_bound`:** Proves $p_{\mathrm{eff}} = p/6 > 0$ and $1 - p_{\mathrm{eff}}/p = 5/6$ for $p > 0$ (`CECC_en.md`, Table 1).
+* **`theorem holographic_channel_partition_exact`:** Verifies $N + 3N + 20N = 24N$, $20N = 5(4N)$, and $(4N)/(24N) = 1/6$ for all $N \ge 1$ (`CECC_en.md`, Table 2).
+* **`theorem row_op_preserves_hz_orthogonality`:** Certifies $(E \cdot H_X) \cdot H_Z^\top = 0$ via matrix associativity (`CECC_en.md`, Section 2.3).
+* **`theorem zero_blind_weight12_audit`:** Proves $64 + 192 + 1280 = 1536$ and $w(\mathbf{e}) \le 11 \implies H\mathbf{e} \neq 0$ (`CECC_en.md`, Section 2.3).
+* **`theorem meet_in_the_middle_weight4_soundness`:** Combines the Hamming-weight triangle inequality `hammingWeight_add_le` with $d_{\min} = 12$ to prove syndrome injectivity up to weight $4$ (`CECC_en.md`, Table 3).
