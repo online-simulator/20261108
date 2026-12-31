@@ -427,7 +427,7 @@ graph TD
 ---
 
 ### 4.14 `BealPillaiSealing.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 290 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 210 lines formally verified)
 
 #### Summary for Referees
 
@@ -489,7 +489,7 @@ graph TD
 ---
 
 ### 4.17 `CollatzKLDichotomy.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 230 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 144 lines formally verified)
 
 #### Summary for Referees
 
