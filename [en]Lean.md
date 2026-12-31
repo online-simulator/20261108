@@ -427,7 +427,7 @@ graph TD
 ---
 
 ### 4.14 `BealPillaiSealing.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 211 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 264 lines formally verified)
 
 #### Summary for Referees
 

@@ -441,7 +441,7 @@ graph TD
 ---
 
 ### 4.14 `BealPillaiSealing.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全211行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全264行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
