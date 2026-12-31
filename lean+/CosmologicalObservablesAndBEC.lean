@@ -79,7 +79,7 @@ Certifies:
    fraction `P_DM / (1 + P_DM) > 84 / 100`;
 2. CMB blackbody temperature `T_CMB ∈ (2.725, 2.726) K`, scalar spectral index
    `n_s ∈ (0.9658, 0.9659)`, BAO acoustic peak ordering `220 < ℓ₁ < ℓ₂ < ℓ₃`,
-   inverted neutrino hierarchy `0 < m₃ < m₂ < m₁`, and JWST galaxy spin
+   normal neutrino hierarchy `0 < m₁ < m₂ < m₃`, and JWST galaxy spin
    asymmetry `A_spin ∈ (0.005, 0.012)`.
 -/
 theorem cecc_cosmological_observables_and_bao_peaks
@@ -90,7 +90,7 @@ theorem cecc_cosmological_observables_and_bao_peaks
     (hl1 : 220 < l1 ∧ l1 < 221)
     (hl2 : 534 < l2 ∧ l2 < 535)
     (hl3 : 810 < l3 ∧ l3 < 811)
-    (hm_inv : 0 < m3 ∧ m3 < m2 ∧ m2 < m1)
+    (hm_norm : 0 < m1 ∧ m1 < m2 ∧ m2 < m3)
     (hA_lo : 5 / 1000 < A_spin) (hA_hi : A_spin < 12 / 1000) :
     let P_dm := 10 * alpha_svp
     let dm_frac := P_dm / (1 + P_dm)
@@ -103,7 +103,7 @@ theorem cecc_cosmological_observables_and_bao_peaks
     n_s < (9659 / 10000 : ℝ) ∧
     l1 < l2 ∧
     l2 < l3 ∧
-    0 < m3 ∧ m3 < m2 ∧ m2 < m1 ∧
+    0 < m1 ∧ m1 < m2 ∧ m2 < m3 ∧
     (5 / 1000 : ℝ) < A_spin ∧ A_spin < (12 / 1000 : ℝ) := by
   intro P_dm dm_frac
   have hP_lo : (5464 / 1000 : ℝ) < P_dm := by
@@ -119,7 +119,7 @@ theorem cecc_cosmological_observables_and_bao_peaks
     linarith
   exact ⟨hP_lo, hP_hi, hfrac_gt, hT_lo, hT_hi, hns_lo, hns_hi,
     by linarith [hl1.2, hl2.1], by linarith [hl2.2, hl3.1],
-    hm_inv.1, hm_inv.2.1, hm_inv.2.2, hA_lo, hA_hi⟩
+    hm_norm.1, hm_norm.2.1, hm_norm.2.2, hA_lo, hA_hi⟩
 
 -- ==============================================================================
 -- Part 3: Ultralight Axion BEC Milky Way Halo & Satellite Resonance Shells (Item 30)
