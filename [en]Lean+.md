@@ -217,7 +217,7 @@ Starting from the Langlands program (automorphic representations and Galois repr
 ## 5. Referee Verification Commentary on Layer 5 Modules
 
 ### 5.1 `LanglandsGLnAndCosmology.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 367 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 366 lines formally verified)
 
 #### Summary for Referees
 
@@ -241,7 +241,7 @@ Starting from the Langlands program (automorphic representations and Galois repr
 ---
 
 ### 5.2 `GeometricLanglandsDualities.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 296 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 295 lines formally verified)
 
 #### Summary for Referees
 
@@ -265,7 +265,7 @@ Starting from the Langlands program (automorphic representations and Galois repr
 ---
 
 ### 5.3 `CrystalBranchingAndLeechCY.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 292 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 291 lines formally verified)
 
 #### Summary for Referees
 
@@ -289,7 +289,7 @@ Starting from the Langlands program (automorphic representations and Galois repr
 ---
 
 ### 5.4 `SpacetimeAndQuantumFoundations.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 176 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 175 lines formally verified)
 
 #### Summary for Referees
 
@@ -307,7 +307,7 @@ Starting from the Langlands program (automorphic representations and Galois repr
 ---
 
 ### 5.5 `BlackHoleThermodynamicsAndQNM.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 176 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 175 lines formally verified)
 
 #### Summary for Referees
 
@@ -325,7 +325,7 @@ Starting from the Langlands program (automorphic representations and Galois repr
 ---
 
 ### 5.6 `ArithmeticPlanckAndFineStructure.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 167 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 166 lines formally verified)
 
 #### Summary for Referees
 
@@ -345,7 +345,7 @@ Starting from the Langlands program (automorphic representations and Galois repr
 ---
 
 ### 5.7 `CosmologicalObservablesAndBEC.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 172 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 171 lines formally verified)
 
 #### Summary for Referees
 

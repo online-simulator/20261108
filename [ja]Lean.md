@@ -168,7 +168,7 @@ graph TD
 ## 4. 検証済みモジュールの詳細解説（Referee Verification Commentary）
 
 ### 4.1 `AdelicVolumeSealing.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全161行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全160行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -190,7 +190,7 @@ graph TD
 ---
 
 ### 4.2 `UnifiedMasterEquations.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全117行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全116行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -212,7 +212,7 @@ graph TD
 ---
 
 ### 4.3 `AdelicStiffness.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全114行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全113行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -230,7 +230,7 @@ graph TD
 ---
 
 ### 4.4 `MetaplecticPhaseLock.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全165行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全164行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -252,7 +252,7 @@ graph TD
 ---
 
 ### 4.5 `FermatHypersurface.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全174行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全173行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -274,7 +274,7 @@ graph TD
 ---
 
 ### 4.6 `BSDFiniteness.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全157行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全156行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -296,7 +296,7 @@ graph TD
 ---
 
 ### 4.7 `BSDStrongRigidity.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全186行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全185行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -318,7 +318,7 @@ graph TD
 ---
 
 ### 4.8 `StandardModelGrid.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全232行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全231行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -340,7 +340,7 @@ graph TD
 ---
 
 ### 4.9 `CECCClassicalCore.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全193行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全192行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -362,7 +362,7 @@ graph TD
 ---
 
 ### 4.10 `CECCQuantumDEM.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全155行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全154行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -382,7 +382,7 @@ graph TD
 ---
 
 ### 4.11 `ModularCompletion.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全197行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全196行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -404,7 +404,7 @@ graph TD
 ---
 
 ### 4.12 `HodgeAnd4DConservation.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全155行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全154行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -423,7 +423,7 @@ graph TD
 ---
 
 ### 4.13 `AdelicOrthogonalization.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全231行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全230行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -441,7 +441,7 @@ graph TD
 ---
 
 ### 4.14 `BealPillaiSealing.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全291行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全290行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -463,7 +463,7 @@ graph TD
 ---
 
 ### 4.15 `VojtaAndInverseGRH.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全161行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全160行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -483,7 +483,7 @@ graph TD
 ---
 
 ### 4.16 `PolignacGoldbach.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全191行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全190行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -503,7 +503,7 @@ graph TD
 ---
 
 ### 4.17 `CollatzKLDichotomy.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全231行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全230行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -523,7 +523,7 @@ graph TD
 ---
 
 ### 4.18 `CollatzQPRDual.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全180行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全179行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 

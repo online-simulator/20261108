@@ -168,7 +168,7 @@ graph TD
 ## 4. Referee Verification Commentary on Verified Modules
 
 ### 4.1 `AdelicVolumeSealing.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 161 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 160 lines formally verified)
 
 #### Summary for Referees
 
@@ -198,7 +198,7 @@ graph TD
 ---
 
 ### 4.3 `AdelicStiffness.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 114 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 113 lines formally verified)
 
 #### Summary for Referees
 
@@ -216,7 +216,7 @@ graph TD
 ---
 
 ### 4.4 `MetaplecticPhaseLock.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 165 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 164 lines formally verified)
 
 #### Summary for Referees
 
@@ -238,7 +238,7 @@ graph TD
 ---
 
 ### 4.5 `FermatHypersurface.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 174 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 173 lines formally verified)
 
 #### Summary for Referees
 
@@ -260,7 +260,7 @@ graph TD
 ---
 
 ### 4.6 `BSDFiniteness.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 157 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 156 lines formally verified)
 
 #### Summary for Referees
 
@@ -282,7 +282,7 @@ graph TD
 ---
 
 ### 4.7 `BSDStrongRigidity.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 186 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 185 lines formally verified)
 
 #### Summary for Referees
 
@@ -304,7 +304,7 @@ graph TD
 ---
 
 ### 4.8 `StandardModelGrid.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 232 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 231 lines formally verified)
 
 #### Summary for Referees
 
@@ -326,7 +326,7 @@ graph TD
 ---
 
 ### 4.9 `CECCClassicalCore.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 193 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 192 lines formally verified)
 
 #### Summary for Referees
 
@@ -348,7 +348,7 @@ graph TD
 ---
 
 ### 4.10 `CECCQuantumDEM.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 155 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 154 lines formally verified)
 
 #### Summary for Referees
 
@@ -368,7 +368,7 @@ graph TD
 ---
 
 ### 4.11 `ModularCompletion.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 197 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 196 lines formally verified)
 
 #### Summary for Referees
 
@@ -390,7 +390,7 @@ graph TD
 ---
 
 ### 4.12 `HodgeAnd4DConservation.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 155 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 154 lines formally verified)
 
 #### Summary for Referees
 
@@ -409,7 +409,7 @@ graph TD
 ---
 
 ### 4.13 `AdelicOrthogonalization.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 231 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 230 lines formally verified)
 
 #### Summary for Referees
 
@@ -427,7 +427,7 @@ graph TD
 ---
 
 ### 4.14 `BealPillaiSealing.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 291 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 290 lines formally verified)
 
 #### Summary for Referees
 
@@ -449,7 +449,7 @@ graph TD
 ---
 
 ### 4.15 `VojtaAndInverseGRH.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 161 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 160 lines formally verified)
 
 #### Summary for Referees
 
@@ -469,7 +469,7 @@ graph TD
 ---
 
 ### 4.16 `PolignacGoldbach.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 191 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 190 lines formally verified)
 
 #### Summary for Referees
 
@@ -489,7 +489,7 @@ graph TD
 ---
 
 ### 4.17 `CollatzKLDichotomy.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 231 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 230 lines formally verified)
 
 #### Summary for Referees
 
@@ -509,7 +509,7 @@ graph TD
 ---
 
 ### 4.18 `CollatzQPRDual.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 180 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 179 lines formally verified)
 
 #### Summary for Referees
 

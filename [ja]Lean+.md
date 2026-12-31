@@ -217,7 +217,7 @@ graph TD
 ## 5. Layer 5 検証済みモジュールの詳細解説（Referee Verification Commentary）
 
 ### 5.1 `LanglandsGLnAndCosmology.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全367行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全366行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -241,7 +241,7 @@ graph TD
 ---
 
 ### 5.2 `GeometricLanglandsDualities.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全296行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全295行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -265,7 +265,7 @@ graph TD
 ---
 
 ### 5.3 `CrystalBranchingAndLeechCY.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全292行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全291行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -289,7 +289,7 @@ graph TD
 ---
 
 ### 5.4 `SpacetimeAndQuantumFoundations.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全176行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全175行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -307,7 +307,7 @@ graph TD
 ---
 
 ### 5.5 `BlackHoleThermodynamicsAndQNM.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全176行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全175行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -325,7 +325,7 @@ graph TD
 ---
 
 ### 5.6 `ArithmeticPlanckAndFineStructure.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全167行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全166行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -345,7 +345,7 @@ graph TD
 ---
 
 ### 5.7 `CosmologicalObservablesAndBEC.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全172行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全171行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
