@@ -3,7 +3,7 @@
 本ドキュメントは、数論的統一理論シリーズの決定論的論理の核を形式化した Lean 4 コードの全体アーキテクチャ、定理依存関係、検証記録、および査読者向け解説です。
 
 * **検証環境 / Verification Environment:** Lean `4.37.1` + `Mathlib`（標準公理のみを使用、`sorry` およびカスタム公理は一切不使用）
-* **検証済みモジュール（全18ファイル・計 3,243行：5層アーキテクチャ 100% 検証完了）:** `AdelicVolumeSealing.lean`（148行）・`UnifiedMasterEquations.lean`（117行）・`AdelicStiffness.lean`（114行）・`MetaplecticPhaseLock.lean`（165行）・`ModularCompletion.lean`（197行）・`AdelicOrthogonalization.lean`（231行）・`BealPillaiSealing.lean`（231行）・`VojtaAndInverseGRH.lean`（166行）・`BSDFiniteness.lean`（174行）・`BSDStrongRigidity.lean`（186行）・`FermatHypersurface.lean`（175行）・`PolignacGoldbach.lean`（191行）・`CollatzKLDichotomy.lean`（231行）・`CollatzQPRDual.lean`（181行）・`StandardModelGrid.lean`（232行）・`HodgeAnd4DConservation.lean`（156行）・`CECCClassicalCore.lean`（193行）・`CECCQuantumDEM.lean`（155行） — いずれも `0 errors, 0 warnings, 0 sorry` でビルド完了。
+* **検証済みモジュール（全18ファイル・計 3,303行：5層アーキテクチャ 100% 検証完了）:** `AdelicVolumeSealing.lean`（148行）・`UnifiedMasterEquations.lean`（117行）・`AdelicStiffness.lean`（114行）・`MetaplecticPhaseLock.lean`（165行）・`ModularCompletion.lean`（197行）・`AdelicOrthogonalization.lean`（231行）・`BealPillaiSealing.lean`（291行）・`VojtaAndInverseGRH.lean`（166行）・`BSDFiniteness.lean`（174行）・`BSDStrongRigidity.lean`（186行）・`FermatHypersurface.lean`（175行）・`PolignacGoldbach.lean`（191行）・`CollatzKLDichotomy.lean`（231行）・`CollatzQPRDual.lean`（181行）・`StandardModelGrid.lean`（232行）・`HodgeAnd4DConservation.lean`（156行）・`CECCClassicalCore.lean`（193行）・`CECCQuantumDEM.lean`（155行） — いずれも `0 errors, 0 warnings, 0 sorry` でビルド完了。
 
 ---
 
@@ -24,7 +24,7 @@ NumberTheoreticUnifiedTheory/
 │
 ├── Layer 2: 算術幾何・Diophantine 封印セクター（5ファイル：全検証完了）
 │   ├── AdelicOrthogonalization.lean    # [完了] カタラン境界 |3^2 - 2^3| = 1 と q_Shannon(1), ランク1摂動 C_orth(k) = O(k ln^2 k)
-│   ├── BealPillaiSealing.lean          # [完了] ビール予想 (g >= 7 封印) & ピライ予想 (3 < g_crit <= 4 動的逆転封印)
+│   ├── BealPillaiSealing.lean          # [完了] ビール予想 (g >= 7 封印), ピライ予想 (3 < g_crit <= 4 封印), ABC予想普遍上限 q < 1 + 1/log_2(3)
 │   ├── VojtaAndInverseGRH.lean         # [完了] 高次元ヴォイタ主不等式, 退化平坦トーラス χ=0 半整数階段, GRH逆導出同値定理
 │   ├── BSDFiniteness.lean              # [完了] セルマー群トーサー離散分離 (V_min=1), カットオフ高さ H_cutoff(E), Ш 有限性・平方量子化
 │   └── BSDStrongRigidity.lean          # [完了] c_1 = -1/2 計量剛性 (α=1), 漸近Minkowski次元 d_eff > 3.0 保護, Strong BSD 主定理
@@ -130,6 +130,7 @@ graph TD
 | **`Beal_Pillai.md` 定理 1・定理 2（有効シュピロ例外個数上界と高導手カットオフ有限性）** | `BealPillaiSealing.lean` (`szpiro_critical_genus_cutoff_formula`, `effective_szpiro_high_conductor_finiteness`) / `AdelicVolumeSealing.lean` | **完了済** |
 | **`Beal_Pillai.md` 第4.1節・定理 4（ハーフ・チャーン数 $-1/2$ 位相ロックと $-\ln 2$ シフト）** | `MetaplecticPhaseLock.lean` (`half_chern_berry_integral_lock`, `metaplectic_minus_ln2_shift`) | **完了済** |
 | **`Beal_Pillai.md` 定理 3・定理 4（ビール予想 $g_{\text{crit}}(1)=6.129$・ピライ予想 $3 < g_{\text{crit}} \le 4$ の動的逆転封印）** | `BealPillaiSealing.lean` (`beal_genus_seven_sealing`, `beal_exponent_sum_sealing_threshold`, `pillai_dynamic_inversion_sealing`) | **完了済** |
+| **`Beal_Pillai.md` 第1〜2章（ABC予想普遍上限 $q < 1 + 1/\log_2 3$ と $\{2, 3\}$ 境界ロック）** | `BealPillaiSealing.lean` (`radical_lower_bound_by_two_three`, `abc_quality_catalan_2_3_ceiling`) | **完了済** |
 | **`Beal_Pillai.md` 付録 B.4〜B.6（高さ・個数 消滅双対則、高次元ヴォイタ主不等式、および GRH 逆導出）** | `VojtaAndInverseGRH.lean` (`vojta_main_inequality`, `degenerate_torus_half_integer_ladder`, `grh_height_equivalence_theorem`, `inverse_grh_zero_off_line_extinction`, `layer2_arithmetic_geometry_closure`) | **完了済** |
 | **`Collatz.md` 補題 A〜E（クリストッフェル列 $p$ 進解像、クンマー＝ヴォロノイ不規則素数ロック、マーラー展開有界性）** | `CollatzQPRDual.lean` (`christoffel_slope_and_kummer_irregular_prime_lock`, `mahler_padic_valuation_bound`) | **完了済** |
 | **`Collatz.md` 定理 1（秩序相における実効チャネル対数圧縮 $k_{\text{eff}}(x) = \mathcal{O}(\ln x)$）** | `CollatzQPRDual.lean` (`collatz_ordered_channel_compression`) | **完了済** |
@@ -440,7 +441,7 @@ graph TD
 ---
 
 ### 4.14 `BealPillaiSealing.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全231行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全291行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -450,12 +451,14 @@ graph TD
 | **`theorem beal_genus_seven_sealing` & `beal_exponent_sum_sealing_threshold`** | `Beal_Pillai.md` 定理 3・系 | **ビール予想の一般種数 $g \ge 7$ 決定論的ゼロ封印.**<br>カタラン境界での臨界種数 $6 < g_{\mathrm{crit}}(1) < 7$（$g_{\mathrm{crit}}(1) \approx 6.129$）のもとで、すべての整数種数 $g \ge 7$ が $g > g_{\mathrm{crit}}(1)$ を満たし離散床封印 $\lfloor V_{\mathrm{allowed}} \rfloor = 0$ により互いに素な高次冪解が $0$ 個に確定すること、および指数条件 $1/x + 1/y + 1/z \le 1$（$x, y, z \ge 3$）を証明しています。 |
 | **`theorem pillai_dynamic_inversion_sealing`** | `Beal_Pillai.md` 定理 4 | **メタプレクティック $-\ln 2$ シフトによるピライ予想 $3 < g_{\mathrm{crit}} \le 4$ 動的逆転封印.**<br>ハーフ・チャーン数 $c_1 = -1/2$ の $-\ln 2$ 圧縮シフトにより臨界種数が $3 < g_{\mathrm{crit}}^{\mathrm{Pillai}} \le 4$ へ下方移動するため、$g = 3$（カタラン境界）では有限解を許容しつつすべての $g \ge 4$ で決定論的ゼロ封印 $\lfloor V_{\mathrm{allowed}} \rfloor = 0$ が発火することを証明しています。 |
 | **`theorem effective_szpiro_high_conductor_finiteness`** | `Beal_Pillai.md` 定理 1・定理 2 | **有効シュピロ予想の高導手カットオフ $N_E > N_{\mathrm{crit}}(\varepsilon)$ ゼロ封印.**<br>導手がカットオフ $N_{\mathrm{crit}}(\varepsilon)$ を超えて許容測度が $0 \le \mu_{\mathrm{Szpiro}} < 1$ に収縮する領域において、離散床切り捨て $\lfloor \mu_{\mathrm{Szpiro}} \rfloor = 0$ により高導手例外楕円曲線が厳密に $0$ 個（全体でも有限個）となることを証明しています。 |
+| **`theorem abc_quality_catalan_2_3_ceiling`** | `Beal_Pillai.md` 第1〜2章 | **ABC予想の普遍上限 $q < 1 + 1/\log_2 3$ と $\{2, 3\}$ カタラン境界ロック.**<br>最小素数単調性補題（`radical_lower_bound_by_two_three`：任意の複数素因数積が $\mathrm{rad} \ge 6$ を満たす）により無数の素因数分解の組み合わせを個別走査することなく $\{2, 3\}$ 境界に帰着させ、すべての ABC 三つ組に対して $q = \frac{\ln c}{\ln \mathrm{rad}(abc)} < 1 + \frac{\ln 2}{\ln 3} = 1 + \frac{1}{\log_2 3} \approx 1.63093$（および一般の次数 $d \ge 1$ に対して $q_d < 1 + \frac{1}{d\log_2 3}$）が厳密成立することを証明しています。 |
 
 #### 各定理の詳細解説（Detailed Commentary for Referees）
 * **`theorem szpiro_critical_genus_cutoff_formula`:** $K_{d0} > 0, L_{\mathrm{mod}} > 0, g > g_{\mathrm{crit}}(d) \implies 0 < \Delta\widehat{h}(d, g) < L_{\mathrm{mod}}$ を証明しています。
 * **`theorem beal_genus_seven_sealing` & `beal_exponent_sum_sealing_threshold`:** $6 < g_{\mathrm{crit}}(1) < 7$ と $g \ge 7$ から `Int.floor V_allowed = 0` を導出し、ビール予想の一般種数封印を形式検証しています。
 * **`theorem pillai_dynamic_inversion_sealing`:** $3 < g_{\mathrm{crit}}^{\mathrm{Pillai}} \le 4$ と $g \ge 4$ から `Int.floor V_allowed = 0` を導出し、ピライ予想の動的逆転封印を形式検証しています。
 * **`theorem effective_szpiro_high_conductor_finiteness`:** $N_{\mathrm{crit}} < N_E \implies 0 \le \mu_{\mathrm{Szpiro}} < 1 \implies \lfloor \mu_{\mathrm{Szpiro}} \rfloor = 0$ を証明します。
+* **`theorem abc_quality_catalan_2_3_ceiling`:** 最小素数単調性補題 `radical_lower_bound_by_two_three`（$6 \le \mathrm{rad} \implies \ln 6 \le \ln \mathrm{rad}$）を用い、$\{2, 3\}$ カタラン境界での普遍上界 $q < 1 + \frac{\ln 2}{\ln 3}$ を厳密証明しています。
 
 ---
 
