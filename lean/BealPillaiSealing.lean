@@ -117,8 +117,9 @@ theorem szpiro_critical_genus_cutoff_formula
   have h_decay_pos : 0 < genusScaledDecay K_d0 g := mul_pos hK h_2g1_pos
   have h_height_pos : 0 < arakelovExcessHeight K_d0 g := div_pos h8pi h_decay_pos
   refine ⟨h_decay_pos, h_height_pos, ?_⟩
-  unfold arakelovExcessHeight genusScaledDecay
+  unfold arakelovExcessHeight
   rw [div_lt_iff₀ h_decay_pos]
+  unfold genusScaledDecay
   have h_mul : 8 * Real.pi < (2 * g + 1) * (K_d0 * L_mod) :=
     (div_lt_iff₀ hKL_pos).mp h_2g1
   nlinarith
