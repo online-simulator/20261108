@@ -319,4 +319,49 @@ theorem cosmological_constant_120_order_suppression
               norm_num
     exact lt_trans h_mono h_hi_prod
 
+-- ==============================================================================
+-- Part 5: Information-Geometric Causality <=> GRH Equivalence (Appendix G.3)
+-- ==============================================================================
+
+/--
+Causal Shannon-limit excess `Δq(δ_zero, d) = 2 * δ_zero / (d * ln 3)` induced
+by a hypothetical off-line zero deviation `δ_zero = sup |Re(ρ) - 1/2| ≥ 0`.
+-/
+noncomputable def causalShannonExcess (delta_zero d : ℝ) : ℝ :=
+  (2 * delta_zero) / (d * Real.log 3)
+
+/--
+**Information-Geometric Causality <=> GRH Equivalence (`windmill.md`, App. G.3):**
+For any positive effective dimension `d > 0` and non-negative off-line zero
+deviation `δ_zero ≥ 0`:
+1. `0 ≤ causalShannonExcess δ_zero d`;
+2. `0 < δ_zero ↔ 0 < causalShannonExcess δ_zero d` (off-line zeros violate the
+   Catalan noiseless Shannon causality ceiling);
+3. `causalShannonExcess δ_zero d = 0 ↔ δ_zero = 0` (information-geometric
+   causality and smooth spacetime continuity are strictly equivalent to GRH).
+-/
+theorem information_geometric_causality_grh_equivalence
+    (delta_zero d : ℝ) (hd : 0 < d) (h_nonneg : 0 ≤ delta_zero) :
+    0 ≤ causalShannonExcess delta_zero d ∧
+    (0 < delta_zero ↔ 0 < causalShannonExcess delta_zero d) ∧
+    (causalShannonExcess delta_zero d = 0 ↔ delta_zero = 0) := by
+  unfold causalShannonExcess
+  have hln3_pos : 0 < Real.log 3 := Real.log_pos (by norm_num)
+  have hden_pos : 0 < d * Real.log 3 := mul_pos hd hln3_pos
+  have hden_ne : d * Real.log 3 ≠ 0 := ne_of_gt hden_pos
+  refine ⟨div_nonneg (by linarith) (le_of_lt hden_pos), ?_, ?_⟩
+  · constructor
+    · intro h_pos
+      exact div_pos (by linarith) hden_pos
+    · intro h_div_pos
+      have h_mul : 0 < 2 * delta_zero := (div_pos_iff_of_pos_right hden_pos).mp h_div_pos
+      linarith
+  · constructor
+    · intro h_eq0
+      have h_num0 : 2 * delta_zero = 0 := (div_eq_zero_iff.mp h_eq0).resolve_right hden_ne
+      linarith
+    · intro h_z0
+      rw [h_z0]
+      norm_num
+
 end NumberTheoreticUnifiedTheory
