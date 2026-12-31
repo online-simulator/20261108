@@ -4,6 +4,7 @@ import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Algebra.Order.Field.Basic
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
+import NumberTheoreticUnifiedTheory.AdelicVolumeSealing
 
 open Real
 
@@ -55,10 +56,8 @@ theorem vojta_main_inequality
     (h_sealing : Int.floor mu_vojta = 0 → vojtaDiscrepancy m_S h_KX eps h_A C_eps ≤ 0) :
     Int.floor mu_vojta = 0 ∧
     m_S + h_KX ≤ eps * h_A + C_eps := by
-  have h_floor : Int.floor mu_vojta = 0 := by
-    rw [Int.floor_eq_iff]
-    norm_num
-    exact ⟨h_nonneg, h_lt1⟩
+  have h_floor : Int.floor mu_vojta = 0 :=
+    floor_pigeonhole_zero mu_vojta h_nonneg h_lt1
   have h_disc : vojtaDiscrepancy m_S h_KX eps h_A C_eps ≤ 0 := h_sealing h_floor
   unfold vojtaDiscrepancy at h_disc
   refine ⟨h_floor, ?_⟩
@@ -127,10 +126,8 @@ theorem inverse_grh_zero_off_line_extinction
     (h_mu_nonneg : 0 ≤ mu_off) (h_mu_lt1 : mu_off < 1)
     (h_bridge : Int.floor mu_off = 0 → abcExcessExponent theta = 0) :
     Int.floor mu_off = 0 ∧ theta = 1 / 2 := by
-  have h_floor : Int.floor mu_off = 0 := by
-    rw [Int.floor_eq_iff]
-    norm_num
-    exact ⟨h_mu_nonneg, h_mu_lt1⟩
+  have h_floor : Int.floor mu_off = 0 :=
+    floor_pigeonhole_zero mu_off h_mu_nonneg h_mu_lt1
   have h_abc0 : abcExcessExponent theta = 0 := h_bridge h_floor
   have h_theta : theta = 1 / 2 :=
     (grh_height_equivalence_theorem theta h_lo h_hi).2.2.mp h_abc0
@@ -154,10 +151,8 @@ theorem layer2_arithmetic_geometry_closure
     (3 : ℤ) ^ 2 - (2 : ℤ) ^ 3 = 1 ∧
     Int.floor mu_vojta = 0 ∧
     theta = 1 / 2 := by
-  have h_vojta : Int.floor mu_vojta = 0 := by
-    rw [Int.floor_eq_iff]
-    norm_num
-    exact ⟨hv_nonneg, hv_lt1⟩
+  have h_vojta : Int.floor mu_vojta = 0 :=
+    floor_pigeonhole_zero mu_vojta hv_nonneg hv_lt1
   have h_grh : theta = 1 / 2 :=
     (inverse_grh_zero_off_line_extinction theta mu_off h_lo h_hi ho_nonneg ho_lt1 h_bridge).2
   exact ⟨by decide, h_vojta, h_grh⟩

@@ -2,6 +2,7 @@ import Mathlib.Analysis.SpecialFunctions.Exp
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 import Mathlib.Algebra.Order.Field.Basic
+import NumberTheoreticUnifiedTheory.AdelicVolumeSealing
 
 open Real
 
@@ -118,12 +119,10 @@ theorem half_integer_sealing_threshold_minus_17_half :
     norm_num
   have h_pos : 0 < v_allowed := Real.exp_pos sealing_threshold
   have h_lt_one : v_allowed < 1 := Real.exp_lt_one_iff.mpr h_neg
-  refine ⟨by decide, h_thresh, ?_, h_pos, h_lt_one, ?_⟩
-  · rw [h_thresh]
-    norm_num
-  · rw [Int.floor_eq_iff]
-    norm_num
-    exact ⟨le_of_lt h_pos, h_lt_one⟩
+  refine ⟨by decide, h_thresh, ?_, h_pos, h_lt_one,
+          floor_pigeonhole_zero v_allowed (le_of_lt h_pos) h_lt_one⟩
+  rw [h_thresh]
+  norm_num
 
 -- ==============================================================================
 -- Part 4: Euler-Lander-Parkin-Selfridge Critical Summand Law (Theorem Fermat-3)

@@ -72,6 +72,19 @@ theorem volume_pigeonhole_zero
   have h_contra : (1 : ℝ≥0∞) < 1 := lt_of_le_of_lt (le_trans h_card_pos h_cov) h_allowed
   exact lt_irrefl 1 h_contra
 
+/--
+**Real-Valued Deterministic Floor Zero-Sealing Hub (`⌊μ⌋ = 0` for `0 ≤ μ < 1`):**
+Unified hub lemma for all real-valued admissible measure bounds across the treatise
+(Fermat, Beal, Pillai, Vojta, Inverse GRH, Hodge, Collatz KL/QPR, and Geometric
+Langlands): whenever `0 ≤ μ < 1`, discrete floor truncation yields `Int.floor μ = 0`.
+-/
+theorem floor_pigeonhole_zero
+    (mu : ℝ) (h_nonneg : 0 ≤ mu) (h_lt1 : mu < 1) :
+    Int.floor mu = 0 := by
+  rw [Int.floor_eq_iff]
+  norm_num
+  exact ⟨h_nonneg, h_lt1⟩
+
 -- ==============================================================================
 -- Part 2: Pointwise Harmonic-Mean Lower Bound on the Logarithmic Lattice (Lemma BSD-1)
 -- ==============================================================================

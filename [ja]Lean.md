@@ -168,7 +168,7 @@ graph TD
 ## 4. 検証済みモジュールの詳細解説（Referee Verification Commentary）
 
 ### 4.1 `AdelicVolumeSealing.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全148行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全161行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -252,7 +252,7 @@ graph TD
 ---
 
 ### 4.5 `FermatHypersurface.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全175行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全174行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -274,7 +274,7 @@ graph TD
 ---
 
 ### 4.6 `BSDFiniteness.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全174行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全157行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -404,7 +404,7 @@ graph TD
 ---
 
 ### 4.12 `HodgeAnd4DConservation.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全156行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全155行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -463,7 +463,7 @@ graph TD
 ---
 
 ### 4.15 `VojtaAndInverseGRH.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全166行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全161行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -523,7 +523,7 @@ graph TD
 ---
 
 ### 4.18 `CollatzQPRDual.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全181行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全180行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 

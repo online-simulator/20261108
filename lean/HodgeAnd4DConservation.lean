@@ -4,6 +4,7 @@ import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Algebra.Order.Field.Basic
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
+import NumberTheoreticUnifiedTheory.AdelicVolumeSealing
 
 open Real
 
@@ -80,10 +81,8 @@ eliminates all transcendental classes, leaving purely algebraic `(p, p)` cycles.
 -/
 theorem hodge_algebraic_cycle_lock
     (mu_trans : ℝ) (h_nonneg : 0 ≤ mu_trans) (h_lt_one : mu_trans < 1) :
-    Int.floor mu_trans = 0 := by
-  rw [Int.floor_eq_iff]
-  norm_num
-  exact ⟨h_nonneg, h_lt_one⟩
+    Int.floor mu_trans = 0 :=
+  floor_pigeonhole_zero mu_trans h_nonneg h_lt_one
 
 -- ==============================================================================
 -- Part 2: D = 4 Critical Gauge Window & Exotic Smoothness Conservation

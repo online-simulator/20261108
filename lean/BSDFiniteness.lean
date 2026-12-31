@@ -1,6 +1,7 @@
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import Mathlib.Data.Finset.Basic
 import Mathlib.Algebra.Order.Field.Basic
+import NumberTheoreticUnifiedTheory.AdelicVolumeSealing
 
 open scoped BigOperators ENNReal
 open MeasureTheory Set Finset
@@ -95,9 +96,8 @@ theorem bsd_cutoff_height_pos_and_monotone
 
 /--
 **Zero-Sealing of High-Height Torsors (`Lemma 1C & Theorem BSD-1`):**
-If a finite family `s_high` of pairwise disjoint measurable basic cells inside
-the high-height region `Ω_high` (`H(T) > H_cutoff(E)`) each has normalized
-measure at least `1`, and `μ(Ω_high) < 1`, then `s_high` is strictly empty.
+Direct specialization of the single measure-theoretic hub `volume_pigeonhole_zero`
+(`AdelicVolumeSealing.lean`) to the high-height region `Ω_high` (`H(T) > H_cutoff(E)`).
 -/
 theorem sha_high_height_zero_sealing
     {α : Type*} [MeasurableSpace α] (μ : Measure α)
@@ -108,31 +108,14 @@ theorem sha_high_height_zero_sealing
     (h_sub : ∀ j ∈ s_high, B j ⊆ Ω_high)
     (h_vol : ∀ j ∈ s_high, (1 : ℝ≥0∞) ≤ μ (B j))
     (h_allowed : μ Ω_high < 1) :
-    s_high = ∅ := by
-  by_contra h_nonempty
-  obtain ⟨j₀, hj₀⟩ := Finset.nonempty_iff_ne_empty.mpr h_nonempty
-  have h_card_pos : (1 : ℝ≥0∞) ≤ (s_high.card : ℝ≥0∞) := by
-    have h1 : 1 ≤ s_high.card := Finset.one_le_card.mpr ⟨j₀, hj₀⟩
-    exact Nat.one_le_cast.mpr h1
-  have h_cov : (s_high.card : ℝ≥0∞) * 1 ≤ μ Ω_high := by
-    calc
-      (s_high.card : ℝ≥0∞) * 1
-        = ∑ _j ∈ s_high, (1 : ℝ≥0∞) := by rw [Finset.sum_const, nsmul_eq_mul]
-      _ ≤ ∑ j ∈ s_high, μ (B j) := Finset.sum_le_sum h_vol
-      _ = μ (⋃ j ∈ s_high, B j) := (measure_biUnion_finset h_disj h_meas).symm
-      _ ≤ μ Ω_high := by
-            apply measure_mono
-            intro x hx
-            rcases mem_iUnion₂.mp hx with ⟨j, hj, hxj⟩
-            exact h_sub j hj hxj
-  rw [mul_one] at h_cov
-  exact lt_irrefl 1 (lt_of_le_of_lt (le_trans h_card_pos h_cov) h_allowed)
+    s_high = ∅ :=
+  volume_pigeonhole_zero μ s_high B Ω_high h_meas h_disj h_sub h_vol h_allowed
 
 /--
 **Unconditional Finiteness of `Ш(E/ℚ)` (`Theorem BSD-1`):**
 Partitioning non-trivial torsors into the bounded-height Northcott set `s_low`
-(`H(T) ≤ H_cutoff(E)`) and the high-height set `s_high = ∅`, the total order
-`|Ш(E/ℚ)| = 1 + |s_low| + |s_high| = 1 + |s_low|` is strictly finite.
+(`H(T) ≤ H_cutoff(E)`) and the high-height set `s_high = ∅` (via `volume_pigeonhole_zero`),
+the total order `|Ш(E/ℚ)| = 1 + |s_low| + |s_high| = 1 + |s_low|` is strictly finite.
 -/
 theorem sha_finiteness_theorem
     {α : Type*} [MeasurableSpace α] (μ : Measure α)
@@ -146,7 +129,7 @@ theorem sha_finiteness_theorem
     let sha_order : ℕ := 1 + s_low.card + s_high.card
     s_high = ∅ ∧ sha_order = 1 + s_low.card := by
   have h_empty : s_high = ∅ :=
-    sha_high_height_zero_sealing μ s_high B Ω_high h_meas h_disj h_sub h_vol h_allowed
+    volume_pigeonhole_zero μ s_high B Ω_high h_meas h_disj h_sub h_vol h_allowed
   refine ⟨h_empty, ?_⟩
   rw [h_empty, Finset.card_empty, add_zero]
 

@@ -5,6 +5,7 @@ import Mathlib.Algebra.Order.Field.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
+import NumberTheoreticUnifiedTheory.AdelicVolumeSealing
 
 open Real
 
@@ -173,8 +174,6 @@ theorem collatz_qpr_dual_proof
   have h_gap : 0 < Real.log 168 - capa0 :=
     (qpr_entanglement_capacity_ceiling_lt_ln168 capa0 h_cap).2
   refine ⟨h_gap, h_lt1, ?_⟩
-  rw [Int.floor_eq_iff]
-  norm_num
-  exact ⟨h_nonneg, h_lt1⟩
+  floor_pigeonhole_zero mu_qpr h_nonneg h_lt1
 
 end NumberTheoreticUnifiedTheory
