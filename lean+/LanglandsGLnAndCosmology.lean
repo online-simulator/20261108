@@ -8,6 +8,7 @@ import Mathlib.Algebra.Order.Field.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
+import NumberTheoreticUnifiedTheory.AdelicVolumeSealing
 
 open Real
 
@@ -182,9 +183,7 @@ theorem gln_langlands_functoriality_and_siegel_exclusion
     rw [Real.sq_sqrt h_rad1, Real.sq_sqrt h_rad2]
     unfold glnFunctorialWeight
     ring
-  · rw [Int.floor_eq_iff]
-    norm_num
-    exact ⟨h_mu_nonneg, h_mu_lt1⟩
+  · exact floor_pigeonhole_zero mu_siegel h_mu_nonneg h_mu_lt1
 
 -- ==============================================================================
 -- Part 4: Triple Proof of Critical Dimension D = 10 & 120-Order Suppression

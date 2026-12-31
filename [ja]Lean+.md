@@ -217,7 +217,7 @@ graph TD
 ## 5. Layer 5 検証済みモジュールの詳細解説（Referee Verification Commentary）
 
 ### 5.1 `LanglandsGLnAndCosmology.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全368行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全367行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -241,7 +241,7 @@ graph TD
 ---
 
 ### 5.2 `GeometricLanglandsDualities.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全297行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全296行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 

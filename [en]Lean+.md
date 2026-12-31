@@ -217,7 +217,7 @@ Starting from the Langlands program (automorphic representations and Galois repr
 ## 5. Referee Verification Commentary on Layer 5 Modules
 
 ### 5.1 `LanglandsGLnAndCosmology.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 368 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 367 lines formally verified)
 
 #### Summary for Referees
 
@@ -241,7 +241,7 @@ Starting from the Langlands program (automorphic representations and Galois repr
 ---
 
 ### 5.2 `GeometricLanglandsDualities.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 297 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 296 lines formally verified)
 
 #### Summary for Referees
 

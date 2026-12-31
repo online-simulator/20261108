@@ -6,6 +6,7 @@ import Mathlib.Algebra.Order.Field.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
+import NumberTheoreticUnifiedTheory.AdelicVolumeSealing
 
 open Real
 
@@ -65,10 +66,8 @@ theorem geometric_langlands_hitchin_sheaf_duality
     S_aut = S_Gal ∧
     Real.exp (-S_aut) = Real.exp (-S_Gal) := by
   intro c1_mp2
-  have h_floor : Int.floor |S_aut - S_Gal| = 0 := by
-    rw [Int.floor_eq_iff]
-    norm_num
-    exact h_gap_lt1
+  have h_floor : Int.floor |S_aut - S_Gal| = 0 :=
+    floor_pigeonhole_zero |S_aut - S_Gal| (abs_nonneg _) h_gap_lt1
   have h_eq : S_aut = S_Gal := h_anomaly_lock h_floor
   refine ⟨rfl, h_floor, h_eq, ?_⟩
   rw [h_eq]
