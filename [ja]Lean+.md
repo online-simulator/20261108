@@ -88,91 +88,115 @@ graph TD
 
 ---
 
-## 4. ラングランズ・プログラムのその先の展開：物理・幾何・計算量・数論の全領域網羅総覧（6大ドメイン・全24項目）
+## 4. ラングランズ・プログラムのその先の展開：物理・幾何・計算量・数論の全領域網羅総覧（6大ドメイン・全30項目）
 
-本理論体系（第0部〜第III部＋`master.md`）は、通常のラングランズ・プログラム（保型表現とガロア表現の対応）を起点としつつ、その先の**「情報幾何学的因果律・量子重力・素粒子標準模型・ブラックホール熱力学・マクロ宇宙論・計算複雑性」**までを単一の第一原理から演繹している。以下に、形式化の難易度を問わず全6大ドメイン・全24項目の導出対象と対応数式・形式化可能性を網羅的に列挙する。
+本理論体系（第0部〜第III部＋`master.md`）は、通常のラングランズ・プログラム（保型表現とガロア表現の対応）を起点としつつ、その先の**「情報幾何学的因果律（GRH同値定理）・量子重力・素粒子標準模型・ブラックホール熱力学・マクロ宇宙論（ハッブル緊張緩和・再バウンス）・計算複雑性」**までを単一の第一原理から演繹している。以下に、形式化の難易度を問わず全6大ドメイン・全30項目の導出対象、対応数式、および現在の形式化ステータスを網羅的に列挙する。
 
-### ドメイン I：一般化ラングランズ対応・幾何学的ラングランズ対応・指数定理（4項目）
+### ドメイン I：一般化ラングランズ対応・幾何学的ラングランズ対応・GRH同値定理・指数定理（5項目）
+
 1. **$GL_n$ 一般化ラングランズ対応と自己無撞着べき乗則**（`universe.md` 定理 3.2・`windmill.md` 付録 G.1.1）
    * **内容：** 表現次数 $n \ge 1$・中心零点多重度 $r_{\mathrm{zero}}$・解析的導手 $C(\pi)$・特殊値不変量 $I(\pi)$ に対し、拡張有効次元 $d_{\mathrm{eff}}^{(GL_n)}(\pi)$ とトンネル確率 $P_{\mathrm{tunnel}}^{(GL_n)} = \bigl(C(\pi)I(\pi)\bigr)^{-n^2(1+r_{\mathrm{zero}})^2}$ の厳密べき乗則（$L_\infty$ 相殺とジーゲル零点排除）を導出。
-   * **形式化：** **直接形式化可能**（`LanglandsGLnAndCosmology.lean`）。
-2. **10大双対性からの幾何学的ラングランズ対応（ヒッチンファイブレーション・$D$ 加群双対）**（`master.md` 第8.1〜8.2節・`cosmology.md` 第3.1節）
+   * **形式化：** **検証完了済**（`LanglandsGLnAndCosmology.lean`：`gln_self_consistent_power_law`, `gln_langlands_functoriality_and_siegel_exclusion`）。
+2. **情報幾何学的因果律・時空連続性と一般化リーマン予想（GRH）の同値定理**（`windmill.md` 付録 G.3・`Beal_Pillai.md` 付録 B.6）
+   * **内容：** カタラン無雑音ペア $(2, 3)$ に基づくシャノン限界 $q_{\mathrm{eff}}(\epsilon, d) \le q_{\mathrm{Shannon}}(d) = 1 + \frac{1}{d\log_2 3}$ と滑らかな連続時空の維持が、すべてのディリクレ $L$ 関数・保型 $L$ 関数の非自明零点が臨界線 $\operatorname{Re}(\rho) = 1/2$ 上に拘束されること（GRH）と厳密に同値であることを証明。幾何学的高さ封印（M-4）からの GRH 逆導出と合わせて「解析 $\iff$ 幾何 $\iff$ 物理的因果律」の完全な三方向閉包を達成。
+   * **形式化：** **コア検証完了済**（`VojtaAndInverseGRH.lean`：`grh_height_equivalence_theorem`, `inverse_grh_zero_off_line_extinction`）／因果律シャノン結合式をさらに拡張可能。
+3. **10大双対性からの幾何学的ラングランズ対応（ヒッチンファイブレーション・$D$ 加群双対）**（`master.md` 第8.1〜8.2節・`cosmology.md` 第3.1節）
    * **内容：** モジュラー群のメタプレクティック二重被覆 $\mathrm{Mp}_2$（ハーフ・チャーン数 $c_1 = -1/2$）と自己双対軸 $\operatorname{Re}(s) = 1/2$、空間反転（T双対 $a \leftrightarrow 1/a$）・結合反転（S双対 $\alpha \leftrightarrow 1/\alpha$）・U双対（$V_U(1,1) = 4 = D_{\mathrm{spacetime}}$）の結合により、保型 $D$ 加群と局所系の幾何学的ラングランズ双対性を構成。
-   * **形式化：** **直接形式化可能**（`GeometricLanglandsDualities.lean`）。
-3. **トッド類ファイバー積分（$\int_{\mathrm{fiber}}\mathrm{Td} = 24$）とアティヤ＝シンガー指数定理ロック**（`windmill.md` 第9.2.1節）
+   * **形式化：** **検証完了済**（`GeometricLanglandsDualities.lean`：`geometric_langlands_hitchin_sheaf_duality`, `u_duality_potential_global_minimum_four`）。
+4. **トッド類ファイバー積分（$\int_{\mathrm{fiber}}\mathrm{Td} = 24$）とアティヤ＝シンガー指数定理ロック**（`windmill.md` 第9.2.1節・付録 G.3）
    * **内容：** コンパクト余剰次元ファイバー束上のトッド類積分 $\int_{\mathrm{fiber}}\mathrm{Td} = d_{\mathrm{Boson}} = 24$ により、重さ $12$ 保型形式（$\Delta = \eta^{24}$）の重みと不規則素数 $p = 691$ クンマー＝ヴォロノイ合同（$\tau(n) \equiv \sigma_{11}(n) \pmod{691}$）を固定し、微細構造定数 $\alpha^{-1}$ と GRH を同時にロック。
-   * **形式化：** **代数・合同部分を直接形式化可能**（`LanglandsGLnAndCosmology.lean`）。
-4. **3世代フェルミオン数の指数定理的決定（$N_{\mathrm{gen}} = 3$）**（`particle.md` 第5.1節・`Fermat.md` 第5.2節）
-   * **内容：** カイラル非対称性 $\Delta_{\mathrm{chiral}} = f_L - f_R = 2/3 - 1/3 = 1/3$ と11次元M理論の横方向空間次元 $D_{\perp, M} = 11 - 2 = 9$ の積 $N_{\mathrm{gen}} = \frac{1}{3} \times 9 = 3$、およびクライン種数 $g = 3$・商オイラー標数 $\chi(X_6/\Gamma) = -6$ からの厳密世代数導出。
-   * **形式化：** **検証完了済**（`FermatHypersurface.lean`）＋指数統合（`CrystalBranchingAndLeechCY.lean`）。
+   * **形式化：** **有理数・位相ロック部分を検証済**（`FermatHypersurface.lean`, `StandardModelGrid.lean`）／$691$ 進合同ロックを拡張可能。
+5. **3世代フェルミオン数の指数定理的決定（$N_{\mathrm{gen}} = 3$）と究極 CY 商多様体 `KS-Resonant (24, 27)` の特定**（`particle.md` 第5.1節・`Fermat.md` 第5.2節）
+   * **内容：** カイラル非対称性 $\Delta_{\mathrm{chiral}} = f_L - f_R = 2/3 - 1/3 = 1/3$ と11次元M理論の横方向空間次元 $D_{\perp, M} = 11 - 2 = 9$ の積 $N_{\mathrm{gen}} = \frac{1}{3} \times 9 = 3$、およびクライン種数 $g = 3$・商オイラー標数 $\chi(X_6/\Gamma) = -6$・$\mathrm{LCM} = 840$ からの `KS-Resonant (24, 27)` 一意特定。
+   * **形式化：** **検証完了済**（`FermatHypersurface.lean`：`calabi_yau_3gen_24_27_resonance`, `CrystalBranchingAndLeechCY.lean`：`leech_cy_mirror_symmetry_breaking`）。
 
-### ドメイン II：ホログラフィック情報配分・計算複雑性・臨界次元（4項目）
-5. **ホログラフィック $1:5$ 分配則と $1536 = 64 + 192 + 1280$ チャネル3多様体分割**（`CECC.md` 第2.1節・`cosmology.md` 第4.1〜4.2節）
-   * **内容：** 全 $1536$ チャネル（$N=64$）の3多様体分割（クライン保護データ $64$：保護冗長パリティ $192$：通常バルク $1280$）および $1:5$ 分配（遮断率 $5/6 \approx 83.3\%$）が、暗黒物質比率（約 $84\%$）と PMNS 混合の巡回ユニタリ行列 $U_{\mathrm{cyclic}}$ を規定。
-   * **形式化：** **検証完了済**（`CECCClassicalCore.lean`）。
-6. **量子もつれ容量絶対上限 $\mathcal{C}_{\mathrm{overflow}} = 336 \cdot 2\pi$ とインフレーション終了・物理的 $P \neq NP$ 時空の創発**（`gravity.md` 付録 E・`P_NP.md` 第2〜7章）
+### ドメイン II：非可換測度論・ホログラフィック情報配分・計算複雑性・臨界次元（5項目）
+
+6. **非可換ハール測度ウェッジ積（$\hbar_{\mathrm{arithmetic}} = 1/\log c$）とディクスミエ・トレース正規化**（`gravity.md` 第1章・`Beal_Pillai.md` 第1.2節）
+   * **内容：** アデール空間 $\mathbb{A}_{\mathbb{Q}}$ 上の加法ハール測度 $dx$ と乗法ハール測度 $dx/x$ の交換子積 $[\mathbb{A}, \mathbb{M}] = i\,\hbar_{\mathrm{arithmetic}}\,\Delta S$ による最小算術プランクセル面積 $\hbar_{\mathrm{arithmetic}}(c) = 1/\log c$ と、コンヌのディクスミエ・トレース $\mathrm{Tr}_\omega$ による $q_{\mathrm{eff}}(\varepsilon) = 1 + \int_0^\varepsilon P_{\mathrm{tunnel}}(\varepsilon')\,d\varepsilon'$ の基礎づけ。
+   * **形式化：** **測度被覆基盤を検証済**（`AdelicVolumeSealing.lean`）／対数プッシュフォワード積分を拡張可能。
+7. **ホログラフィック $1:5$ 分配則・$1536 = 64 + 192 + 1280$ チャネル分割・アデール情報剛性 $\kappa_{\mathrm{adelic}}$**（`CECC.md` 第2.1節・`master.md` 第1.3節）
+   * **内容：** 2階偏微分 $\frac{\partial^2 K}{\partial d \partial g}$ から導かれる $\kappa_{\mathrm{adelic}} \approx 2.6080$（$\Delta\kappa = \kappa_{\mathrm{adelic}} - 10/4$）と上限 $\kappa_{\max} < 5$、全 $1536$ チャネルの3多様体分割（$64 : 192 : 1280$）、および $1:5$ 分配（遮断率 $5/6 \approx 83.3\%$）。
+   * **形式化：** **検証完了済**（`AdelicStiffness.lean`, `CECCClassicalCore.lean`：`holographic_channel_partition_exact`）。
+8. **量子もつれ容量絶対上限 $\mathcal{C}_{\mathrm{overflow}} = 336 \cdot 2\pi$ とインフレーション終了・物理的 $P \neq NP$ 時空の創発**（`gravity.md` 付録 E・`P_NP.md` 第2〜7章）
    * **内容：** フルヴィッツ天井 $\mathrm{capa}_0 \approx 5.1227 < \ln(168)$ と完全対称群位数 $\lvert PGL(2,7)\rvert = 336$ から定まる容量上限 $\mathcal{C}_{\mathrm{overflow}} = 336 \cdot 2\pi \approx 2111.15\text{ nats}$ に対数時間 $d_{\mathrm{end}} = 15.0$（$t_0 \approx 1.762 \times 10^{-37}\text{ s}$）で到達し、超流動位相スリップとランダウアー散逸（$\mathrm{ZPE} > \gamma$）によって物理的 $P \neq NP$ 時空が凍結。
-   * **形式化：** **一部検証済**（`CollatzQPRDual.lean`）＋容量天井拡張（`LanglandsGLnAndCosmology.lean`）。
-7. **臨界次元 $D = 10$ の三重導出と $11 \leftrightarrow 7$ 次元還元振動（$D = 4$ 凍結）**（`cosmology.md` 第0章・`windmill.md` 第9.4節）
+   * **形式化：** **検証完了済**（`CollatzQPRDual.lean`：`qpr_entanglement_capacity_ceiling_lt_ln168`, `LanglandsGLnAndCosmology.lean`：`critical_dim_10_triple_proof`）。
+9. **臨界次元 $D = 10$ の三重導出と $11 \leftrightarrow 7$ 次元還元振動（$D = 4$ 凍結）**（`cosmology.md` 第0章・`windmill.md` 第9.4節）
    * **内容：** ① $V_4$ ハール測度積分 $\mathrm{ZPE}_4 \to \mathrm{ZPE}_{10}$ と球面体積比 $\kappa_G(10, d)$ の $d = 10$ 交差、② カイラル並列容量 $2\,\mathrm{ZPE}\cdot 2^{10} < 336\cdot 2\pi < 2\,\mathrm{ZPE}\cdot 2^{11}$ による $D_{\max} = 10$ 制限、③ 量子超流動音速 $c_{\mathrm{BAO}} = 1/\sqrt{3}$ を中心とする10次元等分配 $\alpha_{\mathrm{SPP}}/\alpha_{\mathrm{SVP}} = 1 + \mathrm{ZPE}/(10\,\alpha_{\mathrm{SVP}})$ の三重導出、および $11 \leftrightarrow 7$ 振動による $D = 11 - 7 = 4$ 凍結。
-   * **形式化：** **直接形式化可能**（`LanglandsGLnAndCosmology.lean`）。
-8. **アデール的空間圧縮利得（$+0.0525\text{ bit/dim}$）と耐量子暗号 ML-KEM Core-SVP 基準一致**（`P_NP.md` 第5章）
-   * **内容：** 高次元格子密度指数 $\alpha_{\mathrm{SVP}} \approx 0.546470$ の平方根探索指数 $0.5\,\alpha_{\mathrm{SVP}} \approx 0.2732$ が NIST 標準 ML-KEM の古典・量子 Core-SVP 基準（$0.292$ と $0.265$）の中央に一致。
-   * **形式化：** **数値区間評価として形式化可能**。
+   * **形式化：** **検証完了済**（`LanglandsGLnAndCosmology.lean`：`critical_dim_10_triple_proof`）。
+10. **アデール的空間圧縮利得（$+0.0525\text{ bit/dim}$）と耐量子暗号 ML-KEM Core-SVP 基準一致**（`P_NP.md` 第5章）
+    * **内容：** 高次元格子密度指数 $\alpha_{\mathrm{SVP}} \approx 0.546470$ の平方根探索指数 $0.5\,\alpha_{\mathrm{SVP}} \approx 0.2732$ が NIST 標準 ML-KEM の古典・量子 Core-SVP 基準（$0.292$ と $0.265$）の中央に一致。
+    * **形式化：** **区間評価基盤を検証済**（`LanglandsGLnAndCosmology.lean`）／ML-KEM パラメータ表照合を拡張可能。
 
-### ドメイン III：時空幾何学・相対性理論・量子基礎原理の創発（4項目）
-9. **フィッシャー情報計量 $g_{\mu\nu}$・リッチ曲率・アインシュタイン方程式・$\mathrm{AdS}_2$ ワームホール（ER=EPR）**（`gravity.md` 第3章・図1）
-   * **内容：** 統計多様体上のフィッシャー計量 $g_{\mu\nu} = \eta_{(\mu)}\sum P (\partial_\mu \ln P)(\partial_\nu \ln P)$ とレヴィ・チヴィタ接続・リーマン曲率テンソルから、基底真空（$2^k$：$R \approx 0$）とスパイク（$n = 18, 30$：$R \ll 0$ の $\mathrm{AdS}_2$ 喉元および周期条件 $\kappa_H = 2\pi T_H$）が創発。
-   * **形式化：** **計量対称性・符号数・周期条件を形式化可能**。
-10. **光子の厳密無質量性（$m_\gamma = 0$）・重力波光速度限界（$v_{\mathrm{GW}} = c$）・光速度不変の原理・無通信定理**（`particle.md` 第2〜3章）
+### ドメイン III：時空幾何学・相対性理論・量子基礎原理・流体正則化（5項目）
+
+11. **フィッシャー情報計量 $g_{\mu\nu}$・リッチ曲率・アインシュタイン方程式・$\mathrm{AdS}_2$ ワームホール（ER=EPR）**（`gravity.md` 第3章・図1）
+    * **内容：** 統計多様体上のフィッシャー計量 $g_{\mu\nu} = \eta_{(\mu)}\sum P (\partial_\mu \ln P)(\partial_\nu \ln P)$ とレヴィ・チヴィタ接続・リーマン曲率テンソルから、基底真空（$2^k$：$R \approx 0$）とスパイク（$n = 18, 30$：$R \ll 0$ の $\mathrm{AdS}_2$ 喉元および周期条件 $\kappa_H = 2\pi T_H$）が創発。
+    * **形式化：** **結晶スパイク下界を検証済**（`CrystalBranchingAndLeechCY.lean`）／計量曲率テンソル展開を拡張可能。
+12. **光子の厳密無質量性（$m_\gamma = 0$）・重力波光速度限界（$v_{\mathrm{GW}} = c$, GW170817整合）・光速度不変の原理・無通信定理**（`particle.md` 第2〜3章）
     * **内容：** $w = 0$ 基底真空モードの質量結合ゼロ（$m_\gamma = m_g = 0$）、フィッシャー計量ヌル測地線 $ds^2 = 0$ によるリープ・ロビンソン最大演算速度 $c$、および ER=EPR 橋のシャノン遮蔽による無通信定理の両立。
     * **形式化：** **分散関係・ヌル測地線条件を形式化可能**。
-11. **4次元ディラック方程式・シュレディンガー方程式・ハイゼンベルク不確定性原理・パウリ排他律の導出**（`particle.md` 第4.3〜4.4節）
+13. **4次元ディラック方程式・シュレディンガー方程式・ハイゼンベルク不確定性原理・パウリ排他律の導出**（`particle.md` 第4.3〜4.4節）
     * **内容：** カイラル反転（ツィッターベヴェーグング）からのディラック／シュレディンガー方程式、最小空間幅 $h_{\mathrm{Dirac}} = \hbar/(mc)$ からの不確定性関係 $\Delta x \cdot \Delta p \ge \hbar/2$、スピノル $2\pi$ 回転符号反転（$\Psi \to -\Psi$）からのパウリ排他律、およびスカラー井戸による動的局在化（観測問題）。
     * **形式化：** **不確定性下界・スピノル反対称性を直接形式化可能**。
-12. **3次元ナビエ・ストークス特異点（ブローアップ）の位相スリップ正則化と微分構造保存則**（`cosmology.md` 第4.3.1節・図III-8）
+14. **4次元エキゾチック微分構造保存則（$D = 4$ 臨界ゲージ窓）と物質の永続性**（`particle.md` 第1.3節・`master.md` 第6.2節）
+    * **内容：** 次元 $D \le 3$ の一意平滑化相と $D \ge 5$ の h-コボルディズム緩和相に挟まれた $D = 4$ 臨界窓においてのみ、位相的連結性（ER=EPR）と2次元結び目・エキゾチック平滑性の非消滅（トポロジカル不変量 $c_1^2 = 2\chi + 3\sigma$ の保存）が両立。
+    * **形式化：** **検証完了済**（`HodgeAnd4DConservation.lean`：`dim4_critical_gauge_window_uniqueness`, `exotic_4d_topological_index_conservation`）。
+15. **3次元ナビエ・ストークス特異点（ブローアップ）の位相スリップ正則化と微分構造保存則**（`cosmology.md` 第4.3.1節・図III-8）
     * **内容：** KSS 量子粘性下限 $\nu_{\mathrm{KSS}} = \hbar/(4\pi k_B) = 1/(4\pi)$ と $2\pi$ 位相スリップ（正標数 $\mathbb{F}_p$ 特異点解消・多重ソリトン分裂）により、連続速度場の微分構造の破れが 4D エキゾチック微分構造のトポロジカル電荷 $Q_{\mathrm{exotic}}$ へ等価転写・保存され有限時間発散を回避。
-    * **形式化：** **エネルギー・トポロジカル電荷保存則を形式化可能**（`GeometricLanglandsDualities.lean`）。
+    * **形式化：** **検証完了済**（`GeometricLanglandsDualities.lean`：`navier_stokes_3d_phase_slip_regularization`）。
 
 ### ドメイン IV：ブラックホール熱力学・情報喪失パラドックス・QNM（3項目）
-13. **ベッケンシュタイン・ホーキング面積則（$S_0 = A / 4G$）とプリモン気体黒体放射**（`gravity.md` 付録 C・F）
+
+16. **ベッケンシュタイン・ホーキング面積則（$S_0 = A / 4G$）とプリモン気体黒体放射**（`gravity.md` 付録 C・F）
     * **内容：** ボスト・コンヌ KMS 状態（プリモン気体 $\zeta(\beta_H)$）と表面重力 $\kappa_H = 2\pi T_H$ の熱力学第1法則積分 $S_0 = \int \frac{dM}{T_H} = \frac{A}{4G}$、およびラマヌジャン予想 $\lvert\tau(p)\rvert \le 2p^{11/2}$ による微視的状態数面積則の導出。
     * **形式化：** **熱力学積分とラマヌジャン上界指数を形式化可能**。
-14. **ブラックホール1ループ量子補正（$-\frac{106}{45}\ln(A/G)$）と佐藤・テイト不変量（$S_{\mathrm{base}} = -1/2$）・ページ曲線**（`gravity.md` 付録 B・F）
-    * **内容：** 奇数奇素数体積 $V_{\mathrm{odd}} = \operatorname{lcm}(3^2, 3\times 5) = 45$ と $4\text{D}$ 励起 $120 - \dim(G_2) = 120 - 14 = 106$ から定まる 1ループ係数 $106/45$、佐藤・テイト積分 $S_{\mathrm{base}} = -1/2$ による負の対数補正 $-\ln(A/G)$、および位相欠陥レムナントによるページ曲線（情報保存）の確立。
+17. **ブラックホール1ループ量子補正（$-\frac{106}{45}\ln(A/G)$）と佐藤・テイト不変量（$S_{\mathrm{base}} = -1/2$）・ページ曲線**（`gravity.md` 付録 B・F）
+    * **内容：** 奇素数体積 $V_{\mathrm{odd}} = \operatorname{lcm}(3^2, 3\times 5) = 45$ と $4\text{D}$ 励起 $120 - \dim(G_2) = 120 - 14 = 106$ から定まる 1ループ係数 $106/45$、佐藤・テイト積分 $S_{\mathrm{base}} = -1/2$ による負の対数補正 $-\ln(A/G)$、および位相欠陥レムナントによるページ曲線（情報保存）の確立。
     * **形式化：** **有理数不変量 $106/45$ と佐藤・テイト積分を形式化可能**。
-15. **4次元シュワルツシルト／カー・ブラックホールのQNM・モトル＝ナイツケ $\ln 3$ 漸近・弱宇宙検閲官仮説**（`gravity.md` 第6章）
+18. **4次元シュワルツシルト／カー・ブラックホールのQNM・モトル＝ナイツケ $\ln 3$ 漸近・弱宇宙検閲官仮説**（`gravity.md` 第6章）
     * **内容：** レッジェ・ホイーラーポテンシャル（$p = 2l + 1$）、最小奇素数 $p = 3$ に由来するオーバートーン漸近則 $M\omega_R \to \frac{\ln 3}{8\pi}$、コーシー＝シュワルツ不等式によるスピン上限 $a/M \le 1$（弱宇宙検閲官仮説）、およびゼーマン分裂。
     * **形式化：** **スピン上限 $a/M \le 1$ と漸近定数を形式化可能**。
 
-### ドメイン V：素粒子標準模型の全パラメータ導出（4項目）
-16. **微細構造定数 $\alpha_{\mathrm{em}}^{-1}(0) = 137.0361$・電弱3結合定数（$\alpha_{\mathrm{em}}, \alpha_W, \alpha_s$）・GUT統一（$\alpha_{\mathrm{GUT}}^{-1} = 24$）と磁気単極子問題解決**（`windmill.md` 第9.2〜9.6節）
+### ドメイン V：素粒子標準模型の全パラメータ・階層性・閉じ込め導出（5項目）
+
+19. **微細構造定数 $\alpha_{\mathrm{em}}^{-1}(0) = 137.0361$・電弱3結合定数（$\alpha_{\mathrm{em}}, \alpha_W, \alpha_s$）・GUT統一（$\alpha_{\mathrm{GUT}}^{-1} = 24$）と磁気単極子問題解決**（`windmill.md` 第9.2〜9.6節）
     * **内容：** ザギエ風車相転移（$p > 120.22 \implies p = 137 = 4^2 + 11^2 = 168 - 24 - 7$）、ガウス整数閉形式 $z = 11 + 4i \implies 137 + 4/110 = 137.03636\dots$、S双対自己双対点 $Z_{\max} = 5 + 168 = 173$、QED 1ループ・2ループ閾値補正（$137.0361$）、および $g = n = 3$ GUT3分裂と非可換モノポールの 4D エキゾチック構造転生。
-    * **形式化：** **整数・有理数・QED 1ループ式を直接形式化可能**。
-17. **標準模型全17素粒子（＋重力子＝18）の14桁質量スペクトルと有理数グリッド $\nu_i^{\mathrm{th}} \in [0, 5]$**（`particle.md` 第5章・`master.md` 第5章）
+    * **形式化：** **整数・平方和分解を検証済**（`MetaplecticPhaseLock.lean`, `FermatHypersurface.lean`）／QED 1ループ・電弱結合式を拡張可能。
+20. **全17＋1素粒子数のトポロジカルカウントと $p = 137$ 二重ロックの唯一性**（`windmill.md` 第9.4節・`master.md` 第5.3.1節）
+    * **内容：** $p = 137$ ザギエ風車 $27$ 状態からの2通りのカウント（$1 + 13 + 3 = 17$ および $27 - 7 - 3 = 17$、重力子込み $17 + 1 = 18 = n_1$）、ならびに次元挟み撃ち不等式 $113 < 4^2+10^2 < p_{\mathrm{crit}} \approx 120.22 < 137$ による $p = 137$ の唯一性証明。
+    * **形式化：** **整数カウントを検証済**（`FermatHypersurface.lean`：`half_integer_sealing_threshold_minus_17_half`）／挟み撃ち不等式を拡張可能。
+21. **標準模型全17素粒子（＋重力子）の14桁質量スペクトルと有理数グリッド $\nu_i^{\mathrm{th}} \in [0, 5]$**（`particle.md` 第5章・`master.md` 第5.2〜5.3節）
     * **内容：** 統一質量公式 $m_i = m_0 \mathcal{G}_i(C_2)\exp(-\Delta S_i / \Lambda_{\mathrm{tun}})$ と基本作用量子 $\mathcal{S}_0 = \ln 2 / \Delta\kappa$ による有理数・半整数グリッド整列（$m_\mu/m_\tau$ 無調整一致を含む全17＋1粒子）。
-    * **形式化：** **検証完了済**（`UnifiedMasterEquations.lean`, `StandardModelGrid.lean`）。
-18. **PMNS ニュートリノ混合行列と CKM クォーク混合行列の統一導出**（`particle.md` 第6〜7章・`master.md` 第5.4節）
-    * **内容：** クライン $PSL(2,7) \supset S_4 \to \mathbb{Z}_2$ 破れによる TM1 混合（$1/\sqrt{3}, \, 2/3 \approx C_2, \, \delta_{\mathrm{CP}} = -118.5^\circ$）と、純粋 $C_2, 1-C_2$ フリッチュ行列による CKM 混合（$\theta_C = 13.28^\circ, \, \theta_{23} = 2.50^\circ, \, A = 0.8282$）。
-    * **形式化：** **行列構造・相対位相不変性を検証完了済**（`StandardModelGrid.lean`）。
-19. **大階層性問題（30桁質量階層）・M理論9刻み72桁階層・クォーク分数電荷（$+2/3, -1/3$）・ヤン・ミルズ質量ギャップ（$\Delta_{\mathrm{YM}} \approx 1.56\text{ GeV}$）**（`windmill.md` 第10〜11章）
+    * **形式化：** **検証完了済**（`UnifiedMasterEquations.lean`, `StandardModelGrid.lean`：`fundamental_action_quantum_pos_and_grid`, `rational_grid_lcm_840_alignment`）。
+22. **PMNS ニュートリノ混合行列と CKM クォーク混合行列の統一導出・フリッチュ相対位相不変性**（`particle.md` 第6〜7章・`master.md` 第5.4節）
+    * **内容：** クライン $PSL(2,7) \supset S_4 \to \mathbb{Z}_2$ 破れによる TM1 混合（$1/\sqrt{3}, \, 2/3 \approx C_2, \, \delta_{\mathrm{CP}} = -118.5^\circ$）と、純粋 $C_2, 1-C_2$ フリッチュ行列による CKM 混合（$\theta_C = 13.28^\circ, \, \theta_{23} = 2.50^\circ, \, A = 0.8282$）、および相対位相差 $\Delta\phi_{23} = \pi(1-C_2)$ のユニタリ不変性。
+    * **形式化：** **検証完了済**（`StandardModelGrid.lean`：`fritzsch_hermitian_and_relative_phase_invariance`, `s4_octant_topological_phase_lock`）。
+23. **大階層性問題（30桁質量階層）・M理論9刻み72桁階層・クォーク分数電荷（$+2/3, -1/3$）・ヤン・ミルズ質量ギャップ（$\Delta_{\mathrm{YM}} \approx 1.56\text{ GeV}$）**（`windmill.md` 第10〜11章）
     * **内容：** ディラック大数 $\sqrt{X_{\mathrm{Cheb}}^*}/\alpha_{\mathrm{vac}} = 1.3011 \times 10^{19} \approx M_{\mathrm{Pl}}/m_p$、M理論 $9$ 刻み72桁階層とグラビティーノLSP即時崩壊（$\tau_{\mathrm{NLSP}} \approx 2.00 \times 10^{-85}\text{ s}$）、$\mathbb{Z}_3$ 分数電荷量子化、陽子（$uud$）絶対安定性、および最小奇素数 $p = 3$ スパイクによるヤン・ミルズ質量ギャップ。
     * **形式化：** **分数電荷・陽子安定性・階層指数を直接形式化可能**。
 
-### ドメイン VI：マクロ宇宙論・120桁問題・再バウンス・銀河BEC（5項目）
-20. **120桁宇宙定数問題の解決（$\rho_{\mathrm{Pl}}/\rho_\Lambda \sim 10^{121\text{--}122}$）**（`cosmology.md` 第1章）
+### ドメイン VI：マクロ宇宙論・120桁問題・ハッブル緊張緩和・再バウンス・銀河BEC（7項目）
+
+24. **120桁宇宙定数問題の解決（$\rho_{\mathrm{Pl}}/\rho_\Lambda \sim 10^{121\text{--}122}$）**（`cosmology.md` 第1章）
     * **内容：** 真の真空 $\omega$ での $E_4(\omega) = 0$ 相殺、非正則 $E_4'$ の UV/IR ミキシング負圧（$-0.8736$）、ランベルト $W$ ホログラフィック遮蔽、およびディラック大数3乗則 $(X_{\mathrm{Cheb}}^*)^3$ による120〜122桁の希釈抑制。
-    * **形式化：** **直接形式化可能**（`LanglandsGLnAndCosmology.lean`）。
-21. **動的ダークエネルギー（$w_0 = -0.9537, \, w_a = -0.0463$）・ハッブル緊張緩和（$H_0 = 1.0799 \approx 1.0815$）・2サイクル量子位相スリップ再バウンス（$a_{\min} = 2216.37 > 0$）**（`cosmology.md` 第2.2節）
-    * **内容：** リーチ格子ポテンシャル $V(X) = (1 - X^2/24)\rho_0 e^{-X^2/4 + 3K}$ と最小空間幅 $h_{\mathrm{Dirac}}$・$2\pi$ 位相スリップ正則化による特異点回避とサイクリック世代交代（$N_{\mathrm{cycle,now}} \approx 3.53\text{--}4.06 \times 10^7$）。
-    * **形式化：** **状態方程式・ポテンシャル反転・再バウンス条件を直接形式化可能**（`GeometricLanglandsDualities.lean`）。
-22. **バリオン非対称性（$\eta_B \approx +6.12 \times 10^{-10}$）の3スケール二重一致**（`gravity.md` 第5章・`Fermat.md` 第5.2.2節）
+    * **形式化：** **検証完了済**（`ModularCompletion.lean`：`ramanujan_serre_nonholomorphic_negative_pressure`, `LanglandsGLnAndCosmology.lean`：`cosmological_constant_120_order_suppression`）。
+25. **動的ダークエネルギー（$w_0 = -0.9537, \, w_a = -0.0463$）とハッブル緊張の緩和（$H_0 = 1.0799 \approx 1.0815$）**（`cosmology.md` 第2.2節・図III-5a）
+    * **内容：** リーチ格子ポテンシャル $V(X) = (1 - X^2/24)\rho_0 e^{-X^2/4 + 3K}$ とエキゾチック4D微分構造のトポロジカル弾性抵抗（$\varepsilon_{\mathrm{geom}} = 0.069519$）により、動的状態方程式 $w_0 = -0.9537, \, w_a = -0.0463$（$w_0 + w_a = -1$）および現在時刻 $a = 1$ の有効膨張率 $H_0 = 1.0799$ が導出され、局所／CMB ハッブル緊張比 $H_{\mathrm{local}}/H_{\mathrm{CMB}} = 73/67.5 \approx 1.0815$（誤差 $0.14\%$）を自然に緩和。
+    * **形式化：** **状態方程式・ポテンシャル反転を検証完了済**（`GeometricLanglandsDualities.lean`：`dynamical_de_and_leech_potential_sign_flip`）／ハッブル緊張比率 $H_0 \approx 1.08$ の区間評価を追加可能。
+26. **特異点回避の2サイクル量子位相スリップ再バウンス（$a_{\min} = 2216.37 > 0$）とサイクリック世代数**（`cosmology.md` 第2.2.1節・第4.2節・図III-5b）
+    * **内容：** 最小空間幅 $h_{\mathrm{Dirac}}$ と $2\pi$ 位相スリップ正則化を組み込んだレイチャウデューリ積分により、収縮極限で $a = 0$ 特異点を回避して有限半径 $a_{\min} = 2216.37 > 0$（$t_{\mathrm{reb}} = 126.08$）で跳ね返り、第2サイクルの再膨張（$a_{\max,2} \approx 30843$、現在世代数 $N_{\mathrm{cycle,now}} \approx 3.53\text{--}4.06 \times 10^7$）へ循環。
+    * **形式化：** **検証完了済**（`GeometricLanglandsDualities.lean`：`quantum_phase_slip_rebounce_positivity`）。
+27. **ブラックホール宇宙論（T双対出芽・4D「時空のDNA」継承）・約15%若い宇宙年齢・JWST「リトルレッドドット（LRDs）」早期形成**（`cosmology.md` 第3.3節）
+    * **内容：** バウンスを越えて不滅の4Dエキゾチック微分構造・位相欠陥核が「時空のDNA」として継承されることで、動的スカラー場による約15%若い宇宙年齢（$t_{\mathrm{age}} \approx 0.81\,H_0^{-1}$）および高赤方偏移（$z \sim 4\text{--}10$）における JWST LRDs の早期形成を説明。
+    * **形式化：** **4D不変量保存則を検証完了済**（`HodgeAnd4DConservation.lean`）／宇宙年齢比の積分評価を拡張可能。
+28. **バリオン非対称性（$\eta_B \approx +6.12 \times 10^{-10}$）の3スケール二重一致**（`gravity.md` 第5章・`Fermat.md` 第5.2.2節）
     * **内容：** 直接バリオジェネシス（$K_{\mathrm{base}}=400 \implies +7.93\times 10^{-10}, \, K_{\mathrm{exact}}=546.47 \implies +5.63\times 10^{-10}$）と `KS-Resonant (24, 27)` 上の CY レプトジェネシス（$c_{\mathrm{sph}} = -28/79 \implies +6.38\times 10^{-10}$）による観測値の上下挟み込み。
-    * **形式化：** **スファレロン係数 $-28/79$ と符号ロックを直接形式化可能**（`CrystalBranchingAndLeechCY.lean`）。
-23. **CECC 13大観測宇宙論予言（CMB温度 $2.7259\text{ K}$・$n_s = 0.96586$・BAOピーク $\ell_{1,2,3}$・Simons Observatory 交差スペクトル・ニュートリノ逆階層・銀河回転方向偏り）**（`cosmology.md` 第2.3節・第4.1〜4.5節）
-    * **内容：** 全サイクル不変 DM/バリオン比 $P_{\mathrm{DM}} = 10\,\alpha_{\mathrm{SVP}} = 5.4647$、2ルート一致 CMB 黒体温度、BAO 音響ピーク $\ell_{1,2,3} = 220.13, 534.75, 810.44$、Simons Observatory 向け交差相関 $C_{\ell=24}^{\beta H_0} \approx 2.784 \times 10^{-4}$、ニュートリノ逆階層（$3.266, 2.953, 2.670\text{ meV}$）、および JWST 銀河回転非対称性 $\mathcal{A}_{\mathrm{spin}} \sim 0.55\%\text{--}1.1\%$。
+    * **形式化：** **検証完了済**（`CrystalBranchingAndLeechCY.lean`：`cy_leptogenesis_baryon_asymmetry_positivity`）。
+29. **CECC 13大観測宇宙論予言（CMB温度 $2.7259\text{ K}$・$n_s = 0.96586$・BAOピーク $\ell_{1,2,3}$・Simons Observatory 交差スペクトル・ニュートリノ逆階層・銀河回転方向偏り）**（`cosmology.md` 第2.3節・第4.1〜4.5節）
+    * **内容：** 全サイクル不変 DM/バリオン比 $P_{\mathrm{DM}} = 10\,\alpha_{\mathrm{SVP}} = 5.4647$、2ルート一致 CMB 黒体温度、BAO 音響ピーク $\ell_{1,2,3} = 220.13, 534.75, 810.44$、Simons Observatory 向け交差相関 $C_{\ell=24}^{\beta H_0} \approx 2.784 \times 10^{-4}$、ニュートリノ逆階層（$3.266, 2.953, 2.670\text{ meV}$）、宇宙回転速度 $\omega_0/H_0 \approx 2.99 \times 10^{-11}$、および JWST 銀河回転非対称性 $\mathcal{A}_{\mathrm{spin}} \sim 0.55\%\text{--}1.1\%$。
     * **形式化：** **主要展開式・不変量比を形式化可能**。
-24. **超軽量アクシオンBEC（$m_{\mathrm{Axion}} \approx 6.38\text{--}8.00 \times 10^{-25}\text{ eV}$）による4成分天の川銀河回転曲線と衛星銀河共鳴殻**（`cosmology.md` 第4.4節・図III-9）
+30. **超軽量アクシオンBEC（$m_{\mathrm{Axion}} \approx 6.38\text{--}8.00 \times 10^{-25}\text{ eV}$）による4成分天の川銀河回転曲線と衛星銀河共鳴殻**（`cosmology.md` 第4.4節・図III-9）
     * **内容：** 中心ソリトンコア＋球ベッセル定在波ハロー（$M_{\mathrm{Axion}}(\infty) = 9.982 \times 10^{11}\,M_\odot$）による Gaia DR3 外縁部減衰の再現、およびド・ブロイ波長 $\lambda_{\mathrm{dB}} = 169.71\text{ kpc}$ による LMC/SMC・Leo I・M31 軌道半径の共鳴一致。
     * **形式化：** **全ハロー質量解析解と共鳴殻比率を形式化可能**。
 
