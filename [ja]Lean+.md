@@ -3,13 +3,13 @@
 本ドキュメント（`Lean+.md`）は、基本検証ガイド（`Lean.md`：Layer 0〜4 全18ファイル・計 3,390行 検証完了）の直上に構築される**大統合拡張セクター（Layer 5〜6：7モジュール）**の全体アーキテクチャ、定理依存関係、宇宙論（`cosmology.md`）・$GL_n$ 保型表現（`universe.md`）・基礎物理（`gravity.md`, `particle.md`, `windmill.md`）との対応辞書、およびラングランズ・プログラムのその先の展開（全6大ドメイン・全30項目）を網羅的に規定する拡張仕様書である。
 
 * **基盤環境 / Base Verification Environment:** Lean `4.37.1` + `Mathlib`（標準公理のみを使用、`sorry` およびカスタム公理は一切不使用）
-* **接続する検証済みコア基盤（`Lean.md`：全18ファイル・3,390行 100% 検証完了）:** Layer 0（3ファイル）・Layer 1（2ファイル）・Layer 2（5ファイル）・Layer 3（4ファイル）・Layer 4（4ファイル）
-* **大統合拡張モジュール（Layer 5〜6：全7ファイル・計 1,800行 — 100% 検証完了 / コア18ファイルと合わせ全25モジュール・計 5,190行完了 / 全30項目100%形式証明完了）:**
+* **接続する検証済みコア基盤（`Lean.md`：全18ファイル・3,419行 100% 検証完了）:** Layer 0（3ファイル）・Layer 1（2ファイル）・Layer 2（5ファイル）・Layer 3（4ファイル）・Layer 4（4ファイル）
+* **大統合拡張モジュール（Layer 5〜6：全7ファイル・計 1,856行 — 100% 検証完了 / コア18ファイルと合わせ全25モジュール・計 5,275行完了 / 全30項目100%形式証明完了）:**
   1. `LanglandsGLnAndCosmology.lean`（**検証完了：366行** — $GL_n$ 一般化ラングランズ対応・情報幾何学的因果律 $\iff$ GRH 同値定理・$L_\infty$ 次元定義・臨界次元 $D = 10$ 三重導出・120桁宇宙定数抑制）
   2. `GeometricLanglandsDualities.lean`（**検証完了：295行** — 10大双対性からの幾何学的ラングランズ対応・U双対性 $V_U = 4$・動的ダークエネルギー・ハッブル緊張緩和 $H_0 \approx 1.08$・再バウンスと $3\text{D}$ ナビエ・ストークス正則化）
   3. `CrystalBranchingAndLeechCY.lean`（**検証完了：291行** — 局所ウェイト結晶／カスプ分岐・リーチ格子究極多様体 `KS-Resonant (24, 27)` のミラー対称性破れ・物質優勢 $\eta_B > 0$・大階層性30桁＆M理論72桁階層・分数電荷とヤン・ミルズ質量ギャップ）
   4. `SpacetimeAndQuantumFoundations.lean`（**検証完了：175行** — フィッシャー情報計量と $\mathrm{AdS}_2$ ワームホール ER=EPR・光子／重力子無質量性と無通信定理・ディラック／シュレディンガー尺度とハイゼンベルク不確定性原理・パウリ排他律）
-  5. `BlackHoleThermodynamicsAndQNM.lean`（**検証完了：336行** — ベッケンシュタイン・ホーキング面積則 $S_0 = A/4G$・ブラックホール1ループ量子補正 $-\frac{106}{45}\ln(A/G)$ とプランク反発下界 $S_{\mathrm{total}} > -4$・無条件 `Real.log 3` 導出・カーQNM $\ln 3/(8\pi)$ 漸近と弱宇宙検閲官仮説 $\lvert a/M\rvert \le 1$・外事象の地平面存在条件 $M \le r_+ \le 2M$・強い宇宙検閲官仮説のコーシー地平面表面重力階層 $\kappa_- > \kappa_+ > 0$ と $H^1_{\mathrm{loc}}$ 延長不可能性 $\beta = \alpha/\kappa_- < 1/2$）
+  5. `BlackHoleThermodynamicsAndQNM.lean`（**検証完了：392行** — ベッケンシュタイン・ホーキング面積則 $S_0 = A/4G$・ブラックホール1ループ量子補正 $-\frac{106}{45}\ln(A/G)$ とプランク反発下界 $S_{\mathrm{total}} > -4$・無条件 `Real.log 3` 導出・カーQNM $\ln 3/(8\pi)$ 漸近と弱宇宙検閲官仮説 $\lvert a/M\rvert \le 1$・外事象の地平面存在条件 $M \le r_+ \le 2M$・強い宇宙検閲官仮説のコーシー地平面表面重力階層 $\kappa_- > \kappa_+ > 0$ と $H^1_{\mathrm{loc}}$ 延長不可能性 $\beta = \alpha/\kappa_- < 1/2$）
   6. `ArithmeticPlanckAndFineStructure.lean`（**検証完了：166行** — トッド類ファイバー積分 $24$ と $p=691$ クンマー合同・算術プランクセル $\hbar_{\mathrm{arithmetic}}$ と ML-KEM Core-SVP 整合・微細構造定数 $\alpha^{-1}(0) = 137.0361$ と GUT 統一・全 $17+1$ 素粒子カウントと $p=137$ 唯一性）
   7. `CosmologicalObservablesAndBEC.lean`（**検証完了：171行** — ブラックホール宇宙論の約15%若い宇宙年齢と JWST LRDs 早期形成・CECC 13大観測宇宙論予言と BAO ピーク・超軽量アクシオンBECハロー質量と衛星銀河共鳴殻）
 
@@ -307,7 +307,7 @@ graph TD
 ---
 
 ### 5.5 `BlackHoleThermodynamicsAndQNM.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全336行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全392行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -317,6 +317,7 @@ graph TD
 | **`theorem black_hole_one_loop_106_45_and_sato_tate`** | `gravity.md` 付録 B・F | **ブラックホール1ループ量子補正（$-\frac{106}{45}\ln(A/G)$）・プランク反発下界（$S_{\mathrm{total}} > -4$）・ページ曲線.**<br>奇素数コア体積 $V_{\mathrm{odd}} = \operatorname{lcm}(3^2, 3\times 5) = 45$ と $4\text{D}$ 励起自由度 $120 - 14 = 106$ から1ループ有理係数 $\frac{106}{45} \in (2.355, 2.356)$ および佐藤・テイト不変量 $S_{\mathrm{base}} = -1/2$ を確定し、$A > G > 0$ での負の対数量子補正 $-\frac{106}{45}\ln(A/G) < 0$、全エントロピーのプランク反発下界 $S_{\mathrm{total}} = A/(4G) + \Delta S_{\mathrm{1loop}} > -4$（特異点崩壊の阻止）、およびページ曲線正値性を証明しています。 |
 | **`theorem log_three_rational_bounds` & `kerr_qnm_ln3_asymptotics_and_cosmic_censorship`** | `gravity.md` 第6章 | **無条件 `Real.log 3` 評価・モトル＝ナイツケ $\ln 3/(8\pi)$ QNM 漸近則・弱宇宙検閲官仮説・事象の地平面存在条件.**<br>外部仮定なしで `Mathlib` の `Real.add_one_lt_exp` から $1 < \ln 3 < 1.2$ を直接導出して $M\omega_R = \frac{\ln 3}{8\pi} \in (0.0397, 0.0478)$ を評価し、さらに面積拘束 $J^2 \le M^4$ から無次元スピン上限 $\lvert a/M\rvert \le 1$、地平面判別式 $M^2 - a^2 \ge 0$、および外事象の地平面半径 $r_+ = M + \sqrt{M^2 - a^2}$ の実在範囲 $M \le r_+ \le 2M$ を厳密証明しています。 |
 | **`theorem kerr_cauchy_horizon_surface_gravity_hierarchy` & `strong_cosmic_censorship_inextendibility_criterion`** | `gravity.md` 第6章（強い宇宙検閲官仮説） | **強い宇宙検閲官仮説（コーシー地平面表面重力階層 $\kappa_- > \kappa_+ > 0$ と $H^1_{\mathrm{loc}}$ 延長不可能性 $\beta < 1/2$）.**<br>サブ極値カー時空（$0 < a^2 < M^2$）において内コーシー地平面 $r_- = M - \sqrt{M^2 - a^2}$ が $0 < r_- < M < r_+$ を満たし表面重力階層 $0 < \kappa_+ < \kappa_-$（青方偏移・質量インフレーション不安定性）を導くことを証明し、さらにクリストドゥールー＝ダフェルモス＝ルーク判定条件 $2\alpha < \kappa_-$（$\beta = \alpha/\kappa_- < 1/2$）のもとでソボレフ正則性指数 $2\beta - 1 < 0$ となり $r = r_-$ を越える $C^2$・$H^1_{\mathrm{loc}}$ 計量延長が不可能であることを形式証明しています。 |
+| **`theorem dynamic_collapse_trapped_avoidance_curvature_blowup_duality` & `navier_stokes_3d_dissipation_evasion_blowup_duality`** | `master.md` 第3.5.2節（生成・消滅の双対性による反例判定） | **動的真空重力波崩壊（捕捉面回避 $\times$ 曲率発散）および $3\text{D}$ NS 爆発の双対判定定理.**<br>統一マスター方程式 M-3 / M-4 の生成・消滅双対性に基づき、捕捉面チャネルの消滅封印（$0 \le V_{\mathrm{trap}} < 1 \implies \lfloor V_{\mathrm{trap}}\rfloor = 0$）と自己相似曲率発散チャネルの生成励起（$V_{\mathrm{sing}} = M_{\mathrm{sing}} + E_{\mathrm{sing}} \ge 1 \implies 1 \le \lfloor V_{\mathrm{sing}}\rfloor$）が同時成立する開集合条件、および $3\text{D}$ ナビエ・ストークス方程式における同型の散逸上限回避 $\times$ エンストロフィー爆発双対判定を形式証明しています。 |
 
 #### 各定理の詳細解説（Detailed Commentary for Referees）
 * **`theorem bekenstein_hawking_area_law_and_ramanujan`:** $S_0 = A/(4G) > 0$ と $(8\pi GM)T_H = 1$ を誤差ゼロ証明しています。

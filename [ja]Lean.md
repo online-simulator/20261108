@@ -3,7 +3,7 @@
 本ドキュメントは、数論的統一理論シリーズの決定論的論理の核を形式化した Lean 4 コードの全体アーキテクチャ、定理依存関係、検証記録、および査読者向け解説です。
 
 * **検証環境 / Verification Environment:** Lean `4.37.1` + `Mathlib`（標準公理のみを使用、`sorry` およびカスタム公理は一切不使用）
-* **検証済みモジュール（全18ファイル・計 3,390行：5層アーキテクチャ 100% 検証完了）:** `AdelicVolumeSealing.lean`（160行）・`UnifiedMasterEquations.lean`（116行）・`AdelicStiffness.lean`（113行）・`MetaplecticPhaseLock.lean`（164行）・`ModularCompletion.lean`（196行）・`AdelicOrthogonalization.lean`（230行）・`BealPillaiSealing.lean`（339行）・`VojtaAndInverseGRH.lean`（160行）・`BSDFiniteness.lean`（156行）・`BSDStrongRigidity.lean`（185行）・`FermatHypersurface.lean`（173行）・`PolignacGoldbach.lean`（273行）・`CollatzKLDichotomy.lean`（144行）・`CollatzQPRDual.lean`（178行）・`StandardModelGrid.lean`（231行）・`HodgeAnd4DConservation.lean`（226行）・`CECCClassicalCore.lean`（192行）・`CECCQuantumDEM.lean`（154行） — いずれも `0 errors, 0 sorry` でビルド完了。
+* **検証済みモジュール（全18ファイル・計 3,419行：5層アーキテクチャ 100% 検証完了）:** `AdelicVolumeSealing.lean`（189行）・`UnifiedMasterEquations.lean`（116行）・`AdelicStiffness.lean`（113行）・`MetaplecticPhaseLock.lean`（164行）・`ModularCompletion.lean`（196行）・`AdelicOrthogonalization.lean`（230行）・`BealPillaiSealing.lean`（339行）・`VojtaAndInverseGRH.lean`（160行）・`BSDFiniteness.lean`（156行）・`BSDStrongRigidity.lean`（185行）・`FermatHypersurface.lean`（173行）・`PolignacGoldbach.lean`（273行）・`CollatzKLDichotomy.lean`（144行）・`CollatzQPRDual.lean`（178行）・`StandardModelGrid.lean`（231行）・`HodgeAnd4DConservation.lean`（226行）・`CECCClassicalCore.lean`（192行）・`CECCQuantumDEM.lean`（154行） — いずれも `0 errors, 0 sorry` でビルド完了。
 
 ---
 
@@ -150,7 +150,7 @@ graph TD
 | **`CECC.md` 付録 A.1（一般化回路レベル・第一原理サンドイッチ則 $r_{\text{lower}} \le r_{Z,X} \le \min\{1-2^{-k}, r_{\text{upper}}\}$）** | `CECCQuantumDEM.lean` (`circuit_sandwich_upper_ceiling_lt_one`, `generalized_circuit_sandwich_bound`) | **完了済** |
 | **`master.md` 第1.2節 M-1（アデール基本セル状態密度 $N_{\text{sol}} = \exp(-\Delta S)$）** | `UnifiedMasterEquations.lean` (`master_M1_cell_density_pos`) | **完了済** |
 | **`master.md` 第1.2節 M-2（統一質量スペクトル方程式 $m_i = m_0 \mathcal{G}_i(C_2) N_{\text{sol},i}^{\alpha_{\text{proj},i}}$）** | `UnifiedMasterEquations.lean` (`master_M2_mass_spectrum_order`) | **完了済** |
-| **`master.md` 第1.2節 M-3（ディオファントス例外個数上界方程式と測度被覆・実数床関数単一封印ハブ）** | `AdelicVolumeSealing.lean` (`measure_covering_bound`, `volume_pigeonhole_zero`, `floor_pigeonhole_zero`) | **完了済** |
+| **`master.md` 第1.2節 M-3・第3.5節（生成・消滅の双対性：単一床封印ハブ `floor_pigeonhole_zero` と双対生成ハブ `floor_generation_pos` / `saddle_generation_pos`）** | `AdelicVolumeSealing.lean` (`measure_covering_bound`, `volume_pigeonhole_zero`, `floor_pigeonhole_zero`, `floor_generation_pos`, `saddle_generation_pos`) | **完了済** |
 | **`master.md` 第1.2節 M-4（高さ・個数 消滅双対恒等式）** | `UnifiedMasterEquations.lean` (`master_M3_M4_extinction_duality`) | **完了済** |
 | **`master.md` 第1.2節 M-5（臨界封印境界の解析的閉形式 $g_{\text{crit}}(d), u_{\text{eff}}(\varepsilon)$）** | `UnifiedMasterEquations.lean` (`master_M5_genus_critical_cutoff`, `master_M5_spiro_quadratic_root`) | **完了済** |
 | **`master.md` 第1.3節（アデール情報剛性定数 $\kappa_{\text{adelic}} \approx 2.608$ と上限 $\kappa_{\max} < 5$）** | `AdelicStiffness.lean` (`mixed_partial_K_limit_kappa_adelic`, `kappa_max_lt_five`, `stiffness_hierarchy_chain`) | **完了済** |
@@ -173,7 +173,7 @@ graph TD
 ## 4. 検証済みモジュールの詳細解説（Referee Verification Commentary）
 
 ### 4.1 `AdelicVolumeSealing.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全160行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全189行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -185,6 +185,7 @@ graph TD
 | **`theorem indicator_exp_bound`** | `BSD.md` 補題 1B<br>`Fermat.md` 補題 Fermat-1B<br>`Beal_Pillai.md` 補題 BP-1B | **確率論を用いない決定論的チェルノフ指示関数上界.**<br>許容領域 $\Omega_{\mathrm{valid}}$ の測度を上から抑える際に使用する指示関数不等式 $\mathbb{I}[Q_{\mathrm{crit}} \le Q] \le \exp(\theta(Q - Q_{\mathrm{crit}}))$（$\theta \ge 0$）が、確率変数の期待値ではなく実数上の点ごとの決定論的不等式であることを証明しています。 |
 | **`theorem rank1_schur_complement_form`** | `BSD.md` 補題 BSD-1 | **ランク1半正定値摂動（シュール補行列）の二次形式恒等式.**<br>テイト＝ポワトゥー大域相互律（Brauer群の完全列）が課す余次元1の線形拘束をシュール補行列として射影した実効グラム行列 $G_{\mathrm{Sel}} = G_{\mathrm{diag}} - (1 + \mathbf{u}^\top G_{\mathrm{diag}}^{-1} \mathbf{u})^{-1} \mathbf{u}\mathbf{u}^\top$ の二次形式展開が代数的に厳密一致することを証明しています。 |
 | **`theorem floor_pigeonhole_zero`** | 全論文共通（DRY単一ハブ）<br>`Fermat.md` 定理 Fermat-2<br>`Beal_Pillai.md` 定理 1〜4<br>`Collatz.md` 定理 2・QPR-2<br>`master.md` 第6.1節 | **実数許容測度に対する単一決定論的床封印ハブ（`0 ≤ μ < 1 → Int.floor μ = 0`）.**<br>フェルマー、ビール、ピライ、ヴォイタ、GRH逆導出、ホッジ、コラッツ（KL/QPR双方）、および幾何学的ラングランズ対応の全下流モジュールが共通参照する単一の離散床封印ハブ補題です。実数期待値・許容体積が $0 \le \mu < 1$ に圧縮された瞬間に `Int.floor mu = 0` が確定することを無条件証明し、全25モジュールにわたる離散ゼロ封印の演繹を単一のハブ（DRY原則）へ集約しています。 |
+| **`theorem floor_generation_pos` & `saddle_generation_pos`** | `master.md` 第3.5.1節<br>`Polignac_Goldbach.md` 第3.0節・第5〜6章 | **実数許容測度に対する単一決定論的床生成ハブ（`1 ≤ μ → 1 ≤ Int.floor μ`）と鞍点誤差分離生成補題.**<br>封印ハブ `floor_pigeonhole_zero` の双対補題として、連続期待測度が基本セル体積 $V_{\min} = 1$ 以上（$1 \le \mu$）に達する生成相において離散実現個数が $1 \le \lfloor \mu \rfloor$ となること、および主要項 $M$ と鞍点誤差 $E$（$\lvert E\rvert \le \eta M, \, (1-\eta)M \ge 1$）の直交分解において $1 \le \lfloor M + E \rfloor$（正測度開集合の存在）が確定することを無条件証明しています。 |
 
 #### 各定理の詳細解説（Detailed Commentary for Referees）
 * **`theorem measure_covering_bound`:** 可測空間 $(\alpha, \mu)$ 上の有限添字集合 $s$ に対し、互いに素な可測集合族 $B : \iota \to \operatorname{Set} \alpha$ が $\forall j \in s, B(j) \subseteq \Omega$ かつ $\forall j \in s, V_{\min} \le \mu(B(j))$ を満たすならば、$(s.\mathrm{card} : \mathbb{R}_{\ge 0}^\infty) \cdot V_{\min} \le \mu(\Omega)$ が成り立つ。`Mathlib` 標準の測度論公理のみを用いて、離散解の基本セル総和が許容領域の測度を超えられない幾何学的制約を保証します。

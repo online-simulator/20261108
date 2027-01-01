@@ -85,6 +85,35 @@ theorem floor_pigeonhole_zero
   norm_num
   exact ⟨h_nonneg, h_lt1⟩
 
+/--
+**Real-Valued Deterministic Floor Generation Hub (`1 ≤ ⌊μ⌋` for `1 ≤ μ`):**
+Dual counterpart to `floor_pigeonhole_zero` (Section 3.5.1 of `master.md`):
+whenever the admissible continuous measure meets or exceeds the fundamental unit
+cell volume `V_min = 1` (`1 ≤ mu`), discrete floor truncation guarantees at least
+one realized state/open-set witness (`1 ≤ Int.floor mu`).
+-/
+theorem floor_generation_pos
+    (mu : ℝ) (h_ge1 : 1 ≤ mu) :
+    1 ≤ Int.floor mu := by
+  exact Int.le_floor.mpr (by exact_mod_cast h_ge1)
+
+/--
+**Saddle-Point Orthogonal Decomposition Generation Lemma (`M + E ≥ 1`):**
+From Section 3.5.1 of `master.md` and `Polignac_Goldbach.md`: when the admissible
+measure splits into a main term `M > 0` and spectral error `E` with `|E| ≤ η * M`
+(`0 ≤ η < 1`) and `(1 - η) * M ≥ 1`, the total measure satisfies `1 ≤ M + E` and
+yields `1 ≤ Int.floor (M + E)`.
+-/
+theorem saddle_generation_pos
+    (M E eta : ℝ)
+    (_hM_pos : 0 < M) (_heta_nonneg : 0 ≤ eta) (_heta_lt1 : eta < 1)
+    (h_err : |E| ≤ eta * M)
+    (h_eff_ge1 : 1 ≤ (1 - eta) * M) :
+    1 ≤ M + E ∧ 1 ≤ Int.floor (M + E) := by
+  have h_abs := abs_le.mp h_err
+  have h_ge1 : 1 ≤ M + E := by linarith
+  exact ⟨h_ge1, floor_generation_pos (M + E) h_ge1⟩
+
 -- ==============================================================================
 -- Part 2: Pointwise Harmonic-Mean Lower Bound on the Logarithmic Lattice (Lemma BSD-1)
 -- ==============================================================================

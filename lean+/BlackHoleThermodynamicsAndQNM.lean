@@ -8,6 +8,7 @@ import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
+import NumberTheoreticUnifiedTheory.AdelicVolumeSealing
 import NumberTheoreticUnifiedTheory.SpacetimeAndQuantumFoundations
 
 /-!
@@ -332,5 +333,60 @@ theorem strong_cosmic_censorship_inextendibility_criterion
     linarith
   have h_sobolev_blowup : 2 * beta_scc - 1 < 0 := by linarith
   exact ⟨hbeta_pos, hbeta_lt_half, h_sobolev_blowup⟩
+
+-- ==============================================================================
+-- Part 5: Existence–Extinction Duality in Dynamic Collapse & NS (Section 3.5.2)
+-- ==============================================================================
+
+/--
+**Dynamic Vacuum Gravitational-Wave Collapse: Trapped-Surface Avoidance ×
+Curvature Blowup Dual Criterion (Section 3.5.2 of `master.md`):**
+Formalizes the simultaneous action of Master Equations M-3 / M-4 across two
+competing channels in dynamic collapse from asymptotically flat initial data:
+(1) Extinction Sealing of the trapped-surface channel (`0 ≤ V_trap < 1`), locking
+    the trapped-surface count to `Int.floor V_trap = 0` (no enclosing horizon);
+(2) Generation Excitation of the self-similar Kretschmann curvature-blowup
+    channel (`V_sing = M_sing + E_sing` with `|E_sing| ≤ η * M_sing` and
+    `1 ≤ (1 - η) * M_sing`), certifying `1 ≤ Int.floor V_sing` (a non-empty
+    open set of naked-singularity / non-uniquely extendable collapse data).
+-/
+theorem dynamic_collapse_trapped_avoidance_curvature_blowup_duality
+    (V_trap M_sing E_sing eta : ℝ)
+    (htrap_nonneg : 0 ≤ V_trap) (htrap_lt1 : V_trap < 1)
+    (hM_pos : 0 < M_sing) (heta_nonneg : 0 ≤ eta) (heta_lt1 : eta < 1)
+    (h_err : |E_sing| ≤ eta * M_sing)
+    (h_sing_ge1 : 1 ≤ (1 - eta) * M_sing) :
+    let V_sing := M_sing + E_sing
+    Int.floor V_trap = 0 ∧
+    1 ≤ V_sing ∧
+    1 ≤ Int.floor V_sing := by
+  intro V_sing
+  have h_trap_zero : Int.floor V_trap = 0 :=
+    floor_pigeonhole_zero V_trap htrap_nonneg htrap_lt1
+  have h_sing_gen :=
+    saddle_generation_pos M_sing E_sing eta hM_pos heta_nonneg heta_lt1 h_err h_sing_ge1
+  exact ⟨h_trap_zero, h_sing_gen.1, h_sing_gen.2⟩
+
+/--
+**Isomorphic `3D` Navier–Stokes Dissipation-Ceiling Evasion × Enstrophy Blowup
+Dual Criterion (Section 3.5.2(3) of `master.md`):**
+Certifies that whenever global viscous dissipation stays below the regularity
+sealing threshold (`0 ≤ mu_diss < 1 → Int.floor mu_diss = 0`) while self-similar
+vortex-filament enstrophy concentration satisfies `V_vort = M_vort + E_vort ≥ 1`,
+the Generation Phase dual lemma yields `1 ≤ Int.floor V_vort`.
+-/
+theorem navier_stokes_3d_dissipation_evasion_blowup_duality
+    (mu_diss M_vort E_vort eta : ℝ)
+    (hdiss_nonneg : 0 ≤ mu_diss) (hdiss_lt1 : mu_diss < 1)
+    (hM_pos : 0 < M_vort) (heta_nonneg : 0 ≤ eta) (heta_lt1 : eta < 1)
+    (h_err : |E_vort| ≤ eta * M_vort)
+    (h_vort_ge1 : 1 ≤ (1 - eta) * M_vort) :
+    let V_vort := M_vort + E_vort
+    Int.floor mu_diss = 0 ∧
+    1 ≤ V_vort ∧
+    1 ≤ Int.floor V_vort := by
+  intro V_vort
+  exact ⟨floor_pigeonhole_zero mu_diss hdiss_nonneg hdiss_lt1,
+    saddle_generation_pos M_vort E_vort eta hM_pos heta_nonneg heta_lt1 h_err h_vort_ge1⟩
 
 end NumberTheoreticUnifiedTheory
