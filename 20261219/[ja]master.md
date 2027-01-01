@@ -244,6 +244,11 @@ $$V_{\mathrm{allowed}}(X, \varepsilon) \;=\; V_{\mathrm{base}}(X) \cdot \exp\!\l
    まったく同一の双対構造が $3\text{D}$ ナビエ・ストークス方程式にも適用される。粘性散逸 $\nu \int \lvert\nabla\omega\rvert^2 dx$ が渦度伸長を上回る正則相では爆発測度が $V_{\mathrm{blowup}} < 1$（爆発解 $0$ 個：`GeometricLanglandsDualities.lean`）となるのに対し、高レイノルズ極限でエネルギー散逸率の上限（$\mu_{\mathrm{diss}} < 1$）を回避しつつ局所エンストロフィー集束測度 $V_{\mathrm{vort}}(R) = M_{\mathrm{vort}}(R) + E_{\mathrm{vort}}(R) \ge 1$ を満たす自己相似渦管プロファイルが存在すれば、生成相の双対補題から有限時間爆発解の開集合が導かれる。
    このように、「消滅相の封印（$V < 1 \implies 0$）」と「生成相の励起（$V \ge 1 \implies \ge 1$）」は統一マスター方程式 M-3 / M-4 の表裏をなす単一の変分原理であり、次章（第4章）以降では再びこの厳密なセル量子化原理を楕円曲線と素粒子質量スペクトルへと適用する。
 
+4. **空間次元 $D \ge 3$ における統一的発散条件への一般化（`unified_higher_dim_blowup_singularity_duality`）：**
+   上記の $3\text{D}$ ナビエ・ストークス方程式および $(3+1)\text{D}$ 動的真空重力波崩壊は、空間次元 $D \ge 3$（時空次元 $D_{\mathrm{st}} = D + 1 \ge 4$）における**単一の統一発散原理**へと昇華される。一般の空間次元 $D$ におけるスケール変換 $x \mapsto R x$ に対し、非線形自己集束（渦度伸長・ワイル曲率集中）のスケーリング次数と線形散逸・分散の次元減衰の差は次元超過指数 $\Delta_{\mathrm{dim}}(D) = D - 2$ によって支配される：
+   * **亜臨界・臨界次元（$D \le 2$：自動正則化レジーム）：** エネルギー保存則および対数ソボレフ埋め込みにより大域散逸測度が $\mu_{\mathrm{reg}}(D) \ge 1$ にロックされるため、発散チャネルの許容測度は常に $V_{\mathrm{focus}}(D) < 1 \implies \lfloor V_{\mathrm{focus}}(D) \rfloor = 0$ に封印され、滑らかな大域解が一意に存在する。
+   * **超臨界次元窓（$D \ge 3 \iff \Delta_{\mathrm{dim}}(D) = D - 2 \ge 1$：統一発散レジーム）：** 空間次元が $3$ 次元以上に達すると非線形自己集束の自由度（$\Delta_{\mathrm{dim}}(D) \ge 1$）が開放される。このとき、任意の $D \ge 3$ において **(i) 大域散逸・捕捉面シールドチャネルの消滅封印（$0 \le \mu_{\mathrm{shield}}(D) < 1 \implies \lfloor \mu_{\mathrm{shield}}(D) \rfloor = 0$）** と **(ii) 自己相似鞍点分解に基づく局所集束チャネルの生成励起（$V_{\mathrm{focus}}(D, R) = M_{\mathrm{focus}}(D, R) + E_{\mathrm{focus}}(D, R) \ge (1 - \eta) M_{\mathrm{focus}}(D, R) \ge 1 \implies 1 \le \lfloor V_{\mathrm{focus}}(D, R) \rfloor$）** が同時成立することで、有限時間爆発解および捕捉面を回避する裸の特異点の正測度開集合が統一的に生成される（`BlackHoleThermodynamicsAndQNM.lean` Part 6 にて形式証明済み）。
+
 ---
 
 ## 第4章 バーチ・スウィンナートン＝ダイアー予想（BSD予想）とアデール離散セル充填（`BSD.md` の統合と第5章への架け橋）
