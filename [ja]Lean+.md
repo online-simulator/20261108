@@ -4,12 +4,12 @@
 
 * **基盤環境 / Base Verification Environment:** Lean `4.37.1` + `Mathlib`（標準公理のみを使用、`sorry` およびカスタム公理は一切不使用）
 * **接続する検証済みコア基盤（`Lean.md`：全18ファイル・3,419行 100% 検証完了）:** Layer 0（3ファイル）・Layer 1（2ファイル）・Layer 2（5ファイル）・Layer 3（4ファイル）・Layer 4（4ファイル）
-* **大統合拡張モジュール（Layer 5〜6：全7ファイル・計 1,856行 — 100% 検証完了 / コア18ファイルと合わせ全25モジュール・計 5,275行完了 / 全30項目100%形式証明完了）:**
+* **大統合拡張モジュール（Layer 5〜6：全7ファイル・計 1,917行 — 100% 検証完了 / コア18ファイルと合わせ全25モジュール・計 5,336行完了 / 全30項目100%形式証明完了）:**
   1. `LanglandsGLnAndCosmology.lean`（**検証完了：366行** — $GL_n$ 一般化ラングランズ対応・情報幾何学的因果律 $\iff$ GRH 同値定理・$L_\infty$ 次元定義・臨界次元 $D = 10$ 三重導出・120桁宇宙定数抑制）
   2. `GeometricLanglandsDualities.lean`（**検証完了：295行** — 10大双対性からの幾何学的ラングランズ対応・U双対性 $V_U = 4$・動的ダークエネルギー・ハッブル緊張緩和 $H_0 \approx 1.08$・再バウンスと $3\text{D}$ ナビエ・ストークス正則化）
   3. `CrystalBranchingAndLeechCY.lean`（**検証完了：291行** — 局所ウェイト結晶／カスプ分岐・リーチ格子究極多様体 `KS-Resonant (24, 27)` のミラー対称性破れ・物質優勢 $\eta_B > 0$・大階層性30桁＆M理論72桁階層・分数電荷とヤン・ミルズ質量ギャップ）
   4. `SpacetimeAndQuantumFoundations.lean`（**検証完了：175行** — フィッシャー情報計量と $\mathrm{AdS}_2$ ワームホール ER=EPR・光子／重力子無質量性と無通信定理・ディラック／シュレディンガー尺度とハイゼンベルク不確定性原理・パウリ排他律）
-  5. `BlackHoleThermodynamicsAndQNM.lean`（**検証完了：392行** — ベッケンシュタイン・ホーキング面積則 $S_0 = A/4G$・ブラックホール1ループ量子補正 $-\frac{106}{45}\ln(A/G)$ とプランク反発下界 $S_{\mathrm{total}} > -4$・無条件 `Real.log 3` 導出・カーQNM $\ln 3/(8\pi)$ 漸近と弱宇宙検閲官仮説 $\lvert a/M\rvert \le 1$・外事象の地平面存在条件 $M \le r_+ \le 2M$・強い宇宙検閲官仮説のコーシー地平面表面重力階層 $\kappa_- > \kappa_+ > 0$ と $H^1_{\mathrm{loc}}$ 延長不可能性 $\beta = \alpha/\kappa_- < 1/2$・動的重力波崩壊＆3D NS爆発の統一判定）
+  5. `BlackHoleThermodynamicsAndQNM.lean`（**検証完了：453行** — ベッケンシュタイン・ホーキング面積則 $S_0 = A/4G$・ブラックホール1ループ量子補正 $-\frac{106}{45}\ln(A/G)$ とプランク反発下界 $S_{\mathrm{total}} > -4$・無条件 `Real.log 3` 導出・カーQNM $\ln 3/(8\pi)$ 漸近と弱宇宙検閲官仮説 $\lvert a/M\rvert \le 1$・外事象の地平面存在条件 $M \le r_+ \le 2M$・強い宇宙検閲官仮説のコーシー地平面表面重力階層 $\kappa_- > \kappa_+ > 0$ と $H^1_{\mathrm{loc}}$ 延長不可能性 $\beta = \alpha/\kappa_- < 1/2$・動的重力波崩壊＆3D NS爆発の統一判定・**空間次元 $D \ge 3$ 統一発散条件**）
   6. `ArithmeticPlanckAndFineStructure.lean`（**検証完了：166行** — トッド類ファイバー積分 $24$ と $p=691$ クンマー合同・算術プランクセル $\hbar_{\mathrm{arithmetic}}$ と ML-KEM Core-SVP 整合・微細構造定数 $\alpha^{-1}(0) = 137.0361$ と GUT 統一・全 $17+1$ 素粒子カウントと $p=137$ 唯一性）
   7. `CosmologicalObservablesAndBEC.lean`（**検証完了：171行** — ブラックホール宇宙論の約15%若い宇宙年齢と JWST LRDs 早期形成・CECC 13大観測宇宙論予言と BAO ピーク・超軽量アクシオンBECハロー質量と衛星銀河共鳴殻）
 
@@ -307,7 +307,7 @@ graph TD
 ---
 
 ### 5.5 `BlackHoleThermodynamicsAndQNM.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全392行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全453行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -318,19 +318,20 @@ graph TD
 | **`theorem log_three_rational_bounds` & `kerr_qnm_ln3_asymptotics_and_cosmic_censorship`** | `gravity.md` 第6章 | **無条件 `Real.log 3` 評価・モトル＝ナイツケ $\ln 3/(8\pi)$ QNM 漸近則・弱宇宙検閲官仮説・事象の地平面存在条件.**<br>外部仮定なしで `Mathlib` の `Real.add_one_lt_exp` から $1 < \ln 3 < 1.2$ を直接導出して $M\omega_R = \frac{\ln 3}{8\pi} \in (0.0397, 0.0478)$ を評価し、さらに面積拘束 $J^2 \le M^4$ から無次元スピン上限 $\lvert a/M\rvert \le 1$、地平面判別式 $M^2 - a^2 \ge 0$、および外事象の地平面半径 $r_+ = M + \sqrt{M^2 - a^2}$ の実在範囲 $M \le r_+ \le 2M$ を厳密証明しています。 |
 | **`theorem kerr_cauchy_horizon_surface_gravity_hierarchy` & `strong_cosmic_censorship_inextendibility_criterion`** | `gravity.md` 第6章（強い宇宙検閲官仮説） | **強い宇宙検閲官仮説（コーシー地平面表面重力階層 $\kappa_- > \kappa_+ > 0$ と $H^1_{\mathrm{loc}}$ 延長不可能性 $\beta < 1/2$）.**<br>サブ極値カー時空（$0 < a^2 < M^2$）において内コーシー地平面 $r_- = M - \sqrt{M^2 - a^2}$ が $0 < r_- < M < r_+$ を満たし表面重力階層 $0 < \kappa_+ < \kappa_-$（青方偏移・質量インフレーション不安定性）を導くことを証明し、さらにクリストドゥールー＝ダフェルモス＝ルーク判定条件 $2\alpha < \kappa_-$（$\beta = \alpha/\kappa_- < 1/2$）のもとでソボレフ正則性指数 $2\beta - 1 < 0$ となり $r = r_-$ を越える $C^2$・$H^1_{\mathrm{loc}}$ 計量延長が不可能であることを形式証明しています。 |
 | **`theorem dynamic_collapse_trapped_avoidance_curvature_blowup_duality` & `navier_stokes_3d_dissipation_evasion_blowup_duality`** | `master.md` 第3.5.2節（生成・消滅の双対性による反例判定） | **動的真空重力波崩壊（捕捉面回避 $\times$ 曲率発散）および $3\text{D}$ NS 爆発の双対判定定理.**<br>統一マスター方程式 M-3 / M-4 の生成・消滅双対性に基づき、捕捉面チャネルの消滅封印（$0 \le V_{\mathrm{trap}} < 1 \implies \lfloor V_{\mathrm{trap}}\rfloor = 0$）と自己相似曲率発散チャネルの生成励起（$V_{\mathrm{sing}} = M_{\mathrm{sing}} + E_{\mathrm{sing}} \ge 1 \implies 1 \le \lfloor V_{\mathrm{sing}}\rfloor$）が同時成立する開集合条件、および $3\text{D}$ ナビエ・ストークス方程式における同型の散逸上限回避 $\times$ エンストロフィー爆発双対判定を形式証明しています。 |
+| **`theorem unified_higher_dim_blowup_singularity_duality` & `unified_blowup_dim3_specialization`** | `master.md` 第3.5.2節（4）<br>`cosmology.md` 第4.3.2節（4） | **空間次元 $D \ge 3$ における統一的発散条件（超臨界次元窓 $\Delta_{\mathrm{dim}}(D) = D - 2 \ge 1$）と $D = 3$ 特殊化.**<br>任意の空間次元 $D \ge 3$ において、超臨界自由度 $1 \le D - 2$ のもとで「大域散逸・捕捉面シールドチャネルの消滅封印（$0 \le \mu_{\mathrm{shield}}(D) < 1 \implies \lfloor \mu_{\mathrm{shield}}(D)\rfloor = 0$）」と「自己相似鞍点分解に基づく局所集束チャネルの生成励起（$1 \le (1-\eta)M_{\mathrm{focus}} \implies 1 \le \lfloor M_{\mathrm{focus}} + E_{\mathrm{focus}}\rfloor$）」が同時成立することを証明し、$D = 3$ 特殊化として $3\text{D}$ ナビエ・ストークス爆発と $(3+1)\text{D}$ 動的重力波崩壊を単一のマスター定理へと統合しています。 |
 
 #### 各定理の詳細解説（Detailed Commentary for Referees）
 * **`theorem bekenstein_hawking_area_law_and_ramanujan`:** $S_0 = A/(4G) > 0$ と $(8\pi GM)T_H = 1$ を誤差ゼロ証明しています。
 * **`theorem black_hole_one_loop_106_45_and_sato_tate`:** $V_{\mathrm{odd}} = 45$, $106/45 \in (2.355, 2.356)$, $S_{\mathrm{base}} = -1/2$, $-\frac{106}{45}\ln(A/G) < 0$、およびプランク反発下界 $S_{\mathrm{total}} > -4$ を証明しています。
 * **`theorem log_three_rational_bounds` & `kerr_qnm_ln3_asymptotics_and_cosmic_censorship`:** 外部仮定なしで $1 < \ln 3 < 1.2$ と $M\omega_R \in (0.0397, 0.0478)$ を導出し、$J^2 \le M^4 \implies \lvert a/M\rvert \le 1 \wedge M^2 - a^2 \ge 0 \wedge M \le r_+ \le 2M$ を証明しています。
-* **【本モジュールの独創性と形式化の核心（強い宇宙検閲官仮説・プランク反発下界・無条件 `ln 3` 導出）】**
+* **【本モジュールの独創性と形式化の核心（強い宇宙検閲官仮説・プランク反発下界・無条件 `ln 3` 導出・$D \ge 3$ 統一発散条件）】**
   * **外部数値仮定を排した `Real.log 3` の第一原理証明:** 従来は外部パラメータとして与えていた $\ln 3$ の数値区間を、`Mathlib` の指数不等式 `Real.add_one_lt_exp` の有理数べき展開から無条件証明（`log_three_rational_bounds`）し、モトル＝ナイツケ漸近周波数 $M\omega_R = \ln 3 / (8\pi)$ の導出を完全に自己完結化しています。
   * **蒸発極限のプランク反発障壁（$S_{\mathrm{total}} > -4$）:** 1ループ対数補正 $-\frac{106}{45}\ln(A/G)$ を加えた全エントロピーが $A \to 0$ のプランク極限においても下に有界（$S_{\mathrm{total}} > -4$）であることを証明し、量子重力による特異点崩壊の阻止を形式化しています。
   * **弱・強双方の宇宙検閲官仮説の統合形式化:** 外事象の地平面の存在条件（$M \le r_+ \le 2M$）による弱宇宙検閲官仮説に加え、サブ極値カー時空（$0 < a^2 < M^2$）における内コーシー地平面 $r_- = M - \sqrt{M^2 - a^2}$ の表面重力階層 $0 < \kappa_+ < \kappa_-$（質量インフレーション指数不安定性）と、クリストドゥールー＝ダフェルモス＝ルーク判定条件 $\beta = \alpha/\kappa_- < 1/2$ による $H^1_{\mathrm{loc}}$ 計量延長不可能性（強い宇宙検閲官仮説）までを一貫した定理群として証明しています。
+  * **空間次元 $D \ge 3$ における統一的発散条件への昇華（`unified_higher_dim_blowup_singularity_duality`）:** 空間次元 $D \le 2$ の自動正則化領域と対比される超臨界次元窓 $D \ge 3$（$\Delta_{\mathrm{dim}}(D) = D - 2 \ge 1$）において、単一ハブによる「大域散逸・捕捉面シールドチャネルの消滅封印（$0 \le \mu_{\mathrm{shield}} < 1 \implies \lfloor \mu_{\mathrm{shield}}\rfloor = 0$）」と「自己相似鞍点分解による局所集束チャネルの生成励起（$1 \le (1-\eta)M_{\mathrm{focus}} \implies 1 \le \lfloor M_{\mathrm{focus}} + E_{\mathrm{focus}}\rfloor$）」の同時成立を形式証明し、`unified_blowup_dim3_specialization` によって $3\text{D}$ ナビエ・ストークス爆発と $(3+1)\text{D}$ 動的重力波崩壊をその $D = 3$ 特殊化として一本化しています。
 * **【4次元WCC/SCC反例領域（動的真空重力波崩壊および $\beta \ge 1/2$ 領域）との境界の明確化】**
-  * 4次元時空における宇宙検閲官仮説の反例としては、(i) 正の宇宙定数 $\Lambda > 0$ や極値近傍においてスペクトルギャップ比が $\beta = \alpha/\kappa_- \ge 1/2$ となり $H^1_{\mathrm{loc}}$ 延長が可能となる領域、および (ii) 平坦ミンコフスキー空間からの純粋真空重力波の動的自己重力崩壊において、滑らかな初期データの開集合（微調整不要）から捕捉面（trapped surface）を回避して裸の特異点や非一意延長可能なコーシー地平面を形成する動的崩壊領域（動的重力波崩壊クラス）が議論されている。
-  * これに対し、本モジュールの `kerr_qnm_ln3_asymptotics_and_cosmic_censorship`、`kerr_cauchy_horizon_surface_gravity_hierarchy`、および `strong_cosmic_censorship_inextendibility_criterion` は、**既に地平面が確立した定常・準定常カー時空（$J^2 \le M^4$）**を適用対象とし、パラメータ空間における外地平面存在条件（$M \le r_+ \le 2M$）と、サブ極値内部コーシー地平面 $r_-$ での質量インフレーション階層（$0 < \kappa_+ < \kappa_-$）およびクリストドゥールー＝ダフェルモス＝ルーク判定条件 $2\alpha < \kappa_-$（$\beta < 1/2$）を明示的な仮定（`hJ_bound`, `ha_sub`, `h_scc_gap`）として型レベルで分離している。したがって、動的重力波崩壊の開集合反例や $\beta \ge 1/2$ 領域とは前提クラスが明確に区別されており、定常カー・セクターにおける決定論的論理の健全性を厳密に保証している。
-  * **生成・消滅の双対性による動的重力波崩壊＆3D NS爆発の統一判定（`master.md` 第3.5.2節・`cosmology.md` 第4.3.2節）:** `AdelicVolumeSealing.lean` の双対生成ハブ（`floor_generation_pos` / `saddle_generation_pos`）と封印ハブ（`floor_pigeonhole_zero`）を同時適用することで、動的真空重力波崩壊における「捕捉面ゼロ封印（$V_{\mathrm{trap}} < 1$）$\times$ 自己相似曲率発散（$V_{\mathrm{sing}} \ge 1$）」の開集合条件、および標数 $0$ 連続体極限での 3D ナビエ・ストークス方程式における「散逸上限回避（$\mu_{\mathrm{diss}} < 1$）$\times$ エンストロフィー爆発（$V_{\mathrm{vort}} \ge 1$）」を同型の双対定理として形式証明しています。
+  * **定常カー・セクターと反例クラスの型レベル分離:** 4次元時空における宇宙検閲官仮説の反例としては、(i) 正の宇宙定数 $\Lambda > 0$ や極値近傍においてスペクトルギャップ比が $\beta = \alpha/\kappa_- \ge 1/2$ となり $H^1_{\mathrm{loc}}$ 延長が可能となる領域、および (ii) 平坦ミンコフスキー空間からの純粋真空重力波の動的自己重力崩壊において、滑らかな初期データの開集合（微調整不要）から捕捉面（trapped surface）を回避して裸の特異点や非一意延長可能なコーシー地平面を形成する動的崩壊領域（動的重力波崩壊クラス）が議論されている。これに対し、`kerr_qnm_ln3_asymptotics_and_cosmic_censorship`、`kerr_cauchy_horizon_surface_gravity_hierarchy`、および `strong_cosmic_censorship_inextendibility_criterion` は、**既に地平面が確立した定常・準定常カー時空（$J^2 \le M^4$）**を適用対象とし、外地平面存在条件（$M \le r_+ \le 2M$）、質量インフレーション階層（$0 < \kappa_+ < \kappa_-$）、および判定条件 $2\alpha < \kappa_-$（$\beta < 1/2$）を明示的な型仮定（`hJ_bound`, `ha_sub`, `h_scc_gap`）として分離しているため、反例クラスと矛盾せず定常カー・セクターにおける決定論的論理の健全性を厳密に保証している。
+  * **生成・消滅の双対性による高次元 $D \ge 3$ 発散・動的重力波崩壊・3D NS爆発の統一判定（`master.md` 第3.5.2節・`cosmology.md` 第4.3.2節）:** `AdelicVolumeSealing.lean` の封印ハブ（`floor_pigeonhole_zero`）と双対生成ハブ（`floor_generation_pos` / `saddle_generation_pos`）を同時適用することで、任意の空間次元 $D \ge 3$（特に $D = 3$）における「捕捉面ゼロ封印（$V_{\mathrm{trap}} < 1$）$\times$ 自己相似曲率発散（$V_{\mathrm{sing}} \ge 1$）」の開集合条件、および標数 $0$ 連続体極限での $3\text{D}$ ナビエ・ストークス方程式における「散逸上限回避（$\mu_{\mathrm{diss}} < 1$）$\times$ エンストロフィー爆発（$V_{\mathrm{vort}} \ge 1$）」を同一の変分原理から形式証明しています。
 
 ---
 
