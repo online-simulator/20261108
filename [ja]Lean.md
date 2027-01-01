@@ -3,7 +3,7 @@
 本ドキュメントは、数論的統一理論シリーズの決定論的論理の核を形式化した Lean 4 コードの全体アーキテクチャ、定理依存関係、検証記録、および査読者向け解説です。
 
 * **検証環境 / Verification Environment:** Lean `4.37.1` + `Mathlib`（標準公理のみを使用、`sorry` およびカスタム公理は一切不使用）
-* **検証済みモジュール（全18ファイル・計 3,160行：5層アーキテクチャ 100% 検証完了）:** `AdelicVolumeSealing.lean`（160行）・`UnifiedMasterEquations.lean`（116行）・`AdelicStiffness.lean`（113行）・`MetaplecticPhaseLock.lean`（164行）・`ModularCompletion.lean`（196行）・`AdelicOrthogonalization.lean`（230行）・`BealPillaiSealing.lean`（264行）・`VojtaAndInverseGRH.lean`（160行）・`BSDFiniteness.lean`（156行）・`BSDStrongRigidity.lean`（185行）・`FermatHypersurface.lean`（173行）・`PolignacGoldbach.lean`（190行）・`CollatzKLDichotomy.lean`（144行）・`CollatzQPRDual.lean`（178行）・`StandardModelGrid.lean`（231行）・`HodgeAnd4DConservation.lean`（154行）・`CECCClassicalCore.lean`（192行）・`CECCQuantumDEM.lean`（154行） — いずれも `0 errors, 0 sorry` でビルド完了。
+* **検証済みモジュール（全18ファイル・計 3,390行：5層アーキテクチャ 100% 検証完了）:** `AdelicVolumeSealing.lean`（160行）・`UnifiedMasterEquations.lean`（116行）・`AdelicStiffness.lean`（113行）・`MetaplecticPhaseLock.lean`（164行）・`ModularCompletion.lean`（196行）・`AdelicOrthogonalization.lean`（230行）・`BealPillaiSealing.lean`（339行）・`VojtaAndInverseGRH.lean`（160行）・`BSDFiniteness.lean`（156行）・`BSDStrongRigidity.lean`（185行）・`FermatHypersurface.lean`（173行）・`PolignacGoldbach.lean`（273行）・`CollatzKLDichotomy.lean`（144行）・`CollatzQPRDual.lean`（178行）・`StandardModelGrid.lean`（231行）・`HodgeAnd4DConservation.lean`（226行）・`CECCClassicalCore.lean`（192行）・`CECCQuantumDEM.lean`（154行） — いずれも `0 errors, 0 sorry` でビルド完了。
 
 ---
 
