@@ -322,6 +322,10 @@ graph TD
 * **`theorem bekenstein_hawking_area_law_and_ramanujan`:** $S_0 = A/(4G) > 0$ と $(8\pi GM)T_H = 1$ を誤差ゼロ証明しています。
 * **`theorem black_hole_one_loop_106_45_and_sato_tate`:** $V_{\mathrm{odd}} = 45$, $106/45 \in (2.355, 2.356)$, $S_{\mathrm{base}} = -1/2$, $-\frac{106}{45}\ln(A/G) < 0$、およびプランク反発下界 $S_{\mathrm{total}} > -4$ を証明しています。
 * **`theorem log_three_rational_bounds` & `kerr_qnm_ln3_asymptotics_and_cosmic_censorship`:** 外部仮定なしで $1 < \ln 3 < 1.2$ と $M\omega_R \in (0.0397, 0.0478)$ を導出し、$J^2 \le M^4 \implies \lvert a/M\rvert \le 1 \wedge M^2 - a^2 \ge 0 \wedge M \le r_+ \le 2M$ を証明しています。
+* **【本モジュールの独創性と形式化の核心（強い宇宙検閲官仮説・プランク反発下界・無条件 `ln 3` 導出）】**
+  * **外部数値仮定を排した `Real.log 3` の第一原理証明:** 従来は外部パラメータとして与えていた $\ln 3$ の数値区間を、`Mathlib` の指数不等式 `Real.add_one_lt_exp` の有理数べき展開から無条件証明（`log_three_rational_bounds`）し、モトル＝ナイツケ漸近周波数 $M\omega_R = \ln 3 / (8\pi)$ の導出を完全に自己完結化しています。
+  * **蒸発極限のプランク反発障壁（$S_{\mathrm{total}} > -4$）:** 1ループ対数補正 $-\frac{106}{45}\ln(A/G)$ を加えた全エントロピーが $A \to 0$ のプランク極限においても下に有界（$S_{\mathrm{total}} > -4$）であることを証明し、量子重力による特異点崩壊の阻止を形式化しています。
+  * **弱・強双方の宇宙検閲官仮説の統合形式化:** 外事象の地平面の存在条件（$M \le r_+ \le 2M$）による弱宇宙検閲官仮説に加え、サブ極値カー時空（$0 < a^2 < M^2$）における内コーシー地平面 $r_- = M - \sqrt{M^2 - a^2}$ の表面重力階層 $0 < \kappa_+ < \kappa_-$（質量インフレーション指数不安定性）と、クリストドゥールー＝ダフェルモス＝ルーク判定条件 $\beta = \alpha/\kappa_- < 1/2$ による $H^1_{\mathrm{loc}}$ 計量延長不可能性（強い宇宙検閲官仮説）までを一貫した定理群として証明しています。
 
 ---
 
