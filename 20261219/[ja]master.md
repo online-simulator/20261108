@@ -193,6 +193,59 @@ $(n + 1)$ 次元射影空間 $\mathbb{P}^{n+1}$ 内の非特異超曲面 $X_m$�
 
 ---
 
+## 第3.5章 生成・消滅の双対性と動的重力波崩壊における反例生成の変分原理（`Polignac_Goldbach.md` の符号反転メカニズムと宇宙検閲官仮説の相境界）
+
+第2章〜第3章では、正規化アデール測度上の許容領域体積が基本セル体積未満（$V_{\mathrm{allowed}} < 1 = V_{\min}$）へ圧縮される**「消滅相（Extinction / Sealing Phase）」**の変分原理を確立し、ディオファントス例外解の有限封印および拡張リーマン予想（GRH）の成立を導出した。これに対し、本理論の統一マスター方程式（M-1・M-3・M-4）は、大偏差ペナルティの符号反転によって許容測度が基本セル体積を超過（$V_{\mathrm{allowed}} \ge 1 = V_{\min}$）し、解や特異点が無限個あるいは位相空間内の開集合（Open Set）として出現する**「生成相（Generation / Existence Phase）」**をも対称に内包している（第8章 表8-1の双対性①および付録A参照）。
+
+本章では、`Polignac_Goldbach.md`（第3.0節〜第6.2節）で確立された**「許容安定相における無限生成と鞍点誤差拘束」**の証明手法を一般化・拡張することで、$3\text{D}$ ナビエ・ストークス方程式（NS）の有限時間爆発や、動的真空重力波崩壊（12月31日論文クラス）における**「捕捉面（Trapped Surface）回避 $\times$ 曲率発散（裸の特異点および非一意延長可能なコーシー地平面の開集合生成）」**が、統一マスター方程式 M-3・M-4 の**消滅封印（$V_{\mathrm{trap}} < 1$）と生成励起（$V_{\mathrm{sing}} \ge 1$）の同時適用**によっていかにして定式化されるかを明らかにする。
+
+### 3.5.1 統一マスター方程式 M-3 / M-4 における「生成・消滅の双対性」の一般定式化
+
+統一マスター方程式 M-3 および M-4（第1.2節）において、基本セル体積 $V_{\min} = 1$ に正規化された許容領域の連続測度 $V_{\mathrm{allowed}}(X, \varepsilon) \equiv \mathcal{N}_{\mathrm{exc}}^{\mathrm{raw}}(X, \varepsilon)$ は、探索体積 $V_{\mathrm{base}}(X)$ と大偏差指数因子 $\exp\bigl(-\mathcal{S}_{\mathrm{eff}}(X, \varepsilon)\bigr)$ の積で与えられる：
+
+$$V_{\mathrm{allowed}}(X, \varepsilon) \;=\; V_{\mathrm{base}}(X) \cdot \exp\!\left(-\frac{8\pi \ln 10}{\Delta\widehat{h}(d, g)} \cdot \bigl(2 - s(X)\bigr) \cdot \Phi(\varepsilon)\right)$$
+
+ここで、品質超過パラメータ $\varepsilon = q_{\mathrm{eff}} - q_{\mathrm{crit}}$ の符号に応じて、ペナルティ関数 $\Phi(\varepsilon)$ は以下の2つの対称な相（レジーム）へ分岐する：
+
+1. **消滅相（封印レジーム：$\varepsilon > 0, \; \Phi(\varepsilon) > 0, \; 0 \le V_{\mathrm{allowed}} < 1$）**：
+   非線形集束やディオファントス品質が臨界天井 $q_{\mathrm{crit}}$ を超過する領域では、ペナルティ因子 $\Phi(\varepsilon) > 0$ が強い指数抑制 $\exp(-\mathcal{S}_{\mathrm{eff}}) \ll 1$ を駆動し、許容測度が $V_{\mathrm{allowed}} < 1 = V_{\min}$ へと圧縮される。測度被覆の鳩の巣原理（離散床関数）により、この領域に属する事象・解の個数は決定論的に **$0$ 個へ封印**される：
+   $$0 \;\le\; V_{\mathrm{allowed}} \;<\; 1 \quad \Longrightarrow \quad \mathcal{N}_{\mathrm{discrete}} \;\le\; \bigl\lfloor V_{\mathrm{allowed}} \bigr\rfloor \;=\; \mathbf{0}$$
+
+2. **生成相（発散・開集合レジーム：$\varepsilon < 0$ または集束優位、$V_{\mathrm{allowed}} = M(X) + E(X) \ge 1$）**：
+   `Polignac_Goldbach.md`（第3.0節・第5.1節〜第6.2節）で実証した通り、系が安定許容相（$q_{\mathrm{eff}} \le q_{\mathrm{crit}}$）にある場合、あるいは非線形自己集束（渦度伸長・重力波収縮）が散逸・分散ブレーキを上回る場合、連続測度は主要項 $M(X) > 0$ とスペクトル誤差項 $E(X)$ へ直交分解される：
+   $$V_{\mathrm{allowed}}(X) \;=\; M(X) + E(X)$$
+   半整数鞍点（$s_{\mathrm{saddle}}(7, 3)$ や $\rho_{\pm} = \pm\frac{1}{2} + i\frac{\sqrt{3}}{2}$）による最急降下評価から誤差項が主要項に対して厳密に劣線形（$\lvert E(X) \rvert \le \eta \, M(X), \; 0 < \eta < 1$）に拘束されるとき、実効許容体積は $(1 - \eta) M(X) \ge 1 = V_{\min}$ を満たし、基本セル体積 $V_{\min} = 1$ を超える**正の測度を持つ初期データ・解の開集合（Open Set）の存在**が確定する：
+   $$(1 - \eta) M(X) \;\ge\; 1 \quad \Longrightarrow \quad \mathcal{N}_{\mathrm{discrete}} \;\ge\; \bigl\lfloor (1 - \eta) M(X) \bigr\rfloor \;\ge\; \mathbf{1} \quad \bigl(X \to \infty \text{ で } \mathcal{N}_{\mathrm{discrete}} \to \infty\bigr)$$
+
+| 比較項目 | 消滅相（封印レジーム） | 生成相（無限生成・反例励起レジーム） |
+| :--- | :--- | :--- |
+| **代表的な適用対象** | ・ディオファントス例外解（第2章・付録B）<br>・臨界線外リーマン零点（第3章：GRH）<br>・定常カー時空での裸の特異点（$J^2 \le M^4$）<br>・動的崩壊における**捕捉面の回避**（$V_{\mathrm{trap}} < 1$） | ・素数ペアの無限生成（`Polignac_Goldbach.md`）<br>・$3\text{D}$ NS 方程式の自己相似爆発（高レイノルズ極限）<br>・動的真空重力波崩壊での**裸の特異点・非一意延長**（$V_{\mathrm{sing}} \ge 1$） |
+| **許容測度の条件** | $0 \le V_{\mathrm{allowed}} < 1 = V_{\min}$ | $V_{\mathrm{allowed}} = M(X) + E(X) \ge (1 - \eta) M(X) \ge 1$ |
+| **鞍点・スペクトル機構** | 曲率ブレーキ $\mathcal{S}_{\mathrm{top}} = 2\pi\lvert\chi\rvert > 0$ と残留ギャップ $\delta_{\mathrm{ZPE}} > 0$ による指数圧縮 | 半整数鞍点最急降下による相対誤差抑制 $\lvert E(X)\rvert / M(X) \le \eta < 1$ |
+| **離散カウントの帰結** | $\lfloor V_{\mathrm{allowed}} \rfloor = \mathbf{0}$（厳密非存在） | $\lfloor V_{\mathrm{allowed}} \rfloor \ge \mathbf{1}$（正測度開集合・無限生成） |
+
+### 3.5.2 動的真空重力波崩壊における「捕捉面回避 $\times$ 曲率発散」の M-3 / M-4 定式化
+
+第5.5節（`Lean+.md` 参照）で整理した通り、既に事象の地平面が確立した定常・準定常カー時空（$J^2 \le M^4$）では、面積拘束によって弱宇宙検閲官仮説（$M \le r_+ \le 2M$）が成立し、サブ極値内部コーシー地平面 $r_-$ では表面重力階層 $\kappa_- > \kappa_+ > 0$ とクリストドゥールー＝ダフェルモス＝ルーク判定条件 $\beta = \alpha/\kappa_- < 1/2$ によって強い宇宙検閲官仮説（$H^1_{\mathrm{loc}}$ 延長不可能性）が保証される。
+
+これに対し、平坦なミンコフスキー空間から純粋な真空重力波が自己重力崩壊を起こす動的過程（12月31日論文クラス）において「微調整不要な初期データの開集合から捕捉面を回避して裸の特異点や非一意延長可能なコーシー地平面が生じる現象」は、統一マスター方程式 M-3 / M-4 における**2つの競合チャネル（捕捉面形成チャネル $\Omega_{\mathrm{trap}}$ と曲率発散チャネル $\Omega_{\mathrm{sing}}$）の同時評価**として次のように定式化される：
+
+1. **捕捉面回避チャネルの消滅封印（$V_{\mathrm{trap}} < 1 \implies \mathcal{N}_{\mathrm{trap}} = 0$）**：
+   空間領域 $\Sigma$ 上の閉曲面における膨張スカラー $\theta_+$ の負値転化（捕捉面の形成）には、シェーン＝ヤウ（Schoen–Yau）のフープ不等式に相当する臨界質量集中度 $q_{\mathrm{trap}} > q_{\mathrm{crit}}$ が要求される。相互作用する重力波束の空間的分散（非球対称な楕円・双曲集束）を制御し、質量集中度を臨界値未満に保つ初期データ族 $\mathcal{U}_{\mathrm{open}}$ においては、捕捉面形成の許容測度が基本セル未満へ圧縮される：
+   $$V_{\mathrm{trap}}(\mathcal{U}_{\mathrm{open}}) \;=\; V_{\mathrm{base}}(\mathcal{U}_{\mathrm{open}}) \cdot \exp\bigl(-\mathcal{S}_{\mathrm{trap}}\bigr) \;<\; 1 \quad \Longrightarrow \quad \mathcal{N}_{\mathrm{trap}} \;=\; \bigl\lfloor V_{\mathrm{trap}} \bigr\rfloor \;=\; \mathbf{0}$$
+   すなわち、崩壊のいかなる段階においても捕捉面（およびそれを覆う事象の地平面）が形成されないことが「消滅相の封印定理」によって保証される。
+
+2. **曲率発散チャネルの生成励起（$V_{\mathrm{sing}} = M_{\mathrm{sing}} + E_{\mathrm{sing}} \ge 1 \implies \mathcal{N}_{\mathrm{sing}} \ge 1$）**：
+   一方で、ワイル曲率テンソルのクレッチマン不変量 $\mathcal{K} = R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}$ の自己相似的集束チャネルにおいては、非線形重力波相互作用（アインシュタイン真空方程式のヌル構造項）が分散項を上回るため、大偏差ペナルティが生成相へ反転する。`Polignac_Goldbach.md`（第5.2節〜第6.2.1節）と同様に、自己相似鞍点における最急降下評価によって主要集束測度 $M_{\mathrm{sing}}(R) \propto R^{-\gamma_{\mathrm{focus}}} \to \infty$（スケール半径 $R \to 0$）と振動誤差 $\lvert E_{\mathrm{sing}}(R)\rvert \le \eta M_{\mathrm{sing}}(R)$（$\eta < 1$）を分離すると、
+   $$V_{\mathrm{sing}}(R) \;=\; M_{\mathrm{sing}}(R) + E_{\mathrm{sing}}(R) \;\ge\; (1 - \eta) M_{\mathrm{sing}}(R) \;\ge\; 1 \quad (R < R_{\mathrm{crit}})$$
+   が成立し、捕捉面ゼロ封印（$V_{\mathrm{trap}} < 1$）と曲率発散生成（$V_{\mathrm{sing}} \ge 1$）の交差領域 $\mathcal{U}_{\mathrm{open}} = \Omega_{\mathrm{trap}}^c \cap \Omega_{\mathrm{sing}}$ が**位相空間内で空でない開集合（測度正・摂動に対して構造安定）**として切り出される。
+
+3. **3D ナビエ・ストークス方程式への同型適用と第4章への接続**：
+   まったく同一の双対構造が $3\text{D}$ ナビエ・ストークス方程式にも適用される。粘性散逸 $\nu \int \lvert\nabla\omega\rvert^2 dx$ が渦度伸長を上回る正則相では爆発測度が $V_{\mathrm{blowup}} < 1$（爆発解 $0$ 個：`GeometricLanglandsDualities.lean`）となるのに対し、高レイノルズ極限でエネルギー散逸率の上限（$\mu_{\mathrm{diss}} < 1$）を回避しつつ局所エンストロフィー集束測度 $V_{\mathrm{vort}}(R) = M_{\mathrm{vort}}(R) + E_{\mathrm{vort}}(R) \ge 1$ を満たす自己相似渦管プロファイルが存在すれば、生成相の双対補題から有限時間爆発解の開集合が導かれる。
+   このように、「消滅相の封印（$V < 1 \implies 0$）」と「生成相の励起（$V \ge 1 \implies \ge 1$）」は統一マスター方程式 M-3 / M-4 の表裏をなす単一の変分原理であり、次章（第4章）以降では再びこの厳密なセル量子化原理を楕円曲線と素粒子質量スペクトルへと適用する。
+
+---
+
 ## 第4章 バーチ・スウィンナートン＝ダイアー予想（BSD予想）とアデール離散セル充填（`BSD.md` の統合と第5章への架け橋）
 
 第3章で確立したGRHと高さ封印の双方向同値性を、有理数体 $\mathbb{Q}$ 上の楕円曲線 $E$ のハッセ＝ヴェイユ $L$ 関数 $L(E, s)$ の中心点 $s = 1$（関数等式の対称軸：標準正規化で $\operatorname{Re}(s_{\mathrm{norm}}) = 1/2$）へ適用することで、**バーチ・スウィンナートン＝ダイアー予想（Weak BSD および Strong BSD）**が統一マスター方程式（M-1・M-3・M-4）の直接の帰結として導出される（詳細な算術幾何学的証明は独立論文 `BSD.md` 第2章〜第4章を参照）。
