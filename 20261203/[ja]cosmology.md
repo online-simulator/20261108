@@ -355,6 +355,20 @@ $$\begin{aligned}
 ![Figure III-8](img/navier_stokes_3d_phase_slip_regularization.png)
 > *図III-8：3次元ナビエ・ストークス方程式（3D Taylor–Green 渦）における位相スリップ正則化とブローアップ回避の数値ベンチマーク。（左）標数 $0$ 無正則極限（赤破線）のエンストロフィー急発散に対し、KSS粘性下限 $\nu_{\mathrm{KSS}} = 1/(4\pi)$ と $2\pi$ 位相スリップを組み合わせた流体（緑実線）は $\Omega_{\mathrm{peak}} = 7.1293$ で飽和ロックされ全時間で正則性を保つ。（右）最大渦度 $\lVert\omega(t)\rVert_{L^\infty}$（青実線）が臨界閾値 $\omega_{\mathrm{crit}} = 6.5$（赤点線）を超える区間と完全に同期して、4Dエキゾチック微分構造への累積トポロジカル電荷 $Q_{\mathrm{exotic}}(t)$（オレンジ鎖線）が転写・保存される様子。*
 
+#### 4.3.2 生成・消滅の双対性（`master.md` 第3.5.2節）に基づく 3D ナビエ・ストークス有限時間爆発解の構成条件
+
+前項（第4.3.1節）では、実在の量子時空流体においてリープ・ロビンソン速度上限・局所平滑化・および $2\pi$ 位相スリップによる4次元エキゾチック微分構造へのトポロジカル電荷転写（$Q_{\mathrm{exotic}}$）が作動することで、3次元ナビエ・ストークス（NS）方程式の有限時間ブローアップが完全に正則化されることを実証した。一方で、`master.md` 第3.5.2節（3）で確立した**統一マスター方程式 M-3 / M-4 における「生成・消滅の双対性」**の観点からは、上記の量子正則化（位相スリップおよび正標数 $\mathbb{F}_p$ 離散化）を取り除いた**純粋な標数 $0$ 連続体極限（高レイノルズ数極限 $\nu \to 0$）**において、なぜ有限時間爆発解（ブローアップ）が生成され得るのかが対称な変分条件として定式化される：
+
+1. **大域散逸上限の回避（消滅チャネルの封印：$\mu_{\mathrm{diss}} < 1 \implies \mathcal{N}_{\mathrm{diss}} = 0$）**：
+   空間全体にわたる粘性エネルギー散逸率 $\nu \int_{\mathbb{R}^3} \lvert\nabla\boldsymbol{\omega}\rvert^2 \, dx$ が自己相似的な渦管引き伸ばし（エンストロフィー生成）を抑制するには、粘性散逸チャネルの有効結合測度が臨界しきい値 $\mu_{\mathrm{diss}} \ge 1$ に達する必要がある。しかし、標数 $0$ 連続体極限において位相スリップ正則化（$\omega_{\mathrm{crit}}$ 上限）を外し、粘性係数 $\nu$ を臨界レイノルズ数以上に低下させた初期データ族 $\mathcal{U}_{\mathrm{NS,open}}$ では、大域散逸抑制チャネルの測度が基本セル未満へと圧縮される：
+   $$0 \;\le\; \mu_{\mathrm{diss}}(\mathcal{U}_{\mathrm{NS,open}}) \;<\; 1 \quad \Longrightarrow \quad \mathcal{N}_{\mathrm{diss}} \;=\; \bigl\lfloor \mu_{\mathrm{diss}} \bigr\rfloor \;=\; \mathbf{0}$$
+2. **自己相似エンストロフィー集束による生成励起（$V_{\mathrm{vort}} = M_{\mathrm{vort}} + E_{\mathrm{vort}} \ge 1 \implies \mathcal{N}_{\mathrm{blowup}} \ge 1$）**：
+   これと同時に、自己相似渦管プロファイル（Hou–Luo 型・Elgindi 型の螺旋渦度集束）の局所エンストロフィー集中チャネルにおいては、非線形渦度伸長項 $(\boldsymbol{\omega}\cdot\nabla)\mathbf{u}$ が線形粘性拡散を上回るため、大偏差ペナルティが生成相へ反転する。`master.md` 第3.5.1節の鞍点直交分解により、臨界時刻 $t \to T^* - 0$（スケール半径 $R(t) \propto (T^* - t)^{1/2} \to 0$）における主要集束測度 $M_{\mathrm{vort}}(R) \to \infty$ と振動誤差 $\lvert E_{\mathrm{vort}}(R)\rvert \le \eta M_{\mathrm{vort}}(R)$（$0 \le \eta < 1$）を分離すると、
+   $$V_{\mathrm{vort}}(R) \;=\; M_{\mathrm{vort}}(R) + E_{\mathrm{vort}}(R) \;\ge\; (1 - \eta) M_{\mathrm{vort}}(R) \;\ge\; 1 \quad (R < R_{\mathrm{crit}})$$
+   が成立し、生成相の双対補題（`saddle_generation_pos` / `navier_stokes_3d_dissipation_evasion_blowup_duality`）から $1 \le \lfloor V_{\mathrm{vort}}\rfloor$ が確定する。
+3. **「標数 $0$ 連続体での爆発可能性」と「実在量子時空での正則性」の統一**：
+   以上の双対構造は、古典的連続体（標数 $0$、位相スリップなし）の3次元ナビエ・ストークス方程式における有限時間爆発解の出現（図III-8の赤破線）と、量子ホログラフィック上限および4次元エキゾチック微分構造の保存則を備えた実在宇宙における完全正則性（図III-8の緑実線）が、**同一の統一マスター方程式 M-3 / M-4 の相転移境界（$\mu_{\mathrm{diss}} < 1 \wedge V_{\mathrm{vort}} \ge 1$ vs $V_{\mathrm{blowup}} < 1$）の表裏**であることを示している。
+
 ### 4.4 銀河回転曲線と超軽量アクシオンBEC定在波の2成分質量プロファイル
 
 第4.2節および第4.3節で確立した自己相似的量子超流動の銀河スケール表現を定量的に検証するため、天の川銀河の回転曲線 $v_{\mathrm{rot}}(r) = \sqrt{G M_{\mathrm{tot}}(r) / r}$ を、バリオン成分（中心バルジ $M_{\mathrm{bulge}}$・恒星円盤 $M_{\mathrm{disk}}$）と超軽量アクシオン暗黒物質成分（中心ソリトンコア $M_{\mathrm{soliton}}$・球ベッセル定在波ハロー $M_{\mathrm{Axion}}$）からなる以下の**4成分連立質量プロファイル**によって定式化する（図III-9）：
