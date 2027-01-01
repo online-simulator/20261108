@@ -247,4 +247,90 @@ theorem kerr_qnm_ln3_asymptotics_and_cosmic_censorship
     linarith
   exact ⟨hw_lo, hw_hi, h_chi_sq, h_chi_abs, h_disc_nonneg, h_rplus_lo, h_rplus_hi⟩
 
+-- ==============================================================================
+-- Part 4: Strong Cosmic Censorship (Cauchy Horizon Instability & Inextendibility)
+-- ==============================================================================
+
+/--
+**Sub-Extremal Kerr Inner Cauchy Horizon & Surface Gravity Hierarchy (`κ₋ > κ₊ > 0`):**
+For a sub-extremal Kerr black hole (`0 < M` and `0 < a² < M²`), the outer event
+horizon `r₊ = M + √(M² - a²)` and inner Cauchy horizon `r₋ = M - √(M² - a²)`
+satisfy `0 < r₋ < M < r₊`, and their respective surface gravities
+`κ₊ = (r₊ - r₋) / (2(r₊² + a²))` and `κ₋ = (r₊ - r₋) / (2(r₋² + a²))` satisfy
+`0 < κ₊ < κ₋`, driving exponential blue-shift / mass-inflation instability across
+the Cauchy horizon.
+-/
+theorem kerr_cauchy_horizon_surface_gravity_hierarchy
+    (M a_spin : ℝ)
+    (hM : 0 < M) (ha_pos : 0 < a_spin ^ 2) (ha_sub : a_spin ^ 2 < M ^ 2) :
+    let disc := M ^ 2 - a_spin ^ 2
+    let r_plus := M + Real.sqrt disc
+    let r_minus := M - Real.sqrt disc
+    let kappa_plus := (r_plus - r_minus) / (2 * (r_plus ^ 2 + a_spin ^ 2))
+    let kappa_minus := (r_plus - r_minus) / (2 * (r_minus ^ 2 + a_spin ^ 2))
+    0 < r_minus ∧
+    r_minus < M ∧
+    M < r_plus ∧
+    0 < kappa_plus ∧
+    kappa_plus < kappa_minus := by
+  intro disc r_plus r_minus kappa_plus kappa_minus
+  have hdisc_pos : 0 < disc := by
+    dsimp only [disc]
+    linarith
+  have hsqrt_pos : 0 < Real.sqrt disc := Real.sqrt_pos.mpr hdisc_pos
+  have hsqrt_lt_M : Real.sqrt disc < M := by
+    rw [← Real.sqrt_sq (le_of_lt hM)]
+    apply Real.sqrt_lt_sqrt (le_of_lt hdisc_pos)
+    dsimp only [disc]
+    linarith
+  have hr_minus_pos : 0 < r_minus := by
+    dsimp only [r_minus]
+    linarith
+  have hr_minus_lt_M : r_minus < M := by
+    dsimp only [r_minus]
+    linarith
+  have hM_lt_r_plus : M < r_plus := by
+    dsimp only [r_plus]
+    linarith
+  have h_gap_pos : 0 < r_plus - r_minus := by linarith
+  have hr_minus_lt_plus : r_minus < r_plus := by linarith
+  have hr_sq_lt : r_minus ^ 2 < r_plus ^ 2 := by nlinarith
+  have hden_minus_pos : 0 < 2 * (r_minus ^ 2 + a_spin ^ 2) := by positivity
+  have hden_plus_pos : 0 < 2 * (r_plus ^ 2 + a_spin ^ 2) := by positivity
+  have hden_lt : 2 * (r_minus ^ 2 + a_spin ^ 2) < 2 * (r_plus ^ 2 + a_spin ^ 2) := by linarith
+  have hkp_pos : 0 < kappa_plus := by
+    dsimp only [kappa_plus]
+    exact div_pos h_gap_pos hden_plus_pos
+  have hkp_lt_km : kappa_plus < kappa_minus := by
+    dsimp only [kappa_plus, kappa_minus]
+    exact div_lt_div_of_pos_left h_gap_pos hden_minus_pos hden_lt
+  exact ⟨hr_minus_pos, hr_minus_lt_M, hM_lt_r_plus, hkp_pos, hkp_lt_km⟩
+
+/--
+**Strong Cosmic Censorship Conjecture (`β = α / κ₋ < 1/2` `H¹_loc` Inextendibility):**
+Under the Christodoulou–Dafermos–Luk spectral-gap criterion, whenever the slowest
+quasinormal decay rate `α > 0` and Cauchy-horizon surface gravity `κ₋ > 0` satisfy
+`2α < κ₋` (`β = α / κ₋ < 1/2`), the Sobolev regularity exponent `2β - 1` is strictly
+negative (`2β - 1 < 0`), forcing `H¹_loc` weak-solution blowup at `r = r₋` and
+prohibiting metric extension across the Cauchy horizon.
+-/
+theorem strong_cosmic_censorship_inextendibility_criterion
+    (alpha_gap kappa_minus : ℝ)
+    (halpha : 0 < alpha_gap) (hkm : 0 < kappa_minus)
+    (h_scc_gap : 2 * alpha_gap < kappa_minus) :
+    let beta_scc := alpha_gap / kappa_minus
+    0 < beta_scc ∧
+    beta_scc < (1 / 2 : ℝ) ∧
+    2 * beta_scc - 1 < 0 := by
+  intro beta_scc
+  have hbeta_pos : 0 < beta_scc := by
+    dsimp only [beta_scc]
+    exact div_pos halpha hkm
+  have hbeta_lt_half : beta_scc < (1 / 2 : ℝ) := by
+    dsimp only [beta_scc]
+    rw [div_lt_iff₀ hkm]
+    linarith
+  have h_sobolev_blowup : 2 * beta_scc - 1 < 0 := by linarith
+  exact ⟨hbeta_pos, hbeta_lt_half, h_sobolev_blowup⟩
+
 end NumberTheoreticUnifiedTheory

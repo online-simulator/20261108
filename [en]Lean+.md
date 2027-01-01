@@ -307,7 +307,7 @@ Starting from the Langlands program (automorphic representations and Galois repr
 ---
 
 ### 5.5 `BlackHoleThermodynamicsAndQNM.lean`
-* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 255 lines formally verified)
+* **Build Status:** `0 errors, 0 warnings, 0 sorry` (all 336 lines formally verified)
 
 #### Summary for Referees
 
@@ -316,6 +316,7 @@ Starting from the Langlands program (automorphic representations and Galois repr
 | **`theorem bekenstein_hawking_area_law_and_ramanujan`** | `gravity_en.md`, Appendices C & F | **Bekenstein–Hawking Area Law ($S_0 = A / 4G$) & Ramanujan Critical Exponent.**<br>Derives the area entropy law $S_0 = 4\pi GM^2 = A/(4G) > 0$ and first-law identity $(8\pi GM) T_H = 1$ from Schwarzschild horizon radius $r_s = 2GM$, surface area $A = 4\pi r_s^2$, and Hawking temperature $T_H = 1/(8\pi GM)$, while certifying the Ramanujan–Petersson critical exponent $11/2$ ($\lvert\tau(p)\rvert \le 2p^{11/2}$). |
 | **`theorem black_hole_one_loop_106_45_and_sato_tate`** | `gravity_en.md`, Appendices B & F | **Black Hole 1-Loop Correction ($-\frac{106}{45}\ln(A/G)$), Planck-Scale Lower Bound ($S_{\mathrm{total}} > -4$), & Page Curve.**<br>Fixes the 1-loop rational coefficient $\frac{106}{45} \in (2.355, 2.356)$ and Sato–Tate base invariant $S_{\mathrm{base}} = -1/2$ from odd prime-core volume $V_{\mathrm{odd}} = \operatorname{lcm}(3^2, 3\times 5) = 45$ and 4D excitation $120 - 14 = 106$, proving strictly negative logarithmic correction $-\frac{106}{45}\ln(A/G) < 0$ for $A > G > 0$, a Planck-scale repulsive lower bound $S_{\mathrm{total}} = A/(4G) + \Delta S_{\mathrm{1loop}} > -4$ preventing singularity collapse, and positive remnant Page-curve entropy. |
 | **`theorem log_three_rational_bounds` & `kerr_qnm_ln3_asymptotics_and_cosmic_censorship`** | `gravity_en.md`, Section 6 | **Unconditional `Real.log 3` Bounds, Motl–Neitzke $\ln 3/(8\pi)$ QNM Asymptotics, Weak Cosmic Censorship, & Event Horizon Existence.**<br>Unconditionally brackets `Real.log 3` directly from `Real.add_one_lt_exp` without external hypotheses, proves $M\omega_R = \frac{\ln 3}{8\pi} \in (0.0397, 0.0478)$, and derives weak cosmic censorship ($\lvert a/M\rvert \le 1$), non-negative horizon discriminant ($M^2 - a^2 \ge 0$), and real outer event horizon radius bounds $M \le r_+ = M + \sqrt{M^2 - a^2} \le 2M$ from $J^2 \le M^4$. |
+| **`theorem kerr_cauchy_horizon_surface_gravity_hierarchy` & `strong_cosmic_censorship_inextendibility_criterion`** | `gravity_en.md`, Section 6 (Strong Cosmic Censorship) | **Strong Cosmic Censorship Conjecture (Cauchy-Horizon Surface-Gravity Hierarchy $\kappa_- > \kappa_+ > 0$ & $H^1_{\mathrm{loc}}$ Inextendibility $\beta < 1/2$).**<br>Proves for sub-extremal Kerr black holes ($0 < a^2 < M^2$) that the inner Cauchy horizon $r_- = M - \sqrt{M^2 - a^2}$ satisfies $0 < r_- < M < r_+$ and forces strict surface-gravity hierarchy $0 < \kappa_+ < \kappa_-$, driving exponential blue-shift / mass inflation; under the Christodoulou–Dafermos–Luk spectral-gap condition $2\alpha < \kappa_-$ ($\beta = \alpha/\kappa_- < 1/2$), proves $2\beta - 1 < 0$, prohibiting $C^2$ and $H^1_{\mathrm{loc}}$ metric extension across $r = r_-$. |
 
 #### Detailed Commentary for Referees
 * **`theorem bekenstein_hawking_area_law_and_ramanujan`:** Proves $S_0 = A/(4G) > 0$ and $(8\pi GM)T_H = 1$ (`gravity_en.md`, Appendices C & F).

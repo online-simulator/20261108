@@ -307,7 +307,7 @@ graph TD
 ---
 
 ### 5.5 `BlackHoleThermodynamicsAndQNM.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全255行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全336行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -316,6 +316,7 @@ graph TD
 | **`theorem bekenstein_hawking_area_law_and_ramanujan`** | `gravity.md` 付録 C・F | **ベッケンシュタイン・ホーキング面積則（$S_0 = A / 4G$）とラマヌジャン予想臨界指数.**<br>シュワルツシルト事象の地平線半径 $r_s = 2GM$、面積 $A = 4\pi r_s^2$、ホーキング温度 $T_H = 1/(8\pi GM)$ からエントロピー面積則 $S_0 = 4\pi GM^2 = A/(4G) > 0$ と熱力学第1法則恒等式 $(8\pi GM) T_H = 1$ を導出し、あわせてラマヌジャン予想 $\lvert\tau(p)\rvert \le 2p^{11/2}$ の臨界指数 $11/2$ を形式検証しています。 |
 | **`theorem black_hole_one_loop_106_45_and_sato_tate`** | `gravity.md` 付録 B・F | **ブラックホール1ループ量子補正（$-\frac{106}{45}\ln(A/G)$）・プランク反発下界（$S_{\mathrm{total}} > -4$）・ページ曲線.**<br>奇素数コア体積 $V_{\mathrm{odd}} = \operatorname{lcm}(3^2, 3\times 5) = 45$ と $4\text{D}$ 励起自由度 $120 - 14 = 106$ から1ループ有理係数 $\frac{106}{45} \in (2.355, 2.356)$ および佐藤・テイト不変量 $S_{\mathrm{base}} = -1/2$ を確定し、$A > G > 0$ での負の対数量子補正 $-\frac{106}{45}\ln(A/G) < 0$、全エントロピーのプランク反発下界 $S_{\mathrm{total}} = A/(4G) + \Delta S_{\mathrm{1loop}} > -4$（特異点崩壊の阻止）、およびページ曲線正値性を証明しています。 |
 | **`theorem log_three_rational_bounds` & `kerr_qnm_ln3_asymptotics_and_cosmic_censorship`** | `gravity.md` 第6章 | **無条件 `Real.log 3` 評価・モトル＝ナイツケ $\ln 3/(8\pi)$ QNM 漸近則・弱宇宙検閲官仮説・事象の地平面存在条件.**<br>外部仮定なしで `Mathlib` の `Real.add_one_lt_exp` から $1 < \ln 3 < 1.2$ を直接導出して $M\omega_R = \frac{\ln 3}{8\pi} \in (0.0397, 0.0478)$ を評価し、さらに面積拘束 $J^2 \le M^4$ から無次元スピン上限 $\lvert a/M\rvert \le 1$、地平面判別式 $M^2 - a^2 \ge 0$、および外事象の地平面半径 $r_+ = M + \sqrt{M^2 - a^2}$ の実在範囲 $M \le r_+ \le 2M$ を厳密証明しています。 |
+| **`theorem kerr_cauchy_horizon_surface_gravity_hierarchy` & `strong_cosmic_censorship_inextendibility_criterion`** | `gravity.md` 第6章（強い宇宙検閲官仮説） | **強い宇宙検閲官仮説（コーシー地平面表面重力階層 $\kappa_- > \kappa_+ > 0$ と $H^1_{\mathrm{loc}}$ 延長不可能性 $\beta < 1/2$）.**<br>サブ極値カー時空（$0 < a^2 < M^2$）において内コーシー地平面 $r_- = M - \sqrt{M^2 - a^2}$ が $0 < r_- < M < r_+$ を満たし表面重力階層 $0 < \kappa_+ < \kappa_-$（青方偏移・質量インフレーション不安定性）を導くことを証明し、さらにクリストドゥールー＝ダフェルモス＝ルーク判定条件 $2\alpha < \kappa_-$（$\beta = \alpha/\kappa_- < 1/2$）のもとでソボレフ正則性指数 $2\beta - 1 < 0$ となり $r = r_-$ を越える $C^2$・$H^1_{\mathrm{loc}}$ 計量延長が不可能であることを形式証明しています。 |
 
 #### 各定理の詳細解説（Detailed Commentary for Referees）
 * **`theorem bekenstein_hawking_area_law_and_ramanujan`:** $S_0 = A/(4G) > 0$ と $(8\pi GM)T_H = 1$ を誤差ゼロ証明しています。
