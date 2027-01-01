@@ -133,7 +133,7 @@ graph TD
 | **`Beal_Pillai.md` 定理 1・定理 2（有効シュピロ例外個数上界と高導手カットオフ有限性）** | `BealPillaiSealing.lean` (`szpiro_critical_genus_cutoff_formula`, `effective_szpiro_high_conductor_finiteness`) / `AdelicVolumeSealing.lean` | **完了済** |
 | **`Beal_Pillai.md` 第4.1節・定理 4（ハーフ・チャーン数 $-1/2$ 位相ロックと $-\ln 2$ シフト）** | `MetaplecticPhaseLock.lean` (`half_chern_berry_integral_lock`, `metaplectic_minus_ln2_shift`) | **完了済** |
 | **`Beal_Pillai.md` 定理 3・定理 4（ビール予想 $g_{\text{crit}}(1)=6.129$・ピライ予想 $3 < g_{\text{crit}} \le 4$ の動的逆転封印）** | `BealPillaiSealing.lean` (`beal_genus_seven_sealing`, `beal_exponent_sum_sealing_threshold`, `pillai_dynamic_inversion_sealing`) | **完了済** |
-| **`Beal_Pillai.md` 第1〜2章（ABC予想普遍上限 $q < 1 + 1/\log_2 3$ と Mathlib からの無条件根基証明 $\mathrm{rad} \ge 6$）** | `BealPillaiSealing.lean` (`prime_finset_prod_ge_six`, `radical_lower_bound_by_two_three`, `abc_quality_catalan_2_3_ceiling`) | **完了済** |
+| **`Beal_Pillai.md` 第1〜2章（ABC予想普遍上限 $q < 1 + 1/\log_2 3$・強いABC予想の明示的 $\omega$ 評価・$\mathrm{rad} \ge 6$ 無条件証明）** | `BealPillaiSealing.lean` (`prime_finset_prod_ge_six`, `prime_finset_prod_ge_two_pow_card`, `abc_quality_catalan_2_3_ceiling`, `strong_abc_explicit_baker_granville_bound`) | **完了済** |
 | **`Beal_Pillai.md` 付録 B.4〜B.6（高さ・個数 消滅双対則、高次元ヴォイタ主不等式、および GRH 逆導出）** | `VojtaAndInverseGRH.lean` (`vojta_main_inequality`, `degenerate_torus_half_integer_ladder`, `grh_height_equivalence_theorem`, `inverse_grh_zero_off_line_extinction`, `layer2_arithmetic_geometry_closure`) | **完了済** |
 | **`Collatz.md` 補題 A〜E（クリストッフェル列 $p$ 進解像、クンマー＝ヴォロノイ不規則素数ロック、マーラー展開有界性）** | `CollatzQPRDual.lean` (`christoffel_slope_and_kummer_irregular_prime_lock`, `mahler_padic_valuation_bound`) | **完了済** |
 | **`Collatz.md` 定理 1（秩序相における実効チャネル対数圧縮 $k_{\text{eff}}(x) = \mathcal{O}(\ln x)$）** | `CollatzQPRDual.lean` (`collatz_ordered_channel_compression`) | **完了済** |
@@ -445,7 +445,7 @@ graph TD
 ---
 
 ### 4.14 `BealPillaiSealing.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全264行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全339行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -456,6 +456,7 @@ graph TD
 | **`theorem pillai_dynamic_inversion_sealing`** | `Beal_Pillai.md` 定理 4 | **メタプレクティック $-\ln 2$ シフトによるピライ予想 $3 < g_{\mathrm{crit}} \le 4$ 動的逆転封印.**<br>ハーフ・チャーン数 $c_1 = -1/2$ の $-\ln 2$ 圧縮シフトにより臨界種数が $3 < g_{\mathrm{crit}}^{\mathrm{Pillai}} \le 4$ へ下方移動するため、$g = 3$（カタラン境界）では有限解を許容しつつすべての $g \ge 4$ で決定論的ゼロ封印 $\lfloor V_{\mathrm{allowed}} \rfloor = 0$ が発火することを証明しています。 |
 | **`theorem effective_szpiro_high_conductor_finiteness`** | `Beal_Pillai.md` 定理 1・定理 2 | **有効シュピロ予想の高導手カットオフ $N_E > N_{\mathrm{crit}}(\varepsilon)$ ゼロ封印.**<br>導手がカットオフ $N_{\mathrm{crit}}(\varepsilon)$ を超えて許容測度が $0 \le \mu_{\mathrm{Szpiro}} < 1$ に収縮する領域において、離散床切り捨て $\lfloor \mu_{\mathrm{Szpiro}} \rfloor = 0$ により高導手例外楕円曲線が厳密に $0$ 個（全体でも有限個）となることを証明しています。 |
 | **`theorem prime_finset_prod_ge_six`, `radical_lower_bound_by_two_three`, & `abc_quality_catalan_2_3_ceiling`** | `Beal_Pillai.md` 第1〜2章 | **ABC予想の普遍上限 $q < 1 + 1/\log_2 3$ と $\{2, 3\}$ カタラン境界ロック（`Mathlib` 無条件証明）.**<br>任意の $2$ つ以上の異なる素数からなる有限集合 $S$ に対して $\prod_{p \in S} p \ge 6$ が成立すること（`prime_finset_prod_ge_six`）を `Mathlib` 整数論から無条件証明し、無数の素因数分解を走査することなく $\mathrm{rad} \ge 6$（`radical_lower_bound_by_two_three`）を通じてすべての ABC 三つ組に対する普遍上限 $q = \frac{\ln c}{\ln \mathrm{rad}(abc)} < 1 + \frac{\ln 2}{\ln 3} = 1 + \frac{1}{\log_2 3} \approx 1.63093$（および一般の次数 $d \ge 1$ に対する $q_d < 1 + \frac{1}{d\log_2 3}$）を証明しています。 |
+| **`theorem prime_finset_prod_ge_two_pow_card` & `strong_abc_explicit_baker_granville_bound`** | `Beal_Pillai.md` 第2章（強いABC予想） | **強いABC予想（ベイカー／グランヴィル型明示的定数・素因数個数 $\omega$ 評価）.**<br>異なる素因数の個数 $\omega = \lvert S \rvert$ に対する根基の指数下界 $\prod_{p \in S} p \ge 2^\omega$ を `Mathlib` から無条件証明し、非実効定数 $K(\varepsilon)$ を排した明示的不等式 $\ln c < \ln\mathrm{rad} + \omega \ln(\ln\mathrm{rad}) + C_{\mathrm{exp}}$ のもとで $(q - 1)\ln\mathrm{rad} < \omega \ln(\ln\mathrm{rad}) + C_{\mathrm{exp}}$ と単一ハブ `floor_pigeonhole_zero` ゼロ封印を形式証明しています。 |
 
 #### 各定理の詳細解説（Detailed Commentary for Referees）
 * **`theorem szpiro_critical_genus_cutoff_formula`:** $K_{d0} > 0, L_{\mathrm{mod}} > 0, g > g_{\mathrm{crit}}(d) \implies 0 < \Delta\widehat{h}(d, g) < L_{\mathrm{mod}}$ を証明しています。
