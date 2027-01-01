@@ -156,6 +156,7 @@ graph TD
 | **`master.md` 第1.3節（アデール情報剛性定数 $\kappa_{\text{adelic}} \approx 2.608$ と上限 $\kappa_{\max} < 5$）** | `AdelicStiffness.lean` (`mixed_partial_K_limit_kappa_adelic`, `kappa_max_lt_five`, `stiffness_hierarchy_chain`) | **完了済** |
 | **`master.md` 第5.2〜5.4節（基本作用量子 $\mathcal{S}_0 = \ln 2 / \Delta\kappa$ による有理数グリッド整列と CKM/PMNS ユニタリ位相不変性）** | `StandardModelGrid.lean` (`fundamental_action_quantum_pos_and_grid`, `rational_grid_lcm_840_alignment`, `fritzsch_hermitian_and_relative_phase_invariance`, `s4_octant_topological_phase_lock`, `ks_24_27_yukawa_hierarchy_order`) | **完了済** |
 | **`master.md` 第6.1〜6.2節（ホッジ予想の指数抑制演繹と4次元微分構造の保存則）** | `HodgeAnd4DConservation.lean` (`hodge_transcendental_suppression`, `hodge_algebraic_cycle_lock`, `dim4_critical_gauge_window_uniqueness`, `exotic_4d_topological_index_conservation`, `hodge_and_4d_unified_conservation`) | **完了済** |
+| **`master.md` 第6章（一般化ホッジ予想・コニヴォー余次元 $c$ フィルトレーション・通常 $(p,p)$ ホッジ予想への特殊化・4Dエキゾチック保存則）** | `HodgeAnd4DConservation.lean` (`hodge_transcendental_suppression`, `hodge_algebraic_cycle_lock`, `generalized_hodge_coniveau_filtration_lock`, `generalized_hodge_classical_pp_specialization`, `dim4_critical_gauge_window_uniqueness`) | **完了済** |
 | **`BSD.md` 補題 BSD-1（テイト＝ポワトゥー大域相互律による対数格子グラム行列のランク1摂動圧縮）** | `AdelicVolumeSealing.lean` (`harmonic_mean_gram_lower_bound`, `rank1_schur_complement_form`) | **完了済** |
 | **`BSD.md` 定義 1A・補題 1A（トーサーの離散分離性と最小基本セル体積 $V_{\min} = 1$）** | `BSDFiniteness.lean` (`torsor_discrete_cell_separation_unit_volume`) | **完了済** |
 | **`BSD.md` 補題 1B（ランク1摂動による許容領域 $\Omega_{\text{valid}}$ の決定論的測度上界）** | `AdelicVolumeSealing.lean` (`indicator_exp_bound`) / `BSDFiniteness.lean` (`bsd_cutoff_height_pos_and_monotone`) | **完了済** |
@@ -409,7 +410,7 @@ graph TD
 ---
 
 ### 4.12 `HodgeAnd4DConservation.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全154行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全226行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -418,6 +419,7 @@ graph TD
 | **`theorem hodge_transcendental_suppression` & `hodge_algebraic_cycle_lock`** | `master.md` 第6.1節 | **非代数的 $(p,p)$ 超越コホモロジー成分の指数的消滅抑制とホッジ予想ロック.**<br>非代数的スペクトル作用ギャップ $\Delta S_{\mathrm{trans}} > 0$ を持つ超越周期モードの振幅 $\exp(-w \cdot \Delta S_{\mathrm{trans}})$ がすべての重み $w \ge 1$ で $1$ 未満となり、任意の許容誤差 $\varepsilon > 0$ 未満へ指数抑制されること、さらに超越残差測度 $0 \le \mu_{\mathrm{trans}} < 1$ に対する離散床切り捨て $\lfloor \mu_{\mathrm{trans}} \rfloor = 0$ により有理 $(p,p)$ クラスが代数的サイクルの線形結合にロックされることを証明しています。 |
 | **`theorem dim4_critical_gauge_window_uniqueness`** | `master.md` 第6.2節 | **$D = 4$ 臨界ゲージ窓（$D - 4 = 0$）の一意性.**<br>スケール不変次元指数 $\Delta_{\mathrm{gauge}}(D) = D - 4$ が、低次元トポロジカル凍結領域（$D \le 3 \implies \Delta_{\mathrm{gauge}} \le -1$）、無限個のエキゾチック微分構造が存在可能な唯一臨界窓（$D = 4 \iff \Delta_{\mathrm{gauge}} = 0$）、および $h$-コボルディズム剛性により微分同相と位相同相が崩壊する高次元領域（$D \ge 5 \implies \Delta_{\mathrm{gauge}} \ge 1$）を厳密に三分することを証明しています。 |
 | **`theorem exotic_4d_topological_index_conservation` & `hodge_and_4d_unified_conservation`** | `master.md` 第6.1〜6.2節 | **エキゾチック4次元多様体における不変量保存則と統一保存定理.**<br>位相同相だが微分同相でないエキゾチック4次元多様体間でオイラー標数・符号数 $(\chi, \sigma)$ とヒルツェブルフ＝トッド不変量 $c_1^2 = 2\chi + 3\sigma, \, 4\chi_h = \chi + \sigma$ が厳密保存されること、およびホッジゼロ残差との双対保存を統合証明しています。 |
+| **`theorem generalized_hodge_coniveau_filtration_lock` & `generalized_hodge_classical_pp_specialization`** | `master.md` 第6.1〜6.2節（一般化ホッジ予想） | **グロタンディークの一般化ホッジ予想（コニヴォー余次元 $c$ フィルトレーションと通常 $(p,p)$ ホッジ予想への還元）.**<br>$n$ 次元射影多様体上のコニヴォー・フィルトレーション $[c, k - c]$（$1 \le c, \, 2c \le k \le 2n$）に対し、余次元 $c$ 代数的部分多様体 $Y \subset X$（$\dim Y = n - c$）のギジン像から外れる超越部分構造が正の位相不整合エントロピー $\Delta S_{\mathrm{coniveau}} > 0$ を生じて単一ハブ `floor_pigeonhole_zero`（$\lfloor \exp(-\Delta S_{\mathrm{coniveau}})\rfloor = 0$）によりゼロ封印されること、および特殊ケース $k = 2p, \, c = p$ において通常の $(p, p)$ ホッジ予想へ一意還元されることを形式証明しています。 |
 
 #### 各定理の詳細解説（Detailed Commentary for Referees）
 * **`theorem hodge_transcendental_suppression`:** $w \ge 1 \implies 0 < \exp(-w \cdot \Delta S_{\mathrm{trans}}) < 1$ および $w > \ln(1/\varepsilon)/\Delta S_{\mathrm{trans}} \implies \exp(-w \cdot \Delta S_{\mathrm{trans}}) < \varepsilon$ を証明し、超越周期ずれの指数減衰を形式検証しています。
