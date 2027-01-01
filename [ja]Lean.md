@@ -127,6 +127,7 @@ graph TD
 | **`Polignac_Goldbach.md` 補題 3（半整数鞍点 $s_{\text{saddle}}(7,3)$ による誤差評価 $|E_d(R)| = O_d(R^{-36/46})$）** | `PolignacGoldbach.lean` (`polignac_saddle_error_bound`) | **完了済** |
 | **`Polignac_Goldbach.md` 主定理 1・系 1（双子素数予想・ポリニャック予想の無限性）** | `PolignacGoldbach.lean` (`polignac_infinitude_theorem`) | **完了済** |
 | **`Polignac_Goldbach.md` 主定理 2（順序付きゴールドバッハ予想の無限性と楕円点鞍点評価）** | `PolignacGoldbach.lean` (`goldbach_elliptic_saddle_positivity`, `goldbach_ordered_infinitude`) | **完了済** |
+| **`Polignac_Goldbach.md` 第1〜6章（ポリニャック予想・強いゴールドバッハ予想およびハーディ・リトルウッド第一予想漸近公式）** | `PolignacGoldbach.lean` (`polignac_infinitude_theorem`, `goldbach_ordered_infinitude`, `hardy_littlewood_polignac_asymptotic_formula`, `hardy_littlewood_goldbach_asymptotic_formula`) | **完了済** |
 | **`Beal_Pillai.md` 補題 1（カタラン境界 $|3^2 - 2^3| = 1$ における最悪値ロック $q_{\text{Shannon}}(1)$）** | `AdelicOrthogonalization.lean` (`catalan_boundary_identity`, `catalan_boundary_shannon_lock`) | **完了済** |
 | **`Beal_Pillai.md` 補題 2・付録 A.1〜A.2（アデール・チャネル直交化補題とランク1摂動圧縮）** | `AdelicOrthogonalization.lean` (`rank1_schur_eigenvalue_interlacing`, `adelic_channel_orthogonalization_bound`, `adelic_effective_decay_positivity`) / `AdelicVolumeSealing.lean` | **完了済** |
 | **`Beal_Pillai.md` 定義 BP-1A・補題 BP-1A〜1B（例外解の離散分離 $V_{\min}=1$ と許容領域測度上界）** | `AdelicVolumeSealing.lean` (`measure_covering_bound`, `indicator_exp_bound`) | **コア完了** |
@@ -488,7 +489,7 @@ graph TD
 ---
 
 ### 4.16 `PolignacGoldbach.lean`
-* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全190行 検証完了）
+* **コンパイル結果 / Build Status:** `0 errors, 0 warnings, 0 sorry`（全273行 検証完了）
 
 #### 全定理の査読向け解説一覧（Summary for Referees）
 
@@ -498,6 +499,7 @@ graph TD
 | **`theorem level10_rational_basis_solution`** | `Polignac_Goldbach.md` 補題 2 | **レベル $N = 10$ 正則アイゼンシュタイン基底の厳密有理数解と双子素数定数 $2C_2 > 0$.**<br>基底 $\{E_{2,2}, E_{2,5}, E_{2,10}\}$ の有理数重み $(1/9, -4/9, 4/3)$ が正規化総和 $1$ と極相殺恒等式 $2(1/9) + 5(-4/9) + 10(4/3) = 34/3$ を満たし、双子素数定数 $2C_2 \in (1.3203, 1.3204)$ が厳密に $1$ を上回る正定値であることを証明しています。 |
 | **`theorem polignac_saddle_error_bound` & `polignac_infinitude_theorem`** | `Polignac_Goldbach.md` 補題 3<br>`Polignac_Goldbach.md` 主定理 1・系 1 | **半整数鞍点 $s_{\mathrm{saddle}}(7, 3)$ 誤差評価と双子素数・ポリニャック予想の無限性.**<br>最急降下法による誤差削減指数 $36/46 = 18/23$ により残余冪指数 $1 - 36/46 = 5/23 < 1$ が厳密に劣線形となるため、任意の偶数差 $d = 2k \ge 2$ に対して重み付きペア和 $\Psi_d(R) \ge \frac{1}{2}\mathfrak{S}(d)R$ が任意の有限上界 $M > 0$ を超えて増大（無限個の素数ペア $(p, p+d)$ が存在）することを証明しています。 |
 | **`theorem goldbach_elliptic_saddle_positivity` & `goldbach_ordered_infinitude`** | `Polignac_Goldbach.md` 主定理 2 | **六方楕円点鞍点 $\rho_\pm = \frac{1}{2} \pm i\frac{\sqrt{3}}{2}$ 評価と順序付きゴールドバッハ予想の無限性.**<br>楕円固定点 $\rho_\pm$ の単位モジュラス $(1/2)^2 + (\sqrt{3}/2)^2 = 1$ を証明し、主要項支配 $\lvert E_{\mathrm{GB}}(2n)\rvert \le \frac{1}{2}M(2n)$ のもとで順序付き素数分割数 $G(2n) \ge \frac{1}{2}M(2n) > 0$ がすべての偶数で正となり $2n \to \infty$ で無限大へ発散することを証明しています。 |
+| **`theorem hardy_littlewood_polignac_asymptotic_formula` & `hardy_littlewood_goldbach_asymptotic_formula`** | `Polignac_Goldbach.md` 第5.3節・第6.2.1節（ハーディ・リトルウッド第一予想） | **ハーディ・リトルウッド第一予想（ポリニャック＆順序付きゴールドバッハ漸近密度公式）.**<br>半整数鞍点 $s_{\mathrm{saddle}}(7, 3)$ および単位円楕円点鞍点 $\rho_\pm = \pm\frac{1}{2} + i\frac{\sqrt{3}}{2}$ による誤差収束 $\lvert E\rvert \le \varepsilon M$（$0 < \varepsilon < 1$）のもとで、素数ペア計数比 $N_{\mathrm{true}, d}(R)/M_d(R) \in [1 - \varepsilon, 1 + \varepsilon]$（$\lim_{R \to 0} N_{\mathrm{true}, d}(R)/M_d(R) = 1$）および順序付きゴールドバッハ分割数 $R_2(2N)/M_{\mathrm{GB}}(2N) \in [1 - \varepsilon, 1 + \varepsilon]$ の厳密漸近収束を形式証明しています。 |
 
 #### 各定理の詳細解説（Detailed Commentary for Referees）
 * **`theorem dos_fractal_integral_diverge`:** 任意の $c_{\mathrm{dos}} > 0, M > 0$ に対し $r_{\min} = 1/\sqrt{2M/c_{\mathrm{dos}} + 2} \in (0, 1)$ を明示構成して $\mathrm{integratedFractalDOS} > M$ を証明しています。

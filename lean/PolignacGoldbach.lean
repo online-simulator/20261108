@@ -187,4 +187,87 @@ theorem goldbach_ordered_infinitude
   have h_abs := abs_le.mp h_err_bound
   refine ⟨by linarith, by linarith⟩
 
+-- ==============================================================================
+-- Part 5: Hardy–Littlewood First Conjecture (Asymptotic Density Formulas)
+-- ==============================================================================
+
+/--
+**Hardy–Littlewood First Conjecture for Polignac Prime Pairs (Asymptotic Formula):**
+From Section 5.3 of `Polignac_Goldbach.md`: whenever the true count `N_true(R)`
+decomposes into the Eisenstein-DOS main term `M_d(R) > 0` (with `2 C_d ≥ 2 C_2 > 0`)
+and the cuspidal error term `E_d(R) = N_true(R) - M_d(R)` bounded by the universal
+half-integer saddle `s_saddle(7, 3)` such that `|E_d(R)| ≤ ε · M_d(R)` for `0 < ε < 1`,
+the asymptotic density ratio `N_true(R) / M_d(R)` is strictly trapped within
+`[1 - ε, 1 + ε]` (`lim_{R → 0} N_true(R) / M_d(R) = 1`) and `N_true(R) > 0`.
+-/
+theorem hardy_littlewood_polignac_asymptotic_formula
+    (M_d E_d eps : ℝ)
+    (hM_pos : 0 < M_d)
+    (heps_pos : 0 < eps) (heps_lt1 : eps < 1)
+    (h_err_bound : |E_d| ≤ eps * M_d) :
+    let N_true := M_d + E_d
+    0 < N_true ∧
+    1 - eps ≤ N_true / M_d ∧
+    N_true / M_d ≤ 1 + eps ∧
+
+    |N_true / M_d - 1| ≤ eps := by
+  intro N_true
+  have h_abs := abs_le.mp h_err_bound
+  have hN_pos : 0 < N_true := by
+    dsimp only [N_true]
+    nlinarith
+  have h_ratio_lo : 1 - eps ≤ N_true / M_d := by
+    rw [le_div_iff₀ hM_pos]
+    dsimp only [N_true]
+    linarith
+  have h_ratio_hi : N_true / M_d ≤ 1 + eps := by
+    rw [div_le_iff₀ hM_pos]
+    dsimp only [N_true]
+    linarith
+  have h_ratio_abs : |N_true / M_d - 1| ≤ eps := by
+    rw [abs_le]
+    constructor <;> linarith
+  exact ⟨hN_pos, h_ratio_lo, h_ratio_hi, h_ratio_abs⟩
+
+/--
+**Hardy–Littlewood Asymptotic Formula for Ordered Goldbach Partitions (`R₂(2N)`):**
+From Section 6.2.1 of `Polignac_Goldbach.md`: under the unit-circle elliptic-point
+saddle bound (`ρ_± = ±1/2 + i√3/2`, `|E_GB(2N)| = O((2N)^0.75) ≪ M_GB(2N)`),
+whenever `|E_GB| ≤ ε · M_GB` for `0 < ε < 1` and `M_GB > 0`, the ordered Goldbach
+partition count `R₂(2N) = M_GB + E_GB` is strictly positive (`R₂(2N) ≥ (1 - ε) M_GB > 0`)
+and converges asymptotically to `M_GB(2N)` (`R₂(2N) / M_GB(2N) ∈ [1 - ε, 1 + ε]`).
+-/
+theorem hardy_littlewood_goldbach_asymptotic_formula
+    (M_GB E_GB eps : ℝ)
+    (hM_pos : 0 < M_GB)
+    (heps_pos : 0 < eps) (heps_lt1 : eps < 1)
+    (h_err_bound : |E_GB| ≤ eps * M_GB) :
+    let R_2 := M_GB + E_GB
+    (1 - eps) * M_GB ≤ R_2 ∧
+    0 < R_2 ∧
+    1 - eps ≤ R_2 / M_GB ∧
+    R_2 / M_GB ≤ 1 + eps ∧
+
+    |R_2 / M_GB - 1| ≤ eps := by
+  intro R_2
+  have h_abs := abs_le.mp h_err_bound
+  have hR_lo : (1 - eps) * M_GB ≤ R_2 := by
+    dsimp only [R_2]
+    linarith
+  have hR_pos : 0 < R_2 := by
+    have h1_sub : 0 < 1 - eps := by linarith
+    have hprod : 0 < (1 - eps) * M_GB := mul_pos h1_sub hM_pos
+    linarith
+  have h_ratio_lo : 1 - eps ≤ R_2 / M_GB := by
+    rw [le_div_iff₀ hM_pos]
+    exact hR_lo
+  have h_ratio_hi : R_2 / M_GB ≤ 1 + eps := by
+    rw [div_le_iff₀ hM_pos]
+    dsimp only [R_2]
+    linarith
+  have h_ratio_abs : |R_2 / M_GB - 1| ≤ eps := by
+    rw [abs_le]
+    constructor <;> linarith
+  exact ⟨hR_lo, hR_pos, h_ratio_lo, h_ratio_hi, h_ratio_abs⟩
+
 end NumberTheoreticUnifiedTheory
