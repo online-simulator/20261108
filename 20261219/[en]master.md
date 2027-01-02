@@ -627,3 +627,8 @@ Anchored by the strict double inequality chain **$q_{\mathrm{ep}} = \log_2 3 < q
 10. S. K. Donaldson, *An application of gauge theory to four-dimensional topology*, J. Differential Geom. **18** (1983), 279–315.
 11. P. Mihăilescu, *Primary cyclotomic units and a proof of Catalan's conjecture*, J. Reine Angew. Math. **572** (2004), 167–195.
 12. M. F. Atiyah and I. M. Singer, *The index of elliptic operators on compact manifolds*, Bull. Amer. Math. Soc. **69** (1963), 422–433.
+13. OpenAI Mathematics Research, Vacuum Gravitational Collapse I–VI: Failure of Weak and Strong Cosmic Censorship in Vacuum, GitHub Preprint Series, December 2026.
+14. R. C. Myers and M. J. Perry, *Black holes in higher dimensional space-times*, Ann. Phys. **172** (1986), 304–347.
+15. R. Gregory and R. Laflamme, *Black strings and p-branes are unstable*, Phys. Rev. Lett. **70** (1993), 2837–2840.
+16. L. Lehner and F. Pretorius, *Black strings, low viscosity fluids, and violation of cosmic censorship*, Phys. Rev. Lett. **105** (2010), 101102.
+17. P. Figueras, M. Kunesch, L. Lehner, and S. Tunyasuvunakool, *End point of the ultraspinning black hole instability and violation of cosmic censorship*, Phys. Rev. Lett. **118** (2017), 151103.
