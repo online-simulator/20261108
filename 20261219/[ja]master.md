@@ -241,7 +241,7 @@ $$V_{\mathrm{allowed}}(X, \varepsilon) \;=\; V_{\mathrm{base}}(X) \cdot \exp\!\l
    が成立し、捕捉面ゼロ封印（$V_{\mathrm{trap}} < 1$）と曲率発散生成（$V_{\mathrm{sing}} \ge 1$）の交差領域 $\mathcal{U}_{\mathrm{open}} = \Omega_{\mathrm{trap}}^c \cap \Omega_{\mathrm{sing}}$ が**位相空間内で空でない開集合（測度正・摂動に対して構造安定）**として切り出される。
 
 3. **3D ナビエ・ストークス方程式への同型適用と第4章への接続**：
-   まったく同一の双対構造が $3\text{D}$ ナビエ・ストークス方程式にも適用される。粘性散逸 $\nu \int \lvert\nabla\omega\rvert^2 dx$ が渦度伸長を上回る正則相では爆発測度が $V_{\mathrm{blowup}} < 1$（爆発解 $0$ 個：`GeometricLanglandsDualities.lean`）となるのに対し、高レイノルズ極限でエネルギー散逸率の上限（$\mu_{\mathrm{diss}} < 1$）を回避しつつ局所エンストロフィー集束測度 $V_{\mathrm{vort}}(R) = M_{\mathrm{vort}}(R) + E_{\mathrm{vort}}(R) \ge 1$ を満たす自己相似渦管プロファイルが存在すれば、生成相の双対補題から有限時間爆発解の開集合が導かれる。
+   まったく同一の双対構造が $3\text{D}$ ナビエ・ストークス方程式にも適用される。粘性散逸 $\nu \int \lvert\nabla\omega\rvert^2 dx$ が渦度伸長を上回る正則相では爆発測度が $V_{\mathrm{blowup}} < 1$（爆発解 $0$ 個：`GeometricLanglandsDualities.lean`）となるのに対し、高レイノルズ極限でエネルギー散逸率の上限（$\mu_{\mathrm{diss}} < 1$）を回避しつつ局所エンストロフィー集束測度 $V_{\mathrm{vort}}(R) = M_{\mathrm{vort}}(R) + E_{\mathrm{vort}}(R) \ge 1$ を満たす自己相似渦管プロファイル（**Luo & Hou 2014; Chen & Hou 2022; Elgindi 2021** 型）が存在すれば、生成相の双対補題から有限時間爆発解の開集合が導かれる。
    このように、「消滅相の封印（$V < 1 \implies 0$）」と「生成相の励起（$V \ge 1 \implies \ge 1$）」は統一マスター方程式 M-3 / M-4 の表裏をなす単一の変分原理であり、次章（第4章）以降では再びこの厳密なセル量子化原理を楕円曲線と素粒子質量スペクトルへと適用する。
 
 4. **空間次元 $D \ge 3$ における統一的発散条件への一般化（`unified_higher_dim_blowup_singularity_duality`）：**
@@ -643,3 +643,6 @@ $$\log_2 3 + \frac{1}{m_0} \;\le\; 1 + \frac{1}{\log_2 3} \quad \Longrightarrow 
 15. R. Gregory and R. Laflamme, *Black strings and p-branes are unstable*, Phys. Rev. Lett. **70** (1993), 2837–2840.
 16. L. Lehner and F. Pretorius, *Black strings, low viscosity fluids, and violation of cosmic censorship*, Phys. Rev. Lett. **105** (2010), 101102.
 17. P. Figueras, M. Kunesch, L. Lehner, and S. Tunyasuvunakool, *End point of the ultraspinning black hole instability and violation of cosmic censorship*, Phys. Rev. Lett. **118** (2017), 151103.
+18. G. Luo and T. Y. Hou, *Potentially singular solutions of the 3D axisymmetric Euler equations*, Proc. Natl. Acad. Sci. U.S.A. **111** (2014), 12968–12973.
+19. J. Chen and T. Y. Hou, *Stable nearly self-similar blowup of the 2D Boussinesq and 3D Euler equations with smooth data I: Analysis*, arXiv:2210.07191 (2022).
+20. T. M. Elgindi, *Finite-time singularity formation for $C^{1,\alpha}$ solutions to the incompressible Euler equations on $\mathbb{R}^3$*, Ann. of Math. **194** (2021), 647–727.
